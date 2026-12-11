@@ -1,0 +1,38 @@
+{
+ "generated_utc": "2026-12-11T22:26:37Z",
+ "generated_kst": "2026-12-12 07:26",
+ "groups": {
+  "us": {
+   "items": 346,
+   "sources_ok": 31,
+   "sources_failed": []
+  },
+  "jp": {
+   "items": 185,
+   "sources_ok": 16,
+   "sources_failed": []
+  },
+  "kr_market": {
+   "items": 140,
+   "sources_ok": 8,
+   "sources_failed": []
+  },
+  "disaster": {
+   "items": 106,
+   "sources_ok": 11,
+   "sources_failed": []
+  },
+  "shorts": {
+   "items": 90,
+   "sources_ok": 6,
+   "sources_failed": []
+  }
+ },
+ "numbers": {
+  "hyOas": "ok",
+  "nfci": "ok",
+  "us10y_fred": "ok",
+  "auction10y": "ok",
+  "jmaQuakes": "ok"
+ }
+}

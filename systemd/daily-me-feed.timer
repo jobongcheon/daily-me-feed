@@ -1,0 +1,10 @@
+[Unit]
+Description=자료 모으기 하루 두 번 (한국 시간 새벽 4:50, 오후 5:50)
+
+[Timer]
+OnCalendar=*-*-* 04:50:00 Asia/Seoul
+OnCalendar=*-*-* 17:50:00 Asia/Seoul
+Persistent=true
+
+[Install]
+WantedBy=timers.target

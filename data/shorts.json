@@ -1,0 +1,685 @@
+{
+ "group": "shorts",
+ "title": "숏츠 소재 자료 (지금 한국·미국·일본에서 많이 찾는 것)",
+ "generated_utc": "2026-12-11T22:26:37Z",
+ "sources": [
+  {
+   "name": "구글 트렌드 — 한국",
+   "feed": "https://trends.google.com/trending/rss?geo=KR",
+   "direct": true,
+   "error": null,
+   "items": [
+    {
+     "title": "황희찬",
+     "url": "https://trends.google.com/trending/rss?geo=KR",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:20:00Z"
+    },
+    {
+     "title": "휘발유",
+     "url": "https://trends.google.com/trending/rss?geo=KR",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:00:00Z"
+    },
+    {
+     "title": "겨울",
+     "url": "https://trends.google.com/trending/rss?geo=KR",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T20:50:00Z"
+    },
+    {
+     "title": "lpba 당구",
+     "url": "https://trends.google.com/trending/rss?geo=KR",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T19:50:00Z"
+    },
+    {
+     "title": "칸",
+     "url": "https://trends.google.com/trending/rss?geo=KR",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T16:00:00Z"
+    },
+    {
+     "title": "강성태",
+     "url": "https://trends.google.com/trending/rss?geo=KR",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T15:50:00Z"
+    },
+    {
+     "title": "한국경제신문",
+     "url": "https://trends.google.com/trending/rss?geo=KR",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T15:20:00Z"
+    },
+    {
+     "title": "청계천",
+     "url": "https://trends.google.com/trending/rss?geo=KR",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T15:00:00Z"
+    },
+    {
+     "title": "임금",
+     "url": "https://trends.google.com/trending/rss?geo=KR",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T14:50:00Z"
+    },
+    {
+     "title": "바타",
+     "url": "https://trends.google.com/trending/rss?geo=KR",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T14:50:00Z"
+    }
+   ]
+  },
+  {
+   "name": "구글 트렌드 — 미국",
+   "feed": "https://trends.google.com/trending/rss?geo=US",
+   "direct": true,
+   "error": null,
+   "items": [
+    {
+     "title": "julian sayin",
+     "url": "https://trends.google.com/trending/rss?geo=US",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T22:10:00Z"
+    },
+    {
+     "title": "shilo sanders",
+     "url": "https://trends.google.com/trending/rss?geo=US",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T22:10:00Z"
+    },
+    {
+     "title": "ice",
+     "url": "https://trends.google.com/trending/rss?geo=US",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T22:00:00Z"
+    },
+    {
+     "title": "charlie weis jr",
+     "url": "https://trends.google.com/trending/rss?geo=US",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:50:00Z"
+    },
+    {
+     "title": "cincinnati reds",
+     "url": "https://trends.google.com/trending/rss?geo=US",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:40:00Z"
+    },
+    {
+     "title": "karely ruiz",
+     "url": "https://trends.google.com/trending/rss?geo=US",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:40:00Z"
+    },
+    {
+     "title": "motley fool 2027 market prediction",
+     "url": "https://trends.google.com/trending/rss?geo=US",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:30:00Z"
+    },
+    {
+     "title": "variety",
+     "url": "https://trends.google.com/trending/rss?geo=US",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:20:00Z"
+    },
+    {
+     "title": "best chance white christmas regions",
+     "url": "https://trends.google.com/trending/rss?geo=US",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:20:00Z"
+    },
+    {
+     "title": "mackenzie scott 39 million gift",
+     "url": "https://trends.google.com/trending/rss?geo=US",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:20:00Z"
+    }
+   ]
+  },
+  {
+   "name": "구글 트렌드 — 일본",
+   "feed": "https://trends.google.com/trending/rss?geo=JP",
+   "direct": true,
+   "error": null,
+   "items": [
+    {
+     "title": "設楽 統",
+     "url": "https://trends.google.com/trending/rss?geo=JP",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T22:00:00Z"
+    },
+    {
+     "title": "エルチェ 対 セビージャ",
+     "url": "https://trends.google.com/trending/rss?geo=JP",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:50:00Z"
+    },
+    {
+     "title": "ジャパン・プロフェッショナル・バスケットボールリーグ",
+     "url": "https://trends.google.com/trending/rss?geo=JP",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:50:00Z"
+    },
+    {
+     "title": "美的グラン冬号 2027",
+     "url": "https://trends.google.com/trending/rss?geo=JP",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:40:00Z"
+    },
+    {
+     "title": "歯ブラシ",
+     "url": "https://trends.google.com/trending/rss?geo=JP",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:30:00Z"
+    },
+    {
+     "title": "再放送",
+     "url": "https://trends.google.com/trending/rss?geo=JP",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:20:00Z"
+    },
+    {
+     "title": "スティーブン・ストラスバーグ",
+     "url": "https://trends.google.com/trending/rss?geo=JP",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:20:00Z"
+    },
+    {
+     "title": "ブロードコム 株価",
+     "url": "https://trends.google.com/trending/rss?geo=JP",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:20:00Z"
+    },
+    {
+     "title": "v・ファーレン長崎",
+     "url": "https://trends.google.com/trending/rss?geo=JP",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:00:00Z"
+    },
+    {
+     "title": "山本由伸",
+     "url": "https://trends.google.com/trending/rss?geo=JP",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-11T21:00:00Z"
+    }
+   ]
+  },
+  {
+   "name": "연합뉴스 — 최신",
+   "feed": "https://www.yna.co.kr/rss/news.xml",
+   "direct": true,
+   "error": null,
+   "items": [
+    {
+     "title": "美 대형 퇴직연금 업체 사이버 사고…9일째 고객 계좌 접속 차질",
+     "url": "https://www.yna.co.kr/view/AKR20261212012500072",
+     "sum": "(뉴욕=연합뉴스) 임수정 특파원 = 최근 미국에서 사이버 보안 사고가 잇따르는 가운데 대형 퇴직연금 관리업체의 전산 시스템이 9일째 마비돼 고객...",
+     "via": "",
+     "date": "2026-12-11T22:17:55Z"
+    },
+    {
+     "title": "'유치장 피의자 사망' 인천 서부서 경찰관 2명 징계위 회부",
+     "url": "https://www.yna.co.kr/view/AKR20261210133500065",
+     "sum": "(인천=연합뉴스) 천정인 기자 = 경찰서 유치장에서 특수강도 피의자가 사망한 사건과 관련해 경찰이 당시 유치장 근무자들에게 책임이 있다고 보고 ...",
+     "via": "",
+     "date": "2026-12-11T22:17:00Z"
+    },
+    {
+     "title": "신상훈 등 한국 선수들, PGA 투어 Q스쿨 둘째 날 하위권으로",
+     "url": "https://www.yna.co.kr/view/AKR20261212012800007",
+     "sum": "(서울=연합뉴스) 최태용 기자 = 신상훈 등 미국프로골프(PGA) 투어에 도전하는 한국 선수들이 퀄리파잉 스쿨(Q스쿨) 최종전 둘째 날 하위권으...",
+     "via": "",
+     "date": "2026-12-11T22:13:43Z"
+    },
+    {
+     "title": "김주형-유해란, 혼성 골프대회 손턴 인비테이셔널 첫날 공동 3위",
+     "url": "https://www.yna.co.kr/view/AKR20261212010000007",
+     "sum": "(서울=연합뉴스) 최태용 기자 = 김주형과 유해란이 혼성 골프대회 그랜트 손턴 인비테이셔널(총상금 410만달러) 첫날 상위권에 이름을 올렸다.",
+     "via": "",
+     "date": "2026-12-11T22:12:01Z"
+    },
+    {
+     "title": "'산불 피해' 극심한 청송 부곡리, 특별재생사업 승인받아",
+     "url": "https://www.yna.co.kr/view/AKR20261211079100053",
+     "sum": "(청송=연합뉴스) 김용민 기자 = 경북 청송군은 지난 해 경북 산불로 큰 피해를 본 청송읍 부곡리가 국토교통부로부터 특별재생 사업 승인을 받았다...",
+     "via": "",
+     "date": "2026-12-11T22:11:23Z"
+    },
+    {
+     "title": "[로컬의재발견] '부곡역 관사촌'에서 국내 유일 철도특구로…의왕의 83년 철도사",
+     "url": "https://www.yna.co.kr/view/AKR20261208170300061",
+     "sum": "[※ 편집자 주 = 저출산·고령화와 청년 유출로 지역 소멸 위기가 커지는 가운데 연합뉴스는 발상의 전환을 통해 각 지역의 숨은 자랑거리와 이야깃...",
+     "via": "",
+     "date": "2026-12-11T22:11:01Z"
+    },
+    {
+     "title": "엔비디아 GPU 임대 전환 촉각…네오클라우드 이틀째 급락",
+     "url": "https://www.yna.co.kr/view/AKR20261212012700009",
+     "sum": "(서울=연합뉴스) 정주호 기자 = 인공지능(AI) 연산 용량을 빌려주는 네오클라우드 업체의 주가가 11일(현지시간) 뉴욕증시의 기술주 반등장에서...",
+     "via": "",
+     "date": "2026-12-11T22:10:25Z"
+    },
+    {
+     "title": "'나만의 호롱불 만들어요'…울주 박제상기념관서 새해 희망 담기",
+     "url": "https://www.yna.co.kr/view/AKR20261211105500057",
+     "sum": "(울산=연합뉴스) 장영은 기자 = 울산 충렬공박제상기념관은 연말을 맞아 한 해를 돌아보고 새해 희망을 담는 교육 프로그램 '소망을 밝히는 전통 ...",
+     "via": "",
+     "date": "2026-12-11T22:10:01Z"
+    },
+    {
+     "title": "국힘, 오늘 울산서 '曺 탄핵' 규탄대회",
+     "url": "https://www.yna.co.kr/view/AKR20261211175800001",
+     "sum": "(서울=연합뉴스) 조다운 기자 = 국민의힘은 12일 울산에서 조희대 대법원장 탄핵소추안 가결에 하는 규탄대회를 열고 지역별 여론전에 나선다.",
+     "via": "",
+     "date": "2026-12-11T22:03:29Z"
+    },
+    {
+     "title": "0.244％ 만취 상태로 고속도로 260㎞ 질주한 40대 징역형 집유",
+     "url": "https://www.yna.co.kr/view/AKR20261211133100064",
+     "sum": "(충주=연합뉴스) 천경환 기자 = 고속도로에서 만취 상태로 장거리를 운전한 40대에게 징역형의 집행유예가 선고됐다.",
+     "via": "",
+     "date": "2026-12-11T22:03:01Z"
+    },
+    {
+     "title": "부경대생들, AI로 낙동강 농업용수 염분 예측하는 '신호등' 개발",
+     "url": "https://www.yna.co.kr/view/AKR20261211119500051",
+     "sum": "(부산=연합뉴스) 손형주 기자 = 지역 대학생들이 인공지능(AI) 기술을 활용해 지역 환경 문제에 대응하는 웹 서비스를 개발했다.",
+     "via": "",
+     "date": "2026-12-11T22:01:02Z"
+    },
+    {
+     "title": "[위클리 건강] \"충분히 헹궈라\" vs \"헹구지 마라\"…양치 마무리, 정답은?",
+     "url": "https://www.yna.co.kr/view/AKR20261211101000530",
+     "sum": "(서울=연합뉴스) 김길원 기자 = 양치질을 마친 뒤 입안을 물로 몇 번이나 헹구는 게 좋을까.",
+     "via": "",
+     "date": "2026-12-11T22:01:01Z"
+    },
+    {
+     "title": "[부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청약",
+     "url": "https://www.yna.co.kr/view/AKR20261211158000003",
+     "sum": "(세종=연합뉴스) 오진송 기자 = 다음 주에는 서울 서초구에서 분양가상한제가 적용되는 소형 아파트 146가구가 청약을 받는다.",
+     "via": "",
+     "date": "2026-12-11T22:01:01Z"
+    },
+    {
+     "title": "이례적 겨울비에 운문댐 수위 상승…대구 물 공급 단계적 확대",
+     "url": "https://www.yna.co.kr/view/AKR20261211118400053",
+     "sum": "(대구=연합뉴스) 황수빈 기자 = 대구 지역 주요 식수원인 청도 운문댐 수위가 최근 오래 내린 비로 정상 수준까지 회복했다.",
+     "via": "",
+     "date": "2026-12-11T22:00:10Z"
+    },
+    {
+     "title": "모델 바꾸니 매출이 '껑충'…식품·유통가, '스타 마케팅' 톡톡",
+     "url": "https://www.yna.co.kr/view/AKR20261211109000030",
+     "sum": "(서울=연합뉴스) 김수연 기자 = 인기 배우와 아이돌 가수를 앞세운 '스타 마케팅'이 식품·유통업계의 확실한 매출 견인차로 자리 잡고 있다.",
+     "via": "",
+     "date": "2026-12-11T22:00:09Z"
+    },
+    {
+     "title": "[신상잇슈] 오뚜기 '당을 줄인 쌀 컵케이크'·던킨 '모찌 크림 먼치킨'",
+     "url": "https://www.yna.co.kr/view/AKR20261211077000030",
+     "sum": "▲ 오뚜기[007310]는 인기 애니메이션 '캐치! 티니핑' 디자인을 적용한 '당을 줄인 쌀 컵케이크' 3종 한정판을 출시했다. 초코맛·스윗바나...",
+     "via": "",
+     "date": "2026-12-11T22:00:08Z"
+    },
+    {
+     "title": "'가석방 없는 무기형' 촉발 장윤기, 15일 항소심 첫 공판",
+     "url": "https://www.yna.co.kr/view/AKR20261211129100054",
+     "sum": "(전남광주=연합뉴스) 정회성 기자 = 성범죄 목적으로 일면식 없는 여고생을 살해, 1심에서 무기징역을 선고받은 장윤기(23)의 항소심 재판이 곧...",
+     "via": "",
+     "date": "2026-12-11T22:00:07Z"
+    },
+    {
+     "title": "[금주핫템] 에이피 뷰티 '프라임 리저브' 클렌저·아이더 '폴라리스'",
+     "url": "https://www.yna.co.kr/view/AKR20261211072100030",
+     "sum": "▲ 아모레퍼시픽[090430]의 럭셔리 스킨케어 브랜드 에이피 뷰티가 노화 방지 제품군인 '프라임 리저브'의 신제품 '리트리니티 오일 인 젤 클...",
+     "via": "",
+     "date": "2026-12-11T22:00:06Z"
+    },
+    {
+     "title": "[해수분해] 이순신 장계 옆에 상어…바다의 과거·현재 만나는 곳",
+     "url": "https://www.yna.co.kr/view/AKR20261211097700051",
+     "sum": "[※ 편집자 주 = 부산으로 이전한 해양수산부가 올해 출범 30주년을 맞았습니다. 바다 안전부터 해양 연구까지 다양한 분야에 걸쳐 해양수산 행정...",
+     "via": "",
+     "date": "2026-12-11T22:00:06Z"
+    },
+    {
+     "title": "[샷!] \"네가 그렇게 만들었잖아\"…'피해자 탓'이 보내는 위험신호",
+     "url": "https://www.yna.co.kr/view/AKR20261210179500505",
+     "sum": "(서울=연합뉴스) 서효주 인턴기자 = \"그분이 스토킹 피해자인지도 정확히 잘 모르겠습니다.\"",
+     "via": "",
+     "date": "2026-12-11T22:00:05Z"
+    },
+    {
+     "title": "[테크톡노트] AI발 암호 위협…새 방패 '양자내성암호'란",
+     "url": "https://www.yna.co.kr/view/AKR20261211140800017",
+     "sum": "(서울=연합뉴스) 권하영 기자 = 인공지능(AI)의 급속한 발전으로 기존 인터넷 암호 체계의 안전성에 대한 우려가 커지면서 차세대 암호 기술인 ...",
+     "via": "",
+     "date": "2026-12-11T22:00:04Z"
+    },
+    {
+     "title": "[이번주뭘살까] 대방어·딸기 할인…연말 선물용 굿즈도 풍성",
+     "url": "https://www.yna.co.kr/view/AKR20261211083000030",
+     "sum": "(서울=연합뉴스) 박예나 기자 = 연말이 다가오면서 유통업계가 겨울철 별미와 선물용 상품을 앞세워 주말 고객 잡기에 나선다.",
+     "via": "",
+     "date": "2026-12-11T22:00:03Z"
+    },
+    {
+     "title": "게임 이용자가 만든 콘텐츠, 게임산업 한 축으로",
+     "url": "https://www.yna.co.kr/view/AKR20261211159800017",
+     "sum": "(서울=연합뉴스) 이학범 기자 = 게임 이용자가 직접 제작한 콘텐츠(UGC)가 게임사의 매출 성장과 이용자 참여 확대에 기여하며 게임산업의 한 ...",
+     "via": "",
+     "date": "2026-12-11T22:00:02Z"
+    },
+    {
+     "title": "탄핵심판 헌재 '사법부 정점' 경쟁하던 대법원 수장 운명 가른다",
+     "url": "https://www.yna.co.kr/view/AKR20261211177600004",
+     "sum": "(서울=연합뉴스) 황재하 기자 = 대법원장 탄핵심판이라는 헌정사상 초유의 사태가 벌어지면서 '사법부 정점'을 두고 물밑에서 경쟁해온 헌법재판소가...",
+     "via": "",
+     "date": "2026-12-11T22:00:01Z"
+    },
+    {
+     "title": "노르웨이 뭉크 미술관, 한국어 오디오 가이드 서비스 시작",
+     "url": "https://www.yna.co.kr/view/AKR20261212004600098",
+     "sum": "(브뤼셀=연합뉴스) 현윤경 특파원 = 노르웨이 오슬로의 뭉크 미술관에서 12일(현지시간)부터 한국어 작품 안내 서비스가 시작된다.",
+     "via": "",
+     "date": "2026-12-11T22:00:01Z"
+    },
+    {
+     "title": "뉴욕증시, 유가급락 속 기술주 반발매수 유입…나스닥 1.1%↑(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261212009951072",
+     "sum": "(뉴욕=연합뉴스) 김연숙 특파원 = 11일(현지시간) 미국 뉴욕증시는 전날 급락에 따른 반발 매수세가 유입되면서 기술주를 중심으로 반등하며 혼조...",
+     "via": "",
+     "date": "2026-12-11T21:56:49Z"
+    },
+    {
+     "title": "제주, 대체로 맑은 날씨…낮기온 11∼14도",
+     "url": "https://www.yna.co.kr/view/AKR20261212012200056",
+     "sum": "(제주=연합뉴스) 고성식 기자 = 12일 제주지역은 대체로 맑은 날씨를 보이겠다.",
+     "via": "",
+     "date": "2026-12-11T21:53:49Z"
+    },
+    {
+     "title": "강원 설악산 영하 9.4도…빙판길·도로 살얼음 주의",
+     "url": "https://www.yna.co.kr/view/AKR20261212011300062",
+     "sum": "(춘천=연합뉴스) 이상학 기자 = 토요일인 12일 강원지역은 내륙과 산지를 중심으로 아침 기온이 영하권으로 떨어져 춥겠다.",
+     "via": "",
+     "date": "2026-12-11T21:50:07Z"
+    },
+    {
+     "title": "마이크론, 피지컬 AI용 D램 샘플 출하…주가 6.6%↑",
+     "url": "https://www.yna.co.kr/view/AKR20261212011200009",
+     "sum": "(서울=연합뉴스) 정주호 기자 = 미국 메모리 반도체 업체 마이크론 테크놀로지가 업계 최초로 차량용 저전력 D램 LPDDR6의 인증 샘플을 출하...",
+     "via": "",
+     "date": "2026-12-11T21:42:41Z"
+    },
+    {
+     "title": "전쟁서 아들 잃은 아이젠코트, 취임 직후 통곡의벽 찾은 까닭(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261211180551099",
+     "sum": "(요하네스버그=연합뉴스) 나확진 특파원 = 베냐민 네타냐후 전 이스라엘 총리의 통산 19년 집권을 끝낸 가디 아이젠코트 신임 총리가 취임 직후 ...",
+     "via": "",
+     "date": "2026-12-11T21:31:36Z"
+    }
+   ]
+  },
+  {
+   "name": "건강·생활 화제 (구글 뉴스)",
+   "feed": "https://news.google.com/rss/search?q=%28%EA%B1%B4%EA%B0%95%20OR%20%EC%83%9D%ED%99%9C%20%EA%BF%80%ED%8C%81%20OR%20%EC%97%B0%EA%B5%AC%20%EA%B2%B0%EA%B3%BC%29%20when%3A3d&hl=ko&gl=KR&ceid=KR:ko",
+   "direct": false,
+   "error": null,
+   "items": [
+    {
+     "title": "교원 마음건강부터 AI 수업까지… 인천교육 연구, 현장 적용 논의",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBS0pGWEJhTGJVcHBjWm1td0JRZlVYNEVVSHl6bS1CeGRxY0FORHpGc1Q5WkFmbXRtNTdlVFZrWnpTM2JENlN4THEtcFZTQVRMdmNnVWdhMmJPMjZ3Mjc4d0I2Y1RTVnUyZEE?oc=5",
+     "sum": "",
+     "via": "THE인천​",
+     "date": "2026-12-11T20:21:33Z"
+    },
+    {
+     "title": "도시 건강 연구: 삶의 질 향상을 위한 지침.",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb0RRY25FMWhodXpGc1R5M2VUMGRhb0FDSGV1UTJiSWVBd2gwMklBNTFzRk8tN01UTjV1TkFTWHpkcWFRYTZlbnAwMDV2NHF6R2tjSjQ1UHlDcTliWnc4Q3lmNnA5QUpqcU1keEJKd2RhSTlVcldVQ2Z0VVd3bVBUUnh1bEoxUkUtY0pYRjBocnpOMFk?oc=5",
+     "sum": "",
+     "via": "Vietnam.vn",
+     "date": "2026-12-11T11:50:37Z"
+    },
+    {
+     "title": "서울시 강동구의회 생활현안해결연구회, 연구용역 최종보고회 개최",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sN0Z2SG82ejFaTTByREtGRUhEaHdEV1lGUjRtRllpQ3Q5d3luZXRoVVhNczI1VDl2LXFTY0c5ZEkyVUlKWWRaclVTSVdnM1ZlYjc2bmk5YXUwQktqTlR3VXljWVU3aGlPSFBJM1BoU0hvdw?oc=5",
+     "sum": "",
+     "via": "웹이코노미",
+     "date": "2026-12-11T11:12:46Z"
+    },
+    {
+     "title": "인천교육 미래 해법 모색..교원 마음건강·AI 교육·학생 성장에 초점",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93YUJZRW45c2l6OEtscVE3NVVnX0lkSzJHZFhZc0Q1c0pRSGRsUk1IUDZEaF9Hamo5OTZfdTR5WkFRUC12U29lQzUwTVR0bWh4ajdzY3JOX1RiN2pHUW1qYVhBT191dHIw?oc=5",
+     "sum": "",
+     "via": "일간경기",
+     "date": "2026-12-11T09:49:35Z"
+    },
+    {
+     "title": "서울시 강동구의회 생활현안해결연구회, 연구용역 최종보고회 개최",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uZnVnZlFwb2JaLUZqVjdHZEFyVllOcW9LaWJLUU55eEdBbi1LNVdXQTlqVmh2aEE4RjVtc3paclNOUE5NSzk3dDZlQVlzT3Q5bzRhS0JBUVBfcXVvNF9ETWxJRXZuLTJRODlDMGZfSQ?oc=5",
+     "sum": "",
+     "via": "서울시티",
+     "date": "2026-12-11T09:23:32Z"
+    },
+    {
+     "title": "한양대 김두리 교수 연구팀, 세계 최초 엑소좀 활용한 피부 세포 역노화 가능성 규명",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZdG1SZEtiV2FmSWFRVzhqbUV4OHN4YjktN05LVlFITi1OQURzLWNXODE3ZWdMNkc5WmNMNXFRaGMzV1JkaTlMVUxoLUlGeTdKa012d2dmQkhBM0taeUx0bjJxTkgtOWp1aFhF?oc=5",
+     "sum": "",
+     "via": "뉴스H",
+     "date": "2026-12-11T07:45:35Z"
+    },
+    {
+     "title": "건국대-보령, 우주와 우주환경 연구로 인류 건강과 복지에 기여",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tTkNIazhIZjJQb1ZWdFJMR1NLM204d1VBZzN4cEZyczRDNm84eXdvNi1UdkdlQTN0NFl4ZDhDQldCemtWY0VuQzh5RW9hdGdNcmZwdEF1Y2hleExGN0VnZWE1akVmbEVVR0p3TA?oc=5",
+     "sum": "",
+     "via": "한국인포맥스",
+     "date": "2026-12-11T07:33:00Z"
+    },
+    {
+     "title": "생선 vs 닭고기 vs 소고기…‘이 고기’ 먹으면 우울증 위험 17% 낮아",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1JRFpZTTA2N3J2VnlfazVPQ3VhZXV3Tk1rVXVySWtYLTlCUVNRZXBuZTcyUDNSXzlmS0t0dUdoNDVxdw?oc=5",
+     "sum": "",
+     "via": "코메디닷컴",
+     "date": "2026-12-11T07:05:00Z"
+    },
+    {
+     "title": "숙명여대 여성건강연구원, 베트남 대학과 공동연구 추진",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfRW5rSUVmcmY2NkR0RUtIbGlTZmx0WUNRandkU2E1ejVUa2ZBbU5fS2wzTml2SnliR0VoTHRZci1EbTVrLWN0T2lEUnk2Vi05eHR1OTdMaXgwMjZSbHhveERROGRuTkRCZ0UzU1hZRWdiNzjSAXdBVV95cUxNS3NHd1R0UjBhYmNMUWoyMDc3VzZ4NUlFTmZnRGFDeVlrazVRZTNxdWdlOVU4ZmdQNHo5akxSNmhRNXBCeEwyVnZRZEpmeUNFSXlZUzNrWVJVV3I3aTdEOHE3anhiNTlQbExkcWtBeWdOSzZhdDdVUQ?oc=5",
+     "sum": "",
+     "via": "핀포인트뉴스",
+     "date": "2026-12-11T06:33:02Z"
+    },
+    {
+     "title": "“하얀 과육만 먹었는데”…망고스틴 껍질 속 성분도 연구 대상",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TYXFCN0lLTURVWkdVcU8zSVJOZ0RySTgzdDYzc0VRUmFCUUU1VkEtdG5QMXhaMndYNnhNZEJtRm5rcTlWTjdTZWNyd0cwdUd4ckZoT1hPVm0tQU82QnJMX2c0LXFnX0t2eU1zcExxNzRVaVdXTEU4SA?oc=5",
+     "sum": "",
+     "via": "뉴스와",
+     "date": "2026-12-11T06:22:00Z"
+    },
+    {
+     "title": "인천시교육청, AI시대 미래교육 방향 논의…교육정책연구 콘퍼런스 개최",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtUGczYkN0dFI1YmFHRmR2dnNTQnoySlUzbkotSlZWX2FCcFgyZDhXdDQ0Yk9mMWxpRG84RzdwLXB6UmM3SExFTjJrRGRVY0dUWUg4VXNtaXg3M2tmM3ZoM1lGRTBBX20x?oc=5",
+     "sum": "",
+     "via": "녹색경제신문",
+     "date": "2026-12-11T05:27:19Z"
+    },
+    {
+     "title": "인천시교육청, 평화·AI 융합 교육정책 연구 성과 공유",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5cWdGNzN5djl1TXgtbk8xSC1lbE9UekRZVFdHZVBxemF4bmZpaTJ6TzlzanZ6MkFxRFpZa2hZRHRCV1lYdkhOYWNRVjhUYUNMU3VmcjdYMGFVTFcySjR1endsMlc?oc=5",
+     "sum": "",
+     "via": "매일일보",
+     "date": "2026-12-11T05:03:08Z"
+    },
+    {
+     "title": "‘하루 4.5분’에 치매 위험 50% 뚝… 연구로 밝혀진 비밀",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5",
+     "sum": "",
+     "via": "하이닥",
+     "date": "2026-12-11T05:00:00Z"
+    },
+    {
+     "title": "인천시교육청, AI 교육 전환·교원 마음건강·학생 성장 연구 공유…600명 교육정책 논의",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wLUtVbUpZQUhsa0NzemphTUZpdFFPTlZjZldUYU9Cdzd0c2VBc2Z2QzFtYW05Z2RZTHBmY3pHRzd2b2UwanpPYkJGLUkyYVRDSmRHUGxEVXJacGoxVUJn?oc=5",
+     "sum": "",
+     "via": "자치의정브리핑",
+     "date": "2026-12-11T03:53:43Z"
+    },
+    {
+     "title": "“변비 있으면 치매 위험 크다”… 서울대 교수가 말하는 ‘장 건강 중요성’",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5TFJuRXl6MWZyOVBXZ2Jab2VVSEQ3d2VyaGZtaWFCcWZjWVBZRkVHMUhvc05hZ1Rhcl8wWlR3THNfV1hPdkhTVnlGV3AtYUVCTEhrcnQzUndudW9UNVo3bjdZVlFyREJUUk54ZkQxemJhRnlBN2U5b2MwaFpwQUk?oc=5",
+     "sum": "",
+     "via": "헬스조선",
+     "date": "2026-12-11T02:40:01Z"
+    }
+   ]
+  },
+  {
+   "name": "유튜브·숏츠 화제 (구글 뉴스)",
+   "feed": "https://news.google.com/rss/search?q=%28%EC%87%BC%EC%B8%A0%20OR%20%EC%9C%A0%ED%8A%9C%EB%B8%8C%20OR%20%EC%B1%8C%EB%A6%B0%EC%A7%80%20OR%20%EB%B0%88%29%20%28%ED%99%94%EC%A0%9C%20OR%20%EC%9D%B8%EA%B8%B0%20OR%20%EC%9C%A0%ED%96%89%29%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+   "direct": false,
+   "error": null,
+   "items": [
+    {
+     "title": "[쇼츠뉴스] 한국 공장 구내식당 제육볶음에 상추 한 쌈… 인도네시아 청년 근로자의 ‘든든한 점심시간’ 화제",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84d0FzdVUzTVNoX2hJMEJnQmtTVmlwaEh0Mk5pU0RUaXF4OHRES0VvTVBVQkVKM3UxbmxXMXh4OW5Day1McXkzX3FlVU1jTlZncUVZ?oc=5",
+     "sum": "",
+     "via": "유스연합",
+     "date": "2026-12-11T18:44:59Z"
+    },
+    {
+     "title": "‘50살 막내 9급 공무원의 하루’ 터졌다…대전 대덕구 유튜브 인기",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51TFBQWGxwNzlpYjJFRGh3VFpQQXpJd1NJMGFMXzUzdWx5dUxLanFjNVJobEl6ZFVpemdsX3U4M3dmYUFwS0Y0aVFwZ0huNzFEb21EN2FwVTl2Z0xJRFV1QXA0TkVDdjJ2?oc=5",
+     "sum": "",
+     "via": "한겨레",
+     "date": "2026-12-11T13:13:00Z"
+    },
+    {
+     "title": "2026 유튜브 연말 결산 리스트 뜯어보기: 사람들은 올해 어떤 콘텐츠에 빠져 있었을까? 📱",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82WW1mZm5LeXlOdUI1aWlRR2ZDdjN2MmkzTENsQWY4Mlhjbjl0RlJLQ1hKSWZKVjEwdmwycFFhaUY1ZFAtdVJldlI1eEhsTmpIdU9jMWhtTQ?oc=5",
+     "sum": "",
+     "via": "뉴닉",
+     "date": "2026-12-11T02:50:00Z"
+    },
+    {
+     "title": "넷마블 ‘쿵야 레스토랑즈’, ‘2026 유튜브 크리에이터 클럽 게이밍 에디션’ 참가",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wMlY0QzkyVkRKWHFpUVk2SUZFUnF6bTVFalFCVGZlaHRSZld6TGgwS05UeGpaX05FNkFlSWFYTE9IZW9OaEdTbUtmLWlSYkxvMElhVEEwTk5yUWo3eFhRb0dRbHJQeWh2UU5rT9IBcEFVX3lxTE9Qdks5Y18weGxpSkhkSWtnNGdsOHNvYXlrLTdsSHVQU0lUZU5Lal9QclVBd0FlcVNESUwtb3I0d2JBeXVYQzVKc3JTZ3pueG5XMnVxZVZIbXE3WUlUWjdxSnFsOUo3Q1poV3ozbVd0U1c?oc=5",
+     "sum": "",
+     "via": "전기신문",
+     "date": "2026-12-11T01:00:57Z"
+    },
+    {
+     "title": "\"첫 월급? 150만원\" 50살에 9급 공무원 된 김민수씨…유튜브 '대박'",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZEdkMzNFNnNKTUFWQ2pIVWhpc01XVWI5bk12MFVzdGJYV3QtNGdlM1I1YnpnX2ZGZ3lhVzJORnFocDVCQlhHNmlBcVJhUHdVOEFFV1V4RFlxUU1uaVVPT3c2WXVUNkF4S1JhZ2liSzFYeTU1T1ZkR2Y0a3JCSTUtdg?oc=5",
+     "sum": "",
+     "via": "이데일리",
+     "date": "2026-12-11T00:05:28Z"
+    },
+    {
+     "title": "유튜브 레퍼런스 6가지 기준, 인급동 사라진 뒤엔 이렇게 고릅니다",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56cmtTTlM3amp0d2o1Mm9nSk44Yk16SkJwVDROai1Jc2FiVERqZkdRRUlKb1FNUDVCWE1QOHhfV0dyNHRUQnE2WFZmVmNuc295OWdfTUNVSWRjdWVyOVZwbFdSejY3ZVhFNzZNcVp3?oc=5",
+     "sum": "",
+     "via": "오픈애즈",
+     "date": "2026-12-11T00:00:03Z"
+    },
+    {
+     "title": "한문철 변호사 \"자동차도 겨울엔 다른 신발 신어야\"…넥센타이어 유튜브 화제",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9icmphMEVWcm9sa0NzVmlnYVJHYWh1NFVXb3psNTlsNmVpOVZUbHlvQ0otV3ZETkJia1BkR2J0dUVkOGF5Z3c?oc=5",
+     "sum": "",
+     "via": "Daum",
+     "date": "2026-12-10T23:50:50Z"
+    },
+    {
+     "title": "Meme 데일리, 이미지로 보는 지난 24시간 인기 Meme (2026.12.10)",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsMFQ0aTB1MFA3NVVSaWJpVlhQVE5CclZjaWRxUW9wMmFzMkoyeXhpaU81Rl84TFd1STJGQm55SlBhNDRvTEdaNFkyOWhaU3JVR3lBR25pZk9UQ1NQVTVSMHlvTkpiOXA5c2tqeXh5M3QzWjRqUnZDMnRGbjhOTlk?oc=5",
+     "sum": "",
+     "via": "PANews",
+     "date": "2026-12-10T07:34:28Z"
+    },
+    {
+     "title": "부산정보산업진흥원, ‘브레나 윈터 페스티벌’ 개최",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5LVhrWU01MUR3bU83WXo1MmRDU3NFdUtsd0NfNDREUW5kZEtGU1BYNjFJdlBraERJMW0wLWNGLVdqX3VwbHlZUDFzRWxBcG1VbG5FWkItRzVYWGJ4dEM2VnBIWWpHVnFQb2RpQ2s5eGJyOWhl?oc=5",
+     "sum": "",
+     "via": "부산일보",
+     "date": "2026-12-10T02:01:40Z"
+    },
+    {
+     "title": "존박 맥도날드 랩, 금영노래방 인기곡 1위…베스티·머무르 상위권 차지",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84aVc5bzQtdS1xSmVTNENuN2N2YzJPUHFOYmNPV2NLMHBoTW9kUklONlg0bVJrOExOSzJhR3VGUlA4Q1NycFpQdXhmQmhOdFdVMTRUbVNXMzdxRFJ2Zk9WeG1hYWFaeGp5ZUsw0gFrQVVfeXFMTzhpVzlvNC11LXFKZVM0Q243Y3ZjMk9QcU5iY09XY0swcGhNb2RSSU42WDRtUms4TE5LMmFHdUZSUDhDU3JwWlB1eGZCaE50V1UxNFRtU1czN3FEUnZmT1Z4bWFhYVp4anllSzA?oc=5",
+     "sum": "",
+     "via": "SWTV",
+     "date": "2026-12-10T01:39:32Z"
+    },
+    {
+     "title": "[대만마케팅] 2026 대만 구글·유튜브 결산, K-팝은 10곡 중 6곡인데 한국 '일일 여행지'는 0곳",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxR1dpWlNFcVY3UnRrRFUtbzJUSUNZMlhDN0t0NjZuTkZNdVhkRHBMdXV0dFZXQmF6MngwSUEwZnNVUVpETlVjYTZ6alA5a28?oc=5",
+     "sum": "",
+     "via": "아이보스",
+     "date": "2026-12-10T01:32:22Z"
+    },
+    {
+     "title": "유튜브로 돌아본 2026년...\"올해 우리는 무엇에 열광했나\"",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqbkJfaVpWU29PRFVjamJTRmxPOUVOOWp0ZXRjVUNYaUt6WTh2dFJWSjBzMzBDVlhfN1ZFeWNhUFktLVBlNU1VcVV4RUtqeVFGLXlYempMUUlsb19uUk5xQnNhZWdVT09wZjFlVNIBcEFVX3lxTE1LdFRGWHRZZGVNdVJPRE5IVVR3U0RzdWJSTU45aWotLXlHU2k1YjhULURLdDZJaWlCbDJIaFFWaTloWERHRWtkdEdCMXBYYnRFdmxjTXRaUzlIeW5SU1ZqSndEQWdyZVpCVDk5dGhjUXo?oc=5",
+     "sum": "",
+     "via": "반론보도닷컴",
+     "date": "2026-12-10T01:11:32Z"
+    },
+    {
+     "title": "금영노래방 인기곡 1위는 존박·곽진언 ‘맥도날드 랩’",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zcXpOdGd3ZHNueGdQMFdBMHFINkhhOEFaYjlvSmFVcWg5QVNkTHp5ZS11bTJERS1Gd0RvMDNpbXZlUURSMFJqVFRHR3A3ZGJpNHJBMlNoRnJmZkZDakHSAWNBVV95cUxQZmx4Nl9XWjZxRGhuOVBDTzNyRDUyQ2hURGdDQ01NQ2M0SEdzM3NvUXlSZURYYWN2bGZmSEZNQ0dvSnpGTTk1UFJKNnFaY1hvZzg2bjg5X0FmeDR0V2R1Y09ORUE?oc=5",
+     "sum": "",
+     "via": "스포츠경향",
+     "date": "2026-12-10T01:10:00Z"
+    },
+    {
+     "title": "이삭토스트 알바생 영상 화제…이삭엔지니어링 상한가에 \"이게 국장\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83N2Jqd0RtWW1oTDlDcUJZSDNqOEpod0szWFlHd1VXU3U3WGdReWJZdkdHbXdPS3FZdWdXdFQ4VHRDaGpOaEZya1k4WGJISmxST1gxdUlzNXpScDg0OFRlQ9IBeEFVX3lxTE1mMnl0ZnVRdXVvWmtTZVdvYzVnd3pZcm01Vk1aeThUTk82R0ZlZXQyN1FKTmpkN0doc09lSG53cm5sMnlIeG1ib3JJUG1uS1FtS2hOMWJ6U3J4aWtPNF9PaVY5WC1WTFNqek1WRE1tX2g5LVAtMmhGXw?oc=5",
+     "sum": "",
+     "via": "뉴시스",
+     "date": "2026-12-10T00:59:18Z"
+    },
+    {
+     "title": "최산 배드 챌린지 탄생 비화와 화제 이유",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpQ2ZKWUEtVkx0WVZUTHpNWUE5TmNYeEc3ODFob3dlanZfSDJTZDhIaDN4Rk9vRy1jdmh2Tk5abTJsMmJ2bGlVYnN1UzFVamNOUEFsWEFsX1ExSWR3c1lUTkpRT2tWdw?oc=5",
+     "sum": "",
+     "via": "판다랭크",
+     "date": "2026-12-09T22:03:00Z"
+    }
+   ]
+  }
+ ]
+}

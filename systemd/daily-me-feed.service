@@ -1,0 +1,12 @@
+[Unit]
+Description=자료 모으기 (daily-me-feed) — 신문·판독기·플레이북용 뉴스 자료
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/opt/feed/daily-me-feed
+ExecStart=/bin/bash /opt/feed/daily-me-feed/run.sh
+TimeoutStartSec=900
+Nice=10

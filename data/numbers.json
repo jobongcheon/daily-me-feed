@@ -1,0 +1,53 @@
+{
+ "generated_utc": "2026-12-11T22:26:37Z",
+ "generated_kst": "2026-12-12 07:26",
+ "hyOas": {
+  "date": "2026-12-10",
+  "value": 3.76,
+  "prev": 3.65,
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ "nfci": {
+  "date": "2026-12-04",
+  "value": -0.422,
+  "prev": -0.423,
+  "source": "https://fred.stlouisfed.org/series/NFCI"
+ },
+ "us10y_fred": {
+  "date": "2026-12-10",
+  "value": 4.93,
+  "prev": 4.92,
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ "auction10y": {
+  "aucDate": "2026-10-07",
+  "aucTerm": "10년물(재발행)",
+  "aucYield": 5.3,
+  "aucBtc": 2.77,
+  "aucInd": 80.3,
+  "security_term": "9-Year 10-Month",
+  "source": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/"
+ },
+ "jmaQuakes": {
+  "days": 11,
+  "rule": "규모 5.0 이상 또는 최대 진도 4 이상",
+  "count": 2,
+  "list": [
+   {
+    "at": "2026-12-11T21:58:00+09:00",
+    "place": "浦河沖",
+    "mag": "5.0",
+    "maxShindo": "4",
+    "title": "震源・震度情報"
+   },
+   {
+    "at": "2026-12-03T13:01:00+09:00",
+    "place": "熊本県熊本地方",
+    "mag": "4.5",
+    "maxShindo": "4",
+    "title": "震源・震度情報"
+   }
+  ],
+  "source": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map"
+ }
+}
