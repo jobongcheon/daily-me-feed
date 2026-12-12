@@ -1,0 +1,35 @@
+# 서버 없이 깃허브가 하루 두 번 자료를 모아 이 저장소에 올린다.
+# (오라클 ARM 서버 자리가 날 때까지 쓰는 방식. 서버로 옮기면 이 파일의 schedule 을 지운다.)
+name: 자료 모으기
+
+on:
+  schedule:
+    - cron: "50 19 * * *"   # 한국 시간 새벽 4시 50분
+    - cron: "50 8 * * *"    # 한국 시간 오후 5시 50분
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 자료 모으기
+        run: python3 collect.py
+      - name: 저장소에 올리기
+        run: |
+          git add data
+          if git diff --cached --quiet; then echo "바뀐 자료 없음"; exit 0; fi
+          git -c user.name="feed-bot" -c user.email="feed-bot@users.noreply.github.com" \
+            commit -q -m "자료 $(TZ=Asia/Seoul date '+%F %H:%M')"
+          git push -q
