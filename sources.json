@@ -125,6 +125,36 @@
      "max": 8
     },
     {
+     "name": "CBS Sports — Top",
+     "url": "https://www.cbssports.com/rss/headlines/",
+     "max": 12
+    },
+    {
+     "name": "CBS Sports — NFL",
+     "url": "https://www.cbssports.com/rss/headlines/nfl/",
+     "max": 8
+    },
+    {
+     "name": "CBS Sports — NBA",
+     "url": "https://www.cbssports.com/rss/headlines/nba/",
+     "max": 8
+    },
+    {
+     "name": "CBS Sports — NHL",
+     "url": "https://www.cbssports.com/rss/headlines/nhl/",
+     "max": 6
+    },
+    {
+     "name": "CBS Sports — MLB",
+     "url": "https://www.cbssports.com/rss/headlines/mlb/",
+     "max": 6
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/rss/",
+     "max": 12
+    },
+    {
      "name": "ESPN — Top",
      "url": "https://www.espn.com/espn/rss/news",
      "max": 15
