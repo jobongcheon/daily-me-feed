@@ -1,14 +1,20 @@
 {
- "generated_utc": "2026-12-11T22:26:37Z",
- "generated_kst": "2026-12-12 07:26",
+ "generated_utc": "2026-12-12T10:29:27Z",
+ "generated_kst": "2026-12-12 19:29",
  "groups": {
   "us": {
-   "items": 346,
-   "sources_ok": 31,
-   "sources_failed": []
+   "items": 292,
+   "sources_ok": 26,
+   "sources_failed": [
+    "ESPN — Top",
+    "ESPN — NFL",
+    "ESPN — NBA",
+    "ESPN — NHL",
+    "ESPN — MLB"
+   ]
   },
   "jp": {
-   "items": 185,
+   "items": 175,
    "sources_ok": 16,
    "sources_failed": []
   },

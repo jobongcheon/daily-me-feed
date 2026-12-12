@@ -1,13 +1,16 @@
 # 경제 위기와 기회 판독기 자료 (한국 시장·세계 큰 뉴스)
-모은 때: 2026-12-12 07:26 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-12 19:29 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 외국인 순매수 금액·코스피 종가는 마감 시황 기사 제목·요약에 있는 숫자만 쓴다. 신용융자 잔고는 '○일 기준'이 분명한 것만.
 
 ## 코스피 마감 시황·외국인 수급 (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-12 10:30] [기독일보] 코스피 5% 넘게 하락 5064.32 마감… 매도 사이드카 발동
 - [12-11 18:14] [위키리크스한국] 또다시 ‘검은 금요일’...코스피 5.36% 폭락, 외국인 약 2조7000억원 순매도
 - [12-11 17:46] [위클리오늘] [위클리오늘] 코스피 5.36% 급락 5064···외국인 2조6909억 순매도
+- [12-11 17:42] [주간동아] AI 자금 조달 우려, 美 연준 긴축에 또 ‘검은 금요일’
 - [12-11 17:34] [폴리뉴스 Polinews] [마감시황] 코스피, AI 투자 우려·美 긴축 충격에 5.36% 급락…외국인 2.7조원 순매도
 - [12-11 17:22] [애드뉴스인천] 코스피 ‘검은 금요일’…외국인 매도에 5%대 폭락
+- [12-11 17:16] [인포스탁데일리] [1211마감체크] 코스피, AI 투자 불안 ·美 긴축 우려에 급락...5100선 붕괴
 - [12-11 17:14] [코리아리포트] 코스피 5.4% 급락…외국인 2조 6909억 순매도
 - [12-11 16:55] [시사저널e] [e마켓클로징] 코스피 5.36% 급락 5064···외국인 2.7兆 매도
 - [12-11 16:53] [뉴스퀘스트] AI 투자 '빚투' 경고등…외국인 2.7조 투매에 코스피 '검은 금요일'
@@ -16,16 +19,19 @@
 - [12-11 16:37] [인더스트리뉴스] 코스피, 5.36% 급락해 5064 마감…매도 사이드카 발동
 - [12-11 16:35] [증권일보] 코스피, '검은 금요일' 5.36% 급락...외국인 2.7조 '팔자'
 - [12-11 16:33] [한양경제] [마감시황] 코스피, AI 투자 우려에 5.36% 급락...5100선 내줘
+- [12-11 16:32] [뉴스웍스] 외인 2.7조 '매도 폭탄'에 코스피 5% 급락…5000선 턱걸이 마감
+- [12-11 16:29] [생생비즈플러스] 美 금리인상·AI 투자 우려에 아시아 증시 '검은 금요일'...韓·대만 5%대 급락
+- [12-11 16:28] [시사저널] AI발 불안에 6거래일째 ‘셀 코리아’…코스피 5000선 위협
 - [12-11 16:24] [뉴스투데이] (마감시황) 코스피, 5%대 급락에 5,060선 후퇴…반도체 투톱 '급락'
 - [12-11 16:17] [https://www.ppss.kr/] 코스피 5.36% 폭락, 5064선 마감…美 AI 자금조달 불안에 외국인 2.7조원 순매도
-- [12-11 16:10] [포인트데일리] 코스피 5100선 붕괴…외국인 2.7조 투매에 5.36% 폭락 마감
-- [12-11 16:07] [TWIG] [마감시황]코스피 5,064.32 마감…외국인·기관 동반 매도에 5.36% 급락
-- [12-11 16:05] [아시아경제] 코스피, 5%대 떨어진 5000선 마감…외국인 2.7조 순매도
-- [12-11 15:59] [연합뉴스] '검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합)
-- [12-11 15:57] [포커스타임즈] 코스피 5.36% 급락해 5064.32 마감…외국인 6거래일째 순매도
-- [12-11 15:56] [부산일보] 코스피, ‘5%대 급락’ 5064.32 마감…외국인 2.7조 원 투매
 
 ## 연합뉴스 — 마켓+
+- [12-12 09:45] 美 야간거래 첫주 53조원…반도체·레버리지 ETF 쏠림
+  (서울=연합뉴스) 정주호 기자 = 미국 증시에서 야간거래가 시작된 첫 주에 거래대금이 403억1천만달러(약 53조2천억원)에 달했고, 반도체 레...
+  https://www.yna.co.kr/view/AKR20261212023500009
+- [12-12 08:16] '빅스텝 언급' 美연준 월러 "트럼프 이메일 읽고 바로 삭제"
+  (서울=연합뉴스) 박상돈 기자 = 미국 중앙은행인 연방준비제도(Fed·연준)의 크리스토퍼 월러 이사가 기준금리 인하를 촉구하는 도널드 트럼프 대...
+  https://www.yna.co.kr/view/AKR20261212019100009
 - [12-12 07:10] 엔비디아 GPU 임대 전환 촉각…네오클라우드 이틀째 급락
   (서울=연합뉴스) 정주호 기자 = 인공지능(AI) 연산 용량을 빌려주는 네오클라우드 업체의 주가가 11일(현지시간) 뉴욕증시의 기술주 반등장에서...
   https://www.yna.co.kr/view/AKR20261212012700009
@@ -110,14 +116,41 @@
 - [12-11 15:33] [외환] 원/달러 환율 6.5원 오른 1,327.7원(15:30 기준가)
   (
   https://www.yna.co.kr/view/AKR20261211123600002
-- [12-11 15:33] [코스닥] 25.90p(3.53%) 내린 707.88(장종료)
-  (
-  https://www.yna.co.kr/view/AKR20261211124500008
-- [12-11 15:33] [속보] 또 '검은 금요일'…코스피, 5.4% 급락한 5,064 마감
-  (
-  https://www.yna.co.kr/view/AKR20261211124400008
 
 ## 연합뉴스 — 경제
+- [12-12 18:32] 개발협력학회 동계학술대회…"지역 주체성·현장 중심 연대로"
+  (서울=연합뉴스) 성도현 기자 = 주요 선진 공여국의 공적개발원조(ODA) 축소와 지정학적 경쟁이라는 복잡한 환경 속에서 한국 ODA가 일회성 ...
+  https://www.yna.co.kr/view/AKR20261212043500371
+- [12-12 15:22] 전북대, '서울대 10개 만들기' 추가 선정 촉구 서명운동 나선다
+  (전주=연합뉴스) 홍인철 기자 = '서울대 10개 만들기 사업'에 미선정된 전북대학교가 대학 구성원들의 결집을 넘어 도민들의 힘을 모으기 위한 ...
+  https://www.yna.co.kr/view/AKR20261212036100055
+- [12-12 13:00] [코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사
+  (서울=연합뉴스) 유동현 기자 = 디지털자산기본법 제도화를 앞두고 가상자산 시장에 진출하려는 기업들의 움직임이 구체화하고 있다.
+  https://www.yna.co.kr/view/AKR20261211175700002
+- [12-12 12:22] BNK금융그룹, 자회사 5곳 대표이사 최종 후보 선정
+  (부산=연합뉴스) 오수희 기자 = BNK금융지주는 11일 자회사 CEO 후보추천위원회를 열어 자회사 5곳의 차기 대표이사 최종 후보를 선정했다고...
+  https://www.yna.co.kr/view/AKR20261212030700051
+- [12-12 10:30] [연합뉴스 이 시각 헤드라인] - 10:30
+  ■ 탄핵심판 헌재 '사법부 정점' 경쟁하던 대법원 수장 운명 가른다
+  https://www.yna.co.kr/view/AKR20261212025000011
+- [12-12 09:05] 원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까
+  (서울=연합뉴스) 장보인 기자 = 원전 수출 체계를 정비하기 위한 원전수출진흥법이 이달 발의될 전망이다.
+  https://www.yna.co.kr/view/AKR20261211175600003
+- [12-12 09:00] [코인인사이트] 디지털자산법, '코인 다단계' 처벌 사각지대 메울까
+  (서울=연합뉴스) 박수현 기자 = 고수익과 거래소 상장을 내세워 비상장 가상자산(코인)을 판매하고 다단계 방식으로 투자자를 끌어모은 업체들이 금...
+  https://www.yna.co.kr/view/AKR20261211174900002
+- [12-12 08:27] [다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편
+  (서울·세종=연합뉴스) 이대희 한지훈 강수련 기자 = 다음 주(14∼18일)에는 11월 고용동향과 수출입물가지수가 발표되고 최근 소비 패턴 변화...
+  https://www.yna.co.kr/view/AKR20261212017300002
+- [12-12 08:16] '빅스텝 언급' 美연준 월러 "트럼프 이메일 읽고 바로 삭제"
+  (서울=연합뉴스) 박상돈 기자 = 미국 중앙은행인 연방준비제도(Fed·연준)의 크리스토퍼 월러 이사가 기준금리 인하를 촉구하는 도널드 트럼프 대...
+  https://www.yna.co.kr/view/AKR20261212019100009
+- [12-12 08:00] 양평 양근대교 4차로 확장공사 본격화…2030년 4월 준공
+  (양평=연합뉴스) 이우성 기자 = 경기 양평군은 남한강을 가로지르는 양근대교(국가지원지방도 98호선)를 왕복 4차로 확장하는 공사가 본격 추진된...
+  https://www.yna.co.kr/view/AKR20261211129300061
+- [12-12 08:00] [줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행
+  (제주=연합뉴스) 고성식 기자 = 부동산 시장 침체를 겪는 제주에서 미분양된 대형 아파트 단지들이 통째로 공매에 넘겨지고 있다.
+  https://www.yna.co.kr/view/AKR20261211096200056
 - [12-12 07:01] [부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청약
   (세종=연합뉴스) 오진송 기자 = 다음 주에는 서울 서초구에서 분양가상한제가 적용되는 소형 아파트 146가구가 청약을 받는다.
   https://www.yna.co.kr/view/AKR20261211158000003
@@ -145,44 +178,25 @@
 - [12-11 18:14] 건기식 '아쉬아간다' 먹고 간손상?…식약처 "국내서 보고 없어"
   (서울=연합뉴스) 신선미 기자 = 건강기능식품 원료 '아쉬아간다추출물'이 간 손상을 일으킬 수 있다는 우려가 사회 일각에서 제기되자 정부는 이 ...
   https://www.yna.co.kr/view/AKR20261211163500017
-- [12-11 18:13] 업비트·빗썸, 비트코인 새 콜드월렛 주소로 이전
-  (서울=연합뉴스) 유동현 기자 = 가상자산 거래소 업비트와 빗썸이 보안 강화를 위해 인터넷과 분리된 저장 공간 '콜드월렛'에 보관해 온 비트코인...
-  https://www.yna.co.kr/view/AKR20261211165200002
-- [12-11 18:12] 강유정 "한중FTA 후속 협상 타결로 中 현지 해외관광 사업 열려"
-  (서울=연합뉴스) 이상서 기자 = 강유정 문화체육관광부 장관 후보자는 11일 한중 자유무역협정(FTA) 후속 협상 타결로 인한 중국 관광 시장 ...
-  https://www.yna.co.kr/view/AKR20261211163200030
-- [12-11 18:10] 창원상의 차기 회장 15일 선출…정영식 범한 회장 단독 입후보
-  (창원=연합뉴스) 김선경 기자 = 창원상공회의소 제6대 회장 선거에 정영식 범한그룹 회장이 단독 입후보했다.
-  https://www.yna.co.kr/view/AKR20261211152100052
-- [12-11 18:00] 석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토
-  (세종·서울=연합뉴스) 김동호 장보인 기자 = 정부가 석유 최고가격을 반년 만에 낮추기로 했다.
-  https://www.yna.co.kr/view/AKR20261211137100003
-- [12-11 18:00] [연합뉴스 이 시각 헤드라인] - 18:00
-  ■ 헌재, 曺탄핵심판 주심 배당…14일 첫 재판관회의서 전담팀 논의
-  https://www.yna.co.kr/view/AKR20261211155100011
-- [12-11 17:52] [인사] 농림축산식품부
-  ◇ 국장급 파견 복귀
-  https://www.yna.co.kr/view/AKR20261211160500030
-- [12-11 17:45] 코스맥스 "미국 계열사에 343억원 출자"
-  (서울=연합뉴스) 코스피 상장사 코스맥스[192820]는 미국의 주식의 소유를 통하여 외국기업의 사업 활동을 지배하는 지주 사업 계열사(COSM...
-  https://www.yna.co.kr/view/AKR20261211158600008
-- [12-11 17:34] 관세청 "수출입인증 받은 기업 연 11억원 혜택…수출 62% 담당"
-  (세종=연합뉴스) 이대희 기자 = 수출입 안전관리 우수업체(AEO) 공인을 받은 기업 1곳당 연간 11억원 수준의 경제적 혜택을 본 것으로 나타...
-  https://www.yna.co.kr/view/AKR20261211156800002
-- [12-11 17:30] 2045년 대한민국은…법륜스님·최재천 등 미래를 논하다
-  (세종=연합뉴스) 이미령 기자 = 기획예산처는 11일 서울 성북구 더 숲 아카데미 하우스 '대화의 숲'에서 우리 사회 각 분야 사회적 리더들과 ...
-  https://www.yna.co.kr/view/AKR20261211148200002
-- [12-11 17:23] 강원랜드, 올해 2차 신입직원 50명 공개채용
-  (정선=연합뉴스) 박영서 기자 = 강원랜드가 2026년 2차 신입직원 공개채용에 나선다고 11일 밝혔다.
-  https://www.yna.co.kr/view/AKR20261211153300062
-- [12-11 17:15] 우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)
-  (서울=연합뉴스) 이도흔 기자 = 우리은행이 연말까지 가계대출 중도상환수수료(중도상환해약금)를 전액 면제하고 주택담보대출과 전세자금대출 금리도 ...
-  https://www.yna.co.kr/view/AKR20261211129951002
 
 ## 한국경제 — 증권
-- [12-12 07:00] “원전주 충분히 떨어졌다”…투자전략 다시 짜보니
+- [12-12 16:00] 조윤남 "삼전 최저점 부근…진짜 매수는 내년 1분기부터"
+  https://www.hankyung.com/article/202612087347i
+- [12-12 15:00] 313억이 44억으로 '폭삭'…'SK하닉 2배' 베팅 개미들 결국 [이수의 ETF줌인]
+  https://www.hankyung.com/article/2026121148396
+- [12-12 12:57] 트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기]
+  https://www.hankyung.com/article/202612125758i
+- [12-12 09:02] 유가 폭락에 나스닥 1% 반등…월가 "두 번 인상, 침체 없다" [김현석의 월스트리트나우]
+  https://www.hankyung.com/article/202612125609i
+- [12-12 08:00] 국내 ETF 1200개 육박하는데…퇴직연금 장기투자 상품은 여전히 부족
+  https://www.hankyung.com/article/202612113772i
+- [12-12 08:00] 삼전·네이버 대신 쓸어 담았다…고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]
+  https://www.hankyung.com/article/202612115131i
+- [12-12 07:53] 기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]
+  https://www.hankyung.com/article/2026121255377
+- [12-12 07:00] "원전주 충분히 떨어졌다"…투자전략 다시 짜보니
   https://www.hankyung.com/article/202612114710i
-- [12-12 07:00] 韓 수도권 경제집중 OECD 1위…지방 낙후에 GDP 8% 삭제
+- [12-12 07:00] 한국 수도권 경제집중 OECD 1위…지방 낙후에 GDP 8% 삭제
   https://www.hankyung.com/article/202612114928i
 - [12-12 00:29] 국제유가 6% 급락…수요 둔화에 중동 공급 확대 겹쳐
   https://www.hankyung.com/article/202612125431i
@@ -196,22 +210,17 @@
   https://www.hankyung.com/article/202612102319i
 - [12-11 17:59] 두달새 22% 뜀박질…'괜히 팔았나' 외국인 쓸어담은 종목
   https://www.hankyung.com/article/2026121150951
-- [12-11 17:57] 조슈아 크랩 "韓 증시 AI에 국한된 것 아냐…방산·금융도 매력"
-  https://www.hankyung.com/article/2026121150901
-- [12-11 17:55] 개미들 비명 속 '20%' 뛰었다…뜻밖의 '주가 반전' 쓴 회사
-  https://www.hankyung.com/article/2026121150921
-- [12-11 17:53] "적자" "흑자" 엇갈린 에코프로비엠 전망치
-  https://www.hankyung.com/article/2026121150931
-- [12-11 17:53] 순자산 상위 20% 가구, 작년 재산소득만 2100만원 넘어
-  https://www.hankyung.com/article/2026121151541
-- [12-11 17:51] 점점 낮아지는 상장사 실적 눈높이…싸늘해진 증권가 전망
-  https://www.hankyung.com/article/202612115188i
-- [12-11 17:48] 이젠 돈줄 말라 못 짓는다…AI 인프라 신용위기 확산
-  https://www.hankyung.com/article/2026121151011
-- [12-11 17:44] “2년전 회귀 中증시, 내년 담아라” [한경 프리미엄9 TODAY]
-  https://www.hankyung.com/article/2026121151511
 
 ## 매일경제 — 증권
+- [12-12 21:51] “AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증
+  은행권 “실물 금 문의 최근 들어 늘어” 英 귀금속협회 재고량 10년 만에 최고 블룸버그 “꼬리 위험 분산 수단 유리”인공지능(AI) 기술의 발전으로 은행 계좌부터 국가 기밀까지 ..
+  https://www.mk.co.kr/news/world/12232593
+- [12-12 19:29] 반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원
+  전체 거래대금의 0.6∼1.0% SOXL·엔비디아·SOXS·마이크론 順야간거래가 시작된 미국 증시 첫 주에 거래대금이 403억1000만 달러(약 53조2000억원)에 달했다. 거래..
+  https://www.mk.co.kr/news/stock/12232543
+- [12-12 19:04] “산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은?
+  지난 10년, ‘헬스케어·반도체’ 우세 금융주 부진…“내년은 분위기 달라” 연말연초 증시 회복, 순환매 가능성 “산타랠리 기대 추격 매수 경계해야”연말을 앞두고 국내 증시에 ‘산타..
+  https://www.mk.co.kr/news/stock/12232534
 - [12-12 15:12] “1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수
   AI 투자 불안·美 긴축 우려에 증권사들 목표치 줄줄이 하향 “내년 변동성 장세 이어질 듯”올해 상반기 9000선을 돌파하며 ‘1만피’ 시대를 눈앞에 뒀던 코스피가 다시 5000..
   https://www.mk.co.kr/news/stock/12232450
@@ -248,19 +257,11 @@
 - [12-12 00:50] 씽크풀, 주식 투자 AI 챗봇 ‘AI PB Pro’ 오픈…질문에 맞춰 차트와 표 만들어 답한다
   씽크풀 자체 AI 챗봇 엔진 적용…씽크풀 고객이면 누구나 이용 질문마다 알맞은 차트와 표, 다이어그램으로 답하고 기준 시점과 출처 표시 국내 종목과 업종부터 간밤 미국 증시, 연관..
   https://www.mk.co.kr/news/stock/12232043
-- [12-12 00:48] 코스피 5% 빠지자… 삼전닉스 집중 매수 [주식 초고수는 지금]
-  [주식 초고수 12월 11일 오후 순매수 동향] 삼성전자·SK하이닉스·삼성전기 매수 1~3위 한달 새 60% 오른 에이치브이엠은 차익실현코스피가 5% 넘게 급락한 11일 미래에셋증..
-  https://www.mk.co.kr/news/stock/12232042
-- [12-12 00:37] AI 투자 불안에 코스피 ‘와르르’…5%대 폭락에 5000선도 ‘위태’
-  코스피가 11일 또다시 ‘검은 금요일’을 맞았다. 인공지능(AI) 데이터센터를 둘러싼 자금조달 불안과 미국 연방준비제도(Fed·연준)의 추가 긴축 우려에 5%대 폭락했다. 특히, ..
-  https://www.mk.co.kr/news/stock/12232020
-- [12-12 00:24] 소프트센, 3분기 해외 매출 136억원…전년 동기 대비 약 10% ↑
-  소프트센이 올해 3분기 해외 매출 증가세에 힘입어 국내 부진에 따른 연결 실적 하락 폭을 일부 방어했다. 소프트센은 3분기 실적 분석 결과, 7~9월 연결 기준 해외 매출이 136..
-  https://www.mk.co.kr/news/stock/12231989
 
 ## 신용거래융자 잔고 (구글 뉴스 경유, 최근 10일) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-11 16:47] [파이낸셜투데이] 증권사 신용공여 이자 2.6조…빚투 감소에 수익 증가세 꺾이나
 - [12-11 07:31] [oquefazercuritiba.com.br] 자동차 게임게임 - 우리카지노 도메인
+- [12-11 06:30] [TradingView] "주식 겁나는데 어쩌나"…개미 뭉칫돈 '100조' 몰린 곳이 [투자톡]
 - [12-11 06:00] [직썰] [금융 직썰] 개미들 증시 복귀 신호탄?…예탁금 92조로 늘었지만 ‘빚투’는 신중
 - [12-11 03:35] [데일리25] 증권계좌에 90조원 쌓였는데 주식은 안 산다…‘빚투’ 14조 줄어든 개미들, 무엇을 기다리나
 - [12-10 17:25] [뉴스웨이] 반대매매 완화 한 달···증권사별 '빚투' 관리 온도차
@@ -268,12 +269,26 @@
 - [12-10 05:00] [세계일보] 삼성전자·SK하이닉스 ‘반토막’ 났는데…지금 팔면 늦었다고?
 - [12-10 04:58] [한국금융경제신문] [기획] 예탁금↑…증권가 ‘1분기 반등’?
 - [12-09 17:32] [SR타임스] 주가는 떨어지고 이자는 오른다…빚투 개미의 이중고
-- [12-09 17:07] [OBC 뉴스] 증시｜코스피 거래, 50조→12조로 꺾였다...FOMC '눈치보기'
 
 ## 세계 시장 큰 뉴스 — CNBC
-- [12-12 07:25] Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada
+- [12-12 15:00] Europe is betting on homegrown energy startups to power its AI ambitions
+  European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.
+  https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html
+- [12-12 15:00] A pro-business mayor is shaking up France’s presidential race
+  David Lisnard wants to take an "Elon Musk-like axe to the French state."
+  https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html
+- [12-12 11:05] Senate passes funding bill, averting government shutdown with hours to spare
+  The government funding bill will extend funding at current levels through March 2027.
+  https://www.cnbc.com/2026/12/11/government-shutdown-senate.html
+- [12-12 09:45] Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada
   A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.
   https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html
+- [12-12 08:39] Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups
+  Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.
+  https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html
+- [12-12 07:29] Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens
+  Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.
+  https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html
 - [12-12 06:43] FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity
   The agency first cleared Foundayo for weight management in April.
   https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html
@@ -283,9 +298,6 @@
 - [12-12 06:41] Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider
   Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.
   https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html
-- [12-12 06:10] Daylight saving push jeopardizes government funding deal
-  Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and said he won't agree to move government funding without a vote on his measure.
-  https://www.cnbc.com/2026/12/11/government-shutdown-senate.html
 - [12-12 05:37] Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey
   Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.
   https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html
@@ -298,38 +310,26 @@
 - [12-12 04:52] Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes
   Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.
   https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html
-- [12-12 04:48] Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups
-  Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.
-  https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html
 - [12-12 04:25] U.S. hemp THC restrictions take effect after shoppers rush to stock up
   The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.
   https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html
 - [12-12 04:23] Meta soars in a tough week for the market. What's going right there
   Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
   https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html
-- [12-12 04:21] Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?
-  The multi-year run for growth stocks has ended in 2026. Is value investing back in a way that should stick with investors?
-  https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html
-- [12-12 04:00] OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model
-  OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.
-  https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html
-- [12-12 03:05] Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine
-  President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.
-  https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html
 
 ## 세계 시장 큰 뉴스 — Reuters (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-12 07:01] [Reuters] Wall St Week Ahead Investors seek balm in tech earnings after bruising week
-- [12-12 07:01] [Reuters] Oil falls on US House vote to curb Iran war, Netanyahu departure
-- [12-12 06:45] [Reuters] OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic
-- [12-12 06:15] [Reuters] US Democrats seek KPMG records on Trump administration and Venezuela oil funds
-- [12-12 06:06] [Reuters] US Senate tees up vote to avert shutdown, but daylight saving time dispute threatens delay
-- [12-12 06:01] [Reuters] Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil
-- [12-12 05:50] [Reuters] Fed policymakers express concerns about inflation path
-- [12-12 05:48] [Reuters] US House passes five-year farm bill, including food-aid provision backed by Democrats
-- [12-12 05:48] [Reuters] Principal Financial's shares fall 8% as outage disrupts 401(k) access at major companies
-- [12-12 05:17] [Reuters] Dell shares slide as Nscale financing woes put AI data center project on hold
-- [12-12 04:33] [Reuters] Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes
-- [12-12 04:12] [Reuters] Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss
-- [12-12 03:55] [Reuters] White House to proceed with hearing for Fed's Cook despite lawyer's objections
-- [12-12 03:41] [Reuters] Sandoz warns estrogen patches to be unavailable in UK through 2028
-- [12-12 03:38] [Reuters] Japan's Nissan to invest $1.4 billion in three US auto plants
+- [12-12 17:47] [Reuters] Explosion at Serbia defence facility injures 700, official says
+- [12-12 16:26] [Reuters] Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan
+- [12-12 15:23] [Reuters] US calls Mexico's manufacturing practices unreasonable and actionable under trade act
+- [12-12 14:39] [Reuters] Russia's Putin agrees to a holiday ceasefire in Ukraine
+- [12-12 13:04] [Reuters] Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21
+- [12-12 12:58] [Reuters] US Senate passes bill to avert government shutdown, sending it to Trump
+- [12-12 12:13] [Reuters] OpenAI sets up first mainland China subsidiary
+- [12-12 11:06] [Reuters] US Senate passes stopgap bill to avert weekend government shutdown
+- [12-12 10:25] [Reuters] IMF clears $1.2 billion for Pakistan
+- [12-12 10:16] [Reuters] Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil
+- [12-12 10:13] [Reuters] Appeals court says US improperly withheld California highway funding
+- [12-12 10:05] [Reuters] The loneliness of power in Xi's China
+- [12-12 09:14] [Reuters] Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal
+- [12-12 08:32] [Reuters] US stocks end mostly higher and bonds gain as oil drops
+- [12-12 08:29] [Reuters] Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes
