@@ -222,6 +222,12 @@ def main():
     for g in cfg["groups"]:
         if want and g["id"] not in want:
             continue
+        # 신문은 토·일에 쉬므로, 월요일(한국 시간)에는 주말 소식까지 사흘치를 모은다.
+        if g["id"] in ("us", "jp") and NOW.astimezone(KST).weekday() == 0:
+            g["hours"] = max(g.get("hours", 36), 78)
+            for src in g["sources"]:
+                if "hours" in src:
+                    src["hours"] = max(src["hours"], 78)
         hours = g.get("hours", 36)
 
         def one(src):
