@@ -1,7 +1,7 @@
 {
  "group": "jp",
  "title": "데일리 미 일본판 자료 (デイリー・ミー 朝刊)",
- "generated_utc": "2026-12-12T10:29:27Z",
+ "generated_utc": "2026-12-12T10:31:18Z",
  "sources": [
   {
    "name": "NHK 主要",
@@ -867,25 +867,18 @@
    "error": null,
    "items": [
     {
-     "title": "iシェアーズ・コア 日経225ETF【1329】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vRGMwQnZsNlNWUzE2ekJRSno5eWFGdUh6cGtDeVktWWNiSUNtSjFYWDd4YkNIc3EyRzJhYjY3U3ZXeW8yWkpqY0ROZFdRU05aQnc?oc=5",
+     "title": "(株)オーディオストック【621A】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiSWpiQUR6SnRzY0trT1JyNkJGVzlxYjNudTQydXYwVUVqTmpneEpyTXpCVHZ2ZTJ4Z0x5aDZxWE9vWkpKdjVuQW5zcDZvbGd3UUE?oc=5",
      "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-12T09:12:11Z"
+     "via": "Yahoo! JAPAN",
+     "date": "2026-12-12T08:43:07Z"
     },
     {
-     "title": "(NEXT FUNDS) 日経エンタメ・コンテンツ株指数【586A】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBemJ0SGhkZkJUMmhBc21aWTVxR1NpbEZRdUtxNmVmMXFDSGRCZEZKNGxFN2RIdFViOGx5ZWtpcW9LSnJmc1VrUS0yUm43N2p0Ync?oc=5",
+     "title": "クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44LUVXTWV3RVAxeTNQUzUzbWNjUVdocDRmVXAxWGJsck9pWE9VeEZsWHpEU2lLcnkxakVZWVJLRWw1am5zOWMyZnFmMFlWT3BzU2c?oc=5",
      "sum": "",
      "via": "Yahoo!ファイナンス",
-     "date": "2026-12-12T09:10:56Z"
-    },
-    {
-     "title": "NYダウの指数情報・推移",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RX1F0c3NoRW1WOGhKVzFzd0tzWTlBS0NtMVZFbUUyZm14Z1Y5VWhzMjctd201Y2RMTFhBSGx0Rmdqc0ZFY1R2VzZUUG9PVjdUaXc?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-12T08:52:51Z"
+     "date": "2026-12-12T08:42:46Z"
     },
     {
      "title": "(NEXT FUNDS)日経平均高配当株50指数連動型ETF【1489】：株価・株式情報（夜間PTS含む）",
@@ -893,6 +886,13 @@
      "sum": "",
      "via": "Yahoo!ファイナンス",
      "date": "2026-12-12T08:07:09Z"
+    },
+    {
+     "title": "NYダウの指数情報・推移",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RX1F0c3NoRW1WOGhKVzFzd0tzWTlBS0NtMVZFbUUyZm14Z1Y5VWhzMjctd201Y2RMTFhBSGx0Rmdqc0ZFY1R2VzZUUG9PVjdUaXc?oc=5",
+     "sum": "",
+     "via": "Yahoo!ファイナンス",
+     "date": "2026-12-12T07:52:42Z"
     },
     {
      "title": "(株)はてな【3930】：株価・株式情報（夜間PTS含む）",
@@ -923,18 +923,18 @@
      "date": "2026-12-12T07:34:46Z"
     },
     {
-     "title": "MAXIS 米国株式(S&P500)上場投信【2558】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TVGJvT1lKczNhYmJ5TmRKTmlhTUdEMFRMOXhkOU81SC1ERkY1dGtHSGJ0QzdLTEl1Z082YW1iVkd3T2t1ejBnb3FDWDlBbzh4cWc?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-12T07:33:03Z"
-    },
-    {
      "title": "ｎｏｔｅ(株)【5243】：株価・株式情報（夜間PTS含む）",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CWWlMX3p2ZzIwQm02U0ZCbHA3eW55b2VrQWlramhiTUdvT213VjVtVUJKaHNWbzVId184bFc0U2xoUWNrRFU5SnpQZ2NWei1vSEE?oc=5",
      "sum": "",
      "via": "Yahoo!ファイナンス",
      "date": "2026-12-12T07:27:41Z"
+    },
+    {
+     "title": "TOPIXブル2倍上場投信【1568】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0eEVQb25fSmZGMURXT3Ytekp6ckswNVhESXNNanlMNDJJYTk0UTV0TXR4WVRTSVptcVV2LTRYdGVaNGptMG5UVjNCcTBLR1QxRGc?oc=5",
+     "sum": "",
+     "via": "Yahoo!ファイナンス",
+     "date": "2026-12-12T07:13:24Z"
     },
     {
      "title": "純金上場信託(現物国内保管型)【1540】：株価・株式情報（夜間PTS含む）",
@@ -1008,11 +1008,11 @@
      "date": "2026-12-12T09:42:35Z"
     },
     {
-     "title": "Alphabet Will “Do Well if AI Decelerates” Too, per Gil Luria. Its Negative Free Cash Flow Explains Why",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV0pQanJlWWNraUc4UzFJblhSRmwyOGdoLW5ONmZaZzVRMUlWSHloSnFyYVBrWkVMY2daVWk0eVJMMkIxcGdrYUo3ZFNQWkNTaVl0bGN0dkJmTjlqOEVCOXE3THp1cno4QU0tWWpZOXBkcDI2Rl82a2FyV3I0SFB4a1E2XzI3M0JGNGgya29STFlmMmFxRFJ0STNtdTRzOGlZY1ZjQkd1elVzdDdRMGk5UlN4bWotZEo0TWNHZkozSW1Cd1R3X09V?oc=5",
+     "title": "「え!?まじなの」「別人やん…」100キロ近い体重を告白…楽しんご〝衝撃姿〟に「AIだよね？」「騙されませんよ」「200キロくらいじゃない？」と反響",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSmRsSDM2dVVRV3JtQUw0d251aDFUT2poVTBLYXUtakFhOWhyQzNxRlhFeEhuaTR1M3BIcXU2dEdhX3dNa0c3WGV6RVhXVi1wVkM2MEVkR2UtSktXVWpZ?oc=5",
      "sum": "",
-     "via": "TIKR.com",
-     "date": "2026-12-12T09:20:59Z"
+     "via": "西スポWEB OTTO!",
+     "date": "2026-12-12T09:34:21Z"
     },
     {
      "title": "AIが推論を読まれまいと、“独自の言語”を使おうとした：Anthropicの報告から読みとれること",
@@ -1086,13 +1086,6 @@
      "date": "2026-12-12T09:34:52Z"
     },
     {
-     "title": "大内きよひと 【大谷明ひたちなか市長が応援演説！】＃ひたちなか市#大内きよひと#茨城県議会議員選挙",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40aGg2NjJvOV9FbWJ3UlU2WWdtd2VfV1g5Q0x5Vm1URS1MRW1XRHV3d2JONEdDVk1yR3JrMm8wRU01VlR6b3ZYdkFJckR1TDYtN3pWTG82c01VdWFLNllZ?oc=5",
-     "sum": "",
-     "via": "選挙ドットコム",
-     "date": "2026-12-12T09:30:45Z"
-    },
-    {
      "title": "【MLB】ロックアウトが大谷翔平の「全盛期」を奪う？ 米メディア「本当の代償はお金では測れない」",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWx5dE1Gd1A0b1JZR3hlLTFva1o1RWJ4X0FOTVYtNjRJVkFhaGZTVi0wRDNCYjNLQ1hwclFtQmVCb2tNWUV0TFBKZUdycGlUTFZzZ0E2bGdQTExTNElQRG5XQTQ4Y1h5RldZUm1lRGlkVnhVbUU3UW54UzBEYnJzZ2FURmZQT1RaYjZrT1Qxekwxc0ctOEpzejN6S1dTNWd3VnJwdzJscFk0aXZEMDB0QWVQQ0Y?oc=5",
      "sum": "",
@@ -1100,11 +1093,11 @@
      "date": "2026-12-12T09:24:54Z"
     },
     {
-     "title": "大谷だけに「頼っていてはダメ」 元同僚が見せた潔さ…ド軍の結果に「がっかり」",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIQ296Y3pycWJGN1BfaXNUaXJybFZXZEl6VGp6Rmk3clF4ejV0Xy1RbGk5QzV4aWJwcFdQVVBIS0t4dVV4R2hwcEpqTWEtR1l2ZE0zSkZLWE83ajB6eC1R?oc=5",
+     "title": "Bプレミア 「アルバルク東京」対「仙台89ERS」宮城県向け",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OVWJhMnZJMzlkckFIbFk4Vmpvd1NCdWtWaVlNdVQ2VFJuSW85RDN4WU5DU2lmTkRKZ0JTbGhlYmhXYmptb21INW5hNXdLWEMzdGdNaUhpOGlEREFPOG1Yb2ltaWdzeTZTT1VMQndvZk1PZmpOaG8xdk14T3E?oc=5",
      "sum": "",
-     "via": "千葉テレビ放送株式会社",
-     "date": "2026-12-12T09:02:17Z"
+     "via": "NHK ONE",
+     "date": "2026-12-12T09:02:04Z"
     },
     {
      "title": "大谷だけに「頼っていてはダメ」 元同僚が見せた潔さ…ド軍の結果に「がっかり」",
@@ -1112,6 +1105,13 @@
      "sum": "",
      "via": "Full-Count",
      "date": "2026-12-12T09:01:00Z"
+    },
+    {
+     "title": "佐々木朗希「未来につながって」 復興を支える側に、熊本で野球教室 [熊本県] [大谷翔平]",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpLVhUa0JlNThkcFFDMEZ2NmxhdDJrUkRod2NVOVo2UDNmOVRoS3c5U3hORlVNT012amJtRTFYM1h4eUxxVUdYYzF0OEtla3pTQmo1dlluSV80LUFTMXJkb1FoOUJTdw?oc=5",
+     "sum": "",
+     "via": "朝日新聞",
+     "date": "2026-12-12T09:00:00Z"
     },
     {
      "title": "大津の柔道教室で日本代表監督務めた「井上康生さん」が指導 五輪金メダリスト髙藤直寿さんも",

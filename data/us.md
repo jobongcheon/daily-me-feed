@@ -1,29 +1,31 @@
 # 데일리 미 미국판 자료 (The Daily Me, U.S.)
-모은 때: 2026-12-12 19:29 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-12 19:31 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 면: Top Stories(Nation·Politics) → Business & Money → World → Tech & AI → Science & Health → Sports → Arts & Entertainment
 
 ## AP (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-12 19:26] [AP News] NBA Scores & Daily News | NBA Stats, Scores & News Today
 - [12-12 19:03] [AP News] NHL Scores, News & Stats | Latest NHL News
 - [12-12 18:16] [AP News] Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile
 - [12-12 18:03] [AP News] A huge blast at a Serbian explosives factory causes fatalities and injures hundreds
 - [12-12 16:53] [AP News] Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly
+- [12-12 16:28] [AP News] Latest news
 - [12-12 16:09] [AP News] India’s Modi arrives in Canada with a trade deal in sight 2 years after diplomatic expulsions
 - [12-12 15:57] [AP News] Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism
 - [12-12 15:12] [AP News] Louisiana to decide final 2 midterm House seats in Saturday runoffs
+- [12-12 15:09] [AP News] Anthony Joshua beats rival Tyson Fury in lackluster bout to become 3-time heavyweight champion
+- [12-12 14:12] [AP News] Hip-hop infuses every class at one of New York City’s newest public high schools
 - [12-12 14:06] [AP News] Yo-Yo Ma brings a cello and whiteboard to surprise concert in Michigan
 - [12-12 14:01] [AP News] Cities are stepping up as a long-term solution to the Colorado River crisis remains murky
+- [12-12 14:01] [AP News] Candy canes and eggnog get kosher certified as consumers put faith in Jewish dietary rules
 - [12-12 14:00] [AP News] A former inmate returns to Syria's notorious prison, reliving torture and the moment of his release
 - [12-12 13:56] [AP News] 19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say
-- [12-12 13:21] [AP News] Celtics deny Victor Wembanyama in another trophy bid, top Spurs 94-84 for NBA Cup title
 - [12-12 13:11] [AP News] Aftermath of a deadly shooting at a Milwaukee mosque, in photos
-- [12-12 13:02] [AP News] Latest news
 - [12-12 12:48] [AP News] Democrats seek hearings after agents say the DEA let fentanyl shipments go unseized
 - [12-12 11:55] [AP News] Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature
 - [12-12 11:26] [AP News] Supreme Court temporarily halts order that could reinstate deportation protections for Venezuelans
 - [12-12 11:06] [AP News] Federal judge halts HUD rule that would have stripped assistance from mixed-status families
 - [12-12 11:05] [AP News] Suspect in shooting of 2 girls fighting her daughter took concerns to police and school, lawyer says
-- [12-12 10:33] [AP News] Fight night: Tyson Fury and Anthony Joshua square off with legacy and title on line
 - [12-12 10:30] [AP News] Murder case dropped against freed former Oklahoma death row prisoner featured in 'The Innocent Man'
 - [12-12 10:15] [AP News] Robert Singleton, a Freedom Rider who shaped African American Studies at UCLA, dies at 90
 - [12-12 09:52] [AP News] Judge declines to release girl accused in NYC subway clash that led to Chinese chef’s beating death
@@ -42,15 +44,13 @@
 - [12-12 07:04] [AP News] Shen Yun’s lawyer says federal agents searched group’s New York headquarters
 - [12-12 07:02] [AP News] Wake Forest defends decision to move on from Michigan-bound Dickert for College Football Playoff run
 - [12-12 06:56] [AP News] Trump orders federal cybersecurity review as AI-fueled attacks hit states
-- [12-12 06:47] [AP News] Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now
-- [12-12 06:43] [AP News] Netflix wins US broadcast rights to the 2030 and 2034 men’s World Cups, AP sources say
 
 ## Reuters (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-12 18:52] [Reuters] Around 700 injured, others killed in Serbian defence facility blast
 - [12-12 18:49] [Reuters] Catalan separatist Puigdemont returns to Spain from nine-year exile after amnesty ruling
+- [12-12 18:32] [Reuters] Harry and Meghan among millions whose passport data may have been breached
 - [12-12 18:01] [Reuters] Japan fans mourn death of Punch, the lonely monkey, with flowers
 - [12-12 17:47] [Reuters] Explosion at Serbia defence facility injures 700, official says
-- [12-12 17:41] [Reuters] Harry and Meghan among millions whose passport data may have been breached
 - [12-12 17:02] [Reuters] Data breaches hit European budget airlines including Ryanair and Wizz Air
 - [12-12 16:26] [Reuters] Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan
 - [12-12 15:25] [Reuters] US prosecutors seek life sentence for Mangione over health insurance executive killing
@@ -360,12 +360,12 @@
 - [12-12 15:57] [WLOS] North Carolina gas prices show steady rise after fuel tax suspension ends
 - [12-12 14:36] [NerdWallet] Today’s Refinance Mortgage Rates | Rates Chart
 - [12-12 12:59] [Coinbase] US gas prices tomorrow | Prediction Markets
+- [12-12 12:29] [NewsBreak: Local News & Alerts] Mortgage rates and the housing market
 - [12-12 12:29] [WSAW] Mortgage rates and the housing market
 - [12-12 11:31] [Energy Intelligence] Natural Gas Intrastate Gas Prices, Dec. 11, 2026
 - [12-12 11:19] [The Cool Down] Texas gas prices range from $2.19 to $4.99 a gallon as national average falls to $3.40
 - [12-12 09:33] [WSAW] High mortgage rates make buying or selling a home harder, analyst says
 - [12-12 09:10] [S&P Global] Record output, mild weather sink Appalachian gas prices to decade lows
-- [12-12 07:44] [The Korea Daily] mortgage rates — US Mortgage Rates to Stay Above 7% Next Year
 
 ## BBC — World
 - [12-12 16:42] Gotye sues Doechii over sample from Somebody That I Used To Know
@@ -665,6 +665,150 @@
   First, this year's flu season started early. Then, the usual menagerie of germs that can cause miserable colds returned. Now, the annual winter surge of COVID-19 appears to have begun.
   https://www.npr.org/2026/12/11/nx-s1-6067990/annual-respiratory-virus-season-is-here
 
+## CBS Sports — Top
+- [12-12 13:09] UMass fires basketball coach Frank Martin after audio leak of alleged tirade against his players
+  Martin's career at UMass ends with a 68-66 record
+  https://www.cbssports.com/college-basketball/news/umass-fires-frank-martin-after-audio-leak-alleged-tirade/
+- [12-12 11:15] Army vs. Navy Game 2026 prediction, pick, odds, spread: Black Knights, Midshipmen meet for 127th time
+  The greatest rivalry in college football is renewed Saturday on CBS
+  https://www.cbssports.com/college-football/news/army-navy-game-2026-prediction-picks-odds-spread-where-to-watch-live/
+- [12-12 11:07] 2026 College football awards winners: Jeremiah Smith takes Maxwell, Biletnikoff; Jake Dickert named top coach
+  The major awards in college football for the 2026 season were handed out on Friday night
+  https://www.cbssports.com/college-football/news/college-football-awards-2026-winners-where-to-watch/
+- [12-12 11:00] WWE Wrestlepalooza 2026 predictions: Match card breakdown with expert picks in Australia
+  There are three title matches set for Saturday in Perth, as well as an intriguing tag team match with heated rivals paired together
+  https://www.cbssports.com/wwe/news/wwe-wrestlepalooza-2026-predictions-card-matches/
+- [12-12 10:36] NFL Week 14 injury report: Lions' Jahmyr Gibbs, Rams' Myles Garrett both questionable
+  The Lions will be without Penei Sewell and could also be missing Jahmyr Gibbs, while Myles Garrett, Josh Jacobs and other NFL stars enter Week 14 with uncertain availability
+  https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/
+- [12-12 10:34] Martin Bakole scores crushing third-round KO of Deontay Wilder on Tyson Fury vs. Anthony Joshua undercard
+  Bakole may have just sent the former heavyweight champion into retirement with the brutal finish
+  https://www.cbssports.com/boxing/news/martin-bakole-knockout-deontay-wilder-on-tyson-fury-vs-anthony-joshua-undercard/
+- [12-12 10:31] Best Kalshi promo code CBSSPORTS55: Get $55 bonus for Tyson Fury vs. Anthony Joshua prediction markets
+  New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's biggest events
+  https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-tyson-fury-anthonu-joshua-prediction-markets/
+- [12-12 10:07] Inside the decision to move the NBA Cup final from Las Vegas to historic Hinkle Fieldhouse
+  After three years in Las Vegas, the historic 9,100-seat venue in Indianapolis emerged as the perfect fit
+  https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/
+- [12-12 10:03] South Carolina State vs. Prairie View A&M prediction, odds, time: 2026 Celebration Bowl picks by proven expert
+  Emory Hunt reveals his picks for South Carolina State Bulldogs vs. Prairie View A&M Panthers in the 2026 Celebration Bowl matchup on Saturday
+  https://www.cbssports.com/betting/news/south-carolina-state-prairie-view-a-m-prediction-odds-start-time-2026-celebration-bowl-picks/
+- [12-12 10:00] Tyson Fury vs. Anthony Joshua fight predictions, odds and expert picks for epic showdown in Wales
+  The long-awaited showdown between two of Britain's biggest stars finally goes down on Friday night
+  https://www.cbssports.com/boxing/news/tyson-fury-vs-anthony-joshua-fight-predictions-odds-undercard-expert-picks/
+- [12-12 10:00] Charles Oliveira believes he's redefining what it means to hold the BMF title ahead of UFC 335
+  'Do Bronx' is well aware of the criticism he received for his win over Max Holloway in March, but thinks people should take a closer look at what he accomplished
+  https://www.cbssports.com/ufc/news/charles-oliveira-bmf-title-ufc-335-diego-lopes/
+- [12-12 09:33] Use FanDuel promo code to get $200 in bonus bets for Fury vs. Joshua boxing, Spurs vs. Celtics NBA Cup final
+  Sign up with the latest FanDuel promo code to wager on Friday and get your bonus bets
+  https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/
+
+## CBS Sports — NFL
+- [12-12 10:36] NFL Week 14 injury report: Lions' Jahmyr Gibbs, Rams' Myles Garrett both questionable
+  The Lions will be without Penei Sewell and could also be missing Jahmyr Gibbs, while Myles Garrett, Josh Jacobs and other NFL stars enter Week 14 with uncertain availability
+  https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/
+- [12-12 08:09] Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers
+  SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today
+  https://www.cbssports.com/betting/news/nfl-odds-lines-spreads-game-picks-predictions-best-bets-for-week-14-2026/
+- [12-12 06:17] Lions extend Pro Bowler Sam LaPorta on a massive contract, making him one of highest paid TEs
+  LaPorta gets paid in the final year of his contract after voicing his displeasure about his lack of financial security in October
+  https://www.cbssports.com/nfl/news/lions-extend-tight-end-sam-laporta-on-a-massive-contract/
+- [12-12 02:31] Why nonexistent run games threaten to derail playoff hopes for Bengals and Packers
+  As the playoffs come closer, the Bengals and Packers might need to find different pitches to throw
+  https://www.cbssports.com/nfl/news/bengals-packers-nonexistent-run-games-threaten-to-derail-playoff-hopes/
+- [12-12 02:18] Inside J.J. McCarthy's tumultuous Vikings tenure: Frostbite, immaturity concerns and a Giants reset
+  A new report details the frostbite, injuries, weight loss and fractured relationships that marked McCarthy's turbulent Vikings tenure before he found a fresh start with the Giants
+  https://www.cbssports.com/nfl/news/j-j-mccarthy-vikings-tenure-new-york-giants-qb/
+- [12-12 00:46] NFL odds, picks, predictions: Chiefs, Rams, Packers featured in Week 14 parlays for favorites, underdogs
+  SportsLine football expert Mike Tierney breaks down his top parlays for Week 14 NFL games
+  https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-chiefs-rams-packers-featured-in-week-14-parlays-for-favorites-underdogs/
+- [12-12 00:32] NFL odds, picks: Brinson's NFL Week 14 best bets, player props, anytime TD scorers for Sunday's matchups
+  CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 14
+  https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-nfl-week-14-best-bets-player-props-anytime-td-scorers-for-sundays-matchups/
+- [12-12 00:03] Week 14 underrated games: Why these three NFL games are must watch this week
+  We're pinpointing a divisional matchup, plus a battle of two AFC contenders
+  https://www.cbssports.com/nfl/news/nfl-week-14-underrated-games-steelers-jaguars-panthers-browns/
+
+## CBS Sports — NBA
+- [12-12 10:31] Best Kalshi promo code CBSSPORTS55: Get $55 bonus for Tyson Fury vs. Anthony Joshua prediction markets
+  New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's biggest events
+  https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-tyson-fury-anthonu-joshua-prediction-markets/
+- [12-12 10:07] Inside the decision to move the NBA Cup final from Las Vegas to historic Hinkle Fieldhouse
+  After three years in Las Vegas, the historic 9,100-seat venue in Indianapolis emerged as the perfect fit
+  https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/
+- [12-12 09:33] Use FanDuel promo code to get $200 in bonus bets for Fury vs. Joshua boxing, Spurs vs. Celtics NBA Cup final
+  Sign up with the latest FanDuel promo code to wager on Friday and get your bonus bets
+  https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/
+- [12-12 07:04] Magic Johnson denies report he's seeking investors to bid on Seattle NBA expansion franchise
+  Johnson already owns a piece of the Washington Commanders, Los Angeles Dodgers and three other teams
+  https://www.cbssports.com/nba/news/magic-johnson-denies-bid-seattle-nba-franchise-report/
+- [12-12 06:32] Could new NBA Slam Dunk Contest incentive finally draw stars back? Here are some ideas that might do the trick
+  NBA teamed up with Fanatics to offer dunk contest winner a 1-of-1 trading card worth an estimated $1 million
+  https://www.cbssports.com/nba/news/nba-slam-dunk-contest-incentive-draw-stars-back/
+- [12-12 05:30] Today's top games to watch, best bets, odds: Spurs vs. Celtics NBA Cup final and more
+  Find best bets and props for the biggest games in sports on Friday from the SportsLine Projection Model and top CBS Sports experts
+  https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-spurs-vs-celtics-nba-cup-final-and-more/
+- [12-12 01:39] NBA rumors: Latest on Anthony Davis, Zion Williamson, Evan Mobley, more as trade talks heat up
+  After the Trey Murphy-for-Michael Porter Jr. trade late Thursday night, who could be moved next?
+  https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-zion-williamson-evan-mobley-julius-randle/
+- [12-12 01:30] 2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks, Spurs-Celtics
+  Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet for NBA Cup Final
+  https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-spurs-celtics/
+
+## CBS Sports — NHL
+- [12-12 06:33] Can Connor McDavid catch Wayne Gretzky? Oilers superstar pacing for NHL's best points season in 40 years
+  McDavid is posting prime Gretzky numbers this season and has the Oilers atop the Pacific Division
+  https://www.cbssports.com/nhl/news/connor-mcdavid-wayne-gretzky-oilers-superstar-nhl/
+
+## CBS Sports — MLB
+- [12-12 00:26] MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs
+  With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations
+  https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/
+- [12-12 00:18] MLBPA rejects league's proposal to shorten regular season, expand playoffs during CBA negotiations, per report
+  MLB proposed cutting the regular season to 154 games and expanding to a seven-game Division Series
+  https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-shorten-regular-season-playoff-expansion/
+- [12-11 23:15] Jon Lester's Hall of Fame case: Three-time World Series champion broke curses, but rarely records
+  The ballot newcomer spent 16 seasons in the majors and racked up 200 wins, along with an NLCS MVP and three rings
+  https://www.cbssports.com/mlb/news/jon-lester-hall-of-fame-case/
+
+## Yahoo Sports
+- [12-12 19:22] [The Cricket News] Shubman Gill explains why Shreyas Iyer was dropped for Ishan Kishan ahead of IND vs SL 1st ODI
+  Shubman Gill confirmed that former India ODI vice-captain Shreyas Iyer has been dropped from the starting lineup for the first ODI against Sri Lanka in Visakhapatnam on Sunday.
+  https://sports.yahoo.com/cricket/articles/shubman-gill-explains-why-shreyas-102213208.html
+- [12-12 19:21] [The Cricket News] IND vs SL 1st ODI predicted playing XI at Vizag: Shreyas Iyer dropped, Ishan Kishan at No. 4 and more
+  India captain Shubman Gill confirms Ishan Kishan will bat at No. 4 in place of Shreyas Iyer for the 1st ODI against Sri Lanka in Vizag. Check full predicted XI.
+  https://sports.yahoo.com/cricket/articles/ind-vs-sl-1st-odi-102100612.html
+- [12-12 19:21] [Bulinews] Olise played with "a lot of pain" recently, Kompany hints at Gnabry return for Hoffenheim
+  Vincent Kompany has acknowledged that Michael Olise is highly unlikely to feature against TSG Hoffenheim on Sunday. “Michael probably won’t be available," the FC Bayern head coach said in today's...
+  https://sports.yahoo.com/soccer/articles/olise-played-lot-pain-recently-102100494.html
+- [12-12 19:20] [ClutchPoints] NFL rumors: Mike Tomlin could stay in television in 2027 after two decade with Steelers
+  Mike Tomlin may not be in a hurry to return to the NFL sidelines after beginning a new chapter in television. The former Pittsburgh Steelers head coach has quickly settled into his role as an NBC Spo…
+  https://sports.yahoo.com/nfl/articles/nfl-rumors-mike-tomlin-could-102019650.html
+- [12-12 19:20] [SB Nation] Mourinho: “No-one can work a miracle to make those who don’t play happy”
+  He spoke before taking on Osasuna
+  https://sports.yahoo.com/soccer/articles/mourinho-no-one-miracle-those-102014506.html
+- [12-12 19:20] [The Sporting News] Where to watch Capitals vs. Avalanche today: Channel, live stream, time, TV schedule for Saturday NHL game
+  Two of the league's hottest teams face off in Denver. Here's when and where to tune in.
+  https://sports.yahoo.com/nhl/articles/where-watch-capitals-vs-avalanche-102001372.html
+- [12-12 19:20] [Anfield Index] Arne Slot shares his true feelings on Liverpool exit
+  Arne Slot on Liverpool Transition, Premier League Pressure and Unrealistic ExpectationsArne Slot delivered the big prize fast. In 2024-25, Liverpool won the Premier League at the first attempt under…
+  https://sports.yahoo.com/soccer/articles/arne-slot-shares-true-feelings-102000952.html
+- [12-12 19:20] [HITC] Paul Pierce explains why Victor Wembanyama is the ‘most skilled player in NBA history’
+  The former NBA champion has pointed to the attributes Victor Wembanyama possesses that have led him to make this claim. Victor Wembanyama and the San Antonio Spurs had a disappointing Friday night, l…
+  https://sports.yahoo.com/nba/articles/paul-pierce-explains-why-victor-102000648.html
+- [12-12 19:20] [EPL Index] Newcastle United Starting XI vs Ipswich Town: Confirmed Team News and Predicted Lineup
+  Newcastle United Predicted Lineup vs Ipswich Town as Jaissle Weighs Two ChangesNewcastle United need a response. The derby defeat hurt, the mood dipped, and now Matthias Jaissle heads to Portman Road…
+  https://sports.yahoo.com/soccer/articles/newcastle-united-starting-xi-vs-102000536.html
+- [12-12 19:19] [AFP] Olise set for spell on sidelines as Bayern's injury woes deepen
+  Bayern Munich are set to be without winger Michael Olise for Sunday's trip to Bundesliga strugglers Hoffenheim in another injury setback for the defending champions. Bayern coach Vincent Kompany said…
+  https://sports.yahoo.com/soccer/articles/olise-set-spell-sidelines-bayerns-101957047.html
+- [12-12 19:19] [AFP] Olise set for spell on sidelines as Bayern's injury woes deepen
+  Bayern Munich are set to be without winger Michael Olise for Sunday's trip to Bundesliga strugglers Hoffenheim in another injury setback for the defending champions. Bayern coach Vincent Kompany said…
+  https://sports.yahoo.com/soccer/articles/olise-set-spell-sidelines-bayerns-101957047.html
+- [12-12 19:18] [BBC] Who are Republic of Ireland's World Cup opponents?
+  BBC Sport NI looks at Republic of Ireland's World Cup Group H opponents USA, Sweden and Philippines.
+  https://sports.yahoo.com/womens-college-basketball/articles/republic-irelands-world-cup-opponents-101854812.html
+
 ## ESPN — Top
 (못 읽음: ParseError: no element found: line 1, column 0)
 
@@ -773,9 +917,9 @@
 ## Weather (major storms, cold, heat — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-12 19:04] [Charleston Gazette-Mail] Prep girls basketball: O'Malley, Redskins dominate Warriors, 62-37
 - [12-12 18:30] [Charleston Gazette-Mail] Photos: Hurricane dunks at Riverside's girls basketball home game
-- [12-12 18:24] [knup.com] Tulsa vs Florida A&M Prediction on 12/12/2026 - CBB Betting Tips & Pick
 - [12-12 18:11] [MaxPreps] Emery Boys Freshman Basketball @ Hurricane
 - [12-12 16:46] [Science X] A severe heat wave—and more bleaching—likely for the Great Barrier Reef
+- [12-12 16:37] [MaxPreps] Hurricane Girls Basketball Videos
 - [12-12 16:37] [Men's Journal] New Winter Storm Watch: Several Inches of Snow Coming This Weekend
 - [12-12 16:26] [seMissourian] Captured on Film: Early winter storm hits Cape in 1960
 - [12-12 16:20] [Arkansas Radio] Arkansas Snow Forecast for Sunday Night and Monday

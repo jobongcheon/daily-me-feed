@@ -1,7 +1,7 @@
 {
  "group": "disaster",
  "title": "재난 시나리오 플레이북 자료 (최근 10일)",
- "generated_utc": "2026-12-12T10:29:27Z",
+ "generated_utc": "2026-12-12T10:31:18Z",
  "sources": [
   {
    "name": "南海トラフ (Google ニュース)",
@@ -43,6 +43,13 @@
      "sum": "",
      "via": "日テレNEWS NNN",
      "date": "2026-12-11T09:51:00Z"
+    },
+    {
+     "title": "南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15bWpMTlBLUm0yOFBGTjhPXzQ3akprRHIzZUhWR2U4b2FzU0V5cW5Oc180RUo4c0NGcTVubnJrRkgzc1V1aUkzQ01QQWxpekdiY29nRjRMX0JLSjF4RWlocHcyVFU0YkRoN0Q4T1NVdURpZ9IBckFVX3lxTE15bWpMTlBLUm0yOFBGTjhPXzQ3akprRHIzZUhWR2U4b2FzU0V5cW5Oc180RUo4c0NGcTVubnJrRkgzc1V1aUkzQ01QQWxpekdiY29nRjRMX0JLSjF4RWlocHcyVFU0YkRoN0Q4T1NVdURpZw?oc=5",
+     "sum": "",
+     "via": "ｄメニューニュース",
+     "date": "2026-12-11T09:20:00Z"
     },
     {
      "title": "ひらかたパークが南海トラフ巨大地震を想定した大規模防災訓練を実施",
@@ -106,13 +113,6 @@
      "sum": "",
      "via": "静岡県公式ホームページ",
      "date": "2026-12-09T08:00:00Z"
-    },
-    {
-     "title": "昭和南海地震から８０年 地域で減災・縮災を 香川大でシンポ、危機管理学ぶ",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55Uzl3TXZLTjNrU3E5Z1ZTZG9WQ192eXgyOGNXN1Q2bmhORmwwa2RBYmxkTmJTY2F2MWtJTm5UX1Z6U0xPUS1zZWtxMA?oc=5",
-     "sum": "",
-     "via": "47NEWS",
-     "date": "2026-12-09T01:42:18Z"
     }
    ]
   },
@@ -463,18 +463,18 @@
      "date": "2026-12-10T23:49:07Z"
     },
     {
-     "title": "북, 연이틀 미사일 쏘고도 계속 ‘침묵’…관영매체 보도 없어",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wSEZ5Q0ZqU1VUcjN3WDU5ZUdLd0RaYUgtMVFIaVF3RkFoU2ppT3l3TXhxSlRlMWpPbHktMkM1WjkwZHQxRmM4WS1GWm1qb2I3bHZCVGpjVGNVWVk?oc=5",
-     "sum": "",
-     "via": "KBS 뉴스",
-     "date": "2026-12-10T23:23:00Z"
-    },
-    {
      "title": "北, 연이틀 미사일 쏘고도 계속 '침묵'…관영매체 보도 없어",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lY2dsNEJlcVoxenQtSWlvMXFZTVNEcWxOTFVfS0lSZU00TmZiT0JhY0FxeW5Ha29KRy15Z3lOSUdEOG9oYi1FbjNhOEZpVm9xd0dVVTd1WElheW_SAWBBVV95cUxOVUlkUVlyT2xqNE9WWlFscWZmT2ZJRnlSWU1nMTRLUGF0ZXhqNTdNMkt2OWNjLWZvWXpFb0pxRzFSMkVTdjRpM2RrRDllQXk3ckUtR2lHQ0c1NTRDc1dDR2w?oc=5",
      "sum": "",
      "via": "연합뉴스",
      "date": "2026-12-10T23:06:41Z"
+    },
+    {
+     "title": "북한, 동해상으로 이틀 연속 단거리 탄도미사일 발사",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05MkNVU0lDQ1djTFRzZXdxNXJsNjVCWmluUjQ1ODU5Y1kwZzk5TjNibnVvZURsMHFLNUJNSzlBVE5rQUE1Mk9jNE92VldDSEJ4aGNqRkdMNmtGeXpF?oc=5",
+     "sum": "",
+     "via": "뉴스핌",
+     "date": "2026-12-10T22:20:00Z"
     }
    ]
   },
@@ -562,11 +562,11 @@
      "date": "2026-12-10T09:00:00Z"
     },
     {
-     "title": "China says ends two-day Taiwan drills with simulated strikes on key ports, energy sites",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2dnYzl3Mzh0N0M2M3FoMDZCWGJFOTVwVk9FQjhTR1lHZk9laDVpZ0lMRkRfZjZXWkVqSGctUGM4VndTZk9tU2VYTFB2VTU2cG5GZHMzTmotUTViWHpGZ3Bvb3dWYUo0OGtwRW9HUndIRDVLenAwSldhTTFsNWstLTRySHpRWXN0Qm1QaHg2cUFOTUgwZmVQZmItbVNiQnhyMlRUOWpQTHJhaVhOWDJLU2VaVHVVc3VDU0YybHJobnV1ajNqeGdpekp4QUU3NnBqSUFPRA?oc=5",
+     "title": "Indo-Pacific",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01NGViNGpsTjZmT0RGSEJRS3psX284cXdFd3dvU05uYm5BUHBwWWVxVU9Zc2R4N2YtTWkzZmk0WDZWR0hDNDJ0WXRGTG9CQlNJZTh6QnFFNF8?oc=5",
      "sum": "",
-     "via": "Sydney Times",
-     "date": "2026-12-10T06:37:06Z"
+     "via": "Britannica",
+     "date": "2026-12-10T08:00:00Z"
     }
    ]
   },
@@ -626,11 +626,11 @@
      "date": "2026-12-11T19:40:37Z"
     },
     {
-     "title": "Trump says Putin agreed to holiday ceasefire and prisoner swap with Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOclRUdDNHYmJ5YjlVUDhOVTNCdHJmR3ZFQVFBYlphX1FSeW14Wk5CSjAzRm1IdjdYbHdkT2diTUxtbHBmcjA5YktCUlZEQV9IcGFPLU1Tem5qRjM4cGFsRFQyNUdIb0xlMFUtUE9ZdFFTcWptaW1HNVVZU2c5VkF3dEV3dDRJMDA?oc=5",
+     "title": "Is there a Christmas ceasefire in Ukraine? Not yet: Trump says Putin agreed to New Year and January truces",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWTBwS0ZESUFoV2RQblVHRy1GamRuZ0hPMXVHVjdfYWF6T1RKOGtIeVpVdENHYjU1R3RBWDEtZjJvbEhGRTNtQ2MzMWcwLXJ3Z0JuOXVfUkt5TmpiSVZaX0ZYUFFOaUJYd3ROYWRWczBHVkZCNktHSzFTRWljMGVVb0lqaGR6WVk4MWRGVlRCTUlsYjhCZm15bU8tSXF3XzlzWVdVckFnN1FlNThyX3hZTA?oc=5",
      "sum": "",
-     "via": "CBS News",
-     "date": "2026-12-11T18:15:00Z"
+     "via": "Nacionale",
+     "date": "2026-12-11T18:25:53Z"
     }
    ]
   },

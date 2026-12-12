@@ -1,7 +1,7 @@
 {
  "group": "us",
  "title": "데일리 미 미국판 자료 (The Daily Me, U.S.)",
- "generated_utc": "2026-12-12T10:29:27Z",
+ "generated_utc": "2026-12-12T10:31:18Z",
  "sources": [
   {
    "name": "AP (headlines via Google News)",
@@ -9,6 +9,13 @@
    "direct": false,
    "error": null,
    "items": [
+    {
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-12T10:26:43Z"
+    },
     {
      "title": "NHL Scores, News & Stats | Latest NHL News",
      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE95bFRBdmVKUk5rWWVXSkN6WVgzRzA2S3RDQ1o3eDYxWFBISC1MSXdadkNXMy1LdU5yTEYtbDZ4SQ?oc=5",
@@ -38,6 +45,13 @@
      "date": "2026-12-12T07:53:00Z"
     },
     {
+     "title": "Latest news",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-12T07:28:20Z"
+    },
+    {
      "title": "India’s Modi arrives in Canada with a trade deal in sight 2 years after diplomatic expulsions",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHJNS0VWQ3NSY1BBYS10NHp2NER2UjVueEVUWTU3dDlZdkNIV0o4T3BKT2hBY0I5UGFYdTBoN1F5cDdCd1VUOXVlTEFqQXVVY3pfLWFXUjdJRkJoTGhCREFocEZjYV9ZdEZabUZPeHpvVHo5dm1QZjdnVWFROWNXQUNLMVlYVmpWWEg1a2VTdXM5a1BY?oc=5",
      "sum": "",
@@ -59,6 +73,20 @@
      "date": "2026-12-12T06:12:11Z"
     },
     {
+     "title": "Anthony Joshua beats rival Tyson Fury in lackluster bout to become 3-time heavyweight champion",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVl2Z1hUUXppc2o2a00tTnBxSUM5bGF1RlhaN3lRMC1jcUwzbXFuQkxkcnoyajdfUUVNMmp2LTZwLTYyNTNNdlVwdURucWNfVXpqWWtaazhFTEI4b2o4czdvSHhnVFdrQUxlX1ppR005bXVybkR2c3hQSHFxYmtlUnQ0b1FMV1ktUWhka1BuWlQ5dw?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-12T06:09:00Z"
+    },
+    {
+     "title": "Hip-hop infuses every class at one of New York City’s newest public high schools",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmM4SVFNaEY1bnN4X0FpWFptM3FuQUlQdU1uZWtJMktkQWlIRzdONG5uZ3Rsd1I4aDFlS3p2ZnNEbEpwY0RsZHpKY0J5TGpLVUFwcml2MFl3em1KSEdQUElEM0NiQlVubThxbG5tZ1F2WkpOUkN3RUZzZlcxYzc0dHZEb1c1b1pwNElWVlM2OG41Q21YWGE0eVNn?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-12T05:12:00Z"
+    },
+    {
      "title": "Yo-Yo Ma brings a cello and whiteboard to surprise concert in Michigan",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTlN2ZXR6ZDluWFA4a09vUURDdE5BZ0p6VkEwSzl3NGUyaUlqS1pkOFBUb2M2NDdacWhVdW91NXkxMF9ENTJNNnBoVzZwdUpEeVo5YjVTYXI2S0ZsSDNvLWItQWNidEFVOXZZTnlENkViYkppVFBpSTdzT3BNczhIbmZPWG1WclZNdldrWWtEaXBGQ3NHX3JSVFBJT001OEJzRVZUcmFhYnVQTUpsMElj?oc=5",
      "sum": "",
@@ -68,6 +96,13 @@
     {
      "title": "Cities are stepping up as a long-term solution to the Colorado River crisis remains murky",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObG1VZGxkTmNYRUZGZ3A4RWQ2YldtbjQ1RU1jakNYcFhPd2lWdElXMEZmYy1tYTIxVFduN21Gd1paOW9iUml5NVlCR0gxd1UtWXF2OWdzclVpMzRqN3lBWWhFaUg4WFlsTEJkdGdvWDBEb0pnOVl0RFdSQzhkMVBMM054eTNhR1RTRE1VVjhsMlg3bFMzb0dEVnRRTFd6b19WQndV?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-12T05:01:00Z"
+    },
+    {
+     "title": "Candy canes and eggnog get kosher certified as consumers put faith in Jewish dietary rules",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdm5HYkVkMThWV1U4Nk13VlFyQkEzZFRfWmtCNjFMTEwwUERiOFo2anNxTGdnTl93RXpPeTFfckxZSXZ6c21reUJIZ29PZFU1cGNvemFTQ2FubllvTk9uVzNndTJRSkN2Z1NuUVptOEh4MnEyWFdVSFBtM3NxZ3p4QXB5bjI0eWNYa084MHZid0gzbm9kcl84cFhiZDYxZmgxbUVCbzFtNng?oc=5",
      "sum": "",
      "via": "AP News",
      "date": "2026-12-12T05:01:00Z"
@@ -87,25 +122,11 @@
      "date": "2026-12-12T04:56:00Z"
     },
     {
-     "title": "Celtics deny Victor Wembanyama in another trophy bid, top Spurs 94-84 for NBA Cup title",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYzVjLUZKVkY1SnVlYXRzVEhzWE1XZFBYYUZ5bFVnbmZMelVVckVVcW5SMndmS2VvVG91YVk0VC1TRDhjaXVkQkItOUZ2NU45SkRVemFwODJxcGFBLTRXeUZhY0xwQmpLd3ltS1dQUGF2dmpkbnQ3WkRGR0pYVnBKd1FfNzNWQ1VQclBrVDNxeTQ?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-12T04:21:00Z"
-    },
-    {
      "title": "Aftermath of a deadly shooting at a Milwaukee mosque, in photos",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZkdOYlRGZXlfMnBWaXNiRmdmakpITkZSSlgzOFRrN3lyQUZ2M1ExdWhaVXFNTUZ5bmNFbEVvdXBrQ0s5X2ZvNGh6S1JpTUJnNVhZSUpHLWZMc2hjNjFDYkNnRzJxdk9vaFNTeUYycnNoOFNTb1FUaUFvV2FZUFlaY3FXYkw4d3RYR180cUJtS1VVNkFyN3F0UUlVb2d3dzd0Z21La1hsMWpCaXVKOHhxUUY3TTlpUQ?oc=5",
      "sum": "",
      "via": "AP News",
      "date": "2026-12-12T04:11:00Z"
-    },
-    {
-     "title": "Latest news",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-12T04:02:48Z"
     },
     {
      "title": "Democrats seek hearings after agents say the DEA let fentanyl shipments go unseized",
@@ -141,13 +162,6 @@
      "sum": "",
      "via": "AP News",
      "date": "2026-12-12T02:05:00Z"
-    },
-    {
-     "title": "Fight night: Tyson Fury and Anthony Joshua square off with legacy and title on line",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVl2Z1hUUXppc2o2a00tTnBxSUM5bGF1RlhaN3lRMC1jcUwzbXFuQkxkcnoyajdfUUVNMmp2LTZwLTYyNTNNdlVwdURucWNfVXpqWWtaazhFTEI4b2o4czdvSHhnVFdrQUxlX1ppR005bXVybkR2c3hQSHFxYmtlUnQ0b1FMV1ktUWhka1BuWlQ5dw?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-12T01:33:00Z"
     },
     {
      "title": "Murder case dropped against freed former Oklahoma death row prisoner featured in 'The Innocent Man'",
@@ -274,20 +288,6 @@
      "sum": "",
      "via": "AP News",
      "date": "2026-12-11T21:56:00Z"
-    },
-    {
-     "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-11T21:47:00Z"
-    },
-    {
-     "title": "Netflix wins US broadcast rights to the 2030 and 2034 men’s World Cups, AP sources say",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmlucmNSSXFpbllvLXlwdURiZmdWaXhocXdVamtZS2hDZjlVUFdOVm9NbTJnc3lQQWdteEliajNsTnA5ejNOYVJSYk85VFNLOE9HMUVBY0RCZjFQdnBMOWpYMTl2MThtMzlMSTR2ajkxa3hEdTd2WUcyanQ5Zkl6Szhoaw?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-11T21:43:00Z"
     }
    ]
   },
@@ -312,6 +312,13 @@
      "date": "2026-12-12T09:49:43Z"
     },
     {
+     "title": "Harry and Meghan among millions whose passport data may have been breached",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-12T09:32:03Z"
+    },
+    {
      "title": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0swWEZtUEJOTWhXclRNV3JUa3BKSDA0ZmxVa045bng3RUV4MnpzZHh2RkFRYmMwdUNPSmtHaW1GaHNES0lHVTNJNTdYYUR3ZDFpa3ZUeXd0TkIzakl0bnFnVTFNdmNfcGlvMkVpYWZjWGlrSVRuT0thNDlmTzBISXBYMUxjQVFQbHZndTNnT283VlczVkNRNFVGaGJaQQ?oc=5",
      "sum": "",
@@ -324,13 +331,6 @@
      "sum": "",
      "via": "Reuters",
      "date": "2026-12-12T08:47:43Z"
-    },
-    {
-     "title": "Harry and Meghan among millions whose passport data may have been breached",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-12T08:41:23Z"
     },
     {
      "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
@@ -1197,6 +1197,13 @@
     },
     {
      "title": "Mortgage rates and the housing market",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdTBvdndCazNBbE9RT3BHdXBwNWxKeHU0MElZUWs1SjZMTFBfN2M4QXZMM0ZRb3VsU1h0bG1wcmZfcDFHR1lOVGRBTUFEd1hWTzNweV9aOENvRmVmTFdOWWFzQ0xLaXo1djBhc3dXbDJoUWhQUEpWU3pndS1NUXZRLWxHUHl6YW5uUjBDZU42T21FQ0xJ?oc=5",
+     "sum": "",
+     "via": "NewsBreak: Local News & Alerts",
+     "date": "2026-12-12T03:29:54Z"
+    },
+    {
+     "title": "Mortgage rates and the housing market",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fVmI2eXM0Z3ctSm1xYzhNTS1sSUJLWV9teWl2UWxjbWktSFk2TFh1aE5UTDRGT3VsM3YxbW9MRUJveXZ4TUpNcWV3dGN4R3d5N1B1dlNxNmk2bk5FQlFidWhxNUVhcFJyOFR1amt2dU9odk9YQkFR?oc=5",
      "sum": "",
      "via": "WSAW",
@@ -1229,13 +1236,6 @@
      "sum": "",
      "via": "S&P Global",
      "date": "2026-12-12T00:10:56Z"
-    },
-    {
-     "title": "mortgage rates — US Mortgage Rates to Stay Above 7% Next Year",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DSm8zMTYyUmtJc21tVUNndF9UR2E0c3R1eTJLbWtCYUJrbGpxMG1fTy1rZnVPLXZ2eUZGbUhOazVpY3V4SmdUZ2FZcEZpQWFLTmNERlNHVk9LUE5DY1dxNFRpN3VnQ0duNUtHaDN5ajdhcmhlLWRzdGtxSHU?oc=5",
-     "sum": "",
-     "via": "The Korea Daily",
-     "date": "2026-12-11T22:44:48Z"
     }
    ]
   },
@@ -1971,6 +1971,362 @@
    ]
   },
   {
+   "name": "CBS Sports — Top",
+   "feed": "https://www.cbssports.com/rss/headlines/",
+   "direct": true,
+   "error": null,
+   "items": [
+    {
+     "title": "UMass fires basketball coach Frank Martin after audio leak of alleged tirade against his players",
+     "url": "https://www.cbssports.com/college-basketball/news/umass-fires-frank-martin-after-audio-leak-alleged-tirade/",
+     "sum": "Martin's career at UMass ends with a 68-66 record",
+     "via": "",
+     "date": "2026-12-12T04:09:50Z"
+    },
+    {
+     "title": "Army vs. Navy Game 2026 prediction, pick, odds, spread: Black Knights, Midshipmen meet for 127th time",
+     "url": "https://www.cbssports.com/college-football/news/army-navy-game-2026-prediction-picks-odds-spread-where-to-watch-live/",
+     "sum": "The greatest rivalry in college football is renewed Saturday on CBS",
+     "via": "",
+     "date": "2026-12-12T02:15:34Z"
+    },
+    {
+     "title": "2026 College football awards winners: Jeremiah Smith takes Maxwell, Biletnikoff; Jake Dickert named top coach",
+     "url": "https://www.cbssports.com/college-football/news/college-football-awards-2026-winners-where-to-watch/",
+     "sum": "The major awards in college football for the 2026 season were handed out on Friday night",
+     "via": "",
+     "date": "2026-12-12T02:07:57Z"
+    },
+    {
+     "title": "WWE Wrestlepalooza 2026 predictions: Match card breakdown with expert picks in Australia",
+     "url": "https://www.cbssports.com/wwe/news/wwe-wrestlepalooza-2026-predictions-card-matches/",
+     "sum": "There are three title matches set for Saturday in Perth, as well as an intriguing tag team match with heated rivals paired together",
+     "via": "",
+     "date": "2026-12-12T02:00:50Z"
+    },
+    {
+     "title": "NFL Week 14 injury report: Lions' Jahmyr Gibbs, Rams' Myles Garrett both questionable",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/",
+     "sum": "The Lions will be without Penei Sewell and could also be missing Jahmyr Gibbs, while Myles Garrett, Josh Jacobs and other NFL stars enter Week 14 with uncertain availability",
+     "via": "",
+     "date": "2026-12-12T01:36:31Z"
+    },
+    {
+     "title": "Martin Bakole scores crushing third-round KO of Deontay Wilder on Tyson Fury vs. Anthony Joshua undercard",
+     "url": "https://www.cbssports.com/boxing/news/martin-bakole-knockout-deontay-wilder-on-tyson-fury-vs-anthony-joshua-undercard/",
+     "sum": "Bakole may have just sent the former heavyweight champion into retirement with the brutal finish",
+     "via": "",
+     "date": "2026-12-12T01:34:35Z"
+    },
+    {
+     "title": "Best Kalshi promo code CBSSPORTS55: Get $55 bonus for Tyson Fury vs. Anthony Joshua prediction markets",
+     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-tyson-fury-anthonu-joshua-prediction-markets/",
+     "sum": "New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's biggest events",
+     "via": "",
+     "date": "2026-12-12T01:31:05Z"
+    },
+    {
+     "title": "Inside the decision to move the NBA Cup final from Las Vegas to historic Hinkle Fieldhouse",
+     "url": "https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/",
+     "sum": "After three years in Las Vegas, the historic 9,100-seat venue in Indianapolis emerged as the perfect fit",
+     "via": "",
+     "date": "2026-12-12T01:07:44Z"
+    },
+    {
+     "title": "South Carolina State vs. Prairie View A&M prediction, odds, time: 2026 Celebration Bowl picks by proven expert",
+     "url": "https://www.cbssports.com/betting/news/south-carolina-state-prairie-view-a-m-prediction-odds-start-time-2026-celebration-bowl-picks/",
+     "sum": "Emory Hunt reveals his picks for South Carolina State Bulldogs vs. Prairie View A&M Panthers in the 2026 Celebration Bowl matchup on Saturday",
+     "via": "",
+     "date": "2026-12-12T01:03:31Z"
+    },
+    {
+     "title": "Tyson Fury vs. Anthony Joshua fight predictions, odds and expert picks for epic showdown in Wales",
+     "url": "https://www.cbssports.com/boxing/news/tyson-fury-vs-anthony-joshua-fight-predictions-odds-undercard-expert-picks/",
+     "sum": "The long-awaited showdown between two of Britain's biggest stars finally goes down on Friday night",
+     "via": "",
+     "date": "2026-12-12T01:00:57Z"
+    },
+    {
+     "title": "Charles Oliveira believes he's redefining what it means to hold the BMF title ahead of UFC 335",
+     "url": "https://www.cbssports.com/ufc/news/charles-oliveira-bmf-title-ufc-335-diego-lopes/",
+     "sum": "'Do Bronx' is well aware of the criticism he received for his win over Max Holloway in March, but thinks people should take a closer look at what he accomplished",
+     "via": "",
+     "date": "2026-12-12T01:00:49Z"
+    },
+    {
+     "title": "Use FanDuel promo code to get $200 in bonus bets for Fury vs. Joshua boxing, Spurs vs. Celtics NBA Cup final",
+     "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/",
+     "sum": "Sign up with the latest FanDuel promo code to wager on Friday and get your bonus bets",
+     "via": "",
+     "date": "2026-12-12T00:33:21Z"
+    }
+   ]
+  },
+  {
+   "name": "CBS Sports — NFL",
+   "feed": "https://www.cbssports.com/rss/headlines/nfl/",
+   "direct": true,
+   "error": null,
+   "items": [
+    {
+     "title": "NFL Week 14 injury report: Lions' Jahmyr Gibbs, Rams' Myles Garrett both questionable",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/",
+     "sum": "The Lions will be without Penei Sewell and could also be missing Jahmyr Gibbs, while Myles Garrett, Josh Jacobs and other NFL stars enter Week 14 with uncertain availability",
+     "via": "",
+     "date": "2026-12-12T01:36:31Z"
+    },
+    {
+     "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
+     "url": "https://www.cbssports.com/betting/news/nfl-odds-lines-spreads-game-picks-predictions-best-bets-for-week-14-2026/",
+     "sum": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
+     "via": "",
+     "date": "2026-12-11T23:09:58Z"
+    },
+    {
+     "title": "Lions extend Pro Bowler Sam LaPorta on a massive contract, making him one of highest paid TEs",
+     "url": "https://www.cbssports.com/nfl/news/lions-extend-tight-end-sam-laporta-on-a-massive-contract/",
+     "sum": "LaPorta gets paid in the final year of his contract after voicing his displeasure about his lack of financial security in October",
+     "via": "",
+     "date": "2026-12-11T21:17:19Z"
+    },
+    {
+     "title": "Why nonexistent run games threaten to derail playoff hopes for Bengals and Packers",
+     "url": "https://www.cbssports.com/nfl/news/bengals-packers-nonexistent-run-games-threaten-to-derail-playoff-hopes/",
+     "sum": "As the playoffs come closer, the Bengals and Packers might need to find different pitches to throw",
+     "via": "",
+     "date": "2026-12-11T17:31:25Z"
+    },
+    {
+     "title": "Inside J.J. McCarthy's tumultuous Vikings tenure: Frostbite, immaturity concerns and a Giants reset",
+     "url": "https://www.cbssports.com/nfl/news/j-j-mccarthy-vikings-tenure-new-york-giants-qb/",
+     "sum": "A new report details the frostbite, injuries, weight loss and fractured relationships that marked McCarthy's turbulent Vikings tenure before he found a fresh start with the Giants",
+     "via": "",
+     "date": "2026-12-11T17:18:43Z"
+    },
+    {
+     "title": "NFL odds, picks, predictions: Chiefs, Rams, Packers featured in Week 14 parlays for favorites, underdogs",
+     "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-chiefs-rams-packers-featured-in-week-14-parlays-for-favorites-underdogs/",
+     "sum": "SportsLine football expert Mike Tierney breaks down his top parlays for Week 14 NFL games",
+     "via": "",
+     "date": "2026-12-11T15:46:00Z"
+    },
+    {
+     "title": "NFL odds, picks: Brinson's NFL Week 14 best bets, player props, anytime TD scorers for Sunday's matchups",
+     "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-nfl-week-14-best-bets-player-props-anytime-td-scorers-for-sundays-matchups/",
+     "sum": "CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 14",
+     "via": "",
+     "date": "2026-12-11T15:32:55Z"
+    },
+    {
+     "title": "Week 14 underrated games: Why these three NFL games are must watch this week",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-14-underrated-games-steelers-jaguars-panthers-browns/",
+     "sum": "We're pinpointing a divisional matchup, plus a battle of two AFC contenders",
+     "via": "",
+     "date": "2026-12-11T15:03:50Z"
+    }
+   ]
+  },
+  {
+   "name": "CBS Sports — NBA",
+   "feed": "https://www.cbssports.com/rss/headlines/nba/",
+   "direct": true,
+   "error": null,
+   "items": [
+    {
+     "title": "Best Kalshi promo code CBSSPORTS55: Get $55 bonus for Tyson Fury vs. Anthony Joshua prediction markets",
+     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-tyson-fury-anthonu-joshua-prediction-markets/",
+     "sum": "New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's biggest events",
+     "via": "",
+     "date": "2026-12-12T01:31:05Z"
+    },
+    {
+     "title": "Inside the decision to move the NBA Cup final from Las Vegas to historic Hinkle Fieldhouse",
+     "url": "https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/",
+     "sum": "After three years in Las Vegas, the historic 9,100-seat venue in Indianapolis emerged as the perfect fit",
+     "via": "",
+     "date": "2026-12-12T01:07:44Z"
+    },
+    {
+     "title": "Use FanDuel promo code to get $200 in bonus bets for Fury vs. Joshua boxing, Spurs vs. Celtics NBA Cup final",
+     "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/",
+     "sum": "Sign up with the latest FanDuel promo code to wager on Friday and get your bonus bets",
+     "via": "",
+     "date": "2026-12-12T00:33:21Z"
+    },
+    {
+     "title": "Magic Johnson denies report he's seeking investors to bid on Seattle NBA expansion franchise",
+     "url": "https://www.cbssports.com/nba/news/magic-johnson-denies-bid-seattle-nba-franchise-report/",
+     "sum": "Johnson already owns a piece of the Washington Commanders, Los Angeles Dodgers and three other teams",
+     "via": "",
+     "date": "2026-12-11T22:04:01Z"
+    },
+    {
+     "title": "Could new NBA Slam Dunk Contest incentive finally draw stars back? Here are some ideas that might do the trick",
+     "url": "https://www.cbssports.com/nba/news/nba-slam-dunk-contest-incentive-draw-stars-back/",
+     "sum": "NBA teamed up with Fanatics to offer dunk contest winner a 1-of-1 trading card worth an estimated $1 million",
+     "via": "",
+     "date": "2026-12-11T21:32:17Z"
+    },
+    {
+     "title": "Today's top games to watch, best bets, odds: Spurs vs. Celtics NBA Cup final and more",
+     "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-spurs-vs-celtics-nba-cup-final-and-more/",
+     "sum": "Find best bets and props for the biggest games in sports on Friday from the SportsLine Projection Model and top CBS Sports experts",
+     "via": "",
+     "date": "2026-12-11T20:30:47Z"
+    },
+    {
+     "title": "NBA rumors: Latest on Anthony Davis, Zion Williamson, Evan Mobley, more as trade talks heat up",
+     "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-zion-williamson-evan-mobley-julius-randle/",
+     "sum": "After the Trey Murphy-for-Michael Porter Jr. trade late Thursday night, who could be moved next?",
+     "via": "",
+     "date": "2026-12-11T16:39:25Z"
+    },
+    {
+     "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks, Spurs-Celtics",
+     "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-spurs-celtics/",
+     "sum": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet for NBA Cup Final",
+     "via": "",
+     "date": "2026-12-11T16:30:39Z"
+    }
+   ]
+  },
+  {
+   "name": "CBS Sports — NHL",
+   "feed": "https://www.cbssports.com/rss/headlines/nhl/",
+   "direct": true,
+   "error": null,
+   "items": [
+    {
+     "title": "Can Connor McDavid catch Wayne Gretzky? Oilers superstar pacing for NHL's best points season in 40 years",
+     "url": "https://www.cbssports.com/nhl/news/connor-mcdavid-wayne-gretzky-oilers-superstar-nhl/",
+     "sum": "McDavid is posting prime Gretzky numbers this season and has the Oilers atop the Pacific Division",
+     "via": "",
+     "date": "2026-12-11T21:33:48Z"
+    }
+   ]
+  },
+  {
+   "name": "CBS Sports — MLB",
+   "feed": "https://www.cbssports.com/rss/headlines/mlb/",
+   "direct": true,
+   "error": null,
+   "items": [
+    {
+     "title": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
+     "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+     "sum": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
+     "via": "",
+     "date": "2026-12-11T15:26:21Z"
+    },
+    {
+     "title": "MLBPA rejects league's proposal to shorten regular season, expand playoffs during CBA negotiations, per report",
+     "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-shorten-regular-season-playoff-expansion/",
+     "sum": "MLB proposed cutting the regular season to 154 games and expanding to a seven-game Division Series",
+     "via": "",
+     "date": "2026-12-11T15:18:13Z"
+    },
+    {
+     "title": "Jon Lester's Hall of Fame case: Three-time World Series champion broke curses, but rarely records",
+     "url": "https://www.cbssports.com/mlb/news/jon-lester-hall-of-fame-case/",
+     "sum": "The ballot newcomer spent 16 seasons in the majors and racked up 200 wins, along with an NLCS MVP and three rings",
+     "via": "",
+     "date": "2026-12-11T14:15:19Z"
+    }
+   ]
+  },
+  {
+   "name": "Yahoo Sports",
+   "feed": "https://sports.yahoo.com/rss/",
+   "direct": true,
+   "error": null,
+   "items": [
+    {
+     "title": "Shubman Gill explains why Shreyas Iyer was dropped for Ishan Kishan ahead of IND vs SL 1st ODI",
+     "url": "https://sports.yahoo.com/cricket/articles/shubman-gill-explains-why-shreyas-102213208.html",
+     "sum": "Shubman Gill confirmed that former India ODI vice-captain Shreyas Iyer has been dropped from the starting lineup for the first ODI against Sri Lanka in Visakhapatnam on Sunday.",
+     "via": "The Cricket News",
+     "date": "2026-12-12T10:22:13Z"
+    },
+    {
+     "title": "IND vs SL 1st ODI predicted playing XI at Vizag: Shreyas Iyer dropped, Ishan Kishan at No. 4 and more",
+     "url": "https://sports.yahoo.com/cricket/articles/ind-vs-sl-1st-odi-102100612.html",
+     "sum": "India captain Shubman Gill confirms Ishan Kishan will bat at No. 4 in place of Shreyas Iyer for the 1st ODI against Sri Lanka in Vizag. Check full predicted XI.",
+     "via": "The Cricket News",
+     "date": "2026-12-12T10:21:00Z"
+    },
+    {
+     "title": "Olise played with \"a lot of pain\" recently, Kompany hints at Gnabry return for Hoffenheim",
+     "url": "https://sports.yahoo.com/soccer/articles/olise-played-lot-pain-recently-102100494.html",
+     "sum": "Vincent Kompany has acknowledged that Michael Olise is highly unlikely to feature against TSG Hoffenheim on Sunday. “Michael probably won’t be available,\" the FC Bayern head coach said in today's...",
+     "via": "Bulinews",
+     "date": "2026-12-12T10:21:00Z"
+    },
+    {
+     "title": "NFL rumors: Mike Tomlin could stay in television in 2027 after two decade with Steelers",
+     "url": "https://sports.yahoo.com/nfl/articles/nfl-rumors-mike-tomlin-could-102019650.html",
+     "sum": "Mike Tomlin may not be in a hurry to return to the NFL sidelines after beginning a new chapter in television. The former Pittsburgh Steelers head coach has quickly settled into his role as an NBC Spo…",
+     "via": "ClutchPoints",
+     "date": "2026-12-12T10:20:19Z"
+    },
+    {
+     "title": "Mourinho: “No-one can work a miracle to make those who don’t play happy”",
+     "url": "https://sports.yahoo.com/soccer/articles/mourinho-no-one-miracle-those-102014506.html",
+     "sum": "He spoke before taking on Osasuna",
+     "via": "SB Nation",
+     "date": "2026-12-12T10:20:14Z"
+    },
+    {
+     "title": "Where to watch Capitals vs. Avalanche today: Channel, live stream, time, TV schedule for Saturday NHL game",
+     "url": "https://sports.yahoo.com/nhl/articles/where-watch-capitals-vs-avalanche-102001372.html",
+     "sum": "Two of the league's hottest teams face off in Denver. Here's when and where to tune in.",
+     "via": "The Sporting News",
+     "date": "2026-12-12T10:20:01Z"
+    },
+    {
+     "title": "Arne Slot shares his true feelings on Liverpool exit",
+     "url": "https://sports.yahoo.com/soccer/articles/arne-slot-shares-true-feelings-102000952.html",
+     "sum": "Arne Slot on Liverpool Transition, Premier League Pressure and Unrealistic ExpectationsArne Slot delivered the big prize fast. In 2024-25, Liverpool won the Premier League at the first attempt under…",
+     "via": "Anfield Index",
+     "date": "2026-12-12T10:20:00Z"
+    },
+    {
+     "title": "Paul Pierce explains why Victor Wembanyama is the ‘most skilled player in NBA history’",
+     "url": "https://sports.yahoo.com/nba/articles/paul-pierce-explains-why-victor-102000648.html",
+     "sum": "The former NBA champion has pointed to the attributes Victor Wembanyama possesses that have led him to make this claim. Victor Wembanyama and the San Antonio Spurs had a disappointing Friday night, l…",
+     "via": "HITC",
+     "date": "2026-12-12T10:20:00Z"
+    },
+    {
+     "title": "Newcastle United Starting XI vs Ipswich Town: Confirmed Team News and Predicted Lineup",
+     "url": "https://sports.yahoo.com/soccer/articles/newcastle-united-starting-xi-vs-102000536.html",
+     "sum": "Newcastle United Predicted Lineup vs Ipswich Town as Jaissle Weighs Two ChangesNewcastle United need a response. The derby defeat hurt, the mood dipped, and now Matthias Jaissle heads to Portman Road…",
+     "via": "EPL Index",
+     "date": "2026-12-12T10:20:00Z"
+    },
+    {
+     "title": "Olise set for spell on sidelines as Bayern's injury woes deepen",
+     "url": "https://sports.yahoo.com/soccer/articles/olise-set-spell-sidelines-bayerns-101957047.html",
+     "sum": "Bayern Munich are set to be without winger Michael Olise for Sunday's trip to Bundesliga strugglers Hoffenheim in another injury setback for the defending champions. Bayern coach Vincent Kompany said…",
+     "via": "AFP",
+     "date": "2026-12-12T10:19:57Z"
+    },
+    {
+     "title": "Olise set for spell on sidelines as Bayern's injury woes deepen",
+     "url": "https://sports.yahoo.com/soccer/articles/olise-set-spell-sidelines-bayerns-101957047.html",
+     "sum": "Bayern Munich are set to be without winger Michael Olise for Sunday's trip to Bundesliga strugglers Hoffenheim in another injury setback for the defending champions. Bayern coach Vincent Kompany said…",
+     "via": "AFP",
+     "date": "2026-12-12T10:19:57Z"
+    },
+    {
+     "title": "Who are Republic of Ireland's World Cup opponents?",
+     "url": "https://sports.yahoo.com/womens-college-basketball/articles/republic-irelands-world-cup-opponents-101854812.html",
+     "sum": "BBC Sport NI looks at Republic of Ireland's World Cup Group H opponents USA, Sweden and Philippines.",
+     "via": "BBC",
+     "date": "2026-12-12T10:18:54Z"
+    }
+   ]
+  },
+  {
    "name": "ESPN — Top",
    "feed": "https://www.espn.com/espn/rss/news",
    "direct": true,
@@ -2246,13 +2602,6 @@
      "date": "2026-12-12T09:30:00Z"
     },
     {
-     "title": "Tulsa vs Florida A&M Prediction on 12/12/2026 - CBB Betting Tips & Pick",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMHU4VGJKbEQtUFFMNmJGVVJ4a0VSTDBESndJU0pWdXA5RnhMZGpUWmhZdzJtNnVWUExFemwxS2FWU2VBcHlabUN4Z1Mtb0VxaFNMeFFsYWZwN09Mal8wV2wtX1NWOXlLc3VralhRX2Z5azBHY3d2aE1xUG1ZUU0yZ0Y1d25sUXRZSGJHYm52c1JyblVVTEtWX3FpeUc?oc=5",
-     "sum": "",
-     "via": "knup.com",
-     "date": "2026-12-12T09:24:28Z"
-    },
-    {
      "title": "Emery Boys Freshman Basketball @ Hurricane",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlpDRjVkU1NHekRhQlphbjlNcU5Qd2ViQmp6dnZSbFBYMVl0ekI4X2NXWEVWNG12OVIzMmR3NXM3OFFtRTRYY1E0SlU2b3kwNElKdTNaRDlRcGd5WEFOYUVDWWItT2J2V3pUaEdISEl1MjFDNS1zQmk1blcxVU5xbU9WM1VoWkljTjh0bE9ac01HbzdiWDFLTFhRVEk1NGJSY0hkSXM2NDdBRWhKQUllQ2luLWM0MXlUN2YyR1dNNzJldmtXOFBQaTgtenV1Nms?oc=5",
      "sum": "",
@@ -2265,6 +2614,13 @@
      "sum": "",
      "via": "Science X",
      "date": "2026-12-12T07:46:21Z"
+    },
+    {
+     "title": "Hurricane Girls Basketball Videos",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNDdhQmo5MXZvS3E0RDZMT0NZcjJQTmxmaC0wTjV3QnQxa3J2YmZzREctMWpZaTdGMTZpcmwzZHN5SGJncTRtdnlwVnpLV3NJTktkb2JkZlZFTHBVak5PY0k1TXVoZmY2MFNfLUtQYWdWbmdyWDdvd2ozWWlCVzE3WUlJVEN1YTZsa1FsNGNyUHYxaFdFM21rWDhuc0JzRFludEdqQXRrWkQ5aktfRndKYzk3YTJsMjlxLTN0dm1CWEh5UU9kQVY5dlhpR0c?oc=5",
+     "sum": "",
+     "via": "MaxPreps",
+     "date": "2026-12-12T07:37:56Z"
     },
     {
      "title": "New Winter Storm Watch: Several Inches of Snow Coming This Weekend",

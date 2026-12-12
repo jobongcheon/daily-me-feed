@@ -1,5 +1,5 @@
 # 재난 시나리오 플레이북 자료 (최근 10일)
-모은 때: 2026-12-12 19:29 (한국 시간) · 최근 264시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-12 19:31 (한국 시간) · 최근 264시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 일본 기상청 지진 목록 요약은 numbers.json 의 jmaQuakes 에 있다.
 
@@ -9,6 +9,7 @@
 - [12-11 21:41] [au Webポータル] 2026年も地震多発 専門家が注視する活断層 「陸の活断層」と「海のプレート」が連動して巨大地震発生リスクも 想定規模はM8クラス
 - [12-11 18:59] [Excite エキサイト] 南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ
 - [12-11 18:51] [日テレNEWS NNN] 南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ（2026年12月11日掲載）
+- [12-11 18:20] [ｄメニューニュース] 南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ
 - [12-11 14:00] [wowKorea] ひらかたパークが南海トラフ巨大地震を想定した大規模防災訓練を実施
 - [12-11 05:00] [徳島新聞デジタル] 南海トラフ地震 工業用水道の耐震化前倒し 県企業局が経営計画素案
 - [12-11 05:00] [徳島新聞デジタル] 昭和南海地震から80年 徳島大学常三島キャンパスで19日に防災シンポジウム
@@ -18,7 +19,6 @@
 - [12-09 18:47] [NHKニュース] 南海トラフ巨大地震の評価検討会「特段の変化は観測されず」
 - [12-09 18:00] [ライブドアニュース] 津波で車が水に浸かったら 防災士・安心こちゃんが漫画「南海トラフ巨大地震」1巻から読み取る脱出の知識と心構え
 - [12-09 17:00] [静岡県公式ホームページ] 令和8年度南海トラフ地震についての県民意識調査
-- [12-09 10:42] [47NEWS] 昭和南海地震から８０年 地域で減災・縮災を 香川大でシンポ、危機管理学ぶ
 
 ## 地震調査委員会・気象庁 発表 (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-12 12:30] [大分合同新聞] 震度＝気象庁発表（１２日１２時２４分）震度順・市区町村別 ：地震
@@ -73,8 +73,8 @@
 - [12-11 10:06] [BBS] 북한, 연이틀 미사일 발사...계속 '침묵'
 - [12-11 09:03] [뉴스1] [그래픽] 올해 북한미사일 발사 일지
 - [12-11 08:49] [연합뉴스] IAEA 사무총장 "北 핵무기 100기 근접…언제든 7차 핵실험 준비"
-- [12-11 08:23] [KBS 뉴스] 북, 연이틀 미사일 쏘고도 계속 ‘침묵’…관영매체 보도 없어
 - [12-11 08:06] [연합뉴스] 北, 연이틀 미사일 쏘고도 계속 '침묵'…관영매체 보도 없어
+- [12-11 07:20] [뉴스핌] 북한, 동해상으로 이틀 연속 단거리 탄도미사일 발사
 
 ## 미중 관세·디커플링·대만 (Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-12 16:00] [The Straits Times] US opens tariff probes into imported batteries, storage systems
@@ -88,7 +88,7 @@
 - [12-10 23:45] [The Straits Times] Trump says US will extend trade truce with China
 - [12-10 19:36] [Global Times] ‘The US should say it's not going to intervene militarily to defend Taiwan’: US expert
 - [12-10 18:00] [Kuehne+Nagel] Taiwan Strait looms as shipping’s next geopolitical tinderbox
-- [12-10 15:37] [Sydney Times] China says ends two-day Taiwan drills with simulated strikes on key ports, energy sites
+- [12-10 17:00] [Britannica] Indo-Pacific
 
 ## 우크라이나 전쟁·종전 협상 (Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-12 17:17] [VOV World] Trump says Putin agrees to holiday ceasefire with Ukraine
@@ -98,7 +98,7 @@
 - [12-12 06:30] [Al Jazeera] Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire
 - [12-12 06:04] [Українські Національні Новини (УНН)] Zelenskyy invited Trump to Ukraine amid talks of a ceasefire and new Russian attacks
 - [12-12 04:40] [Al Jazeera] Kushner says ‘considerable’ work left to end Ukraine war
-- [12-12 03:15] [CBS News] Trump says Putin agreed to holiday ceasefire and prisoner swap with Ukraine
+- [12-12 03:25] [Nacionale] Is there a Christmas ceasefire in Ukraine? Not yet: Trump says Putin agreed to New Year and January truces
 
 ## 재난 관련 산업·시장 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-12 13:40] [뉴스1] 경북도의회 행감서 드러난 행정 허점…151건 개선 요구
