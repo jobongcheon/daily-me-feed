@@ -1,78 +1,81 @@
 # 데일리 미 미국판 자료 (The Daily Me, U.S.)
-모은 때: 2026-12-14 09:12 (한국 시간) · 최근 78시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-14 17:47 (한국 시간) · 최근 78시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 면: Top Stories(Nation·Politics) → Business & Money → World → Tech & AI → Science & Health → Sports → Arts & Entertainment
 
 ## AP (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-14 08:39] [AP News] Deportes
-- [12-14 08:33] [AP News] Colorado State turns to Montana State's Brent Vigen as coach amid turmoil after Jim Mora firing
-- [12-14 08:14] [AP News] Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor
-- [12-14 08:00] [AP News] Police respond to reports of an active shooter at Indiana shopping mall
-- [12-14 07:54] [AP News] Football
-- [12-14 07:42] [AP News] Democrats choose Philadelphia to host the party’s 2028 national convention
-- [12-14 07:35] [AP News] NFL Scores, News & Stats | Latest Super Bowl News
-- [12-14 07:32] [AP News] Latest news
-- [12-14 07:29] [AP News] North Carolina
-- [12-14 07:21] [AP News] JOE REEDY
-- [12-14 07:20] [AP News] Narendra Modi
-- [12-14 07:17] [AP News] Minnesota
-- [12-14 07:17] [AP News] Former Canadian Prime Minister Paul Martin dies at 88, his sons say
-- [12-14 07:16] [AP News] Tennessee
-- [12-14 07:14] [AP News] AP News Search
-- [12-14 07:03] [AP News] Lindsey Vonn announces in social media post she has cancer cells removed from under her eyelid
-- [12-14 06:55] [AP News] March Madness | 2026 NCAA Tournament
-- [12-14 06:31] [AP News] For 120 runners, a spin through an IKEA store in London becomes a real marathon
-- [12-14 06:20] [AP News] Florida
-- [12-14 06:17] [AP News] Detroit Lions
-- [12-14 06:17] [AP News] Georgia
-- [12-14 06:13] [AP News] Canada's Carney stood up to Trump. Now, he's bringing the global clout that followed to the G20
-- [12-14 06:02] [AP News] Alabama
-- [12-14 05:58] [AP News] Trump will host new Israeli PM Eisenkot for talks in Florida, officials say
-- [12-14 05:58] [AP News] Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news
-- [12-14 05:46] [AP News] Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp
-- [12-14 05:45] [AP News] Pope Leo XIV names his first 7 cardinals, including the archbishops of New York, Paris, Addis Ababa
-- [12-14 05:41] [AP News] World News: Top & Breaking World News Today
-- [12-14 05:36] [AP News] Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews
-- [12-14 05:32] [AP News] Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia
-- [12-14 05:15] [AP News] Israel
-- [12-14 05:01] [AP News] Tennessee Titans
-- [12-14 04:45] [AP News] Serbia increases security at military facilities following deadly blasts, acting president says
-- [12-14 04:37] [AP News] Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87
-- [12-14 04:17] [AP News] Ukraine
-- [12-14 04:05] [AP News] Military and defense
-- [12-14 04:01] [AP News] NHL Scores, News & Stats | Latest NHL News
-- [12-14 03:36] [AP News] Fighting among armed groups reaches Doctors Without Borders health post, group says
-- [12-14 03:22] [AP News] The deadly blast in Serbia follows fires and other incidents at European defense sites
-- [12-14 03:20] [AP News] NCAA Women's Bracket | March Madness Bracket
+- [12-14 17:42] [AP News] Asia Pacific
+- [12-14 17:40] [AP News] Russia
+- [12-14 17:39] [AP News] March Madness | 2026 NCAA Tournament
+- [12-14 17:39] [AP News] Louisiana
+- [12-14 17:39] [AP News] Detroit Lions
+- [12-14 17:39] [AP News] College Basketball News: Rankings, Scores, Stats & More
+- [12-14 17:39] [AP News] Men’s college basketball
+- [12-14 17:39] [AP News] Tennessee
+- [12-14 17:38] [AP News] Ohio
+- [12-14 17:38] [AP News] Michigan
+- [12-14 17:38] [AP News] Texas
+- [12-14 17:38] [AP News] Latest news
+- [12-14 17:38] [AP News] AP News Search
+- [12-14 17:19] [AP News] War and unrest
+- [12-14 17:19] [AP News] Military and defense
+- [12-14 16:46] [AP News] Iran claims a drone attack on a Kuwaiti air base used by the US military
+- [12-14 16:39] [AP News] Asian shares mostly gain after Wall Street halts a global sell-off
+- [12-14 16:34] [AP News] Bank of Japan finds in ‘tankan’ report that businesses are optimistic about the economy
+- [12-14 16:21] [AP News] British leader says Russia was behind a cyberattack on the UK energy sector in June
+- [12-14 16:03] [AP News] Merriam-Webster declares ‘agency’ its word of the year
+- [12-14 15:58] [AP News] Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures
+- [12-14 15:57] [AP News] Maryland
+- [12-14 15:51] [AP News] Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi
+- [12-14 15:50] [AP News] The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy
+- [12-14 15:27] [AP News] Josh Allen, Bills overcome 17-point deficit to beat Packers 40-37
+- [12-14 15:23] [AP News] Packers' Tucker Kraft and Brandon Cisse get carted off the field in first quarter of game with Bills
+- [12-14 14:42] [AP News] Israel
+- [12-14 14:41] [AP News] Virginia
+- [12-14 14:39] [AP News] Illinois
+- [12-14 14:38] [AP News] Minnesota
+- [12-14 14:32] [AP News] Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders
+- [12-14 14:01] [AP News] Despite Trump’s move, law schools predict American Bar Association will keep accrediting
+- [12-14 14:01] [AP News] Pop culture in 2026: A year of big comebacks, big weddings, a lonely monkey and a beloved hippo
+- [12-14 14:00] [AP News] David who? Little-known French conservative Lisnard gains momentum in presidential race
+- [12-14 13:58] [AP News] Former Canadian Prime Minister Paul Martin dies at 88, his sons say
+- [12-14 13:47] [AP News] Iran war
+- [12-14 13:44] [AP News] Colorado State turns to Montana State's Brent Vigen as coach amid turmoil after Jim Mora firing
+- [12-14 13:38] [AP News] Georgia
+- [12-14 13:37] [AP News] Washington
+- [12-14 13:22] [AP News] Australia marks first Bondi attack anniversary as fear and trauma linger for Jews
 
 ## Reuters (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-14 08:57] [Reuters] China's Xi meets EU's Costa and von der Leyen in Miami
-- [12-14 08:29] [Reuters] Australian prime minister urges human control of AI amid wave of cyberattacks
-- [12-14 08:13] [Reuters] Former Canadian Prime Minister Paul Martin dies at 88
-- [12-14 08:11] [Reuters] No. 14 LSU dominates second half in upset win over No. 1 Houston
-- [12-14 08:02] [Reuters] COMMENTARY: Don't rule out Asian chipmakers just yet
-- [12-14 08:01] [Reuters] EXCLUSIVE Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well.
-- [12-14 08:01] [Reuters] Vance tells CEOs the 'era of globalism is over'
-- [12-14 07:42] [Reuters] Former Bahamian police chief to be arraigned in US court on money laundering and drug charges, ambassador says
-- [12-14 07:25] [Reuters] Shocked survivors rebuild after blast shatters Serbian suburb
-- [12-14 07:21] [Reuters] Real hit five past Osasuna as Atletico stumble again
-- [12-14 07:12] [Reuters] Buccaneers stun Ravens with TD on game's final play
-- [12-14 07:03] [Reuters] Bo Nix, Broncos rally late to beat Jets
-- [12-14 07:01] [Reuters] Shedeur Sanders shreds Falcons' defense in Browns' win
-- [12-14 06:29] [Reuters] Odegaard double helps Arsenal smash Bournemouth, stretch lead to six points
-- [12-14 06:29] [Reuters] Boeing signs deals with Vietnamese carriers, Bloomberg News reports
-- [12-14 06:27] [Reuters] Magnitude 5.6 earthquake hits Gansu in China, GFZ says
-- [12-14 06:15] [Reuters] Canada, India clinch trade deal with farm tariff concessions, investment pledges
-- [12-14 05:58] [Reuters] Timberwolves lean on depth as they close road trip against Jazz
-- [12-14 05:31] [Reuters] Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit
-- [12-14 05:29] [Reuters] Syrian security force member killed in operation against Islamic State in Aleppo, SANA news agency reports
-- [12-14 05:24] [Reuters] Vonn undergoes surgery to remove cancer cells from eyelid
-- [12-14 05:21] [Reuters] BP's US shale unit reaches agreement with SOCAR for natural gas assets
-- [12-14 05:18] [Reuters] Shocked survivors rebuild after blast shatters Serbian suburb
-- [12-14 05:03] [Reuters] UK says around 1 million litres of Scotch whisky released after India tariff dispute
-- [12-14 05:01] [Reuters] UK's Burnham vows to call out Putin over Ukraine at G20
+- [12-14 17:43] [Reuters] Could AI speed up a financial crisis?
+- [12-14 17:39] [Reuters] Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users
+- [12-14 17:17] [Reuters] Trump says he may veto defense spending bill if it restricts military action in Iran
+- [12-14 16:54] [Reuters] Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity
+- [12-14 16:50] [Reuters] Berkshire-backed Itochu, Mitsubishi among trading houses interested in TEPCO deal, sources say
+- [12-14 16:50] [Reuters] India's trade push: major deals sealed under Modi
+- [12-14 16:43] [Reuters] Trump gathers world leaders in south Florida for G20 summit
+- [12-14 16:39] [Reuters] Oil rebounds from 4-month lows on fear of more Houthi attacks
+- [12-14 16:28] [Reuters] India mobilises air force, rescue teams after mine blast traps 40 workers
+- [12-14 16:23] [Reuters] Ukraine's farmers face 'perfect storm' for next year
+- [12-14 16:22] [Reuters] French presidential candidate Lisnard draws large crowd at Lyon rally
+- [12-14 16:13] [Reuters] Pro-Hezbollah protesters block roads near Lebanon's Central Bank as rallies expand
+- [12-14 16:07] [Reuters] South Korea to launch free homegrown AI service taking on foreign rivals
+- [12-14 15:59] [Reuters] Man United's relegation fears deepen after defeat at bottom club Palace
+- [12-14 15:50] [Reuters] Gold slips on Fed rate-hike fears; inflation data in focus
+- [12-14 15:47] [Reuters] Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips
+- [12-14 15:26] [Reuters] Taiwan says US military exchanges form 'cornerstone' of regional peace
+- [12-14 15:17] [Reuters] Aston Martin F1 team ends relationship with attack drone maker Ondas Inc.
+- [12-14 15:06] [Reuters] US arrests ex-Bahamian police chief on money laundering, drug charges
+- [12-14 15:05] [Reuters] Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade agreement
+- [12-14 14:57] [Reuters] Haleon explores replacing CEO Brian McNamara, FT reports
+- [12-14 14:54] [Reuters] Dollar advances as traders await slew of key central bank decisions
+- [12-14 14:49] [Reuters] Kenya's ABC Bank placed in receivership for 12 months
+- [12-14 14:49] [Reuters] Arab Banking Corporation (Jordan)
+- [12-14 14:46] [Reuters] India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage
 
 ## NPR — Top
+- [12-14 15:46] Earthquake in China kills at least 61 as rescuers search in freezing temperatures
+  A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.
+  https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
 - [12-14 07:28] After 8 days on the lam in an Indian forest, an escaped tiger has been captured
   The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.
   https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india
@@ -91,18 +94,15 @@
 - [12-13 20:52] Protest against Israel's new government leads to arrests
   Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.
   https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government
+- [12-13 19:00] A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'
+  A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.
+  https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing
 - [12-13 19:00] He went to buy a couch; that's when he found out he could be sent back to prison
   Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall their return.
   https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison
 - [12-13 19:00] This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.
   Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, "you will have lots of opportunity."
   https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan
-- [12-13 19:00] A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'
-  A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.
-  https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing
-- [12-13 18:07] New law bans Japanese princess from becoming empress, prompting protests
-  Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.
-  https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress
 
 ## NPR — Politics
 - [12-13 21:15] How midterm losses are emboldening Republicans to push back against Trump
@@ -183,15 +183,18 @@
   https://www.pbs.org/newshour/politics/republicans-win-2-louisiana-runoffs-the-last-u-s-house-contests-of-the-midterms
 
 ## ABC News — Top
+- [12-14 16:33] Strong earthquake in China kills dozens, injures more than 100, state media reports
+  A strong earthquake in China's northwest Gansu Province left at least 37 people dead, over 80 injured and dozens trapped, according to Chinese state media.
+  https://abcnews.com/International/54-magnitude-earthquake-china-leaves-37-dead-88/story?id=138896237
+- [12-14 10:20] WATCH: Small plane makes emergency landing
+  It was a jaw-dropping scene as a small plane made an emergency landing and flipped over on a beach in Florida.
+  https://abcnews.com/video/138894190/
+- [12-14 10:03] Democratic socialist Nithya Raman sworn in as Los Angeles mayor
+  Nithya Raman is the 44th mayor of Los Angeles
+  https://abcnews.com/Politics/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889520
 - [12-14 04:51] Florida to get 1 to 3 inches of rain per hour as cross-country storm strikes
   A powerful cross-country storm that started in the Pacific Northwest is prompting flash-flooding threats from Southeast Texas to the Florida panhandle.
   https://abcnews.com/US/rain-flash-floods-strong-winds-slamming-south-heading/story?id=138884232
-- [12-14 04:51] New Israeli PM Gadi Eisenkot to meet with President Trump next week, officials say
-  Eisenkot ousted Benjamin Netanyahu as prime minister last week.
-  https://abcnews.com/Politics/new-israeli-pm-gadi-eisenkot-meet-president-trump/story?id=138889333
-- [12-14 04:48] Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor
-  Nithya Raman is being sworn in as the 44th mayor of Los Angeles
-  https://abcnews.com/Politics/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889520
 - [12-14 01:50] WATCH: New survey shows more than 50% of Americans find the holiday season stressful
   ABC News' Bethany Braun-Silva discusses how families can ease the stress and better manage the mental load during the holidays.
   https://abcnews.com/video/138886516/
@@ -225,56 +228,53 @@
 - [12-12 12:02] WATCH: Made in America: Wiffle balls still made by same company in Connecticut
   In 1953, David Mullany invented the Wiffle ball. More than 70 years later, the same company still makes them in Connecticut. David Muir shares the home run gift.
   https://abcnews.com/video/138863321/
-- [12-12 11:58] WATCH: Punch the Monkey mourned around the world
-  The beloved monkey who captured the world’s heart when he clung to a stuffed orangutan at a zoo in Japan, has died at 16 months old. David Muir looks back at his story.
-  https://abcnews.com/video/138863639/
 
 ## CBS News — Latest
-- [12-14 09:00] Dario Amodei: The 60 Minutes Interview
-  Anthropic's Dario Amodei, heading up one of the world's leading artificial intelligence companies, talks about the promises and perils of the technology.
-  https://www.cbsnews.com/video/dario-amodei-anthropic-ai-60-minutes-video-2026-12-13/
-- [12-14 09:00] Ecuador's president says control of 1 port city could solve half the U.S. cocaine trade | 60 Minutes
-  Ecuador is a global transit hub for cocaine, even though it produces almost none of it. Ecuadorian President Daniel Noboa is working with the U.S. to fight traffickers and to try to save his country.
-  https://www.cbsnews.com/video/ecuador-coaine-60-minutes-video-2026-12-13/
-- [12-14 09:00] The Louvre, dealing with dated infrastructure, looks to modernize
-  After last year's jewel heist, the Louvre is looking to beef up its security. The museum also faces the challenges of dated infrastructure, all while showcasing art masterpieces to millions of visito…
-  https://www.cbsnews.com/news/the-louvre-lift-60-minutes/
-- [12-14 09:00] 60 Minutes Transcript: Changes at the Louvre after jewel heist
-  The Louvre has a new leader, a renewed sense of urgency and a fresh business model after last fall's crown jewel heist. The iconic centuries-old French museum has been crumbling under the weight of t…
-  https://www.cbsnews.com/news/louvre-changing-after-crown-jewel-heist-60-minutes-transcript/
-- [12-14 09:00] Louvre pushes ahead with security updates, modernization after crown jewel heist | 60 Minutes
-  The Louvre has a new leader, a renewed sense of urgency and a fresh business model after last fall's crown jewel heist. The iconic centuries-old French museum has been crumbling under the weight of t…
-  https://www.cbsnews.com/video/louvre-shakeup-60-minutes-video-2026-12-13/
-- [12-14 09:00] Control of port city could cut cocaine supply in half, Noboa says
-  The "new frontier" of the Trump administration's war on cocaine is a country that produces almost none of it: Ecuador. The country has transformed into a global cocaine hub in recent years.
-  https://www.cbsnews.com/news/ecuador-drug-trade-us-pipeline-noboa-trump-administration-60-minutes/
-- [12-14 09:00] 60 Minutes Transcript: Ecuador now a priority in U.S. war on drugs
-  Ecuador is a global transit hub for cocaine, even though it produces almost none of it. Ecuadorian President Daniel Noboa is working with the U.S. to fight traffickers and to try to save his country.
-  https://www.cbsnews.com/news/ecuador-new-frontier-of-trump-administrations-war-on-cocaine-60-minutes-transcript/
-- [12-14 09:00] Coming up on 60 Minutes: Going backstage with Olivia Rodrigo
-  Next Sunday, 60 Minutes heads backstage with Olivia Rodrigo on her sold out arena tour. The singer gives an up-close look at how she wrote her latest album, "you seem pretty sad for a girl so in love…
-  https://www.cbsnews.com/video/olivia-rodrigo-60-minutes-video-2026-12-13/
-- [12-14 09:00] 60 Minutes Transcript: Dario Amodei on AI's risks and benefits
-  Anthropic's Dario Amodei, heading up one of the world's leading artificial intelligence companies, talks about the promises and perils of the technology.
-  https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/
-- [12-14 09:00] Anthropic CEO says AI extinction risk is "much lower" than 10%
-  Dario Amodei tells "60 Minutes" correspondent Ross Douthat that any future AI models should have "very close to a 0% chance" of wiping out humanity.
-  https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/
-- [12-14 08:40] Philadelphia will host 2028 Democratic National Convention
-  The Democratic National Committee has chosen Philadelphia to host the 2028 Democratic National Convention.
-  https://www.cbsnews.com/news/dnc-2028-philadelphia/
-- [12-14 07:30] What to know as Trump prepares to host G20 summit at Doral resort
-  President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a "fairly unscripted meeting."
-  https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/
-- [12-14 07:23] At least 14 dead, more than 1,700 injured in blasts at explosives factory
+- [12-14 17:27] Russia likely behind energy hack, British prime minister says
+  The cyberattack, which occurred in June, was the first Russian "state-inspired attack on U.K. infrastructure, according to Andy Burnham.
+  https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/
+- [12-14 17:18] Canadian pilot who dropped leaflets over Cuba arrested in South Florida
+  Steven Mylrea flew a small plane over the Cuban capital on Dec. 4​, dropping leaflets calling for free elections and free speech on the island.
+  https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/
+- [12-14 14:52] At least 61 killed in strong earthquake in China
+  China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province.
+  https://www.cbsnews.com/news/gansu-china-deadly-earthquake/
+- [12-14 12:39] 14 dead, more than 1,700 injured at explosives factory in Serbia
   A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.
   https://www.cbsnews.com/news/serbia-explosives-factory-explosion/
-- [12-14 07:07] Trump expected to meet with new Israeli prime minister, sources say
-  President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.
-  https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/
-- [12-14 05:49] Judge orders D.C. golf course and park to remain open indefinitely
-  A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President Trump's plan to overhaul the area and turn it…
-  https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/
+- [12-14 11:27] What to know as Trump prepares to host G20 summit at Doral resort
+  President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a "fairly unscripted meeting."
+  https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/
+- [12-14 11:23] Nationwide calls for action in Jacky Liang's death continue across U.S.
+  Demonstrators across the U.S. continued to demand justice in the death of a Chinese immigrant over the weekend. Jacky Liang was brutally beaten on a New York City subway platform. Jarred Hill has mor…
+  https://www.cbsnews.com/video/nationwide-calls-action-jacky-liangs-death-continue-across-us/
+- [12-14 11:20] Lee Majors, star of "The Six Million Dollar Man," dies at 87
+  Lee Majors, who was among the biggest names in television and American pop culture in the 1970s and '80s, has died.
+  https://www.cbsnews.com/news/lee-majors-actor-six-million-dollar-man-fall-guy-dies-87/
+- [12-14 11:20] Milwaukee Islamic center comes together after targeted shooting
+  The older brother of the victim, David Alston, 21, called his sibling "a beautiful soul."
+  https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/
+- [12-14 11:12] Chicago's Christkindlmarket captures Germany's holiday magic: "It absolutely feels like home"
+  The sights, sounds and smells of the holidays are captured at Chicago's Christkindlmarket. Ian Lee reports on the festive fun that's been around for 30 years.
+  https://www.cbsnews.com/video/chicagos-christkindlmarket-captures-germanys-holiday-magic-feels-like-home/
+- [12-14 11:08] Lee Majors, known for "The Six Million Dollar Man," dies at 87
+  TV star Lee Majors died on Saturday at 87. He was best known for his roles in the TV series "The Six Million Dollar Man" and "The Fall Guy." Jericka Duncan looks back on his life.
+  https://www.cbsnews.com/video/lee-majors-known-six-million-dollar-man-dies-87/
+- [12-14 11:06] String of LA break-ins target wealthy neighborhoods
+  Los Angeles police are searching for the suspects responsible for a series of burglaries in the city's wealthiest neighborhoods. The latest was at the home of The Killers guitarist Dave Keuning. Akik…
+  https://www.cbsnews.com/video/string-la-break-ins-target-wealthy-neighborhoods/
+- [12-14 11:04] New video shows volunteer security guard confronting gunman in Milwaukee attack
+  New video from what police called a "targeted attack" on an Islamic center in Milwaukee, Wisconsin, showed a volunteer security guard moments before he confronted the gunman. Ash-har Quraishi reports.
+  https://www.cbsnews.com/video/new-video-shows-volunteer-security-guard-confronting-gunman-milwaukee-attack/
+- [12-14 11:01] Latest developments after deadly factory explosions in Serbia
+  Serbia began its three days of national mourning on Sunday after powerful detonations went off at an explosives factory. At least 13 people were killed, and the death toll is expected to keep rising.…
+  https://www.cbsnews.com/video/latest-developments-deadly-factory-explosions-serbia/
+- [12-14 10:59] Trump preparing to host G20 summit at his Florida golf resort
+  President Trump will host leaders of several of the world's largest economies at his private club in Doral, Florida, for the G20 summit. Olivia Gazis has more details from West Palm Beach.
+  https://www.cbsnews.com/video/trump-preparing-host-g20-summit-florida-golf-resort/
+- [12-14 09:27] Amodei on the promise of AI in medicine
+  Amodei said AI could make it more cost-effective to study rare diseases, which drug companies tend to neglect because relatively few people benefit from treatment.
+  https://www.cbsnews.com/news/anthropics-amodei-on-how-ai-can-help-study-and-potentially-cure-disease-60-minutes/
 
 ## NPR — Business
 - [12-13 21:15] Former Commerce Secretary says U.S. is risking its AI lead over Nvidia
@@ -301,14 +301,38 @@
 - [12-11 21:00] Will this law lower your electricity bill?
   For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?
   https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill
-- [12-11 19:00] Can the lessons of 1929 help us avert another economic crisis?
-  The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.
-  https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis
 - [12-11 19:00] A federal THC ban is a buzzkill for customers and businesses
   A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.
   https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina
+- [12-11 19:00] Can the lessons of 1929 help us avert another economic crisis?
+  The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.
+  https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis
 
 ## CNBC — Top
+- [12-14 17:22] UK says it's ‘almost certain’ Russia was behind energy cyberattack
+  The impact of the cyberattack was limited and did not threaten Britain's energy supply, but "the hostile intent was clear," the U.K. government said.
+  https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html
+- [12-14 16:36] Microsoft president warns lack of public trust could hold back AI innovation
+  Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.
+  https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html
+- [12-14 15:49] Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates
+  Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.
+  https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html
+- [12-14 15:45] India's largest airline cancels hundreds of flights amid global Microsoft outage
+  India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.
+  https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html
+- [12-14 15:41] Meta outage disrupts Instagram, Facebook and WhatsApp
+  Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.
+  https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html
+- [12-14 15:27] Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins
+  The trade wins with Canada and the EU have strengthened Modi's position in the run-up to the finalization of a trade deal with the U.S.
+  https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html
+- [12-14 13:25] 'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran
+  Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.
+  https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html
+- [12-14 12:13] Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact
+  Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.
+  https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html
 - [12-14 08:00] South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks
   In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”
   https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html
@@ -330,30 +354,6 @@
 - [12-14 02:35] Warsh killed the Fed put. Here's how that changes our approach to stocks
   There may be pain ahead, but there are too many reasons to stay the course.
   https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html
-- [12-14 01:05] The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse
-  Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.
-  https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html
-- [12-14 00:46] Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned
-  Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.
-  https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html
-- [12-14 00:00] Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all
-  The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.
-  https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html
-- [12-13 23:50] What is neuralese? Why Microsoft is worried about how AI agents communicate
-  Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.
-  https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html
-- [12-13 22:37] Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market
-  Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.
-  https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html
-- [12-13 22:00] AI is changing how shoppers find gifts this holiday season
-  As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.
-  https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html
-- [12-13 22:00] Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’
-  What exactly happens in your brain when you ask "Chat" for help, even with simple tasks like what to wear? Cognitive neuroscientist Adam Green has some answers.
-  https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html
-- [12-13 15:00] BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall
-  Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.
-  https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html
 
 ## CNBC — Economy/Finance
 - [12-13 22:00] AI is changing how shoppers find gifts this holiday season
@@ -380,29 +380,41 @@
 - [12-11 18:00] Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks
   The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.
   https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html
-- [12-11 06:00] Michigan auto industry under pressure from China, Southern states
-  Michigan is the home of the "Motor City," but a new report finds the state needs to move faster to counter rising competition from China and Southern states.
-  https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html
-- [12-11 05:48] Skydance strikes exclusive partnership with James Cameron’s Lightstorm
-  Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two "event-scale theatrical tentpoles."
-  https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html
-- [12-11 05:17] Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai
-  Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.
-  https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html
 
 ## Cost of living (mortgage rates, gas prices, inflation — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-14 07:07] [Yahoo Finance] Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates
-- [12-14 07:07] [24/7 Wall St.] Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates
-- [12-14 06:22] [globaloilshock.com] When will gas prices go down? $3.464 now, EIA low $3.39 in February 2027, then the spring rise
-- [12-14 05:00] [Clarksville Online] Gas Prices Fall Nearly 4 Cents as National Average Drops to $3.46
-- [12-14 04:18] [NewsBusters] AP Spins Inflation: 'Uncomfortable Level' with Trump, 'Slight Reprieve' for Much Higher Level for Biden
-- [12-14 04:02] [NerdWallet] Today’s Refinance Mortgage Rates | Rates Chart
-- [12-14 04:01] [Wisevoter] Los Angeles County Gas Prices Fall to $5.273 Per Gallon, Lowest Since March
-- [12-14 03:46] [LEADERSHIP Newspapers] Rising Cooking Gas Prices Deepen Hardship For Enugu
-- [12-14 03:42] [MyNewsLA.com] LA, Orange County Gas Prices Keep Dropping
-- [12-14 02:02] [Cal Coast News] Gas prices down in San Luis Obispo County, find lowest costs
+- [12-14 17:39] [Legit.ng] Cooking Gas Price: How Much Nigerians Now Pay to Refill Cylinders in December
+- [12-14 17:39] [GistReel] Nigerians turn to charcoal as cooking gas prices hit N2,000 ahead of Christmas
+- [12-14 17:30] [Agerpres] Annual inflation rate falls to 6.74% in November
+- [12-14 17:02] [Financial Reporter] Mortgage rates key to 2027 as prices forecast to fall 1%: Rightmove
+- [12-14 17:01] [Fortune] Mortgage rates today, Dec. 14, 2026
+- [12-14 17:01] [Fortune] Current ARM mortgage rates report for Dec. 14, 2026
+- [12-14 16:12] [Report.az] Azerbaijan's exported oil and gas prices up in nine months
+- [12-14 16:05] [Southern Farm Network] Gas Prices Near Bottom, Diesel Prices Have Room To Drop
+- [12-14 15:38] [NorthEscambia.com] AAA: Florida Gas Prices Fall 11 Cents Ahead Of Holiday Travel
+- [12-14 14:18] [Apa.az] Natural gas prices fall on NYMEX
 
 ## BBC — World
+- [12-14 17:13] Burnham will call out Putin if he joins G20 via video
+  The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
+  https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss
+- [12-14 15:38] Nigeria ranks world's second-deadliest conflict nation after Ukraine
+  Violence has also raised concerns ahead of the January 2027 presidential election.
+  https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss
+- [12-14 14:33] China earthquake kills 61 as rescuers search for survivors in freezing weather
+  Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.
+  https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss
+- [12-14 14:18] Somalia's national airline takes off again after 35 years on the ground
+  Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.
+  https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss
+- [12-14 14:17] Trump to host new Israeli PM in Florida next week
+  It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.
+  https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss
+- [12-14 10:45] Bondi surf lifesavers reflect on first anniversary of shooting
+  The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.
+  https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss
+- [12-14 10:08] Canada's former Prime Minister Paul Martin dies aged 88
+  Prime Minister Mark Carney said Martin "was devoted to his country and leaves an extraordinary legacy of public service".
+  https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss
 - [12-14 08:34] Should India's bank customers be worried about their money?
   Global attacks are fuelling customer fears, even as lenders strengthen safeguards.
   https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss
@@ -412,15 +424,12 @@
 - [12-14 05:10] Journey drummer Deen Castronovo dies aged 62
   Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.
   https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss
-- [12-14 04:22] Family of chef killed in NYC subway attack calls for unity as rallies honour him across US
-  More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.
-  https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss
 - [12-14 04:02] A year on from Bondi shooting, a divided Australia looks for hope
   Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
   https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss
-- [12-14 01:43] TV actor Lee Majors dies aged 87
-  Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.
-  https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
+- [12-14 03:45] Israel's new foreign minister says suffering of Gazans is 'human tragedy'
+  In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".
+  https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss
 - [12-13 20:33] Republicans win last two House seats of midterms following Louisiana runoffs
   Saturday's vote was triggered after no candidate won a majority in November's midterm elections.
   https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss
@@ -430,62 +439,44 @@
 - [12-13 13:13] 'My world fell apart' - Cuban migrant deported by US to Central African Republic
   The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.
   https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss
-- [12-13 12:36] Canada and India will cut or eliminate most bilateral tariffs, Carney says
-  Leaders for the two countries say they have successfully concluded negotiations on a trade deal.
-  https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss
-- [12-13 11:25] Escaped tiger recaptured alive in India after a week on loose
-  The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.
-  https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss
-- [12-13 09:33] 'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25
-  The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.
-  https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss
-- [12-13 09:27] The hunt for missing flight MH370 is back on - but will finding it solve the mystery?
-  The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?
-  https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss
-- [12-13 09:02] Volunteers give mattresses and food to those displaced by Serbian blast
-  Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.
-  https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss
-- [12-13 07:59] 500 applications and no luck: A top student's battle to find a job in China
-  For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.
-  https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss
 
 ## Al Jazeera
-- [12-14 09:05] Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week
-  The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.
-  https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss
-- [12-14 09:05] Fears of an AI bubble have waned, but not gone away, as 2027 nears
-  US stocks are substantially less expensive than at the start of 2026, but still pricey by historical standards.
-  https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss
-- [12-14 09:00] Iran war live: Araghchi urges talks; Houthis fire four missiles at Marib
-  Top diplomat says 'there is no military solution' to disputes as fighting rages in Yemen and Israel kills nine in Gaza.
-  https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss
-- [12-14 08:50] 7 year old boy recounts 73 days in ICE detention
-  A seven-year-old has recounted what it was like locked up in an ICE detention facility for 73 days.
-  https://www.aljazeera.com/video/newsfeed/2026/12/13/7-year-old-boy-recounts-73-days-in-ice-detention?traffic_source=rss
-- [12-14 07:29] Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?
-  Brazil’s Lula has confirmed talks with China and a trilateral with Canada and Mexico, but no one-on-one set with Trump.
-  https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss
-- [12-14 07:00] Indonesia military helicopter crash kills six soldiers, injures another
-  Preliminary information indicates the helicopter deployed to support a training exercise.
-  https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss
-- [12-14 06:59] Somalia relaunches its national airline after a 35-year hiatus
-  Three Somali aircraft have landed at Mogadishu’s international airport to mark the relaunch of the national airline.
-  https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss
-- [12-14 06:55] Milwaukee mourns David Alston, mosque volunteer killed in shooting
-  David Alston, is being remembered as a hero after being shot dead in an attack on a Milwaukee mosque.
-  https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss
-- [12-14 06:29] Crystal Palace beat Manchester United 2-1 in Premier League relegation spar
-  Bottom-of-the-table Crystal Palace move level on points with Man United in latest shock for Premier League giants.
-  https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar?traffic_source=rss
-- [12-14 05:43] French right-wing presidential candidate draws 15,000 people in first rally
-  Polls have shown David Lisnard rising in popularity as he promotes himself as 'the best antidote to the extemes'.
-  https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss
-- [12-14 05:30] US judge blocks Trump’s plans to redevelop East Potomac golf course
-  The order is the latest hurdle to the US president's efforts to reimagine the capital through construction projects.
-  https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss
-- [12-14 05:22] Hondurans burn sculpture of a Palestinian girl in anti-war protest
-  Hondurans have burned a sculpture of a Palestinian girl as part of an anti-war protest.
-  https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest?traffic_source=rss
+- [12-14 16:58] World chess champion Sindarov given a grand welcome back in Uzbekistan
+  After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.
+  https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss
+- [12-14 16:45] ‘Killing’ of students in farm marks another grim year for Indian Muslims
+  Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.
+  https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss
+- [12-14 16:33] Mussolini, Lazio & the legacy of fascism
+  Game Theory explores why Mussolini’s legacy continues to surface in Italian football
+  https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss
+- [12-14 16:32] Is the Trump administration abandoning Lebanon?
+  Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.
+  https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss
+- [12-14 15:54] ‘No personal remarks’: India’s cricket board warns after Gambhir outburst
+  BCCI sets out media guidelines for players and officials after Gautam Gambhir's attack on critics at news conference.
+  https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss
+- [12-14 15:50] Nithya Raman sworn in as Los Angeles mayor
+  Raman says the US city is suffering from a 'crisis of spirit' and urges residents to 'raise your expectations'.
+  https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss
+- [12-14 15:48] Search underway for dozens trapped by India mine blast
+  At least two workers have died and dozens remain trapped after a coal mine explosion in India's West Bengal state.
+  https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss
+- [12-14 15:04] Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre
+  Surf lifesavers have paused at Sydney’s Bondi Beach to mark the one-year anniversary of the Hanukkah massacre.
+  https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss
+- [12-14 14:35] Iran claims drone attack on Kuwaiti airbase
+  Kuwait's Foreign Ministry condemns 'repeated, criminal Iranian attacks' on the country.
+  https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss
+- [12-14 14:32] How anti-Muslim hatred was made respectable in the US
+  The violence directed against American Muslims cannot be divorced from the normalisation of anti-Muslim hate.
+  https://www.aljazeera.com/opinions/2026/12/14/how-anti-muslim-hatred-was-made-respectable-in-the-us?traffic_source=rss
+- [12-14 14:31] G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?
+  Trump hosts world leaders amid controversy over excluded countries and international institutions.
+  https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss
+- [12-14 14:17] Death tolls rises after earthquake hits northwest China
+  A magnitude 5.8 earthquake struck China's northwestern Gansu province, killing more than 60 people.
+  https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss
 
 ## Just Security
 - [12-13 14:01] Timeline of Boat Strikes and Related Actions
@@ -680,6 +671,12 @@
   https://www.sciencedaily.com/releases/2026/12/261209235648.htm
 
 ## NASA
+- [12-14 14:05] APOD: 2026 December 14 – Wings of the Seagull Nebula
+  APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a differ…
+  https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/
+- [12-14 14:01] Record Heat in California’s Coastal Waters
+  El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.
+  https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/
 - [12-14 01:59] Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year
   The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent…
   https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/
@@ -689,12 +686,6 @@
 - [12-12 14:05] APOD: 2026 December 12 – Phaethon’s Brood
   APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a differ…
   https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/
-- [12-12 04:22] Historical Wind Tunnel Gallery
-  BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind…
-  https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/
-- [12-12 02:05] Basic Object Motion
-  BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An obje…
-  https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/
 
 ## NPR — Science
 - [12-13 05:20] One of the biggest meteor showers of the year peaks Sunday. Here's how to see it
@@ -720,76 +711,70 @@
 - [12-11 18:38] Annual respiratory virus season is here
   First, this year's flu season started early. Then, the usual menagerie of germs that can cause miserable colds returned. Now, the annual winter surge of COVID-19 appears to have begun.
   https://www.npr.org/2026/12/11/nx-s1-6067990/annual-respiratory-virus-season-is-here
-- [12-11 08:03] The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat
-  Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records — and why the price has gone up another $17 billion.
-  https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat
-- [12-11 07:00] 'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death
-  Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.
-  https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy
 
 ## CBS Sports — Top
-- [12-14 08:37] Mauricio Pochettino's Manchester United look frozen in the face of relegation after Crystal Palace defeat
-  Familiar mistakes and questionable decisions from Mauricio Pochettino leave Manchester United no closer to escaping danger
-  https://www.cbssports.com/soccer/news/mauricio-pochettinos-manchester-united-look-frozen-in-the-face-of-relegation-after-crystal-palace-defeat/
-- [12-14 08:35] LSU shocks No. 1 Houston: How Will Wade took Tigers from four players on preseason roster to upset of Cougars
-  LSU has dodged many controversies this season, but Sunday defeated a top-ranked team for just the fourth time in school history
-  https://www.cbssports.com/college-basketball/news/lsu-upset-no-1-houston-will-wade-kelvin-sampson/
-- [12-14 08:33] Bills vs. Packers prediction, odds, time: NFL Week 14 'Sunday Night Football' picks via advanced model
-  SportsLine's model reveals its Green Bay vs. Buffalo picks for their 'Sunday Night Football' matchup
-  https://www.cbssports.com/betting/news/bills-packers-prediction-odds-time-nfl-week-14-sunday-night-football-picks-snf-best-bets/
-- [12-14 08:28] Bills vs. Packers prediction, odds, betting preview, start time: Sunday Night Football picks, best bets
-  Best bets and betting preview for Packers vs. Bills on Sunday Night Football
-  https://www.cbssports.com/betting/news/bills-vs-packers-prediction-odds-betting-preview-start-time-sunday-night-football-picks-best-bets/
-- [12-14 08:19] Saints eliminated from NFL playoff contention: Will New Orleans fire Kellen Moore, Mickey Loomis?
-  Sweeping changes could be in store for a bottom-dweller in the NFL's worst division
-  https://www.cbssports.com/nfl/news/saints-eliminated-nfl-playoff-will-new-orleans-fire-kellen-moore-mickey-loomis/
-- [12-14 08:05] Cam Ward is playing like one of the NFL's best QBs -- did the Titans' rebuild just get a whole lot easier?
-  History offers reasons to believe in Ward's turnaround, and Tennessee has the draft capital to build a winner around him
-  https://www.cbssports.com/nfl/news/cam-ward-qb-titans-rebuild-2027-nfl-draft/
-- [12-14 08:03] NFL Week 14 winners and losers: Bengals find offensive balance in marquee victory, Ravens keep crumbling
+- [12-14 14:09] NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win
+  Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.
+  https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/
+- [12-14 12:45] MLS Cup final storylines: Vancouver Whitecaps, New England Revolution aim to end championship heartbreak
+  The Whitecaps seek redemption after last year's defeat, while the Revolution hope their sixth MLS Cup final appearance will be the charm
+  https://www.cbssports.com/soccer/news/mls-cup-final-storylines-vancouver-whitecaps-new-england-revolution-aim-to-end-championship-heartbreak/
+- [12-14 12:17] Justin Herbert's resurgence raises questions about delayed OC change for Chargers
+  Justin Herbert delivered his best performance in months with a new play-caller, offering a glimpse of his old self while raising questions about why the Chargers waited so long to make a change
+  https://www.cbssports.com/nfl/news/justin-herbert-resurgence-chargers-oc-jim-harbaugh/
+- [12-14 11:41] 2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes
+  Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12
+  https://www.cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes/
+- [12-14 11:36] Week 14 Fantasy football standouts: Early Week 15 waiver wire adds to boost your rest-of-season rosters
+  Justin Herbert looked like his old self in a four-touchdown performance, while Ted Hurst and Tommy Tremble emerged as legitimate multi-touchdown targets just in time for the fantasy playoffs
+  https://www.cbssports.com/fantasy/football/news/week-14-fantasy-football-standouts-early-week-15-waiver-wire-adds-to-boost-your-rest-of-season-rosters/
+- [12-14 11:21] USMNT's future is in good hands with its youth movement, regardless of who becomes head coach
+  A youth-focused version of the USMNT closed out 2026 with a 4-0 win over Jamaica on Sunday, a game win which Cavan Sullivan notched his first brace
+  https://www.cbssports.com/soccer/news/usmnt-youth-movement-cavan-sullivan-julian-hall-2026-jamaica/
+- [12-14 10:58] Scorigami: Raiders-Chargers ends with final score that's never happened before in NFL history
+  Los Angeles made NFL history in its first game since firing Mike McDaniel, with a bizarre fourth-quarter sequence producing a rare scorigami
+  https://www.cbssports.com/nfl/news/scorigami-raiders-chargers-final-score-nfl-history/
+- [12-14 10:14] NFL Week 14 overreactions: Is DeMeco Ryans toast in Houston? Are Chiefs frauds? Plus, two end-of-season honors
+  One star running back isn't getting the love he deserves
+  https://www.cbssports.com/nfl/news/nfl-week-14-overreactions-demeco-ryans-toast-chiefs-frauds-two-end-of-season-honors/
+- [12-14 09:53] NFL Week 14 winners and losers: Bengals find offensive balance in marquee victory, Rams fall apart
   The best and worst across the league on Sunday included Cincinnati's most impressive win of the season and another Baltimore collapse
   https://www.cbssports.com/nfl/news/nfl-week-14-winners-losers-bengals-offensive-balance-victory-ravens-keep-crumbling/
-- [12-14 07:55] Ranking craziest finishes of Week 14: Buccaneers, Broncos, Commanders get walk-off wins
-  Plus, the Texans make the wrong kind of history
-  https://www.cbssports.com/nfl/news/ranking-craziest-finishes-week-14-buccaneers-broncos-commanders/
-- [12-14 07:45] Chuck Clark loses his mind: Lions safety ejected for throwing punch at JC Latham, rushes field after ejection
-  Chuck Clark lost his absolute mind during a timeout in the second quarter
-  https://www.cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection/
-- [12-14 07:42] Bills vs. Packers odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus
-  Here are the prediction markets available at Kalshi for Bills-Packers SNF in NFL Week 14
-  https://www.cbssports.com/prediction/news/bills-vs-packers-odds-sunday-night-football-preview-use-best-kalshi-promo-code-cbssports55-for-55-bonus/
-- [12-14 07:28] Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for NFL picks, Packers-Bills Sunday Night Football
+- [12-14 09:42] Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for NFL picks, Packers-Bills Sunday Night Football
   Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL Sunday
-  https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-week-14-nfl-picks-packers-bills-sunday-night-football/
-- [12-14 07:27] Use DraftKings promo code to get $150 in bonus bets for Bills-Packers, NFL Sunday Night Football betting
-  DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL Week 14
-  https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bills-packers-nfl-sunday-night-football-betting/
+  https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-week-14-nfl-picks-packers-bills-sunday-night-football/
+- [12-14 09:39] Bills vs. Packers prediction, odds, time: NFL Week 14 'Sunday Night Football' picks via advanced model
+  SportsLine's model reveals its Green Bay vs. Buffalo picks for their 'Sunday Night Football' matchup
+  https://www.cbssports.com/betting/news/bills-packers-prediction-odds-time-nfl-week-14-sunday-night-football-picks-snf-betting-advice/
+- [12-14 09:32] Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Bills-Packers, NFL Week 14 Sunday Night Football
+  New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL games
+  https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-bills-packers-nfl-week-14-sunday-night-football/
 
 ## CBS Sports — NFL
-- [12-14 08:28] Bills vs. Packers prediction, odds, betting preview, start time: Sunday Night Football picks, best bets
-  Best bets and betting preview for Packers vs. Bills on Sunday Night Football
-  https://www.cbssports.com/betting/news/bills-vs-packers-prediction-odds-betting-preview-start-time-sunday-night-football-picks-best-bets/
-- [12-14 08:19] Saints eliminated from NFL playoff contention: Will New Orleans fire Kellen Moore, Mickey Loomis?
-  Sweeping changes could be in store for a bottom-dweller in the NFL's worst division
-  https://www.cbssports.com/nfl/news/saints-eliminated-nfl-playoff-will-new-orleans-fire-kellen-moore-mickey-loomis/
-- [12-14 08:05] Cam Ward is playing like one of the NFL's best QBs -- did the Titans' rebuild just get a whole lot easier?
-  History offers reasons to believe in Ward's turnaround, and Tennessee has the draft capital to build a winner around him
-  https://www.cbssports.com/nfl/news/cam-ward-qb-titans-rebuild-2027-nfl-draft/
-- [12-14 08:03] NFL Week 14 winners and losers: Bengals find offensive balance in marquee victory, Ravens keep crumbling
+- [12-14 14:09] NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win
+  Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.
+  https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/
+- [12-14 12:52] Mike Tomlin's coaching future: NFL teams looking to hire former Steelers coach face possible roadblock
+  Tomlin's contract with the Steelers makes things complicated
+  https://www.cbssports.com/nfl/news/mike-tomlins-coaching-future-possible-roadblock-could-prevent-teams-from-hiring/
+- [12-14 12:17] Justin Herbert's resurgence raises questions about delayed OC change for Chargers
+  Justin Herbert delivered his best performance in months with a new play-caller, offering a glimpse of his old self while raising questions about why the Chargers waited so long to make a change
+  https://www.cbssports.com/nfl/news/justin-herbert-resurgence-chargers-oc-jim-harbaugh/
+- [12-14 11:41] 2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes
+  Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12
+  https://www.cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes/
+- [12-14 10:58] Scorigami: Raiders-Chargers ends with final score that's never happened before in NFL history
+  Los Angeles made NFL history in its first game since firing Mike McDaniel, with a bizarre fourth-quarter sequence producing a rare scorigami
+  https://www.cbssports.com/nfl/news/scorigami-raiders-chargers-final-score-nfl-history/
+- [12-14 10:14] NFL Week 14 overreactions: Is DeMeco Ryans toast in Houston? Are Chiefs frauds? Plus, two end-of-season honors
+  One star running back isn't getting the love he deserves
+  https://www.cbssports.com/nfl/news/nfl-week-14-overreactions-demeco-ryans-toast-chiefs-frauds-two-end-of-season-honors/
+- [12-14 09:53] NFL Week 14 winners and losers: Bengals find offensive balance in marquee victory, Rams fall apart
   The best and worst across the league on Sunday included Cincinnati's most impressive win of the season and another Baltimore collapse
   https://www.cbssports.com/nfl/news/nfl-week-14-winners-losers-bengals-offensive-balance-victory-ravens-keep-crumbling/
-- [12-14 07:55] Ranking craziest finishes of Week 14: Buccaneers, Broncos, Commanders get walk-off wins
-  Plus, the Texans make the wrong kind of history
-  https://www.cbssports.com/nfl/news/ranking-craziest-finishes-week-14-buccaneers-broncos-commanders/
-- [12-14 07:45] Chuck Clark loses his mind: Lions safety ejected for throwing punch at JC Latham, rushes field after ejection
-  Chuck Clark lost his absolute mind during a timeout in the second quarter
-  https://www.cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection/
-- [12-14 07:42] Bills vs. Packers odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus
-  Here are the prediction markets available at Kalshi for Bills-Packers SNF in NFL Week 14
-  https://www.cbssports.com/prediction/news/bills-vs-packers-odds-sunday-night-football-preview-use-best-kalshi-promo-code-cbssports55-for-55-bonus/
-- [12-14 07:28] Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for NFL picks, Packers-Bills Sunday Night Football
+- [12-14 09:42] Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for NFL picks, Packers-Bills Sunday Night Football
   Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL Sunday
-  https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-week-14-nfl-picks-packers-bills-sunday-night-football/
+  https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-week-14-nfl-picks-packers-bills-sunday-night-football/
 
 ## CBS Sports — NBA
 - [12-13 23:37] NBA rumors: What's next for Pelicans after Trey Murphy III-Michael Porter Jr. trade, plus Nets eyeing a star?
@@ -840,42 +825,42 @@
   https://www.cbssports.com/mlb/news/jon-lester-hall-of-fame-case/
 
 ## Yahoo Sports
-- [12-14 09:04] [The Big Lead] Sophie Cunningham flexes football skills in most epic way
-  Indiana Fever guard Sophie Cunningham is reminding every body how good she is at kicking a football.
-  https://sports.yahoo.com/high-school-sports/articles/sophie-cunningham-flexes-football-skills-000435904.html
-- [12-14 09:03] [Akron Beacon Journal] Shedeur Sanders has special moment for famous dad Deion after Browns win
-  "Pops" was there for Shedeur Sanders after his big game in the Browns win on Sunday.
-  https://sports.yahoo.com/nfl/articles/shedeur-sanders-special-moment-famous-000306746.html
-- [12-14 09:02] [USA TODAY Sports] Bengals' Ja'Marr Chase says Chiefs 'mad as hell right now' after loss in Cincy
-  Cincinnati Bengals wide receiver Ja'Marr Chase said he knew the Kansas City Chiefs expected bulletin-board material, and he did not disappoint.
-  https://sports.yahoo.com/nfl/articles/bengals-jamarr-chase-says-chiefs-000245978.html
-- [12-14 09:02] [USA TODAY Sports] Tom Brady plays nostalgic game of catch with Rob Gronkowski on Bengals' field
-  Tom Brady, Rob Gronkowski and Julian Edelman played catch before Chiefs-Bengals. Watch the video and see why Brady isn't coming back.
-  https://sports.yahoo.com/nfl/articles/tom-brady-plays-nostalgic-game-000241911.html
-- [12-14 09:02] [Ft. Smith Southwest Times Record] Arkansas basketball report card | Grading Razorbacks' win over UTA
-  Arkansas basketball had its way with UT Arlington on Sunday. Here's our report card for the Razorbacks after a comfortable win from start to finish.
-  https://sports.yahoo.com/mens-college-basketball/articles/arkansas-basketball-report-card-grading-000226102.html
-- [12-14 09:02] [USA TODAY Sports] Week 14 inactives for Packers
-  Packers have declared seven players inactive for the Week 14 game
-  https://sports.yahoo.com/nfl/articles/week-14-inactives-packers-000222373.html
-- [12-14 09:01] [United Press International] Lindsey Vonn undergoes surgery to remove cancer cells from eyelid
-  U.S. alpine skiing legend Lindsey Vonn revealed Sunday she has undergone successful surgery to remove cancer cells from beneath her eye.
-  https://sports.yahoo.com/general/articles/lindsey-vonn-undergoes-surgery-remove-000109676.html
-- [12-14 09:00] [Bengals Wire] Bengals' updated AFC North, playoff standings after Chiefs win
-  The Bengals avoided disaster in the AFC North and playoff race while beating the Chiefs.
-  https://sports.yahoo.com/nfl/articles/bengals-updated-afc-north-playoff-000041599.html
-- [12-14 09:00] [The Oklahoman] Oklahoma State wrestling vs Virginia Tech live updates: How to watch National Duals final
-  No. 2 OSU and No. 5 Virginia Tech face off at 7 p.m. for the title and the winning team will receive $250,000. Follow for live updates.
-  https://sports.yahoo.com/wrestling/articles/oklahoma-state-wrestling-vs-virginia-000034914.html
-- [12-14 09:00] [Huskies Wire] Washington vs No. 12 UCLA live updates: Score, highlights, analysis
-  Washington plays No. 12 UCLA in a pivotal Big Ten showdown. Follow live score updates, highlights, injury news, key plays, and instant analysis.
-  https://sports.yahoo.com/mens-college-basketball/articles/washington-vs-no-12-ucla-000028835.html
-- [12-14 09:00] [Tennishead] The total Grand Slam titles Martina Navratilova once predicted Carlos Alcaraz and Jannik Sinner would win
-  Martina Navratilova had big targets for both Carlos Alcaraz and Jannik Sinner after the US Open in 2024. The 2024 season was dominated by Alcaraz...
-  https://sports.yahoo.com/tennis/articles/total-grand-slam-titles-martina-000000388.html
-- [12-14 09:00] [SB Nation] Grant Udinski Talks Rain Game Prior To Monday Night Football
-  The rain shouldn’t bother the Jaguars anyway against the Steelers. Right? Right??
-  https://sports.yahoo.com/nfl/articles/grant-udinski-talks-rain-game-000000279.html
+- [12-14 17:34] [The Independent] Man United relegation tracker: Is this actually going to happen?
+  After losing at Crystal Palace, there is now a serious possibility that United spend Christmas Day bottom of the table as their next fixture is Arsenal away
+  https://sports.yahoo.com/soccer/articles/manchester-united-relegation-tracker-premier-164904968.html
+- [12-14 17:33] [BBC] New Zealand's Barrett signs two-year Bristol deal
+  Bristol Bears announce a deal to bring New Zealand star Beauden Barrett to English Prem Rugby next season.
+  https://sports.yahoo.com/general/articles/bristol-sign-zealand-star-barrett-075031949.html
+- [12-14 17:31] [BBC] Jersey beaten heavily by Namibia in World Cup qualifier
+  Jersey suffer another defeat in their ICC Cricket World Cup Qualifier Play-off campaign as they lose by six wickets to leaders Namibia.
+  https://sports.yahoo.com/cricket/articles/jersey-beaten-heavily-namibia-world-083116787.html
+- [12-14 17:30] [Democrat and Chronicle] Is there Monday Night Football tonight? What to know about NFL schedule
+  Looking for NFL football today? Here's who plays Monday Night Football tonight, the start time, TV channel and full 2026 MNF schedule.
+  https://sports.yahoo.com/nfl/articles/monday-night-football-tonight-know-083029969.html
+- [12-14 17:30] [The Sporting News] Where to watch Grizzlies vs. Warriors today: Channel, live stream, time, TV schedule for Monday NBA game
+  Here's everything you need to know about Grizzlies vs. Warriors, including TV channel and streaming options.
+  https://sports.yahoo.com/nba/articles/where-watch-grizzlies-vs-warriors-083001167.html
+- [12-14 17:30] [GPblog] McLaren branded 'worse' than Ferrari after Piastri's victory slips away
+  Guenther Steiner has put McLaren below Ferrari when it comes to race management after the Woking-based outfit squandered an opportunity to win the Abu Dhabi Grand Prix with Oscar Piastri. The Austral…
+  https://sports.yahoo.com/f1/articles/mclaren-branded-worse-ferrari-piastris-083000674.html
+- [12-14 17:30] [The Peoples Person] Sekou Kone: Man United loanee scores goal on return to team
+  Manchester United had three players in loan action this weekend.Jayce FitzgeraldThe midfielder played 90 minutes of Rotherham United’s 0-2 loss to Walsall.He made two key passes in the match and one.…
+  https://sports.yahoo.com/soccer/articles/sekou-kone-man-united-loanee-083000689.html
+- [12-14 17:29] [BBC] Jackson continues to prove a worthy Watkins replacement
+  Nicolas Jackson's hat-trick ended a six-game goal drought for Aston Villa.
+  https://sports.yahoo.com/soccer/articles/jackson-continues-prove-worthy-watkins-082951211.html
+- [12-14 17:29] [USA TODAY Sports] No ups for Josh Downs in Week 14
+  Josh Downs was held below 25 yards receiving for the sixth time this season in Week 14, posting a 2-17-0 line versus Cincinnati.
+  https://sports.yahoo.com/nfl/articles/no-ups-josh-downs-week-082943757.html
+- [12-14 17:26] [HITC] Ryan Garcia makes huge prediction about Shedeur Sanders' NFL career
+  Shedeur Sanders is turning many heads in his sophomore NFL season, and he can count boxer Ryan Garcia among those on notice. After showing some promising signs in his rookie season, Shedeur Sanders i…
+  https://sports.yahoo.com/nfl/articles/ryan-garcia-makes-huge-prediction-082638683.html
+- [12-14 17:26] [HITC] Ryan Garcia makes huge prediction about Shedeur Sanders' NFL career
+  Shedeur Sanders is turning many heads in his sophomore NFL season, and he can count boxer Ryan Garcia among those on notice. After showing some promising signs in his rookie season, Shedeur Sanders i…
+  https://sports.yahoo.com/nfl/articles/ryan-garcia-makes-huge-prediction-082638683.html
+- [12-14 17:26] [College Sports Network] “Sam Darnold Bullying J.J. McCarthy Again,” “This Calls for a Night of Karaoke”: NFL Fans React to Seahawks Star Outplaying Giants QB
+  Sam Darnold’s latest showing has once again drawn attention to the Minnesota Vikings’ decision to replace him with J. J.
+  https://sports.yahoo.com/nfl/articles/sam-darnold-bullying-j-j-082632925.html
 
 ## ESPN — Top
 (못 읽음: ParseError: no element found: line 1, column 0)
@@ -893,6 +878,21 @@
 (못 읽음: ParseError: no element found: line 1, column 0)
 
 ## Variety
+- [12-14 16:53] Korea Box Office: Mystery Thriller ‘White Blast’ Holds Off ‘Crayon Shin-chan’ for Fourth Straight Weekend Crown
+  Showbox’s snowbound mystery thriller “White Blast” retained the top spot at the South Korean box office over the weekend of Dec. 11–13, claiming its fourth consecutive frame at number one. According…
+  https://variety.com/2026/film/box-office/korea-box-office-mystery-thriller-white-blast-crayon-shin-chan-1236973672/
+- [12-14 15:59] China Box Office: ‘Karry Wang’s Concert’ Tops Chart Ahead of ‘Les Miserables’ Adaptation
+  Ruyi Films’ concert documentary “Karry Wang’s Concert: The Tide, Endlessly” debuted at No. 1 at the mainland China box office during the Dec. 11–13 weekend, grossing RMB36.8 million ($5.5 million) ov…
+  https://variety.com/2026/film/box-office/china-box-office-karry-wangs-concert-les-miserables-1236973659/
+- [12-14 11:30] Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party
+  Jake Reiner is speaking out after his parents, Rob and Michele Reiner, were killed at their home one year ago Monday. Nick Reiner, Rob Reiner’s son and Jake’s brother, has pleaded not guilty to his p…
+  https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638/
+- [12-14 10:20] Nithya Raman Urges Los Angeles to Drop Its Cynicism as She Becomes City’s 44th Mayor
+  Nithya Raman took the oath on Sunday to become Los Angeles’ 44th mayor, and urged Angelenos to set aside their cynicism and ask more from City Hall. In her inaugural address, Raman touched on issues…
+  https://variety.com/2026/politics/news/nithya-raman-los-angeles-cynicism-1236973623/
+- [12-14 09:40] Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’
+  With the casting question out of the way, director Denis Villeneuve is starting to talk more about his forthcoming James Bond film — and why he wanted to helm the franchise’s first installment since…
+  https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/
 - [12-14 07:13] Don Toliver’s ‘Nitrous’ Becomes His Second No. 1 Album of 2026, as Christmas Music Takes Over Half the Top 10
   It’s beginning to look a lot like Don Toliver… and, also, Christmas, but first Don Toliver. His “Nitrous” debuted at No. 1 on the Billboard 200, giving the hip-hop star his second chart-topping album…
   https://variety.com/2026/music/news/don-toliver-nitrous-billboard-tops-chart-1236973587/
@@ -908,23 +908,26 @@
 - [12-14 05:52] Russell Brand’s Wife Denies ‘Offensive’ Claim That She’s His ‘Mouthpiece’ From Prison: ‘I’m a Person With Independent Thought’
   Russell Brand’s wife, Laura Gallacher, is denying claims that she is her husband’s “mouthpiece” while he remains in prison. The disgraced actor is currently serving his 10-year and six-month prison s…
   https://variety.com/2026/film/news/russell-brand-wife-mouthpiece-prison-1236973561/
-- [12-14 04:47] Jean Smart Calls ‘The Family Stone’ Sequel a ‘Big Fat Love Fest’ As Production Wraps: ‘It’s Extraordinary’
-  Jean Smart is giving a glimpse into her experience filming “The Families Stone,” the follow-up to 2005’s beloved holiday classic “The Family Stone.” The “Hacks” star was the only new addition to the…
-  https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/
-- [12-14 04:13] How ‘Wild Horse Nine’ Captured ‘the Essence and Spirit’ of Rapa Nui, One of the World’s Most Isolated Islands
-  For director Martin McDonagh, shooting “Wild Horse Nine” on Easter Island, known locally as Rapa Nui, was “non-negotiable.” Easter Island, which is in the middle of the Pacific Ocean, is one of the w…
-  https://variety.com/2026/film/global/wild-horse-nine-rapa-nui-1236973500/
-- [12-14 03:59] JonBenét Ramsey’s Family Says No One ‘Ever Contacted Us’ About Netflix Series: ‘When We Asked to See It First, Netflix Said No’
-  The family of JonBenét Ramsey revealed they were never contacted about Netflix’s true crime series that dramatizes the family in light of the pageant winner’s 1996 murder that still remains unsolved.…
-  https://variety.com/2026/tv/news/jonbenet-ramsey-family-reacts-netflix-series-1236973522/
-- [12-14 03:49] Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci
-  Turns out, Christina Ricci isn’t the biggest fan of James Bond. The “Yellowjackets” actress attributed her indifference to the franchise to its “misogyny,” though she’s still thrilled for Robert Patt…
-  https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531/
-- [12-14 02:15] Journey Drummer Deen Castronovo Dies at 62
-  Deen Castronovo, who had been the drummer for Journey off and on since 1998 before his retirement was announced in November, died Saturday at age 62. News reports out of Scottsdale, Arizona were conf…
-  https://variety.com/2026/music/news/deen-castronovo-dead-journey-drummer-1236973416/
 
 ## Deadline
+- [12-14 16:20] BBC Won’t Be Funded By “Netflix Tax,” Says Andy Burnham
+  The British prime minister has ruled out funding the BBC through a so-called “Netflix tax” that would extend the licence fee to commercial streaming services. In comments to journalists en route to t…
+  https://deadline.com/2026/12/bbc-wont-be-funded-by-netflix-tax-andy-burnham-1237249334/
+- [12-14 15:56] Meta Mess: Outages Hinder Instagram, WhatsApp & Other Zuckerberg Platforms Worldwide
+  Mark Zuckerberg’s Meta is experiencing disruptions and throttles globally throughout its social media empire, the company has confirmed. “We are aware that some people are having trouble accessing Me…
+  https://deadline.com/2026/12/meta-outages-worldwide-instagram-whatsapp-zuckerberg-1237249324/
+- [12-14 15:42] Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition
+  Korean streaming service Watcha has managed to avoid bankruptcy after a local court approved its acquisition by the Kinolights platform. Kinolights provides a service that enables users to search for…
+  https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316/
+- [12-14 13:53] 2028 Democratic National Convention Will Take Place In Philadelphia
+  The 2028 Democratic National convention will take place one week after the closing ceremony for the 2028 Summer Olympics. The Democratic National Committee announced the dates this afternoon, reveali…
+  https://deadline.com/2026/12/2028-democratic-national-convention-philadelphia-1237249297/
+- [12-14 12:06] Denis Villeneuve Reveals The “Most Important Decision” He’ll Make For His Bond Movie
+  Director Denis Villeneuve is not unfamiliar with guiding a massive film franchise. After all, he oversaw the reinvigoration of one such series with Blade Runner 2049 and his Dune trilogy has succeede…
+  https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/
+- [12-14 10:22] One Year Later, Jake Reiner Sets The Record Straight About His Parents’ Death
+  Rob and Michelle Reiner’s oldest son, Jake, has spoken out in the lead up to to the one-year anniversary of their death. The celebrity couple were found brutally killed in their own home on December…
+  https://deadline.com/2026/12/jake-reiner-on-the-night-rob-michelle-reiner-died-1237249264/
 - [12-14 07:45] ‘Book of Mormon’ Broadway Crew Member Dies From Heart Attack Before Saturday Matinee
   Broadway’s The Book of Mormon is mourning the death of a day-one crew member, who died of a heart attack during a performance this weekend. On Saturday, 66-year-old stagehand Scott Dixon suffered car…
   https://deadline.com/2026/12/book-of-mormon-broadway-crew-member-dies-heart-attack-1237249252/
@@ -937,24 +940,6 @@
 - [12-14 05:32] ‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”
   Christmas has come early this year as The Family Stone sequel wraps production with a behind-the-scenes sneak peek. On Sunday, Dermot Mulroney shared photos on Instagram with his co-stars from set as…
   https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/
-- [12-14 04:03] ‘The Body’ Cast Confirms t.A.T.u. Song Was Changed Because Of ‘Heated Rivalry’: “We Were Still In The Heat Of Filming”
-  After Heated Rivalry had a 2002 bop running through our heads again, The Body had to come up with another regionals-worthy track. The cast of the Netflix series recently confirmed that they originall…
-  https://deadline.com/2026/12/the-body-tatu-song-was-changed-because-heated-rivalry-1237249177/
-- [12-14 03:39] ‘Doomsday’ & ‘Dune 3’ Bound For Combined $1B+ WW Opening Weekend; ‘Hunger Games’ At $554M+ Cume – Global Box Office Update
-  It was a very quiet frame at the global box office, the calm before Disney’s Avengers: Doomsday and Warner Bros/Legendary’s Dune: Part 3 ring up a combined $1.07B at next weekend’s global box office.…
-  https://deadline.com/2026/12/box-office-global-doomsday-dune-3-hunger-games-1237249142/
-- [12-14 03:22] Jean Smart On Being “The Outsider” On ‘The Family Stone’ Sequel Set: “A Big Fat Love Fest”
-  More than 20 years later, the cast of The Family Stone has welcomed a new member into their onscreen brood. Discussing her role in the upcoming sequel The Families Stone, Jean Smart praised her co-st…
-  https://deadline.com/2026/12/jean-smart-outsider-the-family-stone-sequel-set-1237249170/
-- [12-14 02:24] Deen Castronovo Dies: Journey Drummer Who Worked With Ozzy Osbourne Was 62
-  Deen Castronovo, a drummer for Journey, Ozzy Osbourne and other rock acts, has died. He was 62. On Saturday at around 8:55pm, police and fire crews responded to a call at Scottsdale Stadium in Arizon…
-  https://deadline.com/2026/12/deen-castronovo-dies-journey-drummer-1237249137/
-- [12-14 02:24] Jesse Eisenberg’s ‘The Debut’ Bows To Best Limited Opening Of 2026 — Specialty Box Office
-  Jesse Eisenberg’s The Debut from A24 opened to a hefty $539k on just five screens in New York and LA for a super $108K per screen average, the biggest of 2026 by a long shot and among the decade’s to…
-  https://deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119/
-- [12-14 01:15] Lee Majors Dies: ‘The Six Million Dollar Man’ & ‘The Fall Guy’ Star Was 87
-  Actor Lee Majors, a TV star of several decades known for his roles in the The Big Valley, The Six Million Dollar Man and The Fall Guy, died December 12. He was 87. In a statement, Majors’ wife Faith…
-  https://deadline.com/2026/12/lee-majors-dead-the-six-million-dollar-man-the-fall-guy-1237249099/
 
 ## NPR — Arts
 - [12-14 02:58] New York Archbishop named among Pope Leo's first new cardinals
@@ -983,11 +968,11 @@
   https://www.npr.org/2026/12/11/nx-s1-6069864/chef-jose-andres-talks-about-the-chaos-of-working-dinner-service-early-in-his-career
 
 ## Weather (major storms, cold, heat — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-14 08:54] [PennLive.com] Warm, wet and windy week ahead for Pennsylvania
-- [12-14 07:44] [NTV News] Central Newfoundland digs out from severe winter storm
-- [12-14 06:56] [The Miami Hurricane] Hart, not heart: Get to know rising band Eckhart
-- [12-14 06:54] [ESPN] UT Martin Skyhawks vs. Tulsa Golden Hurricane: Game Highlights
-- [12-14 06:21] [Arkansas Radio] Arkansas Winter Weather Update: December 13–14, 2026
-- [12-14 06:13] [Wisevoter] Gusty Cold Front and Colder Air to Reach Central Oregon by Tuesday, Dec. 15
-- [12-14 06:00] [Facebook] A National Weather Service meteorologist says light snow is on the horizon this week in metro Detroit, but nothing showstopping. See link below ⬇️ 📸 Susan Tusa, Detroit Free Press
-- [12-14 05:49] [Kevin Deutsch | Substack] University of Miami Student Newspaper Publishes Fawning News Article About Doctor Who Shared Antizionist Post Justifying Charlie Kirk’s Murder
+- [12-14 17:35] [bsinews.id] Minnesota Snow Triggers 123 Crashes Across State
+- [12-14 17:30] [BeritaJejaring.co.id] Winter Storm Warnings Cover Four States as Snow Threatens Travel
+- [12-14 17:28] [Demokratis.co.id] Winter Storm Warnings Cover Four States as Snow Hits Missouri
+- [12-14 17:26] [Peradaban.id] Winter Storm Warnings Cover Ozarks and Four States on Dec 14
+- [12-14 17:26] [The Star] Major winter storm hits central and eastern China
+- [12-14 17:11] [Pro Football Network] Dax Collins, Tulsa Golden Hurricane
+- [12-14 17:09] [98.5 The Sports Hub] 3 Stars: Bruins get fully Hurricane’d in loss to Carolina
+- [12-14 16:53] [RFI] Macron returns to Saint-Martin nine years after devastation of Hurricane Irma

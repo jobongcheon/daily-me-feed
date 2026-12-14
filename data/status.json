@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-14T00:12:17Z",
- "generated_kst": "2026-12-14 09:12",
+ "generated_utc": "2026-12-14T08:47:20Z",
+ "generated_kst": "2026-12-14 17:47",
  "groups": {
   "us": {
-   "items": 359,
+   "items": 354,
    "sources_ok": 32,
    "sources_failed": [
     "ESPN — Top",
@@ -19,7 +19,7 @@
    "sources_failed": []
   },
   "kr_market": {
-   "items": 119,
+   "items": 140,
    "sources_ok": 8,
    "sources_failed": []
   },
