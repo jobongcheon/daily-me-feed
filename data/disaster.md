@@ -1,143 +1,146 @@
 # 재난 시나리오 플레이북 자료 (최근 10일)
-모은 때: 2026-12-14 17:47 (한국 시간) · 최근 264시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-15 14:44 (한국 시간) · 최근 264시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 일본 기상청 지진 목록 요약은 numbers.json 의 jmaQuakes 에 있다.
 
 ## 南海トラフ (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-15 10:02] [静岡県立大学] 南海トラフ地震・津波シンポジウム in 清水 ～3機関共同研究の成果報告～
 - [12-14 16:54] [NHKニュース] 南海トラフ巨大地震を想定 住民参加し避難訓練 徳島 牟岐町
 - [12-14 09:00] [住宅新報] 南海トラフに備え27年1月に住宅・建築物耐震化シンポ 愛知県ほか
 - [12-14 06:47] [au Webポータル] 熊本県で最大震度1の地震 熊本県・芦北町
+- [12-14 01:57] [au Webポータル] 岩手県で最大震度3の地震 岩手県・釜石市
 - [12-14 01:16] [au Webポータル] 秋田県で最大震度1の地震 秋田県・大館市、北秋田市、仙北市
 - [12-13 11:00] [山陽新聞] 南海トラフ、特段変化なし 気象庁の評価検討会
 - [12-13 01:31] [au Webポータル] 茨城県で最大震度1の地震 茨城県・水戸市、日立市、高萩市
 - [12-12 18:22] [Excite エキサイト] 南海トラフ地震に備えてテレビ西日本が災害番組の訓練 福岡の民放４局とＮＨＫが「九州・四国モデル」で連携
 - [12-12 18:15] [Yahoo!ニュース] 南海トラフ地震に備えてテレビ西日本が災害番組の訓練 福岡の民放４局とＮＨＫが「九州・四国モデル」で連携
 - [12-12 17:42] [Excite エキサイト] 南海トラフ地震で浜岡原発４号機に異常が出たとの想定 中部電力が原発防災訓練 静岡・御前崎市
-- [12-12 12:03] [Yahoo!ニュース] 南海トラフ地震で浜岡原発４号機に異常が出たとの想定 中部電力が原発防災訓練 静岡・御前崎市（静岡朝日テレビ）
+- [12-12 12:03] [ｄメニューニュース] 南海トラフ地震で浜岡原発４号機に異常が出たとの想定 中部電力が原発防災訓練 静岡・御前崎市（LOOK）
 - [12-11 21:40] [Yahoo!ニュース] 2026年も地震多発 専門家が注視する活断層 「陸の活断層」と「海のプレート」が連動して巨大地震発生リスクも 想定規模はM8クラス（FNNプライムオンライン）
+- [12-11 21:02] [TVer] 南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ
 - [12-11 18:59] [Excite エキサイト] 南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ
-- [12-11 18:47] [Yahoo!ニュース] 南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ（宮崎ニュースUMK）
-- [12-11 14:58] [宮崎大学] 震度６強の地震を想定 ～令和８年度宮崎大学自衛消防訓練を実施～
-- [12-11 14:00] [wowKorea] ひらかたパークが南海トラフ巨大地震を想定した大規模防災訓練を実施
 
 ## 地震調査委員会・気象庁 発表 (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-15 11:23] [沖縄タイムス社] 震度＝気象庁発表（１５日１１時２３分）震度順・市区町村別 ：地震
+- [12-15 11:18] [沖縄タイムス社] 震度＝気象庁発表（１５日１１時１８分）震度順・市区町村別 ：地震
+- [12-15 11:18] [信濃毎日新聞デジタル] 震度＝気象庁発表（15日11時18分）震度順・市区町村別 ：地震
+- [12-14 19:01] [信濃毎日新聞デジタル] 震度＝気象庁発表（14日19時1分）震度順・市区町村別 ：地震
+- [12-14 19:01] [山陰中央新報デジタル] 震度＝気象庁発表（１４日１９時１分）震度順・市区町村別 ：地震
+- [12-14 18:00] [沖縄タイムス社] 震度＝気象庁発表（１４日１８時０分）震度順・市区町村別 ：地震
+- [12-14 18:00] [京都新聞デジタル] 震度＝気象庁発表（１４日１８時０分）震度順・市区町村別 ：地震
+- [12-14 16:05] [沖縄タイムス社] 震度＝気象庁発表（１４日１６時５分）震度順・市区町村別 ：地震
 - [12-14 16:05] [京都新聞デジタル] 震度＝気象庁発表（１４日１６時５分）震度順・市区町村別 ：地震
 - [12-14 16:05] [信濃毎日新聞デジタル] 震度＝気象庁発表（14日16時5分）震度順・市区町村別 ：地震
-- [12-14 16:05] [琉球新報デジタル] 震度＝気象庁発表（１４日１６時５分）震度順・市区町村別 ：地震
-- [12-14 14:38] [沖縄タイムス社] 震度＝気象庁発表（１４日１４時３８分）震度順・市区町村別 ：地震
+- [12-14 15:41] [京都新聞デジタル] 震度＝気象庁発表（１４日１５時４１分）震度順・市区町村別 ：地震
 - [12-14 14:38] [信濃毎日新聞デジタル] 震度＝気象庁発表（14日14時38分）震度順・市区町村別 ：地震
-- [12-14 14:38] [京都新聞デジタル] 震度＝気象庁発表（１４日１４時３８分）震度順・市区町村別 ：地震
-- [12-14 10:28] [大分合同新聞] 震度＝気象庁発表（１４日１０時２５分）震度順・市区町村別 ：地震
-- [12-14 06:54] [大分合同新聞] 震度＝気象庁発表（１４日６時４７分）震度順・市区町村別 ：地震
-- [12-14 06:47] [沖縄タイムス社] 震度＝気象庁発表（１４日６時４７分）震度順・市区町村別 ：地震
-- [12-14 06:47] [京都新聞デジタル] 震度＝気象庁発表（１４日６時４７分）震度順・市区町村別 ：地震
-- [12-14 06:47] [山陰中央新報デジタル] 震度＝気象庁発表（１４日６時４７分）震度順・市区町村別 ：地震
-- [12-14 03:45] [大分合同新聞] 震度＝気象庁発表（１４日１５時４１分）震度順・市区町村別 ：地震
 
 ## 首都直下・富士山・千島海溝 (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-15 13:45] [NHK] 三笘薫 知られざる再起への道「NHKスペシャル」取材秘話
+- [12-14 23:23] [NHK ONE] 2026年12月22日午後06時10分
 - [12-14 15:35] [NHK] 大谷翔平 「苦悩の1年」 ロングインタビュー｜NHKスペシャル
 - [12-14 09:00] [Infoseek] クッキーの主人公が放火犯で服役…着ぐるみで熱演"重すぎる裏設定"に見た悪夢 漫画｢クールなふたりは見かけによらない｣
 - [12-13 23:24] [NHK ONE] 2026年12月21日午後06時10分
 - [12-13 07:30] [ｄメニューニュース] 新入社員に煮卵を差し出す"やさしい"先輩が作ったカップ麺CM､海外で話題に!? 漫画｢クールなふたりは見かけによらない｣
-- [12-13 04:03] [日本経済新聞] 鎌田浩毅 超想定外を生きる智恵
 - [12-12 19:00] [Howl.Link] 東日本の国民は見捨てられる。目前に迫った連鎖する大災害への衝撃の計画とは？【 都市伝説 】
-- [12-12 11:16] [宮崎日日新聞] タモリ、大阪に登場＆ミャクミャクと2ショット「大阪って、ごちゃごちゃしたイメージ」→「全然違いますね」
+- [12-12 11:16] [Infoseek] タモリ、大阪に登場＆ミャクミャクと2ショット「大阪って、ごちゃごちゃしたイメージ」→「全然違いますね」｜Infoseekニュース
 - [12-12 07:54] [sannichi.co.jp] 富士山火山灰を想定 道路復旧の流れ確認 県建設業協会
-- [12-11 19:03] [Infoseek] 「首都直下地震」国と都で連携強化へ 細野防災相と小池知事が方針確認｜Infoseekニュース
-- [12-11 12:43] [地球の歩き方] 国内外の観光情報をピックアップ！今週のトピック5選【12月11日週】
+- [12-11 19:03] [Infoseek] 「首都直下地震」国と都で連携強化へ 細野防災相と小池知事が方針確認
 
 ## 백두산 화산 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-15 11:07] [연세소식] 연세소식
+- [12-15 10:00] [지디넷코리아] 백두산·한탄강 화산 폭발은 맨틀속 물이 원인
+- [12-15 06:53] [SBS 뉴스] 마그마, 한반도 지하 70㎞까지…해남 지진 원인?
+- [12-14 18:08] [Dosya Haber] 백두산·한탄강 화산 폭발, 열기둥 아닌 「맨틀 속 물」이 주원인
 - [12-13 08:56] [뉴스1] 北, 백두산지구의 풍부한 생태관광자원 소개
 - [12-13 07:21] [SPN 서울평양뉴스] [北 포토] 백두산을 배경으로 한 삼지연
-- [12-06 12:41] [현장언론 민플러스] [조선의 오늘] 조선 최초의 ‘스마트 캠퍼스’ 신설…예술작품으로 탄생한 지방발전정책
 
 ## 난카이·일본 대지진 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-14 15:35] [YTN star] "어떻게 이런 대본을"…'100일의 거짓말'에 찬사 보낸 일본 유명 작가
+- [12-15 11:30] [데일리굿뉴스] 지진의 아픔을 넘어 사랑과 위로를 전하다
+- [12-15 10:34] [연합뉴스] 다카이치, 中 핵심광물 수출규제 비판…시진핑엔 먼저 악수 청해(종합)
+- [12-15 10:17] [뉴스1] 다카이치, 시진핑에 간쑤성 지진 피해 위로 서한…"희생자 애도"
+- [12-15 09:43] [재경일보] 일본 총리, 중국 지진 피해 위로…시진핑에 애도 서한
+- [12-15 09:26] [연합뉴스] 다카이치, 시진핑에 中간쑤성 지진 피해 애도 서한
+- [12-15 07:49] [이데일리] G20서 시진핑에 다가간 다카이치…中·日 해빙은 '요원'
+- [12-15 07:10] [news.sbs.co.kr] 김정은, 시진핑에 지진피해 위로전문…"가장 심심한 위문"
+- [12-15 06:55] [SBS 뉴스] '얕은 지진'에 62명 사망…눈·한파에 구조 난항
+- [12-14 18:15] [NHKニュース] 맨드릴개코원숭이 새끼 태어나
 - [12-14 14:56] [카가이] 현대차 넥쏘, 일본 공도서 수소 완충 1468.9km 주행..최장 주행거리 신기록
-- [12-14 13:00] [개미신문] 미·EU·일 비상식량 비축 권고 확산
-- [12-14 11:49] [모토야] 현대차 넥쏘, 기술력을 믿고, 전략으로 달려, 한계를 넘어서다
-- [12-14 11:26] [Laodong.vn] 중국에서 강진이 발생하여 많은 주택이 붕괴되고 최소 14명이 사망했습니다
 - [12-14 10:44] [세이프타임즈] 중국 간쑤성 규모 5.8 지진에 최소 14명 사망
-- [12-14 09:41] [카매거진 CAR MAGAZINE] 수소 한 번 충전에 1,468.950km…현대차 넥쏘가 일본서 세운 기록
 - [12-14 08:05] [뉴스로드] “수소 1회 충전 1,468.95km”…넥쏘, 일본 공공도로에서 기네스 신기록 썼다
-- [12-13 17:49] [이뉴스투데이] 현대차, 넥쏘 기네스 신기록 1468.950㎞ 주행 후일담 공개
-- [12-13 15:41] [핀포인트뉴스] 현대자동차 넥쏘, 일본서 1회 충전 1468.95km 주행…수소전기차 최장 거리 기네스 세계기록 달성
-- [12-13 12:38] [일간제주] 대한항공, 일본 구마모토현 지진 피해 이재민에 생수 지원
-- [12-13 10:52] [스포츠동아] 현대차 넥쏘, 1468㎞ 기록 뒤엔 기술·전략·사람이 있었다
 
 ## 북한·한반도 안보 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-15 12:25] [연합뉴스] 홋카이도 미사일 배치 北 반발에…日정부 "북핵·미사일 더위험"
+- [12-14 18:11] [서울신문] [단독] DMZ ‘북한 지뢰 도발’ 결론 내고도… 부상 장병 ‘전상’ 심사 착수 안 했다
+- [12-14 14:28] [Radio Free Asia] 북, 일본 미사일 배치에 ‘중요 표적’ 경고…러시아와 공동 보조 – RFA 자유아시아방송
 - [12-14 10:19] [서울신문] 북한 “중요 표적”, 한국인 즐겨 찾는 홋카이도 정조준…日 대체 무슨 미사일 배치했길래 [배틀라인]
+- [12-14 09:04] [연합인포맥스] 李대통령 "北비핵화 포기 안 해…트럼프·김정은 서로 만날 필요성 느껴"
 - [12-13 18:14] [연합뉴스] 김정은, 연이틀 경제 행보…미사일은 '침묵'
 - [12-13 18:13] [연합뉴스TV] 김정은, 연이틀 경제 행보…미사일은 ’침묵’
 - [12-13 16:07] [중앙일보] 日, 홋카이도에 첫 장거리 미사일 배치…北 “중요 표적 삼겠다”
+- [12-13 11:21] [https://www.sisaworld.kr/] 일본 홋카이도 장거리 미사일 배치에 북한 반발…“중요 표적 지정”
 - [12-12 14:56] [YTN] 북, 이틀 연속 단거리탄도미사일 발사...약 40일만 [한반도 리뷰]
-- [12-12 02:27] [VOA 한국어 홈페이지] 캐나다, 북한 단거리 미사일 발사 강력 규탄
-- [12-12 00:49] [조선일보] IAEA 총장 "北 핵무기 100기 근접… 언제든 7차 핵실험 가능"
-- [12-11 20:30] [MBC 뉴스] 北, G20 앞두고 "핵 절대 포기 못 해"‥IAEA "북핵 100기 근접"
-- [12-11 16:09] [Radio Free Asia] 북, 사흘간 미사일·‘말폭탄’...한미 NCG에 거센 반발 – RFA 자유아시아방송
-- [12-11 10:21] [연합뉴스TV] IAEA 사무총장 "북한 핵무기 100기에 근접…언제든 7차 핵실험 준비"
 
 ## 미중 관세·디커플링·대만 (Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-15 11:52] [The Straits Times] Western leaders denounce Putin over Ukraine at Trump’s G20
+- [12-15 09:49] [The Diplomat – Asia-Pacific Current Affairs Magazine] How Lithuania’s Ties With Taiwan Could Impact Its New Government
+- [12-15 08:42] [아시아경제] Takaichi sides with Trump at G20, takes aim at China's subsidies and export restrictions to Xi's face
+- [12-15 05:46] [news.sbs.co.kr] Takaichi Sides with Trump, Criticizes China to Its Face: "Critical Mineral Supply Chains Threatened"
+- [12-15 04:00] [The Straits Times] Xi, Trump split on tariffs ahead of trade talks at G20 summit
+- [12-14 22:04] [DD News] Keen Sword 27: China shadows biggest Japan–US military drills near Taiwan
 - [12-14 15:31] [The Straits Times] Taiwan says US military exchanges form 'cornerstone' of regional peace
-- [12-14 12:45] [Taiwan News] Taiwan closely watching US-China talks as Trump prepares to meet Xi
+- [12-14 14:07] [Taiwan News] Taiwan closely watching US-China talks as Trump prepares to meet Xi
 - [12-14 09:22] [International Policy Digest] Beijing’s Quiet Campaign to Wear Down Taiwan
+- [12-14 07:00] [Bloomberg] AI, Oil, Debt and War: Eight Risks for the Global Economy in 2027
 - [12-14 06:00] [East Asia Forum] Taiwan’s partisan divides mask popular consensus on cross-Strait status quo
-- [12-13 09:32] [Eurasia Review] East Asia’s Strategic Divide – OpEd
-- [12-13 03:13] [The Straits Times] Trump to sign trade deal with Vietnam during G-20 summit, White House says
-- [12-12 21:13] [Defence Industry Europe] Taiwan takes delivery of first MQ-9B drones for surveillance of Taiwan Strait and Western Pacific
-- [12-12 16:00] [The Straits Times] US opens tariff probes into imported batteries, storage systems
-- [12-12 12:56] [Bota Sot] Pelosi to visit Taiwan despite China's warnings
-- [12-12 06:45] [매일경제] “South Korea Also Could Be Drawn Into Taiwan Conflict”... U.S. Experts Warn of Simultaneous Security Crises
-- [12-12 05:15] [DefenseScoop] Congress calls for new IC-led ‘China-Taiwan Warning Strategy’ as ‘Davidson Window’ nears its close
-- [12-12 04:06] [The Diplomat – Asia-Pacific Current Affairs Magazine] The New US Congress Will Continue the Washington Consensus on China
+- [12-13 21:32] [إسلام ويب] China - Taiwan Historic Meeting - Islam web - English
 
 ## 우크라이나 전쟁·종전 협상 (Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-14 10:00] [Lowy Institute] A referendum on peace could deepen Ukraine’s divisions, not heal them
-- [12-13 18:35] [CNBC] Ukraine hits back on battlefield while suffering under Russian strikes
-- [12-13 17:52] [The Kyiv Independent] Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire
-- [12-13 14:21] [NewsCord] FT Reports Trump Urged Zelensky To Travel To Moscow For Peace Talks: 12 outlets compared
-- [12-13 13:30] [The New Voice of Ukraine] Holiday ceasefire could pave way for broader peace deal within months, US envoy to NATO says
-- [12-13 12:13] [The Jerusalem Post] Donald Trump tells Volodymyr Zelensky to travel to Moscow for peace deal
-- [12-13 11:40] [Facebook] Trump urges Zelenskiy to go to Moscow for peace talks
-- [12-13 11:25] [News.com.au] ‘Era of peace’: Huge Ukraine, Russia move
+- [12-15 07:02] [Ticker News] World leaders discuss AI and Ukraine ceasefire at G20 meeting in US
+- [12-15 06:41] [PBS] Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard
+- [12-15 05:41] [NewsCord] Putin Sets Conditions for Ukraine Peace Deal at Miami G20, Questions Kyiv’s Legitimacy: how 26 outlets framed it
+- [12-15 05:07] [DW.com] Trump opens G20 summit, urges peace deals in Iran, Ukraine
+- [12-15 05:04] [The National Interest] How the US and Europe Could Reach a Ukraine-Iran Compromise at the G20
+- [12-15 04:54] [EU Perspectives] Putin offers Europe cooperation on Ukraine peace while denying invasion
+- [12-15 04:52] [Українська правда] German chancellor: Putin is stalling and inventing new excuses to prolong war in Ukraine
+- [12-15 04:46] [Forth.News] Putin Calls for Peace Talks, Demands Ukrainian Legitimacy; Trump Praised by Moscow
 
 ## 재난 관련 산업·시장 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-14 13:33] [안전정보] 화재보험협회, ‘소방·방재·보험 위험관리포럼’ 출범 세미나 개최
-- [12-14 13:33] [안전정보] 건조한 겨울 산불 비상… 사하소방서, 목조문화재 현장점검
-- [12-14 13:10] [www.reporternside.com] 재난부터 교통·건설까지 집중 점검…양구군의회, 내년도 예산 심사 본격화
-- [12-14 11:23] [현대경제] 장기수 천안시장 “자리 아닌 성과로 평가하라”… 공직사회 관행 개선 주문
-- [12-14 10:04] [유스연합] 미·EU·일 비상식량 비축 권고 확산
-- [12-14 09:36] [뉴스제주] 고기철·신동욱, 제주 우박 피해 현장서 재해보험 개선 논의
-- [12-14 08:15] [이투데이] 박순단 장흥군의원 "생활밀착형 재난·농어업 대책 시급"
-- [12-13 20:19] [제주뉴스] 제주 우박 피해 현장 찾은 고기철 “타이벡 감귤 보험 차등화해야”…신동욱, 중앙당 차원 정책 지원 약속
-- [12-12 22:38] [더코리아] 여수시, ‘풍수해·지진재해보험’으로 시민 재산 든든하게 지킨다 > 뉴스
-- [12-12 13:40] [뉴스1] 경북도의회 행감서 드러난 행정 허점…151건 개선 요구
+- [12-15 14:40] [시사타임즈] 서영석 의원, ‘가입은 의무, 보상은 사각지대’…의무보험 개선 3법 발의
+- [12-15 14:22] [프레시안] 여주시, 마을 제설 작업자 409대 농기계 보험 가입… 안전망 강화
+- [12-15 12:43] [비즈월드] 유니클로 2억 후원…희망브리지, 전국 22곳 취약계층 풍수해보험 지원
+- [12-15 11:19] [서울일보] 여주, 마을 제설 작업자 재해·재난 종합보험 가입
+- [12-15 11:05] [열린뉴스통신] 재난 사전 안전망 짠다···희망브리지·유니클로, 취약계층 재해보험 가입 지원
+- [12-15 10:57] [우먼타임스] 유니클로 2억 후원… 희망브리지, 지자체 취약계층 풍수해보험 지원
+- [12-15 10:40] [퍼블릭뉴스통신] 희망브리지·유니클로, 취약계층 풍수해보험 지원 ... “재난 닥친 뒤 돕는 구호 넘어‘사전 방패’세운다”
+- [12-15 10:12] [디스커버리뉴스(DISCOVERYNEWS)] 희망브리지-유니클로, 전국 22개 지자체 재난취약계층 풍수해·지진재해보험 가입 지원
+- [12-15 10:11] [파이낸셜뉴스] 희망브리지, 취약계층 풍수해보험 가입 지원…유니클로 2억원 후원
+- [12-15 09:46] [비욘드포스트] 희망브리지·유니클로, 전국 22개 지자체 재난취약계층 보험 가입 지원
 
 ## USGS — significant earthquakes (30 days)
-- [12-14 14:10] M 5.2 - 8 km NNW of Minto, Alaska
+- [12-15 14:10] M 5.2 - 8 km NNW of Minto, Alaska
   PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-12-11 05:00:44 UTC 2026-12-11 05:00:44 UTC at epicenter Location 65.228°N 149.400°W Depth 5.00 km (3.11 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv
-- [12-14 13:52] M 5.4 - 73 km ENE of Dingxi, China
+- [12-15 12:07] M 5.2 - 33 km WSW of Nanwalek, Alaska
+  ShakeMap - IV DYFI? - V Time 2026-12-02 02:57:25 UTC 2026-12-02 02:57:25 UTC at epicenter Location 59.243°N 152.470°W Depth 69.70 km (43.31 mi)
+  https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh
+- [12-15 06:20] M 5.4 - 73 km ENE of Dingxi, China
   PAGER - YELLOW ShakeMap - VI DYFI? - IV Time 2026-12-13 21:13:20 UTC 2026-12-13 21:13:20 UTC at epicenter Location 35.844°N 105.368°E Depth 10.00 km (6.21 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t
+- [12-15 02:40] M 5.0 - 5 km SW of Manhattan Beach, CA
+  PAGER - GREEN ShakeMap - VI DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)
+  https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136
 - [12-14 12:51] M 4.0 - 7 km WSW of Manhattan Beach, CA
   PAGER - GREEN ShakeMap - IV DYFI? - IV Time 2026-11-28 22:08:11 UTC 2026-11-28 22:08:11 UTC at epicenter Location 33.851°N 118.477°W Depth 11.89 km (7.39 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/ci41581824
 - [12-14 12:17] M 7.4 - 295 km ESE of Attu Station, Alaska
   PAGER - GREEN ShakeMap - VIII DYFI? - IV Time 2026-11-30 03:07:41 UTC 2026-11-30 03:07:41 UTC at epicenter Location 51.769°N 177.149°E Depth 10.00 km (6.21 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5
-- [12-14 12:07] M 5.2 - 33 km WSW of Nanwalek, Alaska
-  ShakeMap - IV DYFI? - V Time 2026-12-02 02:57:25 UTC 2026-12-02 02:57:25 UTC at epicenter Location 59.243°N 152.470°W Depth 69.70 km (43.31 mi)
-  https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh
 - [12-14 09:19] M 6.7 - 13 km NE of Carhuamayo, Peru
   PAGER - GREEN ShakeMap - V DYFI? - VI Time 2026-11-21 00:09:21 UTC 2026-11-21 00:09:21 UTC at epicenter Location 10.837°S 75.942°W Depth 125.00 km (77.67 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm
 - [12-13 13:42] M 4.0 - 10 km WSW of Point MacKenzie, Alaska
   PAGER - GREEN ShakeMap - III DYFI? - IV Time 2026-11-28 06:11:42 UTC 2026-11-28 06:11:42 UTC at epicenter Location 61.333°N 150.163°W Depth 39.50 km (24.54 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xnvqjt
-- [12-13 02:40] M 5.0 - 5 km SW of Manhattan Beach, CA
-  PAGER - GREEN ShakeMap - VI DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)
-  https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136
 - [12-12 15:59] M 5.0 - 10 km NW of Pinnacles, CA
   PAGER - GREEN ShakeMap - VI DYFI? - VI Time 2026-11-20 06:49:16 UTC 2026-11-20 06:49:16 UTC at epicenter Location 36.607°N 121.208°W Depth 6.44 km (4.00 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/nc75468702
@@ -161,4 +164,4 @@
   https://earthquake.usgs.gov/earthquakes/eventpage/us7000tymu
 
 ## NHK 科学・医療(災害 含む)
-(새 글 없음)
+(못 읽음: HTTPError: HTTP Error 403: Forbidden)
