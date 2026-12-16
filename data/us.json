@@ -1,7 +1,7 @@
 {
  "group": "us",
  "title": "데일리 미 미국판 자료 (The Daily Me, U.S.)",
- "generated_utc": "2026-12-16T03:58:18Z",
+ "generated_utc": "2026-12-16T08:59:53Z",
  "sources": [
   {
    "name": "AP (headlines via Google News)",
@@ -10,11 +10,116 @@
    "error": null,
    "items": [
     {
-     "title": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiclRXTGdGRmhNSVBZOEhVMjdaWTFWdXIwOFA4UTd6T0plQTJ0UmZlSUE2WEMwQmYzQ0NJam1KcWhVLVZXY1cwYWNKTU9GRjY4MXJacTlKX3BUdnlCYW1TdnVVX3pHcTQ?oc=5",
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-16T03:34:35Z"
+     "date": "2026-12-16T08:36:29Z"
+    },
+    {
+     "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T07:04:00Z"
+    },
+    {
+     "title": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzBOckhRdDVBYXdSWkRCUWVCVjNBLTNHcHFtQUtXekZESjRyLTFLMjJHbFp6X0Z0XzI5M0MzM3NKOXFpLXljemlPbmxIcjVxQ2U1X0hERGdCNjliamlzdFU1b0V0UjlyZEMySDFmNzdQNVNIQXJzMG9pN3BwellpZy16SGVfcUFYai1zdmhDdFJkS1NRSkdwVldRN2NqNUNLZHdJUFdsR05feWFzSURjVA?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T06:39:00Z"
+    },
+    {
+     "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T06:33:00Z"
+    },
+    {
+     "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T05:17:00Z"
+    },
+    {
+     "title": "Takeaways from AP’s reporting on Sudan’s worsening hunger crisis",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZVRDdmd5Nzh5RUdCNG9SMmczLTRNWnF2czBpRlNSMjQ2djR2ckpiU1pVZ0xSLV9LaDVISWlweUJUWXpRUUdGVnhQZnBfMzB5OFpwTEo1TlNyVDA3S1ZsTDhmNWhiMFhjR1VZcEJQellyYllpMVcyQjF5QlVnVGFhcGNqRWxURXZCbFg4?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T05:12:00Z"
+    },
+    {
+     "title": "AI is changing life on college campuses, adding to concerns about student mental health",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdlo4aHRVS0JwdGpYOFFJSUUxLTlPdTNuZDRpYWQwXzE4aWY1cnB5R2hOZ1VldGNrV0tOY3gzUnFrS3ZndS1uYXVBVUs4SDhoMHNEcXRReTZDTHNKQUVVT0JJdnYtNU1CeU1hODE1MXN2cXRGYzAydkI3Sk1EbkxrYXMyQnJRc2tvRU5KNg?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T05:01:00Z"
+    },
+    {
+     "title": "False testimony, fabricated records: US judges call out ICE for pattern of deception",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWk1uUDJhV3V2dG1nR1FxUmZVT0hwdUZyV2JuOE1TTHg3QWRFdGFzaFAzd2hqaUc5djd2WjI4S2JxWE9VZFpkd1NfYTRHU0xqd3ZIMVcxTjZRZ3R2cEJ2U3djajNsV19fTHZCcGt1dGJpQzBZT0RlZ3VUZXRMOU8wMlRJSFdlS3IyUXQ1aWRKZVlycEFvVHFjM0VnTDlCMHozSTlNbXhFbHp2R1VkWGxBdzczVlI?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T05:01:00Z"
+    },
+    {
+     "title": "Photos show families in Sudan enduring hunger crisis caused by war and drought",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU1l2LXAtRFlMWXpWMXdKREpwV1ExdjE0ZTAtTnZaWEFxdm52YThwSHBDYXRaaS1HbU9nNU9OVU1fLXE3N0UySVZoX1R2UVRjYVA1enlWaG1hWjRYbWxKZW1IN25BUVU2MzJZdTIwODBYQWtuLUxqQmIzM0cwUXpzdW85RmxlLXNYbEFFWVBVVGVZVlE?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T05:01:00Z"
+    },
+    {
+     "title": "Takeaways from AP analysis that found US judges have repeatedly chastised ICE for false claims",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbnlMbmFlbVNFc3hpV2xvaUdmU3p3dDVyek5ISmRBbFpjS1hDWUVSa0Q2MW1nM2VVQWhkYURwRTZ6VWJ4ejBRcUUxMVFMNXU5ZWNuZElzbW9BaVBSOUIwN3U3dGU2a29zdEI1ano1eHRVYzR1c2tuaFlwVjhLTDhRMFFucEthTmtLQkJROXpGbWxLcVMtcXhCVFFtS0t1OTRxRkdpUkotWXVYYzdmRnpIa28zc2RqR014WkE?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T05:01:00Z"
+    },
+    {
+     "title": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0I2TUZpUW9RVy1vR1pKbUlEdWtaS2hWazFjbVduMnJlNUdoMTZLTmNQY0pEaXVCc2FaX0pZdXJjS1NSYkVrdUpnRGtVUWt6dG0ySmJ5eXdLeFhOWlU2bGZDcE11TDJWUmVxNHFWNW5hZkhWbFVZMS1TaVdpNGJxVzNWUzJnTVBG?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T04:55:00Z"
+    },
+    {
+     "title": "Manslaughter charges filed over 2010 New Zealand mine explosion that killed 29",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3NIek5MNHVVZWEyWWxKVjVRb19tQ2pvZ2pEakZuSkplWXZQcVVpMXFDd3pfZHR0OTA5d0JBN3RMZ0pIYjVTdDEwbkp6UkdXZjlaWE9GQWR4R01KbmlicnlWVzhBd3lQSHQ0Y2t5czRUamY5UlR4WndKZE1rN2w0cFN3QXNDQUt3Zlc4VmRIbHV1WkNNVTlMT0doQXdrMXlkb2pDS0ItcjB4dDQ?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T04:33:00Z"
+    },
+    {
+     "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T04:28:00Z"
+    },
+    {
+     "title": "ICE facility opens in Louisiana for families and children facing deportation",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGtfNkRNOU1xTzlzQ1B0NXM5dmZPeWFoNHVqUmlTc0Rvd0g5UU1NaUlmLW11NjItM2VDT3JLU3F0NXFUNGoySXdRRWFiMHREWGtNQlZZYWFZYWFfMm44amp6WnRCc01mYVlteTdfbHBSQU9HZ2t4Z3dGUGQ3UWtWMGc0R3B5RFcydThQT0hQd0Q1SF9SOFZjcEV6aUdBNkFDZjBmR0pOUHU?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T03:35:00Z"
+    },
+    {
+     "title": "Youngstown State QB Beau Brungard is among 3 repeat picks to AP's FCS All-America team",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMm5PZHRvWVZDNjA0ckwycVhxSVJFVmlBbWlVTUpjazNPLWxTTHRNSVcySUVMalJIZ3E0RS1jWjJ5RXpzbDBieF9UM0N2T1k3M2hwT3NkSWo4aXdrZG83WlFkd0prbG1rRC11RXBCSE1udExqSW9ZelFzSHFPcmRJUkZIZ29Lb1BoZ3VXNUhGcW9OVjlyQnc?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T03:16:00Z"
+    },
+    {
+     "title": "Man cleared in Brown shooting says university and 2 newspapers defamed him",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRDRVVHh5cWQ2SHRmVlhfNzlTYnpDNWhnNE5Jak9MTGVjX0JoM1I3MEFEcE16WnJSTmFrWUdLbC1JdWdMTFVmaDFVYmV2eDJxQm9vcVBlaVRYQ0pmQ1h2T3RYRDZKbk9CeGJKMnN2aDhFSnYxZk1NelYyZllGRWpBU1ZiejY4bmQxRE5Ucks5bVBtU00wMVpQOUc4cjc3MXJiLWlsenY2bw?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T03:16:00Z"
     },
     {
      "title": "New Mexico refiles charges accusing actor Timothy Busfield of criminal sexual contact with a child",
@@ -24,13 +129,6 @@
      "date": "2026-12-16T03:12:00Z"
     },
     {
-     "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-16T02:39:00Z"
-    },
-    {
      "title": "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXJzVk41YlE3LWc5ZVlXVVFiejJOSXhyOTM4WjlvMnNJN0M5UGtqWGVLanA3dVVlbW5UaTRjdWd3UE1lX21GQVZvYkoyYnFNUF9nX2ZqRUxweEZ2R3ZkX2pVYXFzUkZEOWpxbGZHa1ZmZHpwclBYdDVXRDVGWUlRZGdjRlRzTm5QbEZGSzVOMC1PWXk4eTBtUW1keXUwWjdh?oc=5",
      "sum": "",
@@ -38,36 +136,36 @@
      "date": "2026-12-16T02:33:00Z"
     },
     {
-     "title": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0I2TUZpUW9RVy1vR1pKbUlEdWtaS2hWazFjbVduMnJlNUdoMTZLTmNQY0pEaXVCc2FaX0pZdXJjS1NSYkVrdUpnRGtVUWt6dG0ySmJ5eXdLeFhOWlU2bGZDcE11TDJWUmVxNHFWNW5hZkhWbFVZMS1TaVdpNGJxVzNWUzJnTVBG?oc=5",
+     "title": "House passes revised college sports bill with limits on international athletes and coaches’ buyouts",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmZkSFV6eUlnWUtrakRWODR6MkY3TklhRFBJOXBvTkV1Z1pwTjFCa2hzb2p3czRvQkpPVDZCVmhLdTk2ZlBxeGk0cHBwWm94WDhkdUpjcFZqa1F5bXJoV3dSc1IzYVQ0eDJzNjZoUlJTV3p6ZUNENXl1NU9GZ1BnamZNdmJpMjY2MjB2TjUtUzJiN0hISVdXX25RT3RRUnowX0dr?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-16T02:31:00Z"
+     "date": "2026-12-16T02:28:00Z"
     },
     {
-     "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
+     "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnlwMXpCTUFoOUdVbGJ5N0lmZlJLM2tlSTJjN3JlRmVWZGl6a01jcjVYNE5mRVlIV21IOGZCc09zc1o5ZjdsZ19TV180YWN4R2pzR2RCYmdrVWNXcmVzMlhVUTVDdU94bXQxby16OXQzQXpzLVVzdE5oTFY3aVlYaDRJS19lV0VHTkZvamtpZVRKTzdNRXAw?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-16T02:26:00Z"
+     "date": "2026-12-16T02:16:00Z"
     },
     {
-     "title": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzBOckhRdDVBYXdSWkRCUWVCVjNBLTNHcHFtQUtXekZESjRyLTFLMjJHbFp6X0Z0XzI5M0MzM3NKOXFpLXljemlPbmxIcjVxQ2U1X0hERGdCNjliamlzdFU1b0V0UjlyZEMySDFmNzdQNVNIQXJzMG9pN3BwellpZy16SGVfcUFYai1zdmhDdFJkS1NRSkdwVldRN2NqNUNLZHdJUFdsR05feWFzSURjVA?oc=5",
+     "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-16T02:09:00Z"
+     "date": "2026-12-16T02:13:00Z"
     },
     {
-     "title": "Supreme Court declines to intervene in Washington state girl’s lawsuit over trans athlete rules",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQlJMMktYQjJYVU14bDEtZVJFM24wNnFfRkZlUFg4ZWdZMWZFOVVjb3hYOUZ5REVyTHh1VjhySzc5OUVIZ1ZJakNjSzFDLThmVlNmSzF6QkM4dGktWUY4MDY4cGpCMDlpQ3NVbjFJQ195THJEMkF4enNuR1Y2ckEwMWE3eV9kSDh3a1UwaHcxeEFBQWg2RUJn?oc=5",
+     "title": "Pilot who dropped flyers over Cuba arrested in Florida on charges of battery, resisting officers",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblBKbFpzbWw2b3hnQVhySnRQVURjbzJoaFZjOERrODRVRXA1aFdoMUlFVXMzVVN5VF9uM2cwdmhRdWYycExoU3FOelc3Ukx5Qm1EMHZJRV9SeTRXalhhZU1RN0h6WlVZZTZBbU4xUGpxRlRnTGlKVzFUa0hwS043dkJvTU9KcF9EMjdaNzlaUktaLTNfak9UckFn?oc=5",
      "sum": "",
      "via": "AP News",
      "date": "2026-12-16T01:42:00Z"
     },
     {
-     "title": "Pilot who dropped flyers over Cuba arrested in Florida on charges of battery, resisting officers",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblBKbFpzbWw2b3hnQVhySnRQVURjbzJoaFZjOERrODRVRXA1aFdoMUlFVXMzVVN5VF9uM2cwdmhRdWYycExoU3FOelc3Ukx5Qm1EMHZJRV9SeTRXalhhZU1RN0h6WlVZZTZBbU4xUGpxRlRnTGlKVzFUa0hwS043dkJvTU9KcF9EMjdaNzlaUktaLTNfak9UckFn?oc=5",
+     "title": "Supreme Court declines to intervene in Washington state girl’s lawsuit over trans athlete rules",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQlJMMktYQjJYVU14bDEtZVJFM24wNnFfRkZlUFg4ZWdZMWZFOVVjb3hYOUZ5REVyTHh1VjhySzc5OUVIZ1ZJakNjSzFDLThmVlNmSzF6QkM4dGktWUY4MDY4cGpCMDlpQ3NVbjFJQ195THJEMkF4enNuR1Y2ckEwMWE3eV9kSDh3a1UwaHcxeEFBQWg2RUJn?oc=5",
      "sum": "",
      "via": "AP News",
      "date": "2026-12-16T01:42:00Z"
@@ -94,18 +192,18 @@
      "date": "2026-12-16T01:38:00Z"
     },
     {
-     "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-16T01:37:00Z"
-    },
-    {
      "title": "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdkRVMzdBaktZVENhWWE2bzZYdUhYUXkzd05CcGxFLXpLREFSRmJBaHdhbVhDdkRmb2xrUnlocU9YckZWRnZ2VzNuR1F1U25aWm5EX0FWZEVWZHN1N3VxYW5FNldPa1lZQmx2N3V2TnBzTWoyVTAxWldMaG1oWVEweHFqNm82MVExdkVkMW1n?oc=5",
      "sum": "",
      "via": "AP News",
      "date": "2026-12-16T01:32:00Z"
+    },
+    {
+     "title": "Ken Griffin’s $3 billion donation tops Chronicle of Philanthropy’s list of 2026’s biggest gifts",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQXNtYTBWWTFpWEFVRVJEcTh1STVuc3E4eDlZLWNCVzFrNzlzUHFFc0hIODMySkVzXy1RT0w2NmJ0ZHo2MzFZaTBQWmRtYmV3M1F3ZUZ5T3FuUVVmSWY0NmNPUzRFdTlydmZSNzBmVlcyRnNNNzhDRGU0SjR0U0NMdVZNaWV1bDRZcXNCTU5CQ0R1LW8tZHlXbXdNMDQtVVB2cC1qLQ?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T01:29:00Z"
     },
     {
      "title": "Former missionary who sexually abused boys in Haiti sentenced to 33 years in prison",
@@ -115,32 +213,32 @@
      "date": "2026-12-16T00:43:00Z"
     },
     {
-     "title": "Arizona court sets Jan. 27 execution for man convicted of killing officer during 1995 traffic stop",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbWdxUU9TZHplcHNGZjZBbjlOcUM4Yjc2cXU0RVhSMVRwYmc5N1lvT1J5LW5uVzlNaFJ5ajJ2djhIQVZWTS1OWTZJaTFGRDZ0QVJrVUxnS2FkMUhILWI5MkM2S3AtaU9JcndzRldiOUU4b2RvaVc3d05ZNUh1aXBkVGszS2RWaEtObUtKUDVnNkNTNHNfUU4zSk9lQWlNV3dkcjd3c2dnbllYejFiTlRoZXpWYUNFTzh2?oc=5",
+     "title": "Benjamin Netanyahu",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXTllFQUh1RklaanJvME5aZjcyVWdOMW5tM0xxcV9pQTBWbExzaDJWYmdSUmZYeEpfcjQzdGhjTGlVRTZaWWcxTlRvVXZTWHJmX3g4?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-16T00:29:00Z"
+     "date": "2026-12-16T00:38:46Z"
     },
     {
-     "title": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance",
+     "title": "Olympic champ Imane Khelif wins her first pro bout, more than 2 years after Paris Games controversy",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMkFEb0o3XzRrU2ZiaTZVb0lfS3dmMlRENmoyMGtmaU9kZU40NmlWU3BDTktVMVdwYU5ZcF8ySjhydTlHeWtuTWZhbXdrLWRTbUNac0ZtWmpXZ0hUMno4NzF2MVdmY0lYdW5hTjA0b1VVTWJubnUyQUFaR0ZVV1QxT3RJUEt2dkQ0cFdEc21XZXV3T216c1dINlBRLVJRdw?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-16T00:35:00Z"
+    },
+    {
+     "title": "Takeaways from the G20 summit: Putin by video, the AI divide and Trump’s bromance with Xi",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUlpeGJkdU9QOTlaRVIzMG84YnJqZmk5ZWtrOU85R0l6dllFWkJtS3ZtMWNpT0ZKUExaVVlRempyUVJkWE95eVhPUVozcHZ5S0NyNDcyZ3VFRFp6SGRoVnJzZGVqcTRPTUluY0xJaWFrVlE3ZGFmOEdZUUJfSjdORkNPWDJDV3NTQW9LUXU2cUo?oc=5",
      "sum": "",
      "via": "AP News",
      "date": "2026-12-16T00:22:00Z"
     },
     {
-     "title": "Manslaughter charges have been filed over 2010 New Zealand mine explosion that killed 29, police say",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3NIek5MNHVVZWEyWWxKVjVRb19tQ2pvZ2pEakZuSkplWXZQcVVpMXFDd3pfZHR0OTA5d0JBN3RMZ0pIYjVTdDEwbkp6UkdXZjlaWE9GQWR4R01KbmlicnlWVzhBd3lQSHQ0Y2t5czRUamY5UlR4WndKZE1rN2w0cFN3QXNDQUt3Zlc4VmRIbHV1WkNNVTlMT0doQXdrMXlkb2pDS0ItcjB4dDQ?oc=5",
+     "title": "Serbia",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9nYUtlRG94Q3JkSXc3MkRyYmpVZ0xkYzJkYUE4SmRLa3NQN0VxeXpTb2ZMUWZKMDF2aDI3eC14VGJrdXc?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-16T00:18:00Z"
-    },
-    {
-     "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnlwMXpCTUFoOUdVbGJ5N0lmZlJLM2tlSTJjN3JlRmVWZGl6a01jcjVYNE5mRVlIV21IOGZCc09zc1o5ZjdsZ19TV180YWN4R2pzR2RCYmdrVWNXcmVzMlhVUTVDdU94bXQxby16OXQzQXpzLVVzdE5oTFY3aVlYaDRJS19lV0VHTkZvamtpZVRKTzdNRXAw?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-16T00:04:00Z"
+     "date": "2026-12-16T00:11:15Z"
     },
     {
      "title": "Tennessee is working to test drugs used on Christa Pike but wants supplier kept secret, lawyers says",
@@ -150,13 +248,6 @@
      "date": "2026-12-15T23:59:00Z"
     },
     {
-     "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTlEaHB6QUh2eEtoenNMRlo0M0JjZlZxb0FlYjhrd2NSWXpGaDg5eWtjM0pHR3RIYThZM1VtSzcyeDJ5Sm9kci1MMjUzWTVFeWRPMG9qLUk1ajRqMHVFODczeTFLcFJJSGpXSHI5Y0dYYUNjWTVIUmh1TjFPMXBVUkNETGlqVVdXQkVwSkk1M3dabVpSNW9vS0RCUjRBajBMN1NxUEVpZ2ZlbEU?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T23:57:00Z"
-    },
-    {
      "title": "Klarna to pay $16M after FTC says buyer protection and refunds were misleading",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOblZSdTR4ZDhfcW0zZTlsN0kyQTdxMUZFSjR5RElXV1N0c3g1dVg2NmJJZ1RWdFl5NklRZXp0WE5jcEIzRWJ2YlZvTWdib292MTMzem9NSWVpeTlSbWlGWU05OVNiVm10R1RoemR5SjFvR0dFMjZFcFVXcWhLdWswcmlKYVdBYjUwMTFldmRuM3diZkk1dGxXTnlWWGdEVXZ4T3c?oc=5",
      "sum": "",
@@ -164,11 +255,11 @@
      "date": "2026-12-15T23:49:25Z"
     },
     {
-     "title": "Olympic champ Imane Khelif wins her first pro bout, more than 2 years after Paris Games controversy",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMkFEb0o3XzRrU2ZiaTZVb0lfS3dmMlRENmoyMGtmaU9kZU40NmlWU3BDTktVMVdwYU5ZcF8ySjhydTlHeWtuTWZhbXdrLWRTbUNac0ZtWmpXZ0hUMno4NzF2MVdmY0lYdW5hTjA0b1VVTWJubnUyQUFaR0ZVV1QxT3RJUEt2dkQ0cFdEc21XZXV3T216c1dINlBRLVJRdw?oc=5",
+     "title": "US Army specialist testifies he committed no crimes in Polymarket bet on Maduro’s downfall",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYy1leU5pZXIxQ0lyUjJqWlA3RGpyamxraGNTMG55THBYUnVud0FlVk5BV2RSWXowQnJ4YkllRUlWeDgzX1FFX2hZRVQxMlpQNlZSMXg0TU9DYmlMaHBsdHBHYmtvRTFjOWVnXzRFWExjX3BKMGdNQWVZZHhLUjlVaGw4QTN0ekxBckhfSzZJLUVuc2VKbG8zLVltaWI?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-15T23:42:00Z"
+     "date": "2026-12-15T23:48:00Z"
     },
     {
      "title": "Florida couple arrested after a raccoon fatally mauls a 4-month-old girl at their daycare",
@@ -178,22 +269,8 @@
      "date": "2026-12-15T23:38:00Z"
     },
     {
-     "title": "6 people are dead in a house fire on the border between Maine and New Hampshire",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUlVU0RoanBHaWllTllRdHRaeGNTME5WbHVNUk1wQlh3NUVWVHEyQlpLUGVKWTg5cTBZbnF1YlhBZmM3dXJucnJnUTV1dXZqM0JhMHpnNUhpMlkwMV91Q3NielN1elV0NUIzZk9ySnNqbHdVSmJtV0E5dUsxQ3BhRGd3VUNfTHpGNkUweDdn?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T23:30:00Z"
-    },
-    {
      "title": "New York to install new fare gates to more subway stations after killing of Chinese chef",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUW96SU5vSF85TFk3NUtoUkZOejRiLTFyQmVrUGJubFpNVlRLMGk5SFZTcy1BR25qdmlObmxJMGQtQ0NMeUxjX01WUWtxdndGdzlCbWsxQ2poUGNBdDg2a1hkRnNwY2hqV29hWUxCdVNaTHNhX2Rwem54QVNHYTZybncwWUNjRnJPSm5waXp0ZHhWeDV3anllcg?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T23:25:00Z"
-    },
-    {
-     "title": "Man cleared in Brown shooting says university and 2 newspapers defamed him",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRDRVVHh5cWQ2SHRmVlhfNzlTYnpDNWhnNE5Jak9MTGVjX0JoM1I3MEFEcE16WnJSTmFrWUdLbC1JdWdMTFVmaDFVYmV2eDJxQm9vcVBlaVRYQ0pmQ1h2T3RYRDZKbk9CeGJKMnN2aDhFSnYxZk1NelYyZllGRWpBU1ZiejY4bmQxRE5Ucks5bVBtU00wMVpQOUc4cjc3MXJiLWlsenY2bw?oc=5",
      "sum": "",
      "via": "AP News",
      "date": "2026-12-15T23:25:00Z"
@@ -206,88 +283,11 @@
      "date": "2026-12-15T23:25:00Z"
     },
     {
-     "title": "California governor’s mass clemency bid hits a snag at the state Supreme Court",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb1dVaXZ2SkpWUkphVjFzWXVWLXdQY0FIUFFuSWwtWUdkdlN2aUpDcHk1ZjhONUtYdWEtRi1kOEpGRml4UmhHUll2bHhZSUl6ZEJ1djJpWWpwZVJBbkl0ZE5ZRlNCUU5NYWtYWWNQQzk4SFVfQ3pfbDhyNkN3aDd6Y01iRDNKM01iNmYzRjJRYndJelVqTG5peHpmOGxjWjVRRjFJVmZPZHpkQ1Q2TUdYaHVQdkZLQ3NtLWc?oc=5",
+     "title": "Need holiday cheer? There's a free 24-hour phone hotline to request your favorite carols sung live",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3VWeExORUVlcG5YbTZwMmgySFVZX3J5RTRXbHVvOFlmdFAxWTFPSlhEMXJ5ZjRqbWlsdTB2S3E2ZXVZSGEzWnVNaUdsUFRFTFB0M2dGZEwybDA5UFBieUMxM2xrdHd5M1FXMTltTWMxd19ybzdVUTdUZmlEclJTNlZRSXpwdW9BclB1Z213WGR0V01RMVhaZDAzVQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-15T23:15:00Z"
-    },
-    {
-     "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN295MFFfcXdDOGYxU2pGNk9rN1pJRENZWk9zbzVkVmNnZFlDaUFnN0JsWGVLbDlNY1dtRkV6YVpreFBXWGVRNGJIWXA5dGpDbkE2YlhGeUJWYTMyUGxmQ2tHUnJsblVBVHBZNmMtZHBFbUtreHJxNjdzQlZzM19tYlRKaFRaS0dINjdXbUJrRkRsc2hvdHgyc2kweHkzNVVlT2htUFJn?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T23:14:00Z"
-    },
-    {
-     "title": "Movie Review: A plea for the Avengers to stop assembling after the overstuffed ‘Doomsday’",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa3VvVFdCVXNwNTRmaWdvbVFQbU82Z1NraU1XMDA3M0FYMHhiR0RpZ0RXQk5oVDMybEdDT0lkZ1Vzc01RTFhZTXlWQmZoYVBjR2c3cG5zaVMxZ2dKLW1lZWZGTU1Wd3ZwN0l1N3V0UllDYVFIU1Z3R2JPNWNmcGpmSkhfR0hwdU43aEwzSnhoc1N0OEhU?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T23:00:00Z"
-    },
-    {
-     "title": "Carney rules out a bad trade deal with Trump, who says an agreement is likely but must be 'fair'",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnkteDUzaFBMN3F4MTV1cnMyM19NTDJ0OFJVU09uZ0x5N0tFaUZnQ2RNTGZ4RFpGMFV0eHRHaUdPamJTcGRZMDJEMVhJck5JVzd4eDRKRTBWNVVzVDFSaE9lanBVYl9PV0k5eXd4cnJvNXQycm5NZjdRMDBSZWpWbnNQWndSdnJKZ3ppZnRBQzk?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T22:55:00Z"
-    },
-    {
-     "title": "US government presses forward with deportations to Iran amid ongoing war",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkwxS0cyZUZHeEJKYnp1WUg0cE8wSlcyc3pEdHdnWGgtaEprQ1M2SEpzNlhsdXJfOWlhOTduSnNvMWxTSzA4ckhpTHRZUWl0MEh5TXo4RFNySDEyUG0tRTVxSmFiQUd2N1pCa1Fna040M1BOUGoySkRkY0p1eDNPczhoUzI1bGxFOWYxVFVULWpZd0ZNaG5LRnF4RQ?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T22:43:00Z"
-    },
-    {
-     "title": "Bill Gothard, influential evangelical teacher accused of sexual harassment, dies at 92",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLUpIcF9NendPOE00QXY4Ynh2bUdRYTNIY0hsM0xoWGUtOFVSZUg4MFIyNE5XWVJnMVhhcXdKY05sZ1VhemRpbG8tN2lUejdOeVVsU0VqZ09pZmQ2LTRubEcxNEZYUEY4R1pRaGlxTmdyckRTQ3FoVnZGZm1JeHRhcXBoNjhrX0g1UUMweHp4azlGUUtJLWdTYWxaNnJncUl0V3RwVGN1WjFtLTdSUzJHS1l1OTlUUQ?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T22:42:00Z"
-    },
-    {
-     "title": "Governors of Missouri and Virginia announce actions over cyberattacks on unemployment systems",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm5HQWM4U2didUFNVGhSQ0FVYzVtempyU1k3RGlNQkoxSlFXRlhrN04tV3JsVFpVdDE1cUJfNUpQcWtIZlBUQ2xCblViOHZCVXk2V2dMeWRYQWFPMEc1LV9yczRHYTk1MXNRRzVfb0dDQUs4OWp4YWtBM1lHUzZCTUdUeF9wTEI0SlBEV0NjS0liYnU4MFVJaXdWY3d2X0tKR3k4OV8wdWNYQjFtSkJjbDYySFgzM0VMb05rQWRzZzZ2QnN0?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T22:29:00Z"
-    },
-    {
-     "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkYxbFc1VzJlSEVOS2ZJajFUNkNUbFc2VlFud3BGZ2dTZjJ5QkphVUV5X1hVaHhzY1dETUcyeVdydnN6enNSVE5qQTF4UDBXam1RaFpNa2tTS1dxZWljbXozMnhtMl82amIxSjFiTXZKY2kwNHhZYWc4R2JkOV9HMHF0RWxTeDVhOVU0UkoxbUc?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T22:21:00Z"
-    },
-    {
-     "title": "Indigenous leader Chief Raoni’s body returns to Amazon village for traditional burial",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTng4MThkTGoxa0c4b3NNX1pLQUlCMjBmZGtCZ1h1ankwdnEwRU1vSlJLNVNIX2E1dS1UekNsZlA2QjdxazJpVVJ0bTZua3NpWVFSYndENGlreDV6b0Z0QnNacDVsZUJ5czYxcjVsWENoREw5aElJZGxyUU9QcndXRGZzazh0VHIwY1ZDTjV4ZllFbzdMTUtUc0RINzY3MjlNUllJOUtPWWk?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T21:54:00Z"
-    },
-    {
-     "title": "Benjamin Netanyahu",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXTllFQUh1RklaanJvME5aZjcyVWdOMW5tM0xxcV9pQTBWbExzaDJWYmdSUmZYeEpfcjQzdGhjTGlVRTZaWWcxTlRvVXZTWHJmX3g4?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T21:51:23Z"
-    },
-    {
-     "title": "Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUFVtTE1XbGVxcWRQMk1qNnh6cXJHU2lrQ2RDQnNLWEFJLVhfZ1k4bnJxbHZ4dV9PLTU1SU1ncUY5c0Zxa1ZNVzRWZXU3RFM2WGRrcTVOcF9kSmpDUGR3aXhNYlBRRnF1eWZBaEV6TFZRRUR5Y3FCbGJnaGdkcC00ZXZzb1JBMnJpOXcyN09YUDZIMU9jejFSVDZTNmRiVW9NenNSbUk4ZU5Gdw?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T21:44:00Z"
-    },
-    {
-     "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUk4ZHhfOGFCcG5ncmd5Yl8wcVA3cmZoOFVfcVlGa2lVVWlfTFN5UHZ0U3NGNTVDMDJtMlpad0FfZXJ4WUVZTnQxZ3J6WWQyajc0LUY3QVhCaWVCVHlvU3VVZFl0b09UY3BRT21FV2RjTE8tdEdncFhlUmk0WHZPaVdTZndNNXd0WDR3SC01Mm9paGs?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-15T21:37:00Z"
+     "date": "2026-12-15T23:23:00Z"
     }
    ]
   },
@@ -298,179 +298,179 @@
    "error": null,
    "items": [
     {
-     "title": "Vail's proxy fight with hedge fund Oasis drags on, legal challenge likely",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGNHTGlGc0VteVJOWUhzbjlWYmlfeEVHMV90M3Z4Sl9HSVZhd1NMNnBCRDB3bndaMWVtVnNmal9yV1BRQm9Fa1RMYnk1TXdDRlMzM09oSEJCTzhQZE1xSXRKdS04a1NPNEFGdVp0TjJoYkNPRV9JSEpkUWozTFYwYUhVRUl0cW5KM2JpMUsyWEhtODBsWXVEMU5ucUFuT3RPZFM3V2pmajdLV0hGZEs5bVAyTXZJOUd2Sy1MWjhvMEI?oc=5",
+     "title": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX09PUVhLMVZhUjgtdk1ldDdFSVQ4cU9BMU9PbVFtcjJaQjVIT1JWaHNPNUZuLWlSRlhSSUpJR0ZtSkdFSHVwMmltUEhKc250b0tOTFdmMmpmN05VdEpmNlpXZWFuSF9XLWUtU3hGanhRY2lHVWUwN21zbUVxTFlKMHdoYnJmMnpuUjh1Y08xY25jS3RJLU9EMUxxZmd4dnhRUV9fQUVn?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T03:38:48Z"
+     "date": "2026-12-16T08:42:13Z"
     },
     {
-     "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU25kOXJEV2YzV2xzRGxqOVZBWjFIWUwyOE10VXo3TzdSY3JMMlRyOTRtZUNTTElmX0Z3amptdm4ybFhwaUZUeHh3SDFFbU9KVWg3UWl2cHRhU3ZsdzdKdTdpQ2lNVGEzaUpPYVR0RFdtd2R5c1pSNTk5RHNLX0EwNHpicENOaUxUYXlCbGtvcFF5dmFuck1ZQk1nYWJ4WDd5RnVFbGRxUXdFczNycFE?oc=5",
+     "title": "Oil rebounds slightly but remains near four-month lows",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T03:29:19Z"
+     "date": "2026-12-16T08:41:14Z"
     },
     {
-     "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+     "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T03:13:54Z"
+     "date": "2026-12-16T08:12:46Z"
     },
     {
-     "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+     "title": "India coal mine blast death toll rises to 18, survivors unlikely",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T03:13:34Z"
+     "date": "2026-12-16T07:49:00Z"
     },
     {
-     "title": "Trump, Xi and Europeans differ over global AI rules",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+     "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T03:05:47Z"
+     "date": "2026-12-16T07:44:19Z"
     },
     {
-     "title": "US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUC04QWRCSG5DakhqMTctV1BLbWRSQzBtdE1OamNYQzJmWnpqWmp4MlVLRHR4Z1VqNVc4VEp4VFlfbWhSdnhuc2RjcEV6a2RodXU0aTV3c21sQmg2Smw1OExGWFRaUHhoN3h2MGRqVGg5WlRzUjhQeTU1dUcyLVZlTlhXdDFZUjJLWm9pYUhaNTJCeTJNOF9uTk9ieEJlU0d3?oc=5",
+     "title": "Indonesia central bank hikes rates again to defend rupiah",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T03:02:35Z"
+     "date": "2026-12-16T07:36:26Z"
     },
     {
-     "title": "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
+     "title": "China enters 2027 with upper hand as US trade tensions rumble on",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdFVG9ram1mLVBaOVQ2b1RBd2g4YkRLSFR6VzhNMklHU1gzSXBneVl3Q19jWS1ISUFnSXNfTzFqWG1iME9yS0h4WDBYZUVLYVhIbHFzTmhrei0xX0VSWjdVV1M4NHNNcy1EUVM1a0FTUm8tSDBKZWExSGdmU3B4M3NUM3FsQkJjRVNQME56NzVUc0JsZUp4QlMzbGNHd1dVV3ZZYy11NXFFdw?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T02:35:52Z"
+     "date": "2026-12-16T07:05:29Z"
+    },
+    {
+     "title": "EXCLUSIVE: Firms linked to US-blacklisted Inspur shipped $4 billion in servers to ByteDance, records show",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEJPNzhkaF9XWFFDQXQ0R1JBcDZPS0tudV9JOGZpcTJlLXRRb21jM1lmYWRsbFlXR1UxZUlFZjQ3czhnR3ZFOTFTdHdXQUdfMFVBQW56R1UySXJlNDJGVXk0cXBpcXhXWnQ5UFNhODJiOXhfRDB1SXNBdFByZHZhaENCanVJWE9nMFlMUThfMFNoSXFFMzdjdFNEX1dvREJWX3BtMkJ0dXVXX19JZHBBSEFTeGVmNUo3UlN4OEViZw?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-16T07:04:39Z"
+    },
+    {
+     "title": "UK's Burnham to extend BBC licence fee to all households at lower rate",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWWRlNEZTNng0b3ZCTm9IbWwtRE1OLWc5MVcxSnY3dVNISlFWVy1FcnlpbUdkb0N2dnJZSGpFd2gzVjJHaW4yTU5BeUVVLUdXN2M3QmstOEViU0tMRWNnUl84dkpQZGpOeUh5X2NhMldIMzhscUJqMl96cUFDRERkVHVkcU44RGRPUnVhZGo5UDBvX1loMjlxakRGLWNHRDNl?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-16T06:58:11Z"
     },
     {
      "title": "Gold slips on Fed rate-hike bets",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T02:10:54Z"
+     "date": "2026-12-16T06:55:18Z"
     },
     {
-     "title": "Oil prices edge higher on US inventory draw",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+     "title": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpPd1o3TjJKSVlhZm9Ycl92VHdfYXZYcGlwcW5hcDg0T3VUbVE4NHZ6VXRRNjRsUmd0WTN3ODVkNzhmVjdzMV9FbFl0dWdFNEN4NlRnRWVNWjA5SC1uRG5mb29ZYkVZUkY0TkllQ0x5YlRJbVVaMTg4Q3VmMlhPRXFlel96WXEyWHZ1T3JLcUJ0amFCc04ydHF1MU9maGxVZWhrNVBtSl9EUQ?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T02:05:45Z"
+     "date": "2026-12-16T06:53:20Z"
     },
     {
-     "title": "Bombardier's Montreal workers approve five-year deal after two rejections",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONF82bnBrWC0teXRDV2ZCV0dxa0FfNmNza1FRc014dkU5MThIU2dkbnVPejdoNG45eFUtOUU0aXVsdlIzNzlaQ1o2aVhQeXZmYURkOVpkYTNiM000YmNtdG00RnJ4NThRS1AwUVBvVGlEZEhEX0o1U2Q1aDNNS3FncEtSS21XU0tCanR0dC10SlBkandBNXJxQ0VpRUNETElfS05IVTlPeDdIOWVwYWJtYnB6Z0JkWE9VX2JBSy1EUFRCRXBkVHE0aFltNA?oc=5",
+     "title": "Dollar advances against yen and Aussie as rate hikes loom",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T01:21:44Z"
+     "date": "2026-12-16T06:48:52Z"
     },
     {
-     "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
+     "title": "Asian stocks struggle as worries over AI, US rates sap sentiment",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T01:17:47Z"
+     "date": "2026-12-16T06:43:14Z"
     },
     {
-     "title": "US Supreme Court denies female high school wrestler's bid to avoid transgender opponents",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNajBrTGJLeEloTnFrcGkwS3VyRVRBMDZTM09DVEg1MWttSTZaNGZjY0lwTWwtLUwwT0pRUU0wNWEtVU5fV3p4UVNaV2JmeXBVM1ZXR3otWmg4TVZJMVl4S1lLX21wLThxRk1CTElsbmdZc25Jb1o0djIyQTVncEdVZk1ROXlPLXVFelRXemd0SXEwR3plV2xZSjBRa2pzMjB5a0EyOV96VlUyZUs2dlFHWTFqMlBxMmt2Z0VXRHhxZnY0OG5SR3c?oc=5",
+     "title": "EU's Starlink rival to offer alternative to Starshield, Eutelsat CEO says",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVgzVVpEb2h5QTVYeTc2TDduU1Z0U1F3Z2tvcmg4LVNEcjZ1REtYVHNkUU81VjhXMDh0STBvTUlvU21nTHByLVNmLU9yQVNEc2RXeFVsTVRWSHlGb1RyUHhOamhNdG54LWVneFVOWWtMX3ZzWk1KTnd3ZXBsQWV3cFlSMVRGSnozN2lzWnIzdTZCMFdEdmpJbHF5bGYxRHpadGRaVWxiQVRfeEp1NjIxRG1Sd1gyYlljWk1fZGl2dktWQQ?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T01:06:13Z"
+     "date": "2026-12-16T06:36:41Z"
     },
     {
-     "title": "Australia's Universal Store reports cyber breach involving customer, employee data",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWUhFMkh2NXFUVHFNY19pazJUMHFGZjFRQUNaUTYyelBmU2FDeDJUbkxCRUtJSjZYNWxUUXJoMnBZWVpqOXRNZEZaQXVJUnVLZmFjT2lRT1czbU1hZ2FvTUdDdVkxZWsza0ZGRG5xN3h0bTk5bkN3VjdiWG96VUNzNlhzd2JieEJ5SWg1b203LTc2a0JqVHRkQjBsN25qWERCTUVzMzZ5ZXN3ZUlUWlNpWGd2Y0h2aExKMjZmb0ZkcDZDVzljcFk5bFpQT1Zldw?oc=5",
+     "title": "Australia's Woolworths delays online shopping restart until 2027 after cyberattacks",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T00:55:44Z"
+     "date": "2026-12-16T06:27:44Z"
     },
     {
-     "title": "Oracle jumps but US stocks close down as energy shares weigh",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
+     "title": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T00:55:21Z"
+     "date": "2026-12-16T06:09:03Z"
     },
     {
-     "title": "Man faces 29 manslaughter charges over 2010 New Zealand mining disaster",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOXFpTGp2ckJBQnlycUJoZmZFRlNMaklzRUEwRmVyNVNXT2NtSDBOd3Zjdk5McFQ0Y3V2N0padTZMVHRzRElnV1ZxWmlmNTROZGxyNHhaRHhKUnM3MVJHVmJxRFhPV19SQzBoSUY4UmdJWHJuWnp0bVRZS29DQUY5U0lreklYanRSTzV3RUlneTd4dWdYZUQtcnhQTEpDYnRsdmpRT1J5RlZiNU03Z0ZjNnBKVUVqdE9vaE96eERUYVdzOWY0?oc=5",
+     "title": "Treasury curve flattens, but economic message remains unclear",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlV2MzF5eXdnV1ZsSkxWR0liN0loUEFGN1VsUUJBM01nWHZkRlFTcVJ6cXhRMUpRcUJXSHAzdzBuTWlqQ1VRUEdLSnUyakhwSGhKcU5ZZmRjbnB3QjJVNll0VXlYNlYyLTVKNnVQUDU0bmdZUURIRFU5VGRxTVZuMFNOcjVsVmdIajZuRHJMbFhJUUZPZm1KalV6QXFPaGpxamNv?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T00:37:04Z"
+     "date": "2026-12-16T06:03:45Z"
     },
     {
-     "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
+     "title": "'Incapacitating pain': French women report tear gas disrupts menstrual cycles",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZW5fUjRmWERlR3JwRWJSYVNhaTdvTGlTRUE5RXYxN09EaFlqelBLM1hNd3MwUTZES0h6UENnX1hxbTZMQnF0eldyV0E1eDAtcm9mTDB5bHF4c1ROdGtXWDBYMFZwLVEydmxITlNhWlNpVTVaZGItT2NjUHZqRjhvbERUcjVMSmVlWDgxdmxWQlM4SldUc1pFSks3Y3FKbkZvZndXUThaTjNXNkxrNVJ6Z3p0d0N5UjQyNkJhbG4xdEZxbW1qSFBHNVBPd3k4b3dOMFBfeFVycUNKZXFtVzc0?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T00:33:13Z"
+     "date": "2026-12-16T05:54:00Z"
     },
     {
-     "title": "UK's Sainsbury's says customer data exposed in cyberattack",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWR0dmk2cnh1X2lCekMyRXJ3dGY2bHVpOFZiTXM2cjMxVlN1MFBoczVISDM0WEMwRmw4cmdlNUNsR0ViQV94QUdhYnA5SGlzNW9mVVVKUnVSbUlkbmRSLW0tZEVOWXVmQ1dMNkhoTkk1YmRjTHdtLUdhOTJfN2tmaTdIMmktRG1xb3V1aU5xcW1oMGNXNzZ0SGo1R0dNaW1HVXFxTDVib0VXUQ?oc=5",
+     "title": "How a 'low-wage trap' feeds anger in protest-hit France",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmxWYUVNWUZ3Y19aTFBiSVZBREh5cUVKT0hzUkI4WkJhQnh1eExncnp5Tm5POW40N1kzR3RfbjlRcEVZVWVYRzRGbXdtRVJkendfWGRmN1hucGdrZ19DS05jcm9TandMZTRHVmdab0Zwa1FpQ19VSmllR0NWVHNCZ0tZMlNaTDdObnFsREU1ZDRJMGV2TGo0d0M0MTNpUHl0LXRsb09xYmVweGM?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T00:28:28Z"
+     "date": "2026-12-16T05:51:33Z"
     },
     {
-     "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN19RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5",
+     "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T00:25:39Z"
+     "date": "2026-12-16T05:50:35Z"
     },
     {
-     "title": "Explainer: What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+     "title": "Morning Bid: Santa rally? Don't think he got the memo",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwRTE3bU1HeEFjTThHLXdCZVR1SzgxUC1HUEJLallLTWVpTllyd1R6Q20ySjlUUU5zX19wUDZFZVFJUkM1cWFsQzR1eGRUc1BRTjhnT1VlQVZSNms5OUJYQll0cXhBckJvN2hYbEFQbXhRdV9qSUgwWGRvRm1nTU0?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T00:17:31Z"
+     "date": "2026-12-16T05:36:24Z"
     },
     {
-     "title": "Volvo Cars in talks with Geely Holding for two of its plants",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX09Hb3F4cGFQMENONEo0NHhkamdGQk96ZDdWSV9QWklxQmx3cm1zNUcyUGY0THJPZjFzaGRDbmNGSDIwR3hPdVBLaGtQYXFPejczSXoxM1dOYUlLQnl2NHFMRmxvQXEzS0dMcWdTLWNnQ0FzVXlyQUdoWjRXSDB4alFOS2ZfZlNiWnNJSTJfY0tfWUdpTF84Nm1tMlpxT3RqRXc?oc=5",
+     "title": "Democrats gear up for confrontation with Trump over pardons, corruption",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUE5XbWhVekt2VUJSeE0wVXd6QkQ2UVN5TjFjbjR4TzNsTnBwdzZOUzhtNDZkdFFYczJNMjA3NFNBX1hZQ3BjeXk2TU90cUNqX3BkVlNfZjhMREhnSXg2bE5HQ28wbTdHVkxCM3MzR2VxY0tYaTlEd1poc2pKQ0RNWXRSNkZnU1QxS3c4bGhSbmFFVXM4SVBBNzhQTUlrclowbFVNX2NycVNfN1dCWEVpYzJFRm1qcC02amtr?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T00:06:36Z"
+     "date": "2026-12-16T05:22:58Z"
     },
     {
-     "title": "World leaders chart own course, expose rifts with Trump at G20",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+     "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU25kOXJEV2YzV2xzRGxqOVZBWjFIWUwyOE10VXo3TzdSY3JMMlRyOTRtZUNTTElmX0Z3amptdm4ybFhwaUZUeHh3SDFFbU9KVWg3UWl2cHRhU3ZsdzdKdTdpQ2lNVGEzaUpPYVR0RFdtd2R5c1pSNTk5RHNLX0EwNHpicENOaUxUYXlCbGtvcFF5dmFuck1ZQk1nYWJ4WDd5RnVFbGRxUXdFczNycFE?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T00:05:33Z"
+     "date": "2026-12-16T05:17:22Z"
     },
     {
-     "title": "Grail's Galleri becomes first multi-cancer blood test to win US approval",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTJYcUU4bzFfWHF4RmxLRTdpMV9JTzdpTnBPam9wRlVISVRSZ2M4LWhjcGJzZjh6SmJwZTFKVU5HcW5MS3JYMFdfNVIzV21XdnpHUkNfd3BkWk9xZUNrZTBOelBpN2pyTlpKRkRxcTd0QXpmNDdVdk55TEN6b3FXdFJEdjBFUW9Zd3draGxxbnNGWWxiSkIwWFFfRnRRSG5YVktmTURzSnJHVnlqTzB4N3ZYcw?oc=5",
+     "title": "US-style activism bears fruit at UK companies as investors push for change",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmFlTFEtYmZ6bkhZVjYtazBxd0FUeDIzWXFUc2hacEliRTVNQzlvVTlVOGItU01rOGo5a21aOUFfcUEtWGdiWVRPT1JQOHkzck9rNVJUbzBnQzIxLU5hTGRmOWNpR0phVEV4X08xdkR1OWpoNFpBdmE4T0kyMF8wQnhVNGZSQ3V6czEzS1lfc3QzSnFsY01IbXI3c2I4YTQ3MlFiYWJ2SzNYaHVBd3dpZGVRMWJLS09NV3luZw?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-16T00:04:13Z"
-    },
-    {
-     "title": "Grand jury rejects Trump DOJ move to charge Comey over alleged leak, source says",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFpNVWh3UzRiZG5IcnJUX29jZDlqWnRTemowdXZ1cHNOTTRwbHR6RXpUUG1yaFZ0LVEwNHQzTURCRURvVzVBMllHWTFlRXFtMi1BVTdzbTI5N0NLcHNOY0VEMTR3NGU0SkhmV18wWFhVQ1NGNzlUOGhJcHQyY0Y3STUtUEpGa2YzcHBuTzRwWnZEXzFBM2lUaTEzZ1diOU10OUMwSGVoeHRyWmdHcjJfeWVUazhVUQ?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-15T23:57:14Z"
-    },
-    {
-     "title": "Stocks fall with energy shares, US Treasury yields dip",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-15T23:55:11Z"
+     "date": "2026-12-16T05:08:40Z"
     },
     {
      "title": "Trump says he spoke to China's Xi about Nvidia's Huang",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXBsSnZveWZtOFk3NzFlQ1NHbkFKWElER2VIZHE0MXgtRC01ZGtiaVdOLUc5NUZvTENiWTlSdDM0T2FlbklxTTNyaVpLbEhFSjk4VU40OXZoVnZsV0FqXzJrZjJnVmxIN1B1czVhUk9oV2dRSU9vRWhiT2ZnZVFOSE9Ha0VuVjN5ekdUOUNoT2NkNllzbm9RR2JsXzZzUQ?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-15T23:47:07Z"
+     "date": "2026-12-16T05:04:06Z"
     }
    ]
   },
@@ -480,6 +480,13 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+     "sum": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+     "via": "",
+     "date": "2026-12-16T06:48:18Z"
+    },
     {
      "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
      "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
@@ -542,13 +549,6 @@
      "sum": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
      "via": "",
      "date": "2026-12-15T11:11:00Z"
-    },
-    {
-     "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-     "sum": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-     "via": "",
-     "date": "2026-12-15T10:16:20Z"
     }
    ]
   },
@@ -606,20 +606,6 @@
      "sum": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three s…",
      "via": "",
      "date": "2026-12-15T08:38:01Z"
-    },
-    {
-     "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
-     "sum": "The White House held an extraordinary \"hearing\" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a \"kangaroo court.\"",
-     "via": "",
-     "date": "2026-12-14T23:47:09Z"
-    },
-    {
-     "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-     "sum": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.",
-     "via": "",
-     "date": "2026-12-14T22:01:23Z"
     }
    ]
   },
@@ -747,7 +733,14 @@
      "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
      "sum": "Trump said at the end of the G20 Summit that he believes Putin wants to make a deal to end the war in Ukraine but Zelenskyy doesn't.",
      "via": "",
-     "date": "2026-12-16T02:15:57Z"
+     "date": "2026-12-16T04:38:24Z"
+    },
+    {
+     "title": "US plans to send additional troops to Guantanamo Bay for exercises: Sources",
+     "url": "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713",
+     "sum": "The planned move comes amid an ongoing U.S. pressure campaign against Cuba.",
+     "via": "",
+     "date": "2026-12-16T04:26:47Z"
     },
     {
      "title": "WATCH: Chilling video shows deadly road rage confrontation in San Francisco",
@@ -776,13 +769,6 @@
      "sum": "For the second time in a week, the House failed to advance the National Defense Authorization Act as four Republicans voted with Democrats.",
      "via": "",
      "date": "2026-12-16T00:14:05Z"
-    },
-    {
-     "title": "No charges filed in fatal shooting of teen camping with friends: Sheriff",
-     "url": "https://abcnews.com/US/charges-filed-fatal-shooting-teen-camping-friends-sheriff/story?id=138953794",
-     "sum": "Carey Washington \"Wash\" Vinson, 19, was struck by a round fired across the Blackwater River in Santa Rosa County while camping with friends on Nov. 22, authorities said.",
-     "via": "",
-     "date": "2026-12-15T23:29:52Z"
     },
     {
      "title": "Judge dismisses classified leaks charges against former FBI Director James Comey",
@@ -856,11 +842,18 @@
    "error": null,
    "items": [
     {
+     "title": "Child sexual abuse charges refiled against actor Timothy Busfield",
+     "url": "https://www.cbsnews.com/news/timothy-busfield-child-sexual-abuse-charges-refiled-new-mexico/",
+     "sum": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield about two months after similar charges were dismissed by a judge.",
+     "via": "",
+     "date": "2026-12-16T05:02:25Z"
+    },
+    {
      "title": "2 hurt after hammer attack in NYC subway station, police say",
      "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
      "sum": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
      "via": "",
-     "date": "2026-12-16T02:52:43Z"
+     "date": "2026-12-16T04:18:00Z"
     },
     {
      "title": "Border Patrol agent charged with murder in Alex Pretti's death",
@@ -952,13 +945,6 @@
      "sum": "Changes to Medicaid, including more frequent eligibility checks and new work requirements, go into effect in January 2027. CBS News' Megan Cerullo explains.",
      "via": "",
      "date": "2026-12-16T00:44:57Z"
-    },
-    {
-     "title": "Morgan State University offers 10-year-old pre-admission after he became its youngest donor",
-     "url": "https://www.cbsnews.com/video/morgan-state-university-offers-10-year-old-pre-admission-became-youngest-donor/",
-     "sum": "A 10-year-old kid from Baltimore had such a good time at the Morgan State University math and science camp that he's been donating 20% of his allowance to help it grow. Now, the school is offering hi…",
-     "via": "",
-     "date": "2026-12-16T00:42:30Z"
     }
    ]
   },
@@ -981,20 +967,6 @@
      "sum": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
      "via": "",
      "date": "2026-12-15T10:00:00Z"
-    },
-    {
-     "title": "How a company with ties to Donald Trump Jr received millions in federal money",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6071908/how-a-company-with-ties-to-donald-trump-jr-received-millions-in-federal-money",
-     "sum": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
-     "via": "",
-     "date": "2026-12-14T23:25:08Z"
-    },
-    {
-     "title": "Trump's Truth Social venture is merging with a nuclear fusion company",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6071901/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company",
-     "sum": "Trump Media is on the verge of merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – whether in Wall Street or in nuclear fusion – seem to understand.",
-     "via": "",
-     "date": "2026-12-14T23:18:44Z"
     }
    ]
   },
@@ -1005,18 +977,39 @@
    "error": null,
    "items": [
     {
+     "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+     "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+     "sum": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+     "via": "",
+     "date": "2026-12-16T07:58:06Z"
+    },
+    {
+     "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+     "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+     "sum": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
+     "via": "",
+     "date": "2026-12-16T07:34:44Z"
+    },
+    {
+     "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+     "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+     "sum": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
+     "via": "",
+     "date": "2026-12-16T07:26:47Z"
+    },
+    {
+     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+     "sum": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+     "via": "",
+     "date": "2026-12-16T07:25:17Z"
+    },
+    {
      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
      "sum": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
      "via": "",
      "date": "2026-12-16T03:40:23Z"
-    },
-    {
-     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-     "sum": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-     "via": "",
-     "date": "2026-12-16T02:54:29Z"
     },
     {
      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -1087,27 +1080,6 @@
      "sum": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
      "via": "",
      "date": "2026-12-15T20:25:57Z"
-    },
-    {
-     "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-     "url": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
-     "sum": "Julia Spina compares Apple’s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor.",
-     "via": "",
-     "date": "2026-12-15T20:10:10Z"
-    },
-    {
-     "title": "How falling oil prices can take pressure off the Fed and help stocks",
-     "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
-     "sum": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-     "via": "",
-     "date": "2026-12-15T19:55:58Z"
-    },
-    {
-     "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-     "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-     "sum": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
-     "via": "",
-     "date": "2026-12-15T19:25:23Z"
     }
    ]
   },
@@ -1154,6 +1126,34 @@
    "error": null,
    "items": [
     {
+     "title": "Mortgage rates today, Dec. 16, 2026: Rates seem to be slowly inching down",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmNFRqcldDSnViNjRXbmd5Wm9Xb05qaUVNYmttSlplRkdjblBpa013MzAyZGZvaG92d2FwUjVmVWpuaDFscWN6Q0FYZG9DM3hiRmpTUmN4UlRhUmkxWWdmS3dPSXJkLWlhV3NpUlJQdw?oc=5",
+     "sum": "",
+     "via": "Fortune",
+     "date": "2026-12-16T08:01:00Z"
+    },
+    {
+     "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+     "sum": "",
+     "via": "NerdWallet",
+     "date": "2026-12-16T07:33:23Z"
+    },
+    {
+     "title": "EU household gas prices could rise further in 2027 - Institute for Energy Economics and Financial Analysis (IEEFA)",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzJDbWU0Zmc5QXpmV3dyRTQ3MzY4YkhTY3QtWVAwdUszQlA1czdWYVRocllsQTkwYXpvWXF2bkNWU3ZjYUxqMjhkbGtXenFELUMtemw0TlVLbDJfRXJPaHYzMHl2dThHNklUT2pmTkpEZGxsaXN2cXZxeUFPU2pFZw?oc=5",
+     "sum": "",
+     "via": "Institute for Energy Economics and Financial Analysis (IEEF…",
+     "date": "2026-12-16T05:00:25Z"
+    },
+    {
+     "title": "Olean gas prices dip below $4 as NY average falls 9 cents",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeUUyaXVkaU5iTDV4QzZfTG9LMjlCOEVDVFc4YWtqSU9wMXBVRGozbDRkUFNHMVBOb0hXbG9ZeUtRZzRZXzcxRGFYV2wzX3BVUWRUZjAwRGh5dGxjeXV2ZTNoWlVzWDFmNUhFQ2NCSEtaZlJSQkhJb05rNmJDVXlVNzZmSHh5aU5mWHlUdTRZOWczVm50S0RR?oc=5",
+     "sum": "",
+     "via": "Olean Times Herald",
+     "date": "2026-12-16T03:07:33Z"
+    },
+    {
      "title": "Gas Prices Fall, But Food and Housing Costs Stay High",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORy1rODlaeXZ4UlN5ZWhhM0kxSUVmOENBa3UzX1JrNjFqaWJHLUp2em5TeWxlZ3NwTXpTOFoyRVJhLXE4VVRlalc5cWpYUEtmX2E4TFRKMXkwMUpqVWhUa2dQREpTMGJjS2FlSXF5aTNzU09IQXdvX3lLV294OXFwS0ZhMGVZV3JZNkNHZ05RNDBHMUg1dEtEZlFsWDQwR1AtRXdiWWQwTmNxcVZUVVNQb25hSEktZXMtY2tXSi13?oc=5",
      "sum": "",
@@ -1194,34 +1194,6 @@
      "sum": "",
      "via": "CBS News",
      "date": "2026-12-16T01:10:00Z"
-    },
-    {
-     "title": "Federal lawsuit accuses Kwik Trip of inflating Midwest gas prices",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNmtiWmZnZ1h6cjRncjgwS21UdXFOMDlUMVA5V09IaXlDcUJqUVpqUmdjQkVCZHQtTWd1UmVraHlHQlhVSk54V3FYMXp0Yjl3UGN5c2toWUtXajRJYTQ3ekFkNndIWGg5T0Zha2tYOXVESXFIaVVNcUxXbWd6c2RQbjUzU1hZMmlUcVlVdloxZXhPNEVON3RSS2VTaFhXckxRTVhaZnNfbmRlY0lUbjlUTlAwRndTLWgyVGlkQTltQWxtbl8tN0gyZFRMRzltbEFpM0V1RkRjdw?oc=5",
-     "sum": "",
-     "via": "WXOW",
-     "date": "2026-12-16T00:34:00Z"
-    },
-    {
-     "title": "Kwik Trip part of lawsuit alleging they use AI to manipulate gas prices",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc2R0UEdrWHFVTWtBcldHbWd3eDRHX2lURlBNQmVhMEhxQ3d0YlhIam5DcjFnd0dIZXFsNGZZb3g3S2VkY1RfT3FpV1BLNGlKZzlfVmdxbkVqNnozQ1ZfWWkyeHp2eFZ4QjhrM1poWDdkOHFRNDJPamI3XzdFRl9wR0pfX1hXeTlpOGN5d0RuSlJ1WlM2TzlBMlVGb2FQSWtKVHRZcTZ3NA?oc=5",
-     "sum": "",
-     "via": "WSAW",
-     "date": "2026-12-16T00:27:00Z"
-    },
-    {
-     "title": "Evaluating Gas Market Dynamics and Their Impacts on Power Prices",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOWRfYjZlczVkTDU5QV81QjNTWjRUQWZ1VjBiQTNaUFp6Q0ljcEdaSjNPSXdxT2FQVDVTNjhQQlVTMmVFbW9KcU9TeG5wTjhua2lLYV9QbWhqLTZqTVhlNkk0bkZEX3c2YlpsZ3RfaU50MVdKLWluazdHSmpWNFRFTjU2SmNYanpyakFuanhxaUZCeEE?oc=5",
-     "sum": "",
-     "via": "RTO Insider",
-     "date": "2026-12-16T00:26:03Z"
-    },
-    {
-     "title": "Federal lawsuit accuses Kwik Trip of inflating Midwest gas prices",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQTJoTklqcUU3NHJoTUJ5OWk2RUl2dEh4NG9CY1UxMDdFbklVaWEwM1pNQVlIUHI1Mm5ybG1YTUxpRkEyR0FSVmt6Ukg1V25yb2VxTnd6ZjF4MTZqU2NyUW9neC1KTUdfNjlFaE5CZ21Lc1dNQm1BcFozRDA2ZmlfWncxNFU0emlSOThfOHc2UEVwVGdMS2pQX2NEa1NsS08tNU16NldWOUR3bWplNk56QWRnc09ETDY0OXlMVVBrX1NmQ0VnNkdvekN2SXZGSVdSZUh0Y2k1ZEE3NlU5VDRqUjVHbFQtZw?oc=5",
-     "sum": "",
-     "via": "WQOW",
-     "date": "2026-12-15T23:53:37Z"
     }
    ]
   },
@@ -1236,7 +1208,14 @@
      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
      "sum": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
      "via": "",
-     "date": "2026-12-16T02:34:59Z"
+     "date": "2026-12-16T05:53:15Z"
+    },
+    {
+     "title": "Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion",
+     "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+     "sum": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+     "via": "",
+     "date": "2026-12-16T04:54:22Z"
     },
     {
      "title": "G20 exposes rifts between Trump and allies on Russia",
@@ -1328,13 +1307,6 @@
      "sum": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
      "via": "",
      "date": "2026-12-15T14:46:47Z"
-    },
-    {
-     "title": "Three people injured after planes clip tails at JFK airport in New York",
-     "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-     "sum": "Authorities say three people received minor injuries and that the airport is running as normal.",
-     "via": "",
-     "date": "2026-12-15T12:51:18Z"
     }
    ]
   },
@@ -1345,88 +1317,88 @@
    "error": null,
    "items": [
     {
-     "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
-     "url": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
-     "sum": "Imane Khelif defeats Elsa Hemat by technical knockout in ⁠⁠the sixth and final two-minute round in Paris.",
+     "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+     "sum": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
      "via": "",
-     "date": "2026-12-16T03:24:06Z"
+     "date": "2026-12-16T08:17:07Z"
     },
     {
-     "title": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
-     "url": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
-     "sum": "Muslim Congresswoman Ilhan Omar says the Milwaukee mosque shooter had sent her death threats.",
+     "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
+     "url": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
+     "sum": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
      "via": "",
-     "date": "2026-12-16T03:06:25Z"
+     "date": "2026-12-16T08:01:55Z"
     },
     {
-     "title": "US Border Patrol agent charged with murder of Alex Pretti",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
-     "sum": "US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead.",
+     "title": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+     "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
+     "sum": "Sirikit's remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
      "via": "",
-     "date": "2026-12-16T02:56:01Z"
+     "date": "2026-12-16T07:54:11Z"
     },
     {
-     "title": "Barcelona team bus attacked by Zaragoza fans",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss",
-     "sum": "Real Zaragoza fans pelted FC Barcelona’s team bus with bottles and cans ahead of a Copa del Rey clash in Spain.",
+     "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
+     "url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
+     "sum": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
      "via": "",
-     "date": "2026-12-16T02:37:15Z"
+     "date": "2026-12-16T07:52:47Z"
     },
     {
-     "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-     "sum": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
+     "title": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
+     "url": "https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable?traffic_source=rss",
+     "sum": "Thousands of Bengali-origin Muslims have been displaced amid an intensified eviction drive in the past several months.",
      "via": "",
-     "date": "2026-12-16T02:09:22Z"
+     "date": "2026-12-16T07:52:08Z"
     },
     {
-     "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
-     "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss",
-     "sum": "Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.",
+     "title": "AI is opening a new frontier of exploitation in the Global South",
+     "url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
+     "sum": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations.",
      "via": "",
-     "date": "2026-12-16T02:07:14Z"
+     "date": "2026-12-16T07:32:30Z"
     },
     {
-     "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
-     "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
-     "sum": "The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.",
+     "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
+     "sum": "US president takes centre stage in G20 photo, flanked by China's Xi and Turkiye's Erdogan.",
      "via": "",
-     "date": "2026-12-16T01:56:16Z"
+     "date": "2026-12-16T07:24:57Z"
     },
     {
-     "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-     "sum": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
+     "title": "Should AI be shaped by faith?",
+     "url": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
+     "sum": "",
      "via": "",
-     "date": "2026-12-16T01:35:40Z"
+     "date": "2026-12-16T07:12:22Z"
     },
     {
-     "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
-     "url": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
-     "sum": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
+     "title": "India coal mine blast death toll rises to 18",
+     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+     "sum": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.",
      "via": "",
-     "date": "2026-12-16T00:55:37Z"
+     "date": "2026-12-16T06:55:11Z"
     },
     {
-     "title": "Former Spanish interior minister sentenced to 12 years in corruption case",
-     "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
-     "sum": "Jorge Fernandez Diaz and his deputy were convicted of revealing secrets, a cover-up and embezzling public funds.",
+     "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+     "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+     "sum": "Prime Minister Anthony Albanese calls a virtual meeting of state and federal leaders next week to discuss the breaches.",
      "via": "",
-     "date": "2026-12-16T00:32:03Z"
+     "date": "2026-12-16T06:40:21Z"
     },
     {
-     "title": "How is Sudan’s war testing regional alliances?",
-     "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
-     "sum": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
+     "title": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
+     "sum": "In the post-war ruins, al-Awja residents hope to rebuild their homes, reclaim memories, and restore their town.",
      "via": "",
-     "date": "2026-12-16T00:11:02Z"
+     "date": "2026-12-16T06:25:22Z"
     },
     {
-     "title": "Apartment evictions spark violent clashes in Berlin",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
-     "sum": "German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.",
+     "title": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
+     "sum": "Algerian Olympic boxing champion Imane Khelif has won her first professional fight.",
      "via": "",
-     "date": "2026-12-16T00:02:33Z"
+     "date": "2026-12-16T06:16:31Z"
     }
    ]
   },
@@ -1643,6 +1615,13 @@
    "error": null,
    "items": [
     {
+     "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+     "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+     "sum": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+     "via": "",
+     "date": "2026-12-16T06:45:18Z"
+    },
+    {
      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
      "sum": "Muse app will be available only on iOS in India at launch",
@@ -1718,13 +1697,6 @@
      "sum": "The fund will value Stripe at $159 billion.",
      "via": "",
      "date": "2026-12-15T18:44:04Z"
-    },
-    {
-     "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-     "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-     "sum": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
-     "via": "",
-     "date": "2026-12-15T17:25:56Z"
     }
    ]
   },
@@ -1734,6 +1706,20 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "Scientists discover the brain’s secret weapon against cancer",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+     "sum": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth,…",
+     "via": "",
+     "date": "2026-12-16T03:15:28Z"
+    },
+    {
+     "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+     "sum": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The br…",
+     "via": "",
+     "date": "2026-12-16T00:19:24Z"
+    },
     {
      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
@@ -1789,20 +1775,6 @@
      "sum": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditio…",
      "via": "",
      "date": "2026-12-15T02:53:57Z"
-    },
-    {
-     "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
-     "sum": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the b…",
-     "via": "",
-     "date": "2026-12-14T13:02:35Z"
-    },
-    {
-     "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
-     "sum": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of lig…",
-     "via": "",
-     "date": "2026-12-14T12:54:38Z"
     }
    ]
   },
@@ -1812,6 +1784,20 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+     "sum": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry g…",
+     "via": "",
+     "date": "2026-12-16T04:25:00Z"
+    },
+    {
+     "title": "Scientists discover the brain’s secret weapon against cancer",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+     "sum": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth,…",
+     "via": "",
+     "date": "2026-12-16T03:15:28Z"
+    },
     {
      "title": "AI could help prevent rheumatoid arthritis before the pain begins",
      "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
@@ -1877,6 +1863,20 @@
    "error": null,
    "items": [
     {
+     "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+     "sum": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a di…",
+     "via": "",
+     "date": "2026-12-16T05:05:00Z"
+    },
+    {
+     "title": "Aqua Satellite Eyes Punjab Fires",
+     "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+     "sum": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+     "via": "",
+     "date": "2026-12-16T05:01:00Z"
+    },
+    {
      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
      "sum": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in s…",
@@ -1896,20 +1896,6 @@
      "sum": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading bird…",
      "via": "",
      "date": "2026-12-15T16:32:13Z"
-    },
-    {
-     "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-     "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-     "sum": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped…",
-     "via": "",
-     "date": "2026-12-15T14:49:30Z"
-    },
-    {
-     "title": "Hubble Reveals the Darker Side of Star Formation",
-     "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-     "sum": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
-     "via": "",
-     "date": "2026-12-15T13:25:33Z"
     }
    ]
   },
@@ -1957,6 +1943,27 @@
    "error": null,
    "items": [
     {
+     "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+     "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+     "sum": "The full schedule for the 2026-27 college football bowl season",
+     "via": "",
+     "date": "2026-12-16T05:59:36Z"
+    },
+    {
+     "title": "Patrick Ngongba II injury: Duke star's high ankle sprain in victory vs. Campbell concerns coach Jon Scheyer",
+     "url": "https://www.cbssports.com/college-basketball/news/patrick-ngongba-ii-injury-duke-high-ankle-sprain-campbell-jon-scheyer/",
+     "sum": "Scheyer said his star center has a high ankle sprain and will have further tests Wednesday",
+     "via": "",
+     "date": "2026-12-16T05:22:30Z"
+    },
+    {
+     "title": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
+     "url": "https://www.cbssports.com/nfl/news/is-bucky-irving-retiring-buccaneers-running-back-cryptic-messages-barry-sanders-instagam/",
+     "sum": "Irving's posts appear to suggest that he is seriously considering walking away from football.",
+     "via": "",
+     "date": "2026-12-16T04:23:37Z"
+    },
+    {
      "title": "House passes Protect College Sports Act to put Senate on clock to decide its fate",
      "url": "https://www.cbssports.com/college-football/news/protect-college-sports-act-passes-house-of-representatives-senate-ncaa/",
      "sum": "The PCSA is still alive after a late vote by the House sends the bill to the Senate, but time is of the essence",
@@ -1969,13 +1976,6 @@
      "sum": "Bournemouth pay a visit to Andoni Iraola, with a spot in the Carabao Cup semifinals on the line",
      "via": "",
      "date": "2026-12-16T03:03:48Z"
-    },
-    {
-     "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-     "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-     "sum": "The full schedule for the 2026-27 college football bowl season",
-     "via": "",
-     "date": "2026-12-16T02:49:28Z"
     },
     {
      "title": "Nuggets vs. Trail Blazers picks, odds, prediction: Use the Polymarket promo code CBSSPORTS and get a $25 bonus",
@@ -2025,20 +2025,6 @@
      "sum": "Will Hammond is expected to step back in under center against Miami after a Kentucky judge sided with the NCAA just days before Texas Tech's playoff opener",
      "via": "",
      "date": "2026-12-15T23:00:40Z"
-    },
-    {
-     "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Cavaliers-Spurs, North Carolina-NC State on Tuesday",
-     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-cavaliers-spurs-north-carolina-nc-state-tuesday/",
-     "sum": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's top games",
-     "via": "",
-     "date": "2026-12-15T23:00:22Z"
-    },
-    {
-     "title": "Deion Sanders gets emotional about Shedeur's NFL success, recalls painful criticism before draft",
-     "url": "https://www.cbssports.com/nfl/news/deion-sanders-shedeur-sanders-nfl-cleveland-browns-2026/",
-     "sum": "As Shedeur Sanders blossoms into a potential franchise quarterback in Cleveland, his father hasn't forgotten the criticism that preceded his son's NFL arrival",
-     "via": "",
-     "date": "2026-12-15T22:59:49Z"
     }
    ]
   },
@@ -2048,6 +2034,13 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
+     "url": "https://www.cbssports.com/nfl/news/is-bucky-irving-retiring-buccaneers-running-back-cryptic-messages-barry-sanders-instagam/",
+     "sum": "Irving's posts appear to suggest that he is seriously considering walking away from football.",
+     "via": "",
+     "date": "2026-12-16T04:23:37Z"
+    },
     {
      "title": "Deion Sanders gets emotional about Shedeur's NFL success, recalls painful criticism before draft",
      "url": "https://www.cbssports.com/nfl/news/deion-sanders-shedeur-sanders-nfl-cleveland-browns-2026/",
@@ -2096,13 +2089,6 @@
      "sum": "A career year has Cashman in line for a multi-million dollar pay bump",
      "via": "",
      "date": "2026-12-15T20:36:04Z"
-    },
-    {
-     "title": "Sean McVay retirement rumors: Why there's speculation that Rams coach might call it quits after 2026 season",
-     "url": "https://www.cbssports.com/nfl/news/sean-mcvay-retirement-rumors-speculation-rams-coach-might-call-it-quits/",
-     "sum": "A looming roster rebuild, Matthew Stafford's uncertain future and potential interest from TV networks could push the 40-year-old away from the sideline",
-     "via": "",
-     "date": "2026-12-15T19:07:46Z"
     }
    ]
   },
@@ -2207,88 +2193,88 @@
    "error": null,
    "items": [
     {
-     "title": "49ers’ Kyle Shanahan warns against taking ‘very good’ Chargers team lightly",
-     "url": "https://sports.yahoo.com/nfl/articles/49ers-kyle-shanahan-warns-against-035203394.html",
-     "sum": "Normally, when a 12-1 team like the San Francisco 49ers find themselves with a 2-11 team on their schedule in December, they can take a step back and breathe a sigh of relief. Sure, in the NFL any te…",
-     "via": "ClutchPoints",
-     "date": "2026-12-16T03:52:03Z"
+     "title": "Basketballer Shaw arrives back in US after release from Indonesian jail on humanitarian grounds",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-shaw-arrives-back-us-085311557.html",
+     "sum": "LONDON, Dec 16 (Reuters) - A chronically ill American basketball player jailed in Indonesia for possession of medicinal cannabis has told Reuters of his relief at landing back in the United States af…",
+     "via": "Reuters",
+     "date": "2026-12-16T08:53:11Z"
     },
     {
-     "title": "Rodney Brown Jr. had 19 points, Seton Hall defeats UNC Greensboro 76-61",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/rodney-brown-jr-had-19-035124522.html",
-     "sum": "had 19 points in Seton Hall’s 76-61 victory against UNC Greensboro on Tuesday night. Roddie Anderson III added 13 points and six rebounds for the Pirates (11-1).",
-     "via": "Associated Press",
-     "date": "2026-12-16T03:51:24Z"
+     "title": "Lakers rule Bronny James out with illness after JJ Redick’s message",
+     "url": "https://sports.yahoo.com/nba/articles/lakers-rule-bronny-james-illness-085223817.html",
+     "sum": "The Los Angeles Lakers have ruled Bronny James out of their game against the Minnesota Timberwolves because of illness, handing the young guard another setback as he looks to earn more opportunities…",
+     "via": "HITC",
+     "date": "2026-12-16T08:52:23Z"
     },
     {
-     "title": "FAMU basketball falls to 0-12 in 91-53 blowout loss at Saint Louis",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/famu-basketball-falls-0-12-035012933.html",
-     "sum": "FAMU men's basketball couldn't keep up with Saint Louis in its road non-conference loss, falling 91-53 on Monday night to remain winless.",
-     "via": "Tallahassee Democrat",
-     "date": "2026-12-16T03:50:12Z"
+     "title": "Who isn't nostalgic over Chip Kelly's Oregon return? Chip Kelly | Bill Oram",
+     "url": "https://sports.yahoo.com/college-football/articles/isnt-nostalgic-over-chip-kellys-221945052.html",
+     "sum": "Indulging too much in his own history at Oregon could be the only thing that throws this sweet story off track. Kelly knows that.",
+     "via": "OregonLive.com",
+     "date": "2026-12-16T08:50:40Z"
     },
     {
-     "title": "Victor Wembanyama goes off late for Spurs to deliver another tough loss to Cavaliers",
-     "url": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-goes-off-late-for-spurs-to-deliver-another-tough-loss-to-cavaliers-034931156.html",
-     "sum": "Wembanyama scored 28 of his 39 points in the final 16 minutes as the Spurs rallied from a nine-point third-quarter deficit.",
-     "via": "Yahoo Sports",
-     "date": "2026-12-16T03:49:31Z"
+     "title": "Last-second layup puts Beavers over the edge vs. Arizona State",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/last-second-layup-puts-beavers-073043817.html",
+     "sum": "A highly competitive game, played mostly within two scores, came down to Josiah Lake II making a game-winning layup with 2.2 seconds to go.",
+     "via": "OregonLive.com",
+     "date": "2026-12-16T08:50:39Z"
     },
     {
-     "title": "Wednesday's Time Schedule",
-     "url": "https://sports.yahoo.com/nba/articles/wednesdays-time-schedule-034442410.html",
-     "sum": "16NBACleveland at Orlando, 7 p.Sacramento at Oklahoma City, 8 p.",
-     "via": "Associated Press",
-     "date": "2026-12-16T03:44:42Z"
+     "title": "Dante Moore returning to Oregon for 2027 football season",
+     "url": "https://sports.yahoo.com/college-football/articles/dante-moore-returning-oregon-2027-013420303.html",
+     "sum": "Dante Moore, whose 2026 season ended early due to a concussion, announced he is coming back to Eugene for his fifth and final year of eligibility.",
+     "via": "OregonLive.com",
+     "date": "2026-12-16T08:50:39Z"
     },
     {
-     "title": "Waiver Wired - Week 15",
-     "url": "https://sports.yahoo.com/fantasy/articles/waiver-wired-week-15-034404157.html",
-     "sum": "Top fantasy football waiver adds following Week 14",
-     "via": "The Huddle",
-     "date": "2026-12-16T03:44:04Z"
+     "title": "Derrick Henry is the first player in NFL history with 12 rushing TDs in eight seasons",
+     "url": "https://sports.yahoo.com/nfl/articles/derrick-henry-first-player-nfl-084612019.html",
+     "sum": "Henry ran for his 12th touchdown of the season on Sunday.",
+     "via": "ProFootball Talk on NBC Sports",
+     "date": "2026-12-16T08:46:12Z"
     },
     {
-     "title": "Damian Lillard says he doesn't have a blood clot as Blazers await clearance for his return",
-     "url": "https://sports.yahoo.com/nba/articles/damian-lillard-says-doesnt-blood-034336374.html",
-     "sum": "(AP) — As the Trail Blazers awaited clearance for Damian Lillard to return to play from a calf issue, Portland's veteran guard said he did not have a blood clot. Lillard was not available for Tuesday…",
-     "via": "Associated Press",
-     "date": "2026-12-16T03:43:36Z"
+     "title": "VOTE NOW for Central Jersey girls basketball player to watch",
+     "url": "https://sports.yahoo.com/high-school-sports/articles/vote-now-central-jersey-girls-084509356.html",
+     "sum": "Vote now for your choice for girls basketball player to watch in Skyland Conference, Greater Middlesex Conference and southwest Union Co. for 2026-27.",
+     "via": "Home News Tribune | My Central Jersey",
+     "date": "2026-12-16T08:45:09Z"
     },
     {
-     "title": "Malcolm Wellmaker reveals UFC's reaction to Fight of the Night performance",
-     "url": "https://sports.yahoo.com/mma/articles/malcolm-wellmaker-reveals-ufcs-reaction-034138254.html",
-     "sum": "Malcolm Wellmaker believes his last performance extended his Ultimate Fighting Championship career.",
-     "via": "Sherdog",
-     "date": "2026-12-16T03:41:38Z"
+     "title": "Eagles issue estimated injury report ahead of Seahawks game",
+     "url": "https://sports.yahoo.com/nfl/articles/eagles-issue-estimated-injury-report-084442535.html",
+     "sum": "The latest news and updates ahead of Week 15.",
+     "via": "SB Nation",
+     "date": "2026-12-16T08:44:42Z"
     },
     {
-     "title": "Deebo Samuel points to what makes 49ers’ WR room so special",
-     "url": "https://sports.yahoo.com/nfl/articles/deebo-samuel-points-makes-49ers-034103001.html",
-     "sum": "The San Francisco 49ers have surrounded wide receiver Deebo Samuel with a mix of experienced veterans and young talent in his first season back with the franchise. For Samuel, the relationships devel…",
-     "via": "ClutchPoints",
-     "date": "2026-12-16T03:41:03Z"
+     "title": "Trade Machine Rankings: Anthony Davis, Jimmy Butler and more",
+     "url": "https://sports.yahoo.com/nba/articles/trade-machine-rankings-anthony-davis-084414731.html",
+     "sum": "HoopsHype ranks the five players who have been plugged into our Trade Machine most often over the previous week, including Anthony Davis.",
+     "via": "HoopsHype",
+     "date": "2026-12-16T08:44:14Z"
     },
     {
-     "title": "How Denzel Ward, Maliek Collins, and the rest of the Browns defense graded vs. the Falcons",
-     "url": "https://sports.yahoo.com/nfl/articles/denzel-ward-maliek-collins-rest-154145850.html",
-     "sum": "How the Browns defense graded according to Pro Football Focus.",
-     "via": "Cleveland.com",
-     "date": "2026-12-16T03:40:51Z"
+     "title": "Kobel in no rush to extend as Dortmund prepare major contract offer",
+     "url": "https://sports.yahoo.com/soccer/articles/kobel-no-rush-extend-dortmund-084400035.html",
+     "sum": "Borussia Dortmund are facing a significant battle to tie Gregor Kobel down to a contract beyond the summer of 2028, with Sport Bild reporting that the Bundesliga leaders are hoping to extend his deal…",
+     "via": "Bulinews",
+     "date": "2026-12-16T08:44:00Z"
     },
     {
-     "title": "How Denzel Ward, Maliek Collins, and the rest of the Browns defense graded vs. the Falcons",
-     "url": "https://sports.yahoo.com/nfl/articles/denzel-ward-maliek-collins-rest-154145850.html",
-     "sum": "How the Browns defense graded according to Pro Football Focus.",
-     "via": "Cleveland.com",
-     "date": "2026-12-16T03:40:51Z"
+     "title": "Matt Barnes blames Skip Bayless and Stephen A. Smith for Dyson Daniels' 'disrespectful' NBA take",
+     "url": "https://sports.yahoo.com/nba/articles/matt-barnes-blames-skip-bayless-084359889.html",
+     "sum": "The world of modern sports media in the USA is full of explosive personalities having heated debates, but Matt Barnes is not a fan of the culture started by Skip Bayless and Stephen A. Smith.",
+     "via": "HITC",
+     "date": "2026-12-16T08:43:59Z"
     },
     {
-     "title": "Ohio State QB Julian Sayin’s return gives Buckeyes chance at back-to-back Heisman Trophy winners: Buckeye Breakfast",
-     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-qb-julian-sayin-110151984.html",
-     "sum": "Could Ohio State have a chance to produce back-to-back Heisman Trophy winners with return of Julian Sayin in 2027?",
-     "via": "Cleveland.com",
-     "date": "2026-12-16T03:40:50Z"
+     "title": "Waldemar Anton set to sign new Borussia Dortmund deal",
+     "url": "https://sports.yahoo.com/soccer/articles/waldemar-anton-set-sign-borussia-084200075.html",
+     "sum": "Waldemar Anton (30) is set to sign a contract extension with Borussia Dortmund, as per a report from Sport Bild. The German’s current deal with Die Schwarzgelben expires in 2028.Several weeks ago, D.…",
+     "via": "Get German Football News",
+     "date": "2026-12-16T08:42:00Z"
     }
    ]
   },
@@ -2296,36 +2282,314 @@
    "name": "ESPN — Top",
    "feed": "https://www.espn.com/espn/rss/news",
    "direct": true,
-   "error": "ParseError: no element found: line 1, column 0",
-   "items": []
+   "error": null,
+   "items": [
+    {
+     "title": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
+     "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
+     "sum": "The winter window opens on Jan. 1, and there are plenty of players who will see it as a chance to land a big move or kick-start their career elsewhere.",
+     "via": "",
+     "date": "2026-12-16T08:41:13Z"
+    },
+    {
+     "title": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Balde",
+     "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+     "sum": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
+     "via": "",
+     "date": "2026-12-16T08:41:12Z"
+    },
+    {
+     "title": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
+     "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
+     "sum": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 coll…",
+     "via": "",
+     "date": "2026-12-16T07:29:07Z"
+    },
+    {
+     "title": "DOJ: Ex-Lakers asst. Jones sold injury info from Lue without Clips coach knowing",
+     "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
+     "sum": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.",
+     "via": "",
+     "date": "2026-12-16T07:29:07Z"
+    },
+    {
+     "title": "Nuggets' Jokic, Blazers' Morant ejected after late-game scuffle",
+     "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle",
+     "sum": "Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant were both ejected following a late-game scuffle that spilled over into the Portland bench Tuesday night.",
+     "via": "",
+     "date": "2026-12-16T07:29:07Z"
+    },
+    {
+     "title": "Louisville's Trimble among hoops players deemed ineligible by new court ruling",
+     "url": "https://www.espn.com/mens-college-basketball/story/_/id/50791999/louisville-seth-trimble-players-declared-ineligible",
+     "sum": "Louisville star guard Seth Trimble heads a list of 17 men's college basketball players who are no longer eligible following an appeals court ruling in Kentucky.",
+     "via": "",
+     "date": "2026-12-16T07:29:07Z"
+    },
+    {
+     "title": "A.J. Brown's regular season over as Pats use last IR-return move on Henderson",
+     "url": "https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs",
+     "sum": "Patriots RB TreVeyon Henderson was designated to return from IR, which means WR A.J. Brown's potential return will have to wait until the playoffs if the team makes it that far.",
+     "via": "",
+     "date": "2026-12-16T07:29:07Z"
+    },
+    {
+     "title": "⚡ Who's catching 'em all? A look at the Pokémon craze that's taking over the NFL",
+     "url": "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu",
+     "sum": "A dozen NFL players share how they've turned a hobby into a passion and, in some cases, a money-making obsession.",
+     "via": "",
+     "date": "2026-12-16T07:29:07Z"
+    },
+    {
+     "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
+     "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+     "sum": "An amended version of the Protect College Sports Act passed by a House vote of 218-205 and now heads back to the Senate, which must approve the bill before it can be signed into law.",
+     "via": "",
+     "date": "2026-12-16T07:29:06Z"
+    },
+    {
+     "title": "Lillard says he doesn't have blood clot as NBA reviews Blazers star's health",
+     "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
+     "sum": "Following a report that Damian Lillard was being evaluated by the NBA for another potential blood clot, the Blazers guard said he does not have a clot and is ready to play.",
+     "via": "",
+     "date": "2026-12-16T07:29:06Z"
+    },
+    {
+     "title": "Hurley strong again on stance against 'illegal' 5th-year players: Ban them",
+     "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795995/hurley-strong-again-stance-fifth-year-players",
+     "sum": "UConn coach Dan Hurley came out strongly once again for the banning of fifth-year college athletes following the reversal of a court order Tuesday that allowed those athletes to play.",
+     "via": "",
+     "date": "2026-12-16T07:29:06Z"
+    },
+    {
+     "title": "Picking MVPs for every bowl game: Tulsa wins Salute to Veterans bowl in the final minute",
+     "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+     "sum": "Our college football experts will pick MVPs from all 37 non-playoff bowl games.",
+     "via": "",
+     "date": "2026-12-16T06:27:27Z"
+    },
+    {
+     "title": "Wetzel: Texas Tech, Thomas Castellanos and the biggest eligibility battle of them all",
+     "url": "https://www.espn.com/college-football/story/_/id/50794693/texas-tech-thomas-castellanos-ineligible-playoff",
+     "sum": "There is no more fitting end to this chaotic season than a battle over QB eligibility as the playoff approaches.",
+     "via": "",
+     "date": "2026-12-16T06:24:03Z"
+    },
+    {
+     "title": "NHL Awards Watch: Cole Hutson-mania has arrived",
+     "url": "https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke",
+     "sum": "Our panel of PHWA voters identify their finalists for all the awards, with some tight races in a few spots.",
+     "via": "",
+     "date": "2026-12-16T01:31:44Z"
+    },
+    {
+     "title": "Who's the best player at every position? ESPN's 2026 All-America team",
+     "url": "https://www.espn.com/college-football/story/_/id/50784480/2026-college-football-postseason-all-america-team",
+     "sum": "As we head into the postseason, we take a look at the top players in college football.",
+     "via": "",
+     "date": "2026-12-16T01:31:19Z"
+    }
+   ]
   },
   {
    "name": "ESPN — NFL",
    "feed": "https://www.espn.com/espn/rss/nfl/news",
    "direct": true,
-   "error": "ParseError: no element found: line 1, column 0",
-   "items": []
+   "error": null,
+   "items": [
+    {
+     "title": "Are we witnessing the best WR season in NFL history? Barnwell puts context on Jaxon Smith-Njigba",
+     "url": "https://www.espn.com/nfl/story/_/id/50770766/jaxon-smith-njigba-best-wr-season-ever-receiving-record-week-14",
+     "sum": "JSN is at 1,548 yards and 14 TD catches through 13 games. Has there ever been a better WR season? Will he break the receiving record? Could he even win MVP?",
+     "via": "",
+     "date": "2026-12-16T02:45:20Z"
+    },
+    {
+     "title": "He's not WR1, but Bengals star Tee Higgins is a vital X factor",
+     "url": "https://www.espn.com/nfl/story/_/id/50783312/bengals-tee-higgins-passing-offense",
+     "sum": "Higgins made a catch Sunday that few others can pull off, enhancing his reputation for coming up big in big moments.",
+     "via": "",
+     "date": "2026-12-16T02:45:13Z"
+    },
+    {
+     "title": "Rankings for Week 15",
+     "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+     "sum": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+     "via": "",
+     "date": "2026-12-16T02:19:16Z"
+    },
+    {
+     "title": "Trevor Lawrence helps Jakobi Meyers shine, but the Jaguars QB may miss Week 15",
+     "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+     "sum": "Jaguars beat Steelers 27-9, but Trevor Lawrence placed in concussion protocol.",
+     "via": "",
+     "date": "2026-12-16T02:19:15Z"
+    },
+    {
+     "title": "McCarthy defends Metcalf's 'passion' after WR's sideline spat with Rudolph",
+     "url": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
+     "sum": "Steelers coach Mike McCarthy downplayed DK Metcalf's confrontations with Mason Rudolph and Travis Hunter, saying the receiver was competing.",
+     "via": "",
+     "date": "2026-12-16T02:17:28Z"
+    },
+    {
+     "title": "A.J. Brown's regular season over as Pats use last IR-return move on Henderson",
+     "url": "https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs",
+     "sum": "Patriots RB TreVeyon Henderson was designated to return from IR, which means WR A.J. Brown's potential return will have to wait until the playoffs if the team makes it that far.",
+     "via": "",
+     "date": "2026-12-16T02:17:28Z"
+    },
+    {
+     "title": "Texans claim former Patriots DL Barmore off waivers",
+     "url": "https://www.espn.com/nfl/story/_/id/50792168/texans-claim-former-patriots-dl-christian-barmore-waivers",
+     "sum": "Defensive lineman Christian Barmore, who was released by the Patriots on Monday, has been claimed off waivers by the Texans.",
+     "via": "",
+     "date": "2026-12-16T02:17:28Z"
+    },
+    {
+     "title": "Deion shreds Shedeur critics' predraft racial stereotypes after watching son win",
+     "url": "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win",
+     "sum": "Deion Sanders said on \"The Pivot Podcast\" that he was \"brought to tears\" watching his son Shedeur Sanders' latest winning performance with the Browns.",
+     "via": "",
+     "date": "2026-12-16T02:17:28Z"
+    }
+   ]
   },
   {
    "name": "ESPN — NBA",
    "feed": "https://www.espn.com/espn/rss/nba/news",
    "direct": true,
-   "error": "ParseError: no element found: line 1, column 0",
-   "items": []
+   "error": null,
+   "items": [
+    {
+     "title": "Lillard says he doesn't have blood clot as NBA reviews Blazers star's health",
+     "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
+     "sum": "Following a report that Damian Lillard was being evaluated by the NBA for another potential blood clot, the Blazers guard said he does not have a clot and is ready to play.",
+     "via": "",
+     "date": "2026-12-16T07:30:25Z"
+    },
+    {
+     "title": "DOJ: Ex-Lakers asst. Jones sold injury info from Lue without Clips coach knowing",
+     "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
+     "sum": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.",
+     "via": "",
+     "date": "2026-12-16T07:30:25Z"
+    },
+    {
+     "title": "Nuggets' Jokic, Blazers' Morant ejected after late-game scuffle",
+     "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle",
+     "sum": "Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant were both ejected following a late-game scuffle that spilled over into the Portland bench Tuesday night.",
+     "via": "",
+     "date": "2026-12-16T07:30:25Z"
+    },
+    {
+     "title": "Wemby scores 15 of Spurs' last 16 points to close out Cavs",
+     "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
+     "sum": "Victor Wembanyama scored 19 of his 39 points in the fourth quarter -- including 15 of the Spurs' final 16 -- to cap a 117-113 win over the Cavaliers.",
+     "via": "",
+     "date": "2026-12-16T07:30:25Z"
+    },
+    {
+     "title": "Ball details 'easy' fit with surging Timberwolves",
+     "url": "https://www.espn.com/nba/story/_/id/50793912/lamelo-ball-details-easy-fit-surging-timberwolves",
+     "sum": "LaMelo Ball called his transition to Minnesota \"very easy,\" in large part due to his relationship with \"long lost brother\" Anthony Edwards.",
+     "via": "",
+     "date": "2026-12-16T07:30:25Z"
+    },
+    {
+     "title": "Sources: Jokic is Nuggets' only untouchable in trade talks",
+     "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
+     "sum": "Nikola Jokic is the Nuggets' only untouchable player in trade talks ahead of the Feb. 11 trade deadline as Denver searches for ways to improve its roster.",
+     "via": "",
+     "date": "2026-12-16T07:30:25Z"
+    },
+    {
+     "title": "Pacers assistant Boucek not a candidate for Fever job: 'She's in the NBA'",
+     "url": "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job",
+     "sum": "Pacers assistant Jenny Boucek will not be a candidate for the WNBA's Fever head coaching job, with Rick Carlisle saying \"she's in the NBA.\"",
+     "via": "",
+     "date": "2026-12-16T07:30:25Z"
+    },
+    {
+     "title": "Lakers say Charter Communications' plan to sever contract 'amounts to theft'",
+     "url": "https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract",
+     "sum": "The Lakers told Charter Communications that its plan \"to broadcast games and collect revenue from those broadcasts while stopping all payments amounts to theft.\"",
+     "via": "",
+     "date": "2026-12-16T07:30:25Z"
+    }
+   ]
   },
   {
    "name": "ESPN — NHL",
    "feed": "https://www.espn.com/espn/rss/nhl/news",
    "direct": true,
-   "error": "ParseError: no element found: line 1, column 0",
-   "items": []
+   "error": null,
+   "items": [
+    {
+     "title": "Karlsson nets 'crazy' empty-netter amid talk of Penguins tenure nearing end",
+     "url": "https://www.espn.com/nhl/story/_/id/50795666/erik-karlsson-nets-odd-goal-senses-end-penguins-tenure",
+     "sum": "Erik Karlsson scored a bizarre empty-net goal in a 6-2 win over Tampa Bay, then acknowledged he feels his time in Pittsburgh is \"coming to an end.\"",
+     "via": "",
+     "date": "2026-12-16T05:01:06Z"
+    },
+    {
+     "title": "Flames' Huberdeau makes season debut vs. Sabres after hip surgery",
+     "url": "https://www.espn.com/nhl/story/_/id/50790959/flames-huberdeau-hip-surgery-make-season-debut",
+     "sum": "After being out since Feb. 4 with a hip injury that required surgery, forward Jonathan Huberdeau made his season debut for the Flames on Tuesday.",
+     "via": "",
+     "date": "2026-12-16T05:01:06Z"
+    },
+    {
+     "title": "Lightning's Hedman holds his own vs. Crosby, Penguins in first game as forward",
+     "url": "https://www.espn.com/nhl/story/_/id/50765950/victor-hedman-embraces-shift-forward-depleted-lightning",
+     "sum": "With Tampa Bay missing six forwards due to injury, star defenseman Victor Hedman moved to right wing and held his own against Sidney Crosby and the Penguins in a 2-1 shootout loss.",
+     "via": "",
+     "date": "2026-12-16T05:01:06Z"
+    },
+    {
+     "title": "Avs' MacKinnon eyes return at Winter Classic, if not sooner",
+     "url": "https://www.espn.com/nhl/story/_/id/50792131/avalanc-nathan-mackinnon-eyes-return-winter-classic",
+     "sum": "Avalanche star Nathan MacKinnon, who was given a 12-week timeline to return from a lower-body injury, may be back for the Winter Classic on Dec. 31 -- if not sooner.",
+     "via": "",
+     "date": "2026-12-16T05:01:05Z"
+    },
+    {
+     "title": "Blackhawks Byram nearing return from 'scary' head injury",
+     "url": "https://www.espn.com/nhl/story/_/id/50783521/chicago-blackhawks-d-bowen-byram-head-injury",
+     "sum": "- Bowen Byram is feeling much better. Finding that positive direction, he says, was a miserable experience.",
+     "via": "",
+     "date": "2026-12-16T05:01:05Z"
+    },
+    {
+     "title": "Bruins' Zadorov out at least two months with forearm fracture",
+     "url": "https://www.espn.com/nhl/story/_/id/50760753/bruins-nikita-zadorov-least-two-months-fracture",
+     "sum": "Bruins defenseman Nikita Zadorov will be reevaluated in two months after having surgery to repair a right forearm fracture.",
+     "via": "",
+     "date": "2026-12-16T05:01:05Z"
+    }
+   ]
   },
   {
    "name": "ESPN — MLB",
    "feed": "https://www.espn.com/espn/rss/mlb/news",
    "direct": true,
-   "error": "ParseError: no element found: line 1, column 0",
-   "items": []
+   "error": null,
+   "items": [
+    {
+     "title": "State of the NL Central: Will PCA be division MVP? Winter's best move? Who's on the rise?",
+     "url": "https://www.espn.com/mlb/story/_/id/50781430/nl-central-state-brewers-cubs-pirates-cardinals-reds",
+     "sum": "Our weeklong state-of-the-division series continues with a division full of up-and-coming stars -- including the reigning champions.",
+     "via": "",
+     "date": "2026-12-15T13:05:06Z"
+    },
+    {
+     "title": "NL East: Best move, biggest need, who's on the rise and more",
+     "url": "https://www.espn.com/mlb/story/_/id/50753616/nl-east-state-mets-phillies-braves-marlins-nationals",
+     "sum": "To kick off our weeklong state of the division series, we break down MLB's most star-studded division.",
+     "via": "",
+     "date": "2026-12-15T13:05:06Z"
+    }
+   ]
   },
   {
    "name": "Variety",
@@ -2333,6 +2597,27 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "Andy Burnham Confirms Compulsory BBC Fee for Every U.K. Household: ‘A New Deal for the British Public’",
+     "url": "https://variety.com/2026/tv/news/andy-burnham-confirms-universal-bbc-charge-fee-1236976375/",
+     "sum": "U.K. Prime Minister Andy Burnham has confirmed plans to cut the BBC license fee, in what he called the first reduction in the public broadcaster’s history, with a lower charge arriving in 2028 in exc…",
+     "via": "",
+     "date": "2026-12-16T07:15:52Z"
+    },
+    {
+     "title": "‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’",
+     "url": "https://variety.com/2026/film/news/avengers-doomsday-robert-downey-jr-dune-timothee-chalamet-1236976347/",
+     "sum": "“Avengers: Doomsday” week continued on “Jimmy Kimmel Live,” as Robert Downey Jr. — who plays the film’s supervillain, Doctor Doom, and helped launch the Marvel Cinematic Universe as Tony Stark/Iron M…",
+     "via": "",
+     "date": "2026-12-16T05:28:17Z"
+    },
+    {
+     "title": "Jamie Dornan Says Body Dysmorphia Has ‘Plagued Me’ for ‘My Whole Adult Life,’ But Now Realizes ‘It Doesn’t Matter’: ‘I’m Not Losing Out on Jobs for Being Too Skinny’ or ‘Too Fat’",
+     "url": "https://variety.com/2026/film/news/jamie-dornan-body-dysmorphia-losing-jobs-too-skinny-too-fat-1236976319/",
+     "sum": "Jamie Dornan recently admitted he’s struggled with body dysmorphia his “whole adult life,” despite the fact that audiences might best know the leading man for his roles as Christian Grey in the “Fift…",
+     "via": "",
+     "date": "2026-12-16T04:49:07Z"
+    },
     {
      "title": "Emily Blunt Told Christopher Nolan Not to ‘Straightjacket’ Her ‘Oppenheimer’ Performance; He Then Asked, ‘Is That the Kind of Thing You’d Say to Your Husband on Set?’",
      "url": "https://variety.com/2026/film/news/emily-blunt-christopher-nolan-oppenheimer-director-shut-up-1236976250/",
@@ -2348,9 +2633,9 @@
      "date": "2026-12-16T03:05:00Z"
     },
     {
-     "title": "‘Ramayana’ Heroine Sita Gets Feature Film From ‘Neerja,’ ‘Aarya’ Director Ram Madhvani and Collective Historyverse (EXCLUSIVE)",
-     "url": "https://variety.com/2026/film/news/ramayana-heroine-sita-feature-neerja-director-ram-madhvani-1236973952/",
-     "sum": "Ram Madhvani, the filmmaker behind Indian National Film Award winner “Neerja” and “Aarya,” a series that earned an International Emmy nomination, is turning the life of Sita, the heroine of the Hindu…",
+     "title": "‘Ramayana’s Sita Gets Feature Film From ‘Neerja,’ ‘Aarya’ Director Ram Madhvani and Collective Historyverse (EXCLUSIVE)",
+     "url": "https://variety.com/2026/film/news/ramayana-sita-feature-neerja-director-ram-madhvani-1236973952/",
+     "sum": "Ram Madhvani, the filmmaker behind National Award winner “Neerja” and “Aarya,” a series that earned an International Emmy nomination, is turning the life of Sita, a central figure of the Hindu epic t…",
      "via": "",
      "date": "2026-12-16T02:30:00Z"
     },
@@ -2381,27 +2666,6 @@
      "sum": "\"Avengers: Doomsday\" has a villain who’s a worthy successor to Thanos, it builds to a climax of shaky grandeur, and the fact that the film often seems to be making itself up as it goes along actually…",
      "via": "",
      "date": "2026-12-15T23:00:00Z"
-    },
-    {
-     "title": "Dressing for ‘Doomsday’: Marvel Goes Big on Fashion With Adidas, Ray-Ban and Pandora Collabs",
-     "url": "https://variety.com/2026/shopping/news/best-avenger-doomsday-merch-fashion-collabs-shop-online-1236975820/",
-     "sum": "Doctor Doom is getting the fashion treatment ahead of what could be the biggest opening weekend in box office history. Ahead of the Dec. 18 theatrical release of “Avengers: Doomsday,” Marvel have rol…",
-     "via": "",
-     "date": "2026-12-15T23:00:00Z"
-    },
-    {
-     "title": "‘Expeditionary Force: The Animated Series’ in Production From Intelligent Animation (EXCLUSIVE)",
-     "url": "https://variety.com/2026/tv/news/expeditionary-force-the-animated-series-1236975936/",
-     "sum": "The sci-fi book series “Expeditionary Force” is getting ready to blast off the page. Craig Alanson’s sci-fi saga, which includes 20 books, is getting the animated pilot treatment from technology-forw…",
-     "via": "",
-     "date": "2026-12-15T23:00:00Z"
-    },
-    {
-     "title": "Tom Holland’s Fred Astaire Movie Delays Filming to Fall 2027",
-     "url": "https://variety.com/2026/film/news/tom-holland-fred-astaire-movie-delays-filming-sony-1236976014/",
-     "sum": "Sony has delayed shooting for Paul King’s Fred Astaire biopic with Tom Holland, Variety has confirmed. Scheduling conflicts out of Sony’s control have forced the studio to reconfigure. Shooting is no…",
-     "via": "",
-     "date": "2026-12-15T22:27:47Z"
     }
    ]
   },
@@ -2411,6 +2675,48 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "Justin Kurzel & Producer Penelope McDonald To Replace George Miller As Directors Of Australian Film Institute",
+     "url": "https://deadline.com/2026/12/justin-kurzel-replace-george-miller-australia-afi-1237251859/",
+     "sum": "Award-winning director Justin Kurzel and producer Penelope McDonald have been announced as the new directors of the Australian Film Institute (AFI) and its Australian Academy of Cinema and Television…",
+     "via": "",
+     "date": "2026-12-16T08:45:17Z"
+    },
+    {
+     "title": "‘Harry Potter’ Star Lox Pratt On Draco Malfoy’s Daddy Issues, Meeting J.K. Rowling & His Initial Fears About Joining Wizarding World",
+     "url": "https://deadline.com/2026/12/harry-potter-lox-pratt-draco-malfoy-interview-jk-rowling-1237249510/",
+     "sum": "Lox Pratt may only be 15 years old, but he is already on a journey that will likely define the rest of his career. The British actor will portray Draco Malfoy in HBO’s upcoming Harry Potter series, a…",
+     "via": "",
+     "date": "2026-12-16T08:30:00Z"
+    },
+    {
+     "title": "‘Filipiñana’ & ‘Agapito’ Become First Philippine Films To Make Oscars Shortlists",
+     "url": "https://deadline.com/2026/12/oscars-shortlist-filipinana-agapito-philippines-1237251838/",
+     "sum": "Rafael Manuel’s feature Filipiñana and short film Agapito, directed by Arvin Belarmino and Kyla Romero, have both made Oscars shortlists in their respective categories, marking the first time ever th…",
+     "via": "",
+     "date": "2026-12-16T07:36:49Z"
+    },
+    {
+     "title": "BBC To Be Funded By Household Levy After Ditching “Netflix Tax,” Prime Minister Confirms",
+     "url": "https://deadline.com/2026/12/bbc-funded-household-levy-netflix-tax-andy-burnham-1237251831/",
+     "sum": "The UK Prime Minister has confirmed that the BBC will be funded by a £150 ($192) household levy from 2028. Andy Burnham told BBC News he plans to introduce a “universal fee” for households, replacing…",
+     "via": "",
+     "date": "2026-12-16T06:37:46Z"
+    },
+    {
+     "title": "‘Dune: Part Three’ Stars Anya Taylor-Joy, Timothée Chalamet & Zendaya Celebrate Theater Staff Ahead Of ‘Dunesday’",
+     "url": "https://deadline.com/2026/12/dune-part-three-anya-taylor-joy-timothee-chalamet-zendaya-dunesday-1237251806/",
+     "sum": "“Dunesday” will draw a lot of foot traffic to movie theaters this weekend, and the cast of Dune: Part Three is celebrating the theater staff. Anya Taylor-Joy, Timothée Chalamet, and Zendaya appeared…",
+     "via": "",
+     "date": "2026-12-16T05:01:50Z"
+    },
+    {
+     "title": "Charlie Cox On Why Disney+ ‘Daredevil: Born Again’ Cancellation Differs From Netflix",
+     "url": "https://deadline.com/2026/12/charlie-cox-daredevil-born-cancellation-disney-netflix-1237251781/",
+     "sum": "Disney+ has canceled Daredevil: Born Again, and its upcoming third season will be its last. Star Charlie Cox is now reflecting on why this cancellation differs from when Netflix didn’t move forward a…",
+     "via": "",
+     "date": "2026-12-16T04:15:02Z"
+    },
     {
      "title": "In An Event Of A Disaster Your Acting Governor Of California Could Be An NFL Agent, The Team EVP & Gavin Newsom Podcast Co-Host",
      "url": "https://deadline.com/2026/12/california-acting-governor-possiblity-1237251534/",
@@ -2438,48 +2744,6 @@
      "sum": "The announcement of the Oscar shortlists Tuesday brought welcome news to the teams behind American Doctor, To Hold a Mountain, You Can See Everything and a dozen other feature documentaries. Many of…",
      "via": "",
      "date": "2026-12-16T00:00:00Z"
-    },
-    {
-     "title": "Sony’s Fred Astaire Biopic Starring Tom Holland Pushes Production Start",
-     "url": "https://deadline.com/2026/12/fred-astaire-biopic-tom-holland-sony-production-delay-1237251403/",
-     "sum": "Sony Pictures’ biopic of Hollywood legend Fred Astaire starring the Spider-Man franchise’s Tom Holland has hit a snag, Deadline can confirm. Previously scheduled to enter production in January under…",
-     "via": "",
-     "date": "2026-12-15T23:52:59Z"
-    },
-    {
-     "title": "‘Possible Love’: Read The Screenplay For Lee Chang-dong’s Drama That Turns The Camera On Class, Privilege And Human Desire",
-     "url": "https://deadline.com/2026/12/possible-love-script-read-the-screenplay-lee-chang-dong-1237250128/",
-     "sum": "Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with Netflix’s Possible Love, from South Korean director Lee Chang-dong, co-written with Oh Jung-mi a…",
-     "via": "",
-     "date": "2026-12-15T23:30:00Z"
-    },
-    {
-     "title": "Oscars Crafts Shortlists: ‘Digger’ Comeback, ‘Wildwood’ Marks Animated History & ‘Spider-Man: Brand New Day’ Swings Into The Race",
-     "url": "https://deadline.com/2026/12/oscars-crafts-shortlist-2026-1237251153/",
-     "sum": "The shortlists are out for the 99th Academy Awards ceremony, and as expected, there are some notable heavy hitters. But, surprisingly, there are also some arguable box office slumps that have found a…",
-     "via": "",
-     "date": "2026-12-15T23:10:09Z"
-    },
-    {
-     "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr’s New Masked Villain Steals Marvel’s All-Star Fan Service Epic",
-     "url": "https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/",
-     "sum": "Avengers: Doomsday is big. Really BIG. How big? Well, they held the premiere in the Intuit Dome, an 18,000-seat basketball arena where they installed a 100-foot screen. All of that plus the incessant…",
-     "via": "",
-     "date": "2026-12-15T23:00:14Z"
-    },
-    {
-     "title": "John Wayne Airport Naming Battle Headed To Ballot Box As O.C. Pols Reaffirm Dropping The Duke’s Moniker",
-     "url": "https://deadline.com/2026/12/john-wayne-airport-renaming-vote-1237251244/",
-     "sum": "John Wayne fans are saddling up to keep their hero’s name on the facility formerly and eventually named Orange County Airport. After a 3-2 vote today by the O.C. Board of Supervisors backing the plan…",
-     "via": "",
-     "date": "2026-12-15T22:56:30Z"
-    },
-    {
-     "title": "Dolly Parton Musical Sells Out First Week Of Previews To Tune Of $1.5M – Broadway Box Office",
-     "url": "https://deadline.com/2026/12/broadway-box-office-dolly-parton-galileo-1237250667/",
-     "sum": "Broadway’s new Dolly Parton musical was a complete sell-out for its first week of previews, grossing a heartwarming $1.5 million out of the gate. And while Broadway welcomed one big, bright star, it…",
-     "via": "",
-     "date": "2026-12-15T22:44:53Z"
     }
    ]
   },
@@ -2537,13 +2801,6 @@
      "sum": "Every summer, a group of people go to camp in New Hampshire to learn how to be Santa and Mrs. Claus.",
      "via": "",
      "date": "2026-12-15T09:11:34Z"
-    },
-    {
-     "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-     "sum": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.",
-     "via": "",
-     "date": "2026-12-14T22:01:23Z"
     }
    ]
   },
@@ -2554,60 +2811,60 @@
    "error": null,
    "items": [
     {
-     "title": "Tackett leads Hurricane to 59-51 win over rival Falcons",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWJoNm4zcENuam8wV0FhZXRGQ3BFTWRmVlN4R1NGeTMwUUtPN3R4Ri14Q3JDYnFDTWpFa19MbXpUTm5SdEtTSWE3VWRiX3Vnc1MwaHRLcmFONVV6WVVnTURROFc2WkQzTTg1VGhITDlBZlVhS0xRa1V2TGFxc3dzYllGalFERHJoX3hGY094RFZDS0tT?oc=5",
+     "title": "Singleton’s end zone snag lifts Tulsa past Kennesaw State 29-23 in Salute to Veterans Bowl",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFZ5UjJEamhhOUJKZG41c243R1ZaUi11UGdpYVJpT0V0cHNkeDhOa0ZVWm9ucUk3NE5tRWNrZ2pZQzU3elQzd2ZBUTRfanlJTFVjZFhrOWFjR0hlWHYtQTVfV05GNzVUbVh3UldPMGxzdm14NGlYcldxMDRDaEtncW40YzFfekVjS3pCRnNsUF9HblJXbFhuY2V6aw?oc=5",
      "sum": "",
-     "via": "Wilmington News Journal",
-     "date": "2026-12-16T03:45:08Z"
+     "via": "Yahoo Sports",
+     "date": "2026-12-16T08:17:32Z"
     },
     {
-     "title": "Tulsa Golden Hurricane quarterback Dexter Williams II (5) throws the ball as Kennesaw State Owls take on Tulsa Golden Hurricane in the IS4S Salute to Veterans Bowl at Cramton Bowl in Montgomery, Ala. on Tuesday, Dec. 15, 2026. Kennesaw State Owls le",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPTlFqNko1UVV3Rnp3eHhwN0pzNDhyY0szQkZqTVdKWjhkMFVMSlhQdjE0TjNZR0o0bFkxa2ZVXzNjREdXNWRVdDhwa0ZqczIzOFlzdGpRdEZYWkNza25iZXJMSS1pWE9uQ2ZwM0NrQVlmMFowNDRPcWRBcEphTEtiZlQwSldfLS13UEdwODdUWG1hTy0wcnZjV19sWmhJUXF1QndHaTZ6anFUaGRTYUhfempCOXZ3Q1ZDUHdCbWNENlRMNC1YQnZJUGd5LWl6Sjh0dUVxYnowRkRNWHlPUFVyb3JieUF3NHg5eXVHQUROYy1feGJDQVROSFBqR21CM3M4UTVvY2FFMVdUWjZONkJJTE1LdnR3aEJ5Q3RkNw?oc=5",
+     "title": "SBA Hurricane Isaias Disaster Loans Top $26 Million As Application Deadline Nears",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVVT3NTR3RxMjVGZE5MdThzOUVZMG93R04wSEFaa1RxRm5fR0JoLTNfU1pTWnBNeHlPaTNmc1J3N0Q0dE9mdDlycXppaXIyU1VqOTRwalJUZXJHMDJjekRCWFJOamhuOGRVekRaODVnUVBaSlJRWnNYN0ZWQWNKcDNxTVBwTHE1NTV5TTZucnMxanJVbnk2T3dvY3Nvc1UzR0toeDBxU1QybldZRkc5dFNfQXZpMmh4?oc=5",
      "sum": "",
-     "via": "The Lufkin Daily News",
-     "date": "2026-12-16T02:58:12Z"
+     "via": "NorthEscambia.com",
+     "date": "2026-12-16T06:51:05Z"
     },
     {
-     "title": "Kennesaw State Owls at Tulsa Golden Hurricane - NCAAF Game Summary - Dec 15, 2026",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUROMGxKVGhsNng5V3JvQWNPV1BBNkVic08za0R5OXVSb3hkUGJMb3R1MWxPbzFteHlHaHhlOWota3NJOC02YmphNUV2OEpDMkQ1WTZ2aktqRDBvZC16aERTSm1zTVBfREV4eVZoTDBDb1NtTG9Id0dRLVFyTEc0QkFubDdtTW4tU0VCZnNyYTI1VEVoNkRpU3BtNGZuNWVuOS1jaV94cnNHeW1mVGk4TzRTdkdUcXRtVEFlUnhQVjRVWExXcDAwREdtMEpTNHpfMHg2alJpcFJCWFZqZnhHS2Qwb1pvb0RFZzlMMndmOERBd0E?oc=5",
+     "title": "Video: Hurricane Sandy’s economic impact likely to hit $20B",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNW41OFB6Z2pFRlEteFhnaXlXb0tza2hoanQ2dDVUOEVPT3JudmtlMmxVV2VzZEpmZFAyMUdjNmdNaXR3QlptZU9tTDlvMi04Z0F4Q18xclNoUFJ4OVdZOHpMRW45UW4yZW9yVkIwRTNweUJScTZrRnVmSm10d3FwOEo1YnJfVDRqcWplcXJQQzE?oc=5",
      "sum": "",
-     "via": "USA Today",
-     "date": "2026-12-16T02:43:15Z"
-    },
-    {
-     "title": "Tulsa strikes late to edge Kennesaw State in Salute to Veterans Bowl",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2NScEJYUTd0ZTdYYzRxdkVOOGc0Y0pNcXVvZVBmNFc3VUFfckt6OU9nczVmZjNtUVA1TFV4QzdSS0VHbkFrWHo3MmFUS2xoUFhOMVR2RFdoM0lwR19Da21ON3RGUkRPaTJxZkFxU1VtTVhndFBOaVE1S29WaVlrTHEtQ1I1WnI1bzFJMTM2bW0zcnc1cWd6aFVhUUdyeG1RYkhVbERxMWR2NzZ3Yl9rRmZUS3RmaDQ?oc=5",
-     "sum": "",
-     "via": "National Football Post",
-     "date": "2026-12-16T02:41:06Z"
-    },
-    {
-     "title": "Daeshun Ruffin drills 3-point shot vs. Tulsa Golden Hurricane",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGY0ZnVmOEJiek5YMGRCRWh2eHdfNEZZdVlwZnZ1eFh1aklrRlBqVnJDaXpkNmltNFd6V2ZQdlkzRHpJcW9NaHpCdFQ2Wk5SWHBpdEtRdWkxVk81VlIwekRPYkxKLW9fZlEzUjNWbWxxdGl1U2FRaXcwc3pKTnNsRkFGeGM0RmxSSzFBa19oRkZwZXZzS0tZTzY0U1p6UmM1WVZxTVI3b1Awdw?oc=5",
-     "sum": "",
-     "via": "ESPN",
-     "date": "2026-12-16T02:32:25Z"
-    },
-    {
-     "title": "Kennesaw State Owls vs. Tulsa Golden Hurricane: Full Highlights",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Od1pJdXBLU2M5SzhOUjd3elJIZUYxcF9iRUVDRk0xRjZlRExzTXhCSFNVbEJUUWg3bXNDbENlZnczMjhVZ0ZhQVBONmQtWGRnbHNrRTlLLWxZczM1Qy1pMFZ0c04yLVRScUhtS3hB?oc=5",
-     "sum": "",
-     "via": "ESPN",
-     "date": "2026-12-16T02:09:46Z"
+     "via": "Vancouver Sun",
+     "date": "2026-12-16T06:44:29Z"
     },
     {
      "title": "Government praises diaspora for critical support to Jamaica’s hurricane recovery",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVU9nM0lkUnhBZEFVVmRyaXduVERBMEZ6ekFzSWJkX25lVzVoSlh1NnhMT0thSjA1Z3lRYVNoc3doY2NmVWIwU21ObFYyZ3MxbUxUakRiWFU0bEFFWl9kVjlEMThWbjBmbGpiU3hHckdXVW1RY3h5QVYxX0NXcUFCSFE3SG1PYnYyMlJGWGF0NVRHaG1CUVU0bnVPV044dlJwSUlmOUZXRENLOUdFcDdmSTA3bWFNaW5OVkNiTzdnbk5HM0E?oc=5",
      "sum": "",
      "via": "Caribbean National Weekly",
-     "date": "2026-12-16T01:36:56Z"
+     "date": "2026-12-16T06:35:41Z"
     },
     {
-     "title": "UPDATE: National Weather Service confirms EF-1 tornado near Skyline, Alabama, Monday evening",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdmNKTEFYUEpyS0ZmRDRKWTVaVXRYV3l1RVJTZEgzcGRUZjhVYS1jUXIzNnJlMmtxQ0ktVzNUWk5MSEd4VzRwODEwbV9ZQ2tLdTVDMHlzZ19DOW5VMm5PT1UwSkVJS1pocjc1SURYVlNhT0dBVGFmQmFaWG1ESkJZTzhsWWZYTTFDY0VWa3Nlb0lBMjE1Z0FYQ0liUW4tNnMzaXhVbEc3T0hlZHlwbDhUYnkxWnR5NHhPeTV3U18ycTJYTWNkamNNcHJKWlFzcVl0YzRLYVpEaFo0aWRZTFAxbFZNb2RfSDdLeHFBYzZucDRfNWpHbzV4RHNIWlgwSWZUZTFZUWVxanQ?oc=5",
+     "title": "The Rock drops the U collection ahead of homecoming game",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSllMc2MyVjYtQlluM2ZNUTRFUTh2MjVmWnJHYjNpWXFiQjBhTnNKNy1qVWRtY0tuWFAtSEM4d0w1VUllZTlra21LT1BzUDcyVE5XNWZkcXVHbGxJZDI1bWxkLXpqc1NtbmZERXZFeTVKMVM0aXhvVlJCNzkxVWExZm9iWVhmU284ZGR0ZkJaazlpVFlqaVd3M0d5Zzgtejg?oc=5",
      "sum": "",
-     "via": "Local 3 News",
-     "date": "2026-12-16T01:24:00Z"
+     "via": "The Miami Hurricane",
+     "date": "2026-12-16T06:17:01Z"
+    },
+    {
+     "title": "Severe Winter Storm Reduces Visibility to Dangerous Levels",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZXp4em9KLUxPQXZ0eXU5U0M2WE9iU1RMZjhjQ1hnSXhnZ3RBckxXQTdmNE9nd3BDbDd2Rl9iQzhEMTd5dWZBaG1WQmE1LUdaWXd4Z0xvc3FpcjVERUpOZHZNRFF3RUZITUlCLV9JSC1IXzJBZ1ZVTS14UUo1TV9CVEJPS3VLU3hma2xIcmVxXzBlQ2hLczZ4cXBCMTJHaTd0SXpWN3pOR1ZZYnhqdDJxSjZ0VExEX2owOE1NNnBON2RuUDJUZXdld3Rwc09zei1u?oc=5",
+     "sum": "",
+     "via": "The Australian",
+     "date": "2026-12-16T06:10:53Z"
+    },
+    {
+     "title": "Monterey Bay Marine Heat Wave Threatens Wildlife",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkd3pmQVZzei1PZEVjRjJlSFRzUmpsSllOcGxTWmxjRlRTcTU5VlVrdzZheGdCcURIY1I2SEZaMUxnRXpjNmJiMWZINkxHNFRWNVkyS0VHeHRDTlpGWFhlZlF1N1ZxYmFKV2ktZUJBcFJSa0VVQXBiSDF4MA?oc=5",
+     "sum": "",
+     "via": "Good Times | Santa Cruz California's Leading Free Weekly",
+     "date": "2026-12-16T05:39:01Z"
+    },
+    {
+     "title": "Tulsa 86-66 Jackson State (16 Dec, 2026) Game Recap",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByemp0bDZITGJBQm16Y2xfQXoxLUtZT2pYX2dkRjlaYm5vdTVuRG5YYmFLeUxtV29WdzdwbW1VMG85b3hyVmVaRVR5eTkwb2xBZkNDZW9LblJIM1FaRERMbTl1ZC1mcUw2ZmMtaDhVUzREbURkcS1v?oc=5",
+     "sum": "",
+     "via": "ESPN Philippines",
+     "date": "2026-12-16T05:36:44Z"
     }
    ]
   }

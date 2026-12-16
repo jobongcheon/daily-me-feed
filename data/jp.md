@@ -1,337 +1,39 @@
 # 데일리 미 일본판 자료 (デイリー・ミー 朝刊)
-모은 때: 2026-12-16 12:58 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-16 17:59 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 面: 総合(政治・社会) → 経済 → 国際 → テクノロジー・AI → 科学・健康 → スポーツ → 文化・くらし
 
 ## NHK 主要
-- [12-16 12:46] 松山城で年末恒例の大掃除 新年迎える準備進む
-  天守などが国の重要文化財に指定されている松山市の松山城で、新年を前に、ことし1年の汚れを落とす恒例の大掃除が行われました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92335
-- [12-16 12:34] 高市首相“防衛省 報告含め反省 改善すべき”陸自隊員死亡事件
-  陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件について、高市総理大臣は、防衛省が特別防衛監察を通じて実態把握を速やかに行うとともに、みずからへの報告の…
-  https://news.web.nhk/newsweb/na/nd-20261216de92228
-- [12-16 12:33] 米中首脳会談 ことし4回目 異例の頻度 議論に進展は？
-  アメリカ南部フロリダ州で行われていたトランプ大統領と中国の習近平国家主席との夕食を交えた首脳会談が終わりました。会談の詳細は明らかになっていませんが、両国が関係の安定化を目指す中、ことしに入って4回目…
-  https://news.web.nhk/newsweb/na/nd-20261216de92240
-- [12-16 12:30] 錢高組 約1億円所得隠し指摘 ベトナム工事でリベート得たか
-  大阪に本店を置く建設会社の「錢高組」が、ベトナムでの工事で下請け会社への外注費を水増しし、リベートを得ていたとして、大阪国税局からおよそ1億円の所得隠しを指摘されていたことが関係者への取材で分かりまし…
-  https://news.web.nhk/newsweb/na/nd-20261216de92305
-- [12-16 12:01] 「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える
-  「私的な訓練」と称した集まりに参加した陸上自衛隊の25歳の隊員が死亡した事件で、防衛省は隊員が死亡したその日のうちに遺族から、「『訓練』への参加を口外したことで隊員が主催者側から金銭を要求されていたよ…
-  https://news.web.nhk/newsweb/na/nd-20261216de92291
-- [12-16 11:58] 【発表】紅白歌合戦 ゲスト審査員8人決まる
-  大みそかに放送されるNHK紅白歌合戦のゲスト審査員に、フィギュアスケート“りくりゅう”ペアの三浦璃来さんと木原龍一さんなど、ことし、文化やスポーツの分野で活躍した以下の8人が選ばれました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92229
-- [12-16 11:14] 高市首相 トランプ大統領と会談“近く国家安保戦略発表”
-  アメリカを訪れた高市総理大臣は、日本時間の16日朝にトランプ大統領と会談し、揺るぎない日米同盟をあらためて確認しました。 米中首脳会談を前に日米両国の首脳が意見を交わした形で、高市総理大臣は新たな「国…
-  https://news.web.nhk/newsweb/na/nd-20261216de92201
+(못 읽음: HTTPError: HTTP Error 403: Forbidden)
 
 ## NHK 社会
-- [12-16 12:46] 松山城で年末恒例の大掃除 新年迎える準備進む
-  天守などが国の重要文化財に指定されている松山市の松山城で、新年を前に、ことし1年の汚れを落とす恒例の大掃除が行われました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92335
-- [12-16 12:30] 錢高組 約1億円所得隠し指摘 ベトナム工事でリベート得たか
-  大阪に本店を置く建設会社の「錢高組」が、ベトナムでの工事で下請け会社への外注費を水増しし、リベートを得ていたとして、大阪国税局からおよそ1億円の所得隠しを指摘されていたことが関係者への取材で分かりまし…
-  https://news.web.nhk/newsweb/na/nd-20261216de92305
-- [12-16 12:10] 新潟「三幸製菓」6人死亡火災 当時の幹部4人が起訴内容認める
-  2022年、新潟県の菓子メーカー「三幸製菓」の工場で従業員6人が死亡した火災で、業務上過失致死の罪に問われている菓子メーカーの元代表取締役ら当時の幹部4人の初公判が新潟地方裁判所で開かれ、いずれも起訴…
-  https://news.web.nhk/newsweb/na/nd-20261216de92314
-- [12-16 12:01] 「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える
-  「私的な訓練」と称した集まりに参加した陸上自衛隊の25歳の隊員が死亡した事件で、防衛省は隊員が死亡したその日のうちに遺族から、「『訓練』への参加を口外したことで隊員が主催者側から金銭を要求されていたよ…
-  https://news.web.nhk/newsweb/na/nd-20261216de92291
-- [12-16 09:52] 【動画】Pickup NEWS（12月16日）
-  これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）
-  https://news.web.nhk/newsweb/na/nd-20261215de91882
-- [12-16 05:39] 陸自隊員死亡 もう1人の「受講者」にも むちのような多数の傷
-  長野県松本市で陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、死亡した隊員とともに「受講者」として参加していた別の隊員の体にもむちでたたかれたような傷が多数あったこ…
-  https://news.web.nhk/newsweb/na/nd-20261216de92177
-- [12-16 05:05] 宗教法人の不正利用 見極める判断項目をガイドライン案で明示
-  活動実態のない宗教法人が脱税などに悪用されるケースが相次ぐ中、文化庁は、法人の不正利用を見極める判断項目などを盛り込んだ初めてのガイドライン案を策定しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92140
-- [12-16 04:52] 新潟「三幸製菓」6人死亡の工場火災 きょう初公判
-  2022年、新潟県の菓子メーカー「三幸製菓」の工場の建物が全焼して従業員6人が死亡した火災で業務上過失致死の罪に問われている元代表取締役ら当時の幹部4人の初公判が16日、新潟地方裁判所で開かれます。 …
-  https://news.web.nhk/newsweb/na/nd-20261215de92168
-- [12-15 22:29] 菊池事件 死刑執行の男性 検察に殺害否認 開示証拠で判明
-  ハンセン病の患者とされた熊本県の男性が殺人などの罪で死刑判決を受け、執行された、いわゆる「菊池事件」で、警察の取り調べに対して殺害を自白したとされた男性が、検察の調べに容疑を否認していたことが、弁護団…
-  https://news.web.nhk/newsweb/na/nd-20261215de92148
-- [12-15 22:12] 非核三原則堅持など求める意見書 過去最多に 地方議会から動き
-  安全保障関連の3文書の改定に関する議論が大詰めを迎えるなか、全国の地方議会から国会に対し非核三原則の堅持などを求める意見書の送付がことし急増し、年別では過去最多となっていることがわかりました。
-  https://news.web.nhk/newsweb/na/nd-20261215de91819
-- [12-15 20:18] 広島 庄原 強盗殺人事件 配送会社元社員を起訴
-  去年6月、広島県庄原市の住宅で高齢の女性が殺害されて現金などが奪われた事件で、検察は55歳の配送会社の元社員を強盗殺人などの罪で起訴しました。捜査関係者によりますと、元社員は調べに対して「金を借りるた…
-  https://news.web.nhk/newsweb/na/nd-20261215de92087
-- [12-15 20:07] 陸自隊員死亡事件 陸自トップ “報道まで大臣に直接報告せず”
-  陸上自衛隊の25歳の隊員が死亡した事件をめぐり陸上自衛隊トップの荒井正芳陸上幕僚長は15日の会見で、今月報道が出るまで小泉防衛大臣に直接報告していなかったと明らかにしました。
-  https://news.web.nhk/newsweb/na/nd-20261215de91678
-- [12-15 20:05] 熊本 地震で全壊した住宅の敷地にトレーラーハウスの仮設住宅
-  7月の熊本地震で被災した人の仮設住宅として、熊本県内で初めてトレーラーハウスが設置され、報道陣に公開されました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92091
-- [12-15 20:03] 総務省 SNSのひぼう中傷や偽情報対策で報告書案
-  SNSなどインターネット上のひぼう中傷や偽情報への対策をめぐって、総務省の検討会は運営事業者に対して不適切な投稿が行われる前に画面上で注意喚起することなどを求める報告書の案を示しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92105
-- [12-15 19:42] 【動画】Pickup NEWS（12月15日）
-  これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）
-  https://news.web.nhk/newsweb/na/nd-20261214de91275
+(못 읽음: HTTPError: HTTP Error 403: Forbidden)
 
 ## NHK 政治
-- [12-16 12:34] 高市首相“防衛省 報告含め反省 改善すべき”陸自隊員死亡事件
-  陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件について、高市総理大臣は、防衛省が特別防衛監察を通じて実態把握を速やかに行うとともに、みずからへの報告の…
-  https://news.web.nhk/newsweb/na/nd-20261216de92228
-- [12-16 12:16] 企業・団体献金規制強化法案審議入り 公明・立民が参院に提出
-  公明党と立憲民主党が提出した企業・団体献金の規制強化に向けた法案は16日、参議院の特別委員会で趣旨説明が行われ、審議入りしました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92315
-- [12-16 12:03] G20首脳会議が閉幕 各国の姿勢の違いが改めて浮き彫りに
-  G20＝主要20か国の首脳会議は、2日間の日程を終え閉幕しました。通常は大半が非公開で行われる会合は、初日に続き2日目も報道陣に公開され、ウクライナ情勢やエネルギー政策などで、各国の姿勢の違いが改めて…
-  https://news.web.nhk/newsweb/na/nd-20261216de92193
-- [12-16 11:14] 高市首相 トランプ大統領と会談“近く国家安保戦略発表”
-  アメリカを訪れた高市総理大臣は、日本時間の16日朝にトランプ大統領と会談し、揺るぎない日米同盟をあらためて確認しました。 米中首脳会談を前に日米両国の首脳が意見を交わした形で、高市総理大臣は新たな「国…
-  https://news.web.nhk/newsweb/na/nd-20261216de92201
-- [12-16 10:39] 高市首相動静12月15日
-  （高市首相動静2026年12月15日）
-  https://news.web.nhk/newsweb/na/nd-20261216de92223
-- [12-16 10:00] 高市首相 日米首脳会談で“国家安保戦略近く発表”伝える
-  高市総理大臣は、訪問先のアメリカで記者会見し、トランプ大統領と日本時間の16日朝に会談し、新たな「国家安全保障戦略」を近く発表することを伝えるとともに、ロシアの治安機関による北海道新聞の記者の拘束につ…
-  https://news.web.nhk/newsweb/na/nd-20261216de92208
-- [12-16 07:51] G20首脳宣言 日本提案踏まえ“重要鉱物など輸出規制回避”
-  G20サミットでは、日本側の提案を踏まえ首脳宣言に各国に対して重要鉱物などの不要な輸出規制を回避するよう強く求めることなどが盛り込まれました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92176
-- [12-16 05:24] 高市首相 G20で“世界のエネルギー強じん化に貢献”考え示す
-  アメリカで開かれているG20サミットで、高市総理大臣はエネルギーの安定供給は各国の経済成長やイノベーションに不可欠だとして、世界のエネルギーの強じん化に貢献していく考えを示しました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92179
-- [12-16 05:16] 与党 定数削減法案の会期内成立を 野党 関文科相ら追及
-  延長国会の焦点となっている衆議院議員の定数削減法案をめぐって、与党側は参議院の特別委員会で早期に審議に入り、来週23日の会期末までに確実に成立させたい考えです。 これに対し、野党側は、政治とカネをめ…
-  https://news.web.nhk/newsweb/na/nd-20261216de92174
-- [12-16 04:48] 安保3文書 非核三原則など一致点見いだせるか焦点 自民と維新
-  安全保障関連の3文書の年内の改定に向けて、自民党と日本維新の会は、連日、作業チームが協議を行っています。 非核三原則の扱いなど両党の主張に隔たりがあるテーマで一致点を見いだせるかが焦点となります。
-  https://news.web.nhk/newsweb/na/nd-20261216de92171
-- [12-15 22:15] 民改 小川代表 立民と結集“早ければ年内遅くとも統一選後に”
-  民主改革の会の小川代表は党の議員総会で、早ければ年内、遅くとも来年春の統一地方選挙後に立憲民主党との結集を実現したいとして、結束した行動を呼びかけました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92147
-- [12-15 21:52] 中小企業向け租税特別措置 要件厳格化し継続 自民税制調査会
-  来年度の税制改正で焦点となっている中小企業向けの「賃上げ促進税制」などの租税特別措置をめぐり、自民党の税制調査会は幹部会合で適用する要件を厳しくした上で措置を継続する方針を確認しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92144
+(못 읽음: HTTPError: HTTP Error 403: Forbidden)
 
 ## NHK 経済
-- [12-16 12:09] 日経平均株価 値下がり 米FRBが来年も利上げ続ける見方広がる
-  16日の東京株式市場、日経平均株価は値下がりしています。
-  https://news.web.nhk/newsweb/na/nd-20261216de92321
-- [12-16 11:15] 11月の貿易収支 1兆2166億円の赤字 赤字は7か月連続
-  先月の貿易収支は、原油価格の上昇や円安の影響などで輸入額が増えたことから1兆2166億円の赤字となり、7か月連続の赤字となりました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92212
-- [12-16 11:11] きょうのおはBiz 12/16(水) 金融機関にAIの防御的活用呼びかけ
-  NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。最新のビジネストレンドや働き方、お役立ちサービスやスタートアップ企業の情報など、ギュギュっとコンパクトにお届けし…
-  https://news.web.nhk/newsweb/na/nd-20261216de92220
-- [12-16 06:16] 金融機関にAIを活用した防御対策を呼びかけ
-  金融機関への不正アクセスが相次ぎ、AIを悪用したとみられるケースも出る中、金融庁や銀行などでつくる協議会は、金融機関側もAIを活用して防御対策を取り、ぜい弱性の早期発見に取り組むべきだなどとする報告を…
-  https://news.web.nhk/newsweb/na/nd-20261215de92142
-- [12-15 23:47] 卵の小売価格が過去最高に 供給不足に年末需要重なる
-  農林水産省が発表した12月の食品価格の調査結果で、10個入りの卵1パックの価格が314円と調査を始めた2003年以降で最も高くなりました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92164
-- [12-15 21:23] 北陸新幹線延伸、政府が来年度予算案に着工調整費計上で調整
-  北陸新幹線の新大阪までの延伸をめぐって、政府は、2027年度の予算案に「着工調整費」と呼ばれる費用を計上し、着工の前提となる条件が満たされた場合に、延伸工事を開始できるよう調整を進めていることが分かり…
-  https://news.web.nhk/newsweb/na/nd-20261215de92138
-- [12-15 19:53] 【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧
-  企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。情報の漏えいを公表した企業や団体を一覧にまとめました。
-  https://news.web.nhk/newsweb/na/nd-20261203de85590
-- [12-15 19:51] アメリカ財務省 サハリン2の日本の輸入許可延長
-  アメリカ財務省は、ロシア極東の石油・天然ガス開発プロジェクト「サハリン2」に関して日本がLNG＝液化天然ガスを輸入する許可を2027年6月まで延長すると発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92094
-- [12-15 19:46] 半導体など世界市場見通し AI普及で2030年はことしの1.6倍に
-  電機メーカーなどでつくるJEITA＝電子情報技術産業協会は、デジタル産業の世界市場の見通しを15日公表し、このうち半導体や電子部品の市場はAIの普及を背景に2030年にはことしの1.6倍に拡大するとし…
-  https://news.web.nhk/newsweb/na/nd-20261215de92084
-- [12-15 19:39] いよぎんホールディングスと愛媛銀行 経営統合で最終合意
-  愛媛県の「伊予銀行」を傘下に持つ「いよぎんホールディングス」と「愛媛銀行」は、来年4月に経営統合することで最終合意したと発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92081
-- [12-15 19:36] 「トキエア」民事再生法の適用を申請 新潟拠点の地域航空会社
-  新潟空港を拠点とする地域航空会社「トキエア」は、経営に行き詰まり自力での再建が難しくなったとして、15日、東京地方裁判所に民事再生法の適用を申請しました。申請は国内の航空会社としては2015年の「スカ…
-  https://news.web.nhk/newsweb/na/nd-20261215de91797
-- [12-15 19:35] バローHD 従業員らの個人情報のべ14万件余漏えい
-  東海地方を中心にスーパーなどを展開する「バローホールディングス」は、不正アクセスを受け、グループ企業の従業員や退職者の個人情報、のべ14万件余りが外部に漏えいしたと発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92079
-- [12-15 19:28] ルネサス シャープの亀山第2工場を850億円で取得
-  半導体メーカーのルネサスエレクトロニクスは、液晶テレビの「世界の亀山モデル」で知られた三重県亀山市にあるシャープの亀山第2工場を850億円で取得する契約を締結したと発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92077
-- [12-15 19:21] コーセー オンラインカウンセリング利用者の個人情報漏えい
-  化粧品大手の「コーセー」は、不正アクセスによって、化粧品を購入する際にオンラインでカウンセリングを行うサービスを利用した人の名前や住所などの個人情報が漏えいしたと発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92078
-- [12-15 19:19] 日本航空も国内線で2歳以上から座席の購入が必要に
-  日本航空は、2028年3月以降、国内線で座席の購入が必要になる幼児の年齢を、現在の3歳から2歳に引き下げると発表しました。世界の多くの航空会社にあわせた対応だということで、ことし5月からすでに引き下げ…
-  https://news.web.nhk/newsweb/na/nd-20261215de92073
+(못 읽음: HTTPError: HTTP Error 403: Forbidden)
 
 ## NHK 国際
-- [12-16 12:33] 米中首脳会談 ことし4回目 異例の頻度 議論に進展は？
-  アメリカ南部フロリダ州で行われていたトランプ大統領と中国の習近平国家主席との夕食を交えた首脳会談が終わりました。会談の詳細は明らかになっていませんが、両国が関係の安定化を目指す中、ことしに入って4回目…
-  https://news.web.nhk/newsweb/na/nd-20261216de92240
-- [12-16 12:03] G20首脳会議が閉幕 各国の姿勢の違いが改めて浮き彫りに
-  G20＝主要20か国の首脳会議は、2日間の日程を終え閉幕しました。通常は大半が非公開で行われる会合は、初日に続き2日目も報道陣に公開され、ウクライナ情勢やエネルギー政策などで、各国の姿勢の違いが改めて…
-  https://news.web.nhk/newsweb/na/nd-20261216de92193
-- [12-16 11:14] 高市首相 トランプ大統領と会談“近く国家安保戦略発表”
-  アメリカを訪れた高市総理大臣は、日本時間の16日朝にトランプ大統領と会談し、揺るぎない日米同盟をあらためて確認しました。 米中首脳会談を前に日米両国の首脳が意見を交わした形で、高市総理大臣は新たな「国…
-  https://news.web.nhk/newsweb/na/nd-20261216de92201
-- [12-16 08:15] ブラジル カナダ メキシコ 貿易拡大などで新たな枠組み
-  ブラジルのルーラ大統領は、ブラジルとカナダ、それにメキシコの3か国で貿易をはじめ幅広い分野を対象にした新たな協力の枠組みを立ち上げたと明らかにしました。 アメリカのトランプ政権による関税措置によって…
-  https://news.web.nhk/newsweb/na/nd-20261216de92206
-- [12-16 07:51] G20首脳宣言 日本提案踏まえ“重要鉱物など輸出規制回避”
-  G20サミットでは、日本側の提案を踏まえ首脳宣言に各国に対して重要鉱物などの不要な輸出規制を回避するよう強く求めることなどが盛り込まれました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92176
-- [12-16 07:20] ベネズエラ 1000人以上「恩赦」 マチャド氏の側近も自由に
-  南米のベネズエラで強権的な体制を引き継いだロドリゲス暫定大統領が、新たに大規模な恩赦を発表しました。 人権団体によりますとノーベル平和賞を受賞したマチャド氏の側近など140人あまりの政治犯が解放され…
-  https://news.web.nhk/newsweb/na/nd-20261216de92180
-- [12-16 07:14] ダウ平均株価 786ドル下落 ことしの上昇分を失う
-  15日のニューヨーク株式市場では金融や小売りなど幅広い銘柄に売り注文が出て、ダウ平均株価の終値は前日と比べて786ドル4セント安い、4万7713ドル51セントでした。 ダウ平均株価は2026年に入っ…
-  https://news.web.nhk/newsweb/na/nd-20261216de92198
-- [12-16 06:52] 米大統領 イスラエル新首相と会談でイラン対応方針決定へ
-  アメリカのトランプ大統領は、イスラエルの首相に就任したアイゼンコット氏と来週、会談し、今後のイランへの対応方針を決める考えを示しました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92182
-- [12-16 06:41] ICCがヨーロッパ議会「サハロフ賞」を受賞 法の支配訴え
-  EU＝ヨーロッパ連合の議会が民主主義や人権の擁護に尽力した個人や団体に贈るサハロフ賞の授賞式が行われ、演説したICC＝国際刑事裁判所の代表は法の支配に基づく国際秩序を守るよう呼びかけました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92178
-- [12-16 06:32] 米国がトルコにF35戦闘機売却の方針 長年の外交課題解決か
-  アメリカのトランプ大統領は、最新鋭のステルス戦闘機F35をトルコに売却する方針を示し、実現すれば両国の長年にわたる外交課題が解決に向かうこととなります。
-  https://news.web.nhk/newsweb/na/nd-20261216de92195
-- [12-16 06:24] イスラエル 新政権下でもガザ攻撃続く“30人超死亡”
-  イスラエルで新政権が発足したあともパレスチナのガザ地区ではイスラエル軍の攻撃が続き、現地当局は子どもを含む30人以上が死亡したと発表し、攻撃の停止に向けて行動するよう国際社会に訴えています。
-  https://news.web.nhk/newsweb/na/nd-20261216de92184
-- [12-16 05:50] ロシアとウクライナが500人ずつ捕虜を交換
-  ロシアとウクライナは新たに500人ずつ捕虜を交換し、先にアメリカのトランプ大統領が仲介した大規模な捕虜交換に関する合意の一環とみられます。
-  https://news.web.nhk/newsweb/na/nd-20261216de92183
-- [12-16 05:24] 高市首相 G20で“世界のエネルギー強じん化に貢献”考え示す
-  アメリカで開かれているG20サミットで、高市総理大臣はエネルギーの安定供給は各国の経済成長やイノベーションに不可欠だとして、世界のエネルギーの強じん化に貢献していく考えを示しました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92179
-- [12-15 19:51] アメリカ財務省 サハリン2の日本の輸入許可延長
-  アメリカ財務省は、ロシア極東の石油・天然ガス開発プロジェクト「サハリン2」に関して日本がLNG＝液化天然ガスを輸入する許可を2027年6月まで延長すると発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92094
-- [12-15 19:33] “エヌビディア 中国向けAI半導体の出荷を停止”報道
-  アメリカの半導体大手エヌビディアが、中国の取引先の企業に対し、輸出が認められているAI向けの複数の半導体の出荷を停止したと、ロイター通信が報じました。出荷停止の理由は明らかになっていませんが、ロイター…
-  https://news.web.nhk/newsweb/na/nd-20261215de92088
+(못 읽음: HTTPError: HTTP Error 403: Forbidden)
 
 ## NHK 科学・医療
-- [12-16 11:58] 【発表】紅白歌合戦 ゲスト審査員8人決まる
-  大みそかに放送されるNHK紅白歌合戦のゲスト審査員に、フィギュアスケート“りくりゅう”ペアの三浦璃来さんと木原龍一さんなど、ことし、文化やスポーツの分野で活躍した以下の8人が選ばれました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92229
-- [12-15 18:35] 囲碁天元戦 挑戦者の井山碁聖が奪還 一力天元は無冠に
-  囲碁の七大タイトルの1つ、「天元戦」の五番勝負の第5局が徳島市で行われ、挑戦者の井山裕太碁聖（37）がタイトルを持つ※一力遼天元（29）に勝って天元のタイトルを獲得し、二冠となりました。 一方、敗れ…
-  https://news.web.nhk/newsweb/na/nd-20261215de91959
-- [12-15 11:20] イタリア産生ハム 2027年にも輸入再開へ 農林水産省
-  ブタの伝染病、ASF＝アフリカ豚熱の発生で輸入が停止されていたイタリア産の生ハムについて、農林水産省はイタリア政府と協議を行い、輸入を再開する条件に合意したと発表しました。400日以上熟成させることな…
-  https://news.web.nhk/newsweb/na/nd-20261215de91595
-- [12-15 01:28] 日本参加の国際団体 ブロックチェーンの次世代暗号移行加速へ
-  AIの発達でインターネットを保護する暗号技術の弱点が相次いで報告される中、日本が発足から関わる国際的な標準化団体は、暗号資産の基盤となるブロックチェーン技術について、次世代の暗号への移行を加速させる方…
-  https://news.web.nhk/newsweb/na/nd-20261215de91549
-- [12-14 21:33] 酒類販売「ひとまいる」129万余アカウントの個人情報漏えい
-  酒類の販売などを手がける「ひとまいる」は、運営する通販サイトの「カクヤスネットショッピング」が不正アクセスを受け、129万余りのアカウントに登録された顧客の氏名、生年月日、性別、住所、電話番号、メール…
-  https://news.web.nhk/newsweb/na/nd-20261214de91511
-- [12-14 20:37] 旅行予約サイト「じゃらん」不審なアクセス検知もサービス再開
-  リクルートは、旅行予約サイト「じゃらんnet」の関連するシステムへの不審なアクセスを検知し、14日朝から旅行や航空券などの予約サービスを一時停止していましたが、午後3時過ぎに再開しました。 原因や影…
-  https://news.web.nhk/newsweb/na/nd-20261214de91356
-- [12-14 20:23] GMO「お名前.com」不正アクセス受けた可能性でサービス停止
-  GMOインターネットは、運営するレンタルサーバーの一部が不正アクセスを受けた可能性を検知したため、一部のサービスを停止したと明らかにしました。
-  https://news.web.nhk/newsweb/na/nd-20261214de91493
-- [12-14 20:10] ラコステ 不正アクセスで2万6000人余の顧客情報漏えい
-  衣料品ブランドを展開する「ラコステ ジャパン」は、不正アクセスを受け、オンラインストアで商品を購入した2万6000人あまりの顧客の個人情報が漏えいしたと発表しました。 漏えいしたのは、氏名や生年月日…
-  https://news.web.nhk/newsweb/na/nd-20261214de91485
-- [12-14 19:51] メタ インスタやフェイスブックなどの障害は復旧
-  アメリカのIT大手「メタ」が運営するフェイスブックなどのサービスで発生していた画像をアップロードできないといった障害について、会社は先ほど復旧したと発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261214de91364
-- [12-14 17:33] ウォンテッドリー 利用者の勤務先や氏名など流出
-  ビジネス向けのSNSなどを運営する「ウォンテッドリー」は不正アクセスを受け、利用者の勤務先や氏名、メールアドレスなどの個人情報が流出したと発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261214de91352
+(못 읽음: HTTPError: HTTP Error 403: Forbidden)
 
 ## NHK スポーツ
-- [12-16 07:29] “りくりゅう”ペアの三浦璃来さんと木原龍一さんが結婚発表
-  ことしのミラノ・コルティナオリンピックのフィギュアスケートのペアで日本勢として初めて金メダルを獲得した、“りくりゅう”ペアの三浦璃来さんと木原龍一さんがそれぞれのSNSで結婚したことを発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261216de92200
-- [12-16 05:31] 2032年五輪 馬術 ゴルフなど実施競技から外れる可能性【詳報】
-  IOC＝国際オリンピック委員会は、2032年にオーストラリアのブリスベンで行われるオリンピックで実施する競技について、馬術やゴルフなどが外れる可能性がある一方、野球・ソフトボールやフットサルなどが採用…
-  https://news.web.nhk/newsweb/na/nd-20261216de92181
-- [12-15 19:02] DeNAにFA移籍の宗佑磨「日本一に向け3割30本目指す」
-  プロ野球のオリックスから、FA＝フリーエージェントの権利を行使してDeNAに移籍した宗佑磨選手が会見し、「チームの日本一に向けて3割30本を目指したい」と意気込みを話しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92053
-- [12-15 18:53] 最優秀中継ぎ 巨人 田中瑛斗が1億円超で契約更改
-  プロ野球で今シーズン、セ・リーグの最優秀中継ぎのタイトルを獲得した巨人の田中瑛斗投手が、今シーズンのおよそ2倍となる推定年俸1億300万円で来シーズンの契約を更改しました。 現役ドラフトで移籍した選…
-  https://news.web.nhk/newsweb/na/nd-20261215de91991
-- [12-15 17:54] ゴルフ国内女子 年間最優秀選手賞に桑木志帆
-  女子ゴルフの国内ツアーで最も活躍した選手に贈られる年間最優秀選手賞に、今シーズン5勝を挙げ全英女子オープンを制した桑木志帆選手が選ばれました。
-  https://news.web.nhk/newsweb/na/nd-20261215de91988
-- [12-15 15:38] 広島 新人選手会見 ドラフト1位 山里宝「1年目から即戦力に」
-  プロ野球、広島の新人選手の入団会見が行われ、ドラフト1位の亜細亜大の内野手、山里宝選手は「1年目から即戦力としてやっていかないといけない」と意気込みを語りました。
-  https://news.web.nhk/newsweb/na/nd-20261215de91832
+(못 읽음: HTTPError: HTTP Error 403: Forbidden)
 
 ## NHK 文化・エンタメ
-- [12-15 23:47] 卵の小売価格が過去最高に 供給不足に年末需要重なる
-  農林水産省が発表した12月の食品価格の調査結果で、10個入りの卵1パックの価格が314円と調査を始めた2003年以降で最も高くなりました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92164
-- [12-15 20:03] 総務省 SNSのひぼう中傷や偽情報対策で報告書案
-  SNSなどインターネット上のひぼう中傷や偽情報への対策をめぐって、総務省の検討会は運営事業者に対して不適切な投稿が行われる前に画面上で注意喚起することなどを求める報告書の案を示しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92105
-- [12-15 19:53] 【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧
-  企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。情報の漏えいを公表した企業や団体を一覧にまとめました。
-  https://news.web.nhk/newsweb/na/nd-20261203de85590
-- [12-15 19:32] 「変形労働時間制」現行制度の見直しを議論 厚労省審議会
-  繁忙期や閑散期に応じて働く時間を調整できる「変形労働時間制」について厚生労働省の審議会は、30日以上前に労働時間などを決める必要がある今の制度の見直しを議論しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de91610
-- [12-15 19:21] コーセー オンラインカウンセリング利用者の個人情報漏えい
-  化粧品大手の「コーセー」は、不正アクセスによって、化粧品を購入する際にオンラインでカウンセリングを行うサービスを利用した人の名前や住所などの個人情報が漏えいしたと発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261215de92078
-- [12-15 19:07] “海外同性婚 日本でも有効”裁判所判断に尼崎市不服申し立て
-  海外で結婚した同性カップルの婚姻関係は、国内でも有効だとして、神戸家庭裁判所尼崎支部が兵庫県尼崎市に海外で作成された婚姻証書を受理するよう命じたことについて、市は、不服申し立ての手続きをしました。
-  https://news.web.nhk/newsweb/na/nd-20261215de91823
-- [12-15 17:28] 三井のリハウス 査定情報など733件が漏えい
-  不動産仲介サービス「三井のリハウス」を展開する三井不動産リアルティは会社の不動産査定システムが不正アクセスを受け、不動産の査定を依頼した顧客の情報、733件が漏えいしたと発表しました。 漏えいが確認…
-  https://news.web.nhk/newsweb/na/nd-20261215de91933
-- [12-15 16:27] クマ被害対策 環境省 ガバメントハンターの人材像を初めて示す
-  クマ被害の対策などを担う職員として全国の自治体で導入が進んでいる「ガバメントハンター」について、環境省は、捕獲だけでなく防除対策なども担えることが望ましいとする人材像を初めて明示しました。
-  https://news.web.nhk/newsweb/na/nd-20261214de91270
-- [12-15 14:25] 食料品の消費税率1％に 来年4月から2年間 影響は？
-  来年4月から食料品の消費税率が1％に引き下げられます。私たちの暮らしにはどのような影響が出るのでしょうか。外食産業のさまざまな取り組みをはじめ、最新の動きを取材しました。
-  https://news.web.nhk/newsweb/na/nd-20261214de91174
-- [12-15 12:19] 臓器移植あっせんの罪 被告が初公判で無罪主張
-  カンボジアでの臓器移植手術を男性2人にあっせんし、あわせておよそ1500万円を対価として受け取ったとして、一般社団法人の実質的代表者が臓器移植法違反の罪に問われている事件の初公判が開かれ、被告は「一度…
-  https://news.web.nhk/newsweb/na/nd-20261215de91699
+(못 읽음: HTTPError: HTTP Error 403: Forbidden)
 
 ## 朝日新聞 ヘッドライン
-- [12-16 12:29] トランプ氏、G20会見で汚職追及の記者ののしる 「私の話を聞け」
-  http://www.asahi.com/articles/ASVDJ0VSYVDJUHBI00HM.html?ref=rss
-- [12-16 12:12] 銭高組が1億円所得隠し ベトナム工事めぐり外注費水増し、国税指摘
-  http://www.asahi.com/articles/ASVDJ0VC8VDJPTIL002M.html?ref=rss
-- [12-16 12:10] 米中首脳会談、演出した「安定」の内実は アメリカ総局長が要点解説
-  http://www.asahi.com/articles/ASVDJ03NQVDJUHBI01NM.html?ref=rss
-- [12-16 12:00] 能登の被災地でボランティア女性にわいせつ 64歳男に有罪判決
-  http://www.asahi.com/articles/ASVDJ0VFGVDJPJLB002M.html?ref=rss
-- [12-16 12:00] ロシア、ウクライナが過去最大規模の捕虜交換へ 初日は500人ずつ
-  http://www.asahi.com/articles/ASVDJ0DHBVDJUHBI011M.html?ref=rss
-- [12-16 11:30] 韓国の訪日客1千万人へ 料金3分の1、ゴルフ熱で急増する地方都市
-  http://www.asahi.com/articles/ASVDH3PL2VDHULFA004M.html?ref=rss
-- [12-16 11:00] 小泉防衛相と陸幕長に認識のずれ 私的「訓練」事件で残された疑問点
-  http://www.asahi.com/articles/ASVDH4Q4CVDHUTIL03GM.html?ref=rss
-- [12-16 11:00] 「人類を信じなければ」 米制裁下のICC副所長、ロシアからも圧力
-  http://www.asahi.com/articles/ASVDJ05YLVDJUHBI03LM.html?ref=rss
-- [12-16 10:13] 高市首相「防衛省は反省し、改善すべき」 私的な「訓練」で報告遅れ
-  http://www.asahi.com/articles/ASVDJ051GVDJULFA02MM.html?ref=rss
-- [12-16 10:00] ひきこもり支援、農業で社会とつながる第一歩を 参加者「自信に」
-  http://www.asahi.com/articles/ASVD95GKQVD9UTNB001M.html?ref=rss
-- [12-16 10:00] 怒りと涙「二つの顔」 放火で犠牲の院長妹が絵本で問いかけること
-  http://www.asahi.com/articles/ASVDC00K1VDCPTIL011M.html?ref=rss
-- [12-16 10:00] 安保3文書、近く改定へ 防衛費、非核三原則をわかりやすく解説
-  http://www.asahi.com/articles/ASVD93VTLVD9UTFK001M.html?ref=rss
-- [12-16 10:00] 春日若宮おん祭、開幕 今年で891回目 豊臣秀長の甲冑を再現
-  http://www.asahi.com/articles/ASVDH3H5BVDHPOMB00NM.html?ref=rss
-- [12-16 09:29] G20、「ドラル宣言」で閉幕 トランプ氏「成功」も溝あらわに
-  http://www.asahi.com/articles/ASVDH6S3ZVDHUHBI02WM.html?ref=rss
-- [12-16 09:10] 裁量制の賃金・手当 「適正化」義務づけ案 労働時間踏まえ 厚労省
-  http://www.asahi.com/articles/ASVDH4S2MVDHULFA009M.html?ref=rss
-- [12-16 08:44] りくりゅうが結婚発表 三浦璃来さん木原龍一さん「支え合いながら」
-  http://www.asahi.com/articles/ASVDH7TD9VDHPTQP001M.html?ref=rss
-- [12-16 08:00] デロイトトーマツ子会社が省庁事業で不正、全容も処分内容も非公表
-  http://www.asahi.com/articles/ASVDH2RG4VDHULFA01KM.html?ref=rss
-- [12-16 07:00] リードにつないでいたのになぜ？ 散歩中にかみつく犬の事故、急増中
-  http://www.asahi.com/articles/ASVDG1FKRVDGULLI00CM.html?ref=rss
-- [12-16 07:00] 宝HD、16日に臨時株主総会 米ファンドが社外取3人の交代を要求
-  http://www.asahi.com/articles/ASVDH2Q2WVDHPLFA008M.html?ref=rss
-- [12-16 07:00] 非常時は外国船を日本籍に 「チャーターイン制度」導入へ法改正検討
-  http://www.asahi.com/articles/ASVDH35N8VDHULFA020M.html?ref=rss
+(못 읽음: HTTPError: HTTP Error 403: Forbidden)
 
 ## ITmedia NEWS
+- [12-16 12:29] ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善
+  OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。
+  https://www.itmedia.co.jp/news/article/2612/16/2000004074/
 - [12-16 12:08] 「年賀状離れ」加速か 2027年は企業の約7割が「出さない」 個人情報リスク懸念も
   東京商工リサーチが4935社を対象に実施した調査で、2027年の年賀状を出す企業は32.6％、出さない理由は「必要性を感じないから」（54.3％）が最多だった。
   https://www.itmedia.co.jp/news/article/2612/16/2000004073/
@@ -374,102 +76,99 @@
 - [12-15 16:14] 国民・玉木氏、フロンティアAIは「人間の手に負えない」 核物質と同様の国際管理を提唱
   国民民主党の玉木雄一郎代表は12月15日、フロンティアAIの開発ペースは米国や中国、ロシアでも制御する必要があるとし、AIを使ったサイバー攻撃への防御体制を党の安全保障政策の柱の1つに挙げた。
   https://www.itmedia.co.jp/news/article/2612/15/2000004048/
-- [12-15 12:00] 睡眠が40分減る→フィッシングメールを踏む人が13%増 約1万人で抜き打ち実験 米研究PNAS掲載
-  米カリフォルニア大学アーバイン校に所属する研究者がPNASで発表した論文「Modest loss of sleep increases susceptibility to cybersecurity threats」は、わずかな睡眠不足でも、フィッシング詐欺に引っかかるリスクが高まることを、模擬フィッシングメールを使った実験で示した研究報告だ。
-  https://www.itmedia.co.jp/news/article/2612/15/2000003856/
 
 ## 東証・円相場 (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-16 12:31] [ライブドアニュース] 東京株式（後場寄り付き）＝日経平均株価は前場終値比で急速に下げ渋る
-- [12-16 12:04] [大分合同新聞] 東証、午前終値は５万７４８４円
-- [12-16 11:50] [日本経済新聞] 日経平均株価、続落 午前終値は713円安の5万7484円
-- [12-16 11:48] [Excite エキサイト] 東証、午前終値は5万7484円 米株安下押し
-- [12-16 11:46] [OANDA証券] 東証、午前終値は５万７４８４円
-- [12-16 11:46] [中日新聞Web] 東証、午前終値は５万７４８４円 米株安下押し
-- [12-16 11:45] [山陰中央新報デジタル] 東証、午前終値は５万７４８４円
-- [12-16 11:40] [下野新聞社] 東証、午前終値７１３円安
-- [12-16 11:39] [大分合同新聞] 東証、午前終値７１３円安
-- [12-16 11:33] [47NEWS] 【速報】東証、午前終値713円安
-- [12-16 11:33] [沖縄タイムス社] 東証、午前終値７１３円安
-- [12-16 11:33] [京都新聞デジタル] 東証、午前終値７１３円安
+- [12-16 17:33] [Yahoo!ファイナンス] [PTS]ナイトタイムセッション17時30分時点 上昇107銘柄・下落104銘柄（東証終値比）(株探ニュース)
+- [12-16 16:33] [Yahoo!ファイナンス] [PTS]デイタイムセッション終了 15時30分以降の上昇1093銘柄・下落1429銘柄（東証終値比）(株探ニュース)
+- [12-16 16:05] [BigGo ファイナンス] 日経平均は165円安で続落、後場にプラス圏浮上も買い戻し限定的 ドル円は162円台へ下落
+- [12-16 15:50] [- 神戸経済ニュース] 日経平均続落、終値は165円安の５万8033円 一時５万7000 円割れも下げ渋り
+- [12-16 15:46] [Infoseek] 日経平均続落、終値１６５円安の５万８０３３円…「米中が半導体協力」報道で下げ幅縮小
+- [12-16 15:46] [NEWSjp] 東証続落、終値5万8033円 米株安、一時1300円超下げ
+- [12-16 15:46] [Excite エキサイト] 東証続落、終値5万8033円 米株安、一時1300円超下げ
+- [12-16 15:45] [読売新聞] 日経平均続落、終値１６５円安の５万８０３３円…「米中が半導体協力」報道で下げ幅縮小
+- [12-16 15:40] [下野新聞社] 東証終値１６５円安
+- [12-16 15:39] [大分合同新聞] 東証終値１６５円安
+- [12-16 15:35] [47NEWS] 【速報】東証終値165円安
+- [12-16 15:35] [カナロコ] 東証終値１６５円安
 
 ## AI・テクノロジー (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-16 12:43] [沖縄タイムス社] mediba、「生成AIパスポート」合格者数が200名を突破
-- [12-16 12:35] [Yahoo!ニュース] ワンビ、生成AIの利用状況を可視化する「TRUST AI Shield」を提供（クラウド Watch）
-- [12-16 12:30] [Yahoo!ニュース] BMWと共同設計した「AI車椅子」が登場。階段昇降や直立もできる（ギズモード・ジャパン）
-- [12-16 12:26] [Yahoo!ニュース] ドローンで戦局揺さぶったウクライナ、来年には「AI参謀」全面配備へ（朝鮮日報日本語版）
-- [12-16 12:25] [IT Leaders] 「AIエージェントは牢屋に入れられない」─ゼロトラストの先にある自律型アイデンティティと“人間の責任”
-- [12-16 12:23] [毎日新聞] プレスリリース：人の想起×AIの推薦を両輪で獲得するCEP戦略策定「AI CEP Strategy」を提供開始（PR TIMES）
-- [12-16 12:23] [KAB 熊本朝日放送] 今年4回目の米中首脳会談 AIの安全策など議論か
-- [12-16 12:23] [株探] 「半導体」が５位、エヌビディア株の不振継続の中で調整一服後の反騰シナリオに関心＜注目テーマ＞
-- [12-16 12:17] [Yahoo!ニュース] 全国初の観光案内付きカーシェア事業がスタート AIが観光やグルメ案内し玉名地域の周遊促進へ（熊本ニュース KAB ONLINE）
-- [12-16 12:15] [Biz/Zine] トレジャーデータ、AIエージェントが直接機能を呼び出す「Headless」構想を推進
+- [12-16 17:47] [電波タイムズ] 富士通、AI活用でシステム開発期間を約50％削減 2027年1月から新サービス
+- [12-16 17:40] [Yahoo!ニュース] 「AI翻訳」の事実隠した書籍出版で波紋 出版社共同代表が辞任＝韓国
+- [12-16 17:35] [BigGo ファイナンス] 半導体人材「10年で4万人」不足 三井不動産、東北大と都内に開発拠点 27年夏開設
+- [12-16 17:33] [TBS NEWS DIG] アンソロピック主導でAI関連株が反発、半導体需要に前向きな見方も
+- [12-16 17:33] [Yahoo!ニュース] 「具体的な話は来ていない」韓国半導体大手の県内進出報道に村井知事＜宮城＞（ミヤギテレビ）
+- [12-16 17:30] [日本経済新聞] 関西企業の10〜12月業況、AI需要拡大で過去最高 2期連続プラス
+- [12-16 17:30] [Yahoo!ニュース] AI株から逃げた資金がコストコなどに集中、「バブル化」する恐れ
+- [12-16 17:21] [EnterpriseZine] 山科精器、AI経営管理システム「kpiee」導入へ Claudeから経営データを直接参照
+- [12-16 17:20] [Yahoo!ニュース] 【AIのハルシネーションを抑え引用率は15倍に】スマートリング「b.ring」、デジタルガレージのGEO対策で成果
+- [12-16 17:19] [日本経済新聞] 三井化学の須原常務、JSR買収で「開発スピード上がる」 半導体材料の製品群を広げ競争力向上へ
 
 ## 大リーグ日本選手・大相撲・サッカー (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-16 12:51] [サンスポ] 高橋奎二&板野友美、山口航輝&多田愛佳…【表】プロ野球選手とグループアイドルの結婚
-- [12-16 12:48] [Yahoo!ニュース] 巨人の1位指名から55日…織田翔希の決断は 大谷翔平は45日後に日本ハム入り表明（Full-Count）
-- [12-16 12:45] [Yahoo!ニュース] 夫は5歳下プロ野球選手、2児のママ元グラドル34歳 子どもと海でちゃぷちゃぷ「ともママ素敵」「イイじゃん」
-- [12-16 12:37] [www.bleague.jp] 映画館にB.LEAGUE選手が登場！？ りそなグループ Bリーグオールスター 2027開催を記念したオリジナル劇場マナー動画を12月18日（金）より上映！
-- [12-16 12:30] [Yahoo!ニュース] 『Bリーグドラフト2027』の志望届受付が終了、提出者は昨年とほぼ同数の102名で確定（BASKET COUNT）
-- [12-16 12:23] [Yahoo!ニュース] 元バレー女子日本代表のレジェンドが集結！スタイル良すぎの集合ショットが「モデル事務所？」…狩野舞子さんが公開
-- [12-16 12:21] [ゲキサカ] 「今も変わらず可愛い」「素敵」日本代表FWの美人妻がカリスマモデルと現地で応援
-- [12-16 12:16] [北海道新聞デジタル] 函館大谷短大こども学科の28人が、総合実践発表会でダンスステージ
-- [12-16 12:11] [Yahoo!ニュース] 【SBSカップ】U-18日本代表、U-18コスタリカ代表、U-18韓国代表、静岡ユースが出場のSBSカップが17日に幕開け
-- [12-16 12:11] [Yahoo!ニュース] フェルナンデス外野手を獲得 プロ野球・広島（時事通信）
-- [12-16 12:10] [Yahoo!ニュース] 【ドジャース】大谷翔平 米サイト発表「今年のベストアスリート」43位 ＭＬＢトップは７位ＰＣＡ、８位ミズ（東スポWEB）
-- [12-16 12:07] [福島ファイヤーボンズ] B.LEAGUE 2026-27シーズン選手契約満了（ディオップ・マム シェッハ イブラヒマ選手）のお知らせ
+- [12-16 17:48] [スポニチ Sponichi Annex] 元日本代表FW李忠成氏
+- [12-16 17:43] [サンスポ] 大谷亮平、自分らしくいられる瞬間は「仕事を終えて家でビール」 JT体験型イベント「らしさをつくるアレコレ展」20日まで
+- [12-16 17:40] [Yahoo!ニュース] 【紅白】審査員発表、野球選手は4年ぶり選出 過去には大谷翔平、田中将大、星野仙一さん…（オリコン）
+- [12-16 17:40] [Yahoo!ニュース] コベントリーとの現行の契約は今季限り…日本代表MF坂元達裕、アストン・ビラが「獲得候補の上位にリストアップ」と報道
+- [12-16 17:35] [ｄメニューニュース] サッカー元日本代表・李忠成氏 女児誕生を報告「可愛い女の子の家族が増えました」
+- [12-16 17:30] [Yahoo!ニュース] バスケットボール B.LEAGUE ONE 香川ファイブアローズが練習公開 今週末から2週続けてホーム戦（RSK山陽放送）
+- [12-16 17:30] [TBS NEWS DIG] バスケットボール B.LEAGUE ONE 香川ファイブアローズが練習公開 今週末から2週続けてホーム戦
+- [12-16 17:30] [AERA DIGITAL] 大谷翔平が米ファン投票で「最も過大評価されている選手」第1位に かつてない逆風をはね返せるか
+- [12-16 17:13] [スポーツブル] 【プロ野球】宗佑磨がDeNA入団会見 背番号「1」で新たなスタート
+- [12-16 17:13] [ｄメニューニュース] 【プロ野球】宗佑磨がDeNA入団会見 背番号「1」で新たなスタート
+- [12-16 17:07] [日本経済新聞] プロ野球:ロッテ坂倉将吾、2軍監督・福浦和也の背番号9に 広島からFA
+- [12-16 17:04] [時事通信ニュース] 豊昇龍、横綱初Ｖへ決意＝大相撲冬巡業
 
 ## 気象 (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-16 12:26] [Yahoo!ニュース] 【特殊詐欺警報】１２月１６日午前１１時半現在（tvkニュース（テレビ神奈川））
-- [12-16 12:12] [TBS NEWS DIG] 台風25号の影響で約3か月続いた千葉の停電が解消「苦しさがどんどん募っていく感じ」 県内では22世帯39人が現在もホテルなどで生活
-- [12-16 12:00] [TBS NEWS DIG] 【 今後の雨と雪 】東北の日本海側は17日(木)から暴風に警戒 19日(土)は西日本で警報級の大雨のおそれ 20日(日)の東京地方は雨か雪の予想【今後の雪と雨のシミュレーション・16日正午更新】
-- [12-16 11:55] [Yahoo!ニュース] 【関東甲信の雪】20日（日）朝は東京・多摩などで雪か 夜から21日（月）にかけて東京都心やさいたま市も雨から雪に変わる予測【首都圏と全国の雪シミュレーション・雨の予想】（MBC南日本放送）
-- [12-16 11:53] [Yahoo!ニュース] 関東内陸で雪予想…20日（日）朝にかけて雪エリア拡大、都心など平野部は雨へ、19日（土）は西日本で警報級大雨のおそれ 3時間ごとの雨雪シミュレーション（NBC長崎放送）
-- [12-16 11:52] [TBS NEWS DIG] 関東内陸で雪予想…20日(日)朝にかけて雪エリア拡大、都心など平野部は雨へ、19日(土)は西日本で警報級大雨のおそれ 3時間ごとの雨雪シミュレーション | 長崎のニュース | 天気 | NBC長崎放送
-- [12-16 11:41] [Yahoo!ニュース] 鹿児島県 富国製糖搬入開始 生産量低下2万1500㌧見込む 干ばつ、台風襲来影響 喜界・生和16日予定（奄美新聞）
-- [12-16 11:38] [TBS NEWS DIG] 【東京都心で雪か】20日（日）東京と埼玉の予報が「曇時々雨か雪」に 19日（土）は西日本で警報級の大雨のおそれ【関東甲信・首都圏と全国の雪・雨シミュレーション】気象庁
+- [12-16 17:35] [TRILL] 大雪でスタッフが来られず…コンビニをワンオペ休憩なしの店員のもとへ、年配客が引き返して差し出した“モノ”に「今でも忘れられない」
+- [12-16 17:32] [Yahoo!ニュース] 【インフルエンザ】県全体で注意報レベル、置賜・最上・村山では警報レベル 休校や学年閉鎖などの措置も（山形）
+- [12-16 17:32] [Yahoo!ニュース] 【東京都心で雪か】20日（日）〜21日（月）首都圏でも雨が雪に変わる予測 19日（土）は西日本で警報級の大雨おそれ【関東甲信・全国の雪シミュレーション】気象庁（MBC南日本放送）
+- [12-16 17:32] [TBS NEWS DIG] 【東京都心で雪か】20日（日）～21日（月）首都圏でも雨が雪に変わる予測 19日（土）は西日本で警報級の大雨おそれ【関東甲信・全国の雪シミュレーション】気象庁
+- [12-16 17:29] [NHKニュース] 台風25号 千葉県内の停電がすべて解消 避難所も閉鎖
+- [12-16 17:21] [TVer] 気象庁長官、新たな防災気象情報「及第点」 今年5月から運用開始 約半数が「対応しやすく」…課題も
+- [12-16 17:18] [NHKニュース] 長野 インフルエンザ患者数減少も警報基準超の地域は増加
+- [12-16 17:01] [Yahoo!ニュース] 【感染者7週連続で増加】岩手県がインフルエンザ流行警報発表
 
 ## AP World (English, via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-16 12:12] [AP News] New Mexico refiles charges accusing actor Timothy Busfield of criminal sexual contact with a child
-- [12-16 11:39] [AP News] Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation
-- [12-16 11:33] [AP News] 2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows
-- [12-16 11:31] [AP News] Trump gives Xi the VIP treatment at G20, but little substance followed their meetings
-- [12-16 11:26] [AP News] An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis
-- [12-16 10:47] [AP News] A former Bahamas police commissioner to face charges in New York over US cocaine case
-- [12-16 10:46] [AP News] NFL Scores, News & Stats | Latest Super Bowl News
-- [12-16 10:42] [AP News] Pilot who dropped flyers over Cuba arrested in Florida on charges of battery, resisting officers
-- [12-16 10:42] [AP News] Supreme Court declines to intervene in Washington state girl’s lawsuit over trans athlete rules
-- [12-16 10:41] [AP News] Sherrone Moore's former assistant sues Michigan, saying ex-coach's conduct 'was not a secret'
-- [12-16 10:40] [AP News] Federal panel moves to exempt Trump’s plan for Lincoln Memorial promenade from its authority
-- [12-16 10:38] [AP News] Trump says ‘there’s no corruption from me’ when asked about hosting G20 at his resort
+- [12-16 15:33] [AP News] Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap
+- [12-16 14:17] [AP News] Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation
+- [12-16 14:12] [AP News] Takeaways from AP’s reporting on Sudan’s worsening hunger crisis
+- [12-16 14:01] [AP News] Photos show families in Sudan enduring hunger crisis caused by war and drought
+- [12-16 14:01] [AP News] AI is changing life on college campuses, adding to concerns about student mental health
+- [12-16 14:01] [AP News] Takeaways from AP analysis that found US judges have repeatedly chastised ICE for false claims
+- [12-16 14:01] [AP News] False testimony, fabricated records: US judges call out ICE for pattern of deception
+- [12-16 13:55] [AP News] Trump gives Xi the VIP treatment at G20, but little substance followed their meetings
+- [12-16 13:33] [AP News] Manslaughter charges filed over 2010 New Zealand mine explosion that killed 29
+- [12-16 13:28] [AP News] Asian stocks are mixed after losses in major technology stocks deepen on Wall St
+- [12-16 12:35] [AP News] ICE facility opens in Louisiana for families and children facing deportation
+- [12-16 12:16] [AP News] Youngstown State QB Beau Brungard is among 3 repeat picks to AP's FCS All-America team
 
 ## The Japan Times (English)
-- [12-16 12:30] G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI
-  Russian President Vladimir Putin was granted a direct platform before the world's leading economies on Monday.
-  https://www.japantimes.co.jp/news/2026/12/16/world/politics/g20-takeaways-russia-xi-ai/
-- [12-16 12:17] With AI set to transform taxi services, drivers keep faith in human connection
-  Nihon Kotsu and Waymo have said they aim to launch Japan's first fully autonomous commercial taxi service in Tokyo in 2027.
-  https://www.japantimes.co.jp/business/2026/12/16/economy/taxi-ai-human-interaction/
-- [12-16 11:31] Koizumi may be held accountable for response to GSDF officer’s death
-  Defense Minister Shinjiro Koizumi said he had initially been misinformed about the circumstances surrounding the death that occurred in September.
-  https://www.japantimes.co.jp/news/2026/12/16/japan/gsdf-death-minister-responsibility/
-- [12-16 11:29] Ukraine and Russia swap 500 POWs each in first day of major exchange
-  The exchange is one of the few concrete outcomes of U.S.-mediated peace talks between Ukraine and Russia.
-  https://www.japantimes.co.jp/news/2026/12/16/world/politics/ukraine-russia-500-pow-prisoner-exchange/
-- [12-16 11:23] Messi named MLS’ most valuable player for third time
-  The Inter Miami star, who also captured this season's MLS Golden Boot award, is the first player to win a hat trick of MVP honors.
-  https://www.japantimes.co.jp/sports/2026/12/16/soccer/messi-mls-mvp/
-- [12-16 11:03] Man City romp past 10-man Bradford into League Cup semis
-  Nico O'Reilly, Rico Lewis, Rayan Ait-Nouri and Rayan Cherki scored for Enzo Maresca's side, who made light work of their League One opponent.
-  https://www.japantimes.co.jp/sports/2026/12/16/soccer/man-city-bradford-league-cup/
-- [12-16 11:01] Canada, Brazil and Mexico to deepen trade ties after G20 talks
-  The three countries are seeking to diversify their economic relationships amid U.S. President Donald Trump's sweeping tariffs.
-  https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/
-- [12-16 10:45] Queensland says IOC will consider 2032 preparations in sports selection
-  The IOC is engaged in the biggest overhaul of the Olympic sports program for a ​century under its "Fit for the Future" process.
-  https://www.japantimes.co.jp/olympics/2026/12/16/olympics-sports-slots-golf/
-- [12-16 10:35] New German far-right state premier unveils plans for ‘remigration’ office
-  Under a 10-point program, Ulrich Siegmund promised to deport people with no legal right to remain in Germany "from the first minute."
-  https://www.japantimes.co.jp/news/2026/12/16/world/german-premier-remigration-office/
-- [12-16 10:09] Ousted Bangladeshi PM Hasina’s planned return deepens nation’s political divide
-  Hasina, 79, fled to India after a student-led uprising ended her 15-year rule in August 2024.
-  https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/pm-hasina-bangladesh-political-divide/
+- [12-16 17:35] Families of Osaka arson victims call for government to cover unpaid compensation
+  Under the current system, damages cannot be paid to victims or their families if the suspect has died or been deemed incapable of standing trial.
+  https://www.japantimes.co.jp/news/2026/12/16/japan/crime-legal/osaka-arson-victims-compensation/
+- [12-16 17:12] Elementary and junior high school enrollment in Japan falls to record lows
+  This year marked the 37th consecutive year of drops to record lows in elementary school enrollment, and a fifth straight year of decreases for junior high school numbers.
+  https://www.japantimes.co.jp/news/2026/12/16/japan/school-figure-survey/
+- [12-16 17:10] Takaichi’s 90-second chat with Xi marks small step forward amid strained ties
+  The exchange was the longest for the two leaders since ties between Tokyo and Beijing faltered more than a year ago.
+  https://www.japantimes.co.jp/news/2026/12/16/japan/politics/china-japan-xi-takaichi-talks/
+- [12-16 17:01] China-exposed Japan chip stocks at risk from America’s Match Act
+  The Match Act, incorporated into the latest U.S. defense bill, seeks to bring allied countries' export controls in line with those of the U.S.
+  https://www.japantimes.co.jp/business/2026/12/16/companies/japan-chip-stocks-threat/
+- [12-16 16:51] Five CDP lawmakers resign from the party
+  The exodus of the group loyal to former Lower House veteran Ichiro Ozawa could make it more difficult for the opposition to present a united front.
+  https://www.japantimes.co.jp/news/2026/12/16/japan/politics/ozawa-group-split-cdp/
+- [12-16 16:38] Park24 CEO to resign in January over Times Car cyberattack
+  A cyberattack at Times Car in September led to the breach of over 6.6 million user accounts, including 1.46 million people's driver's license photos.
+  https://www.japantimes.co.jp/business/2026/12/16/companies/times-car-president-resigns-cyberattacks/
+- [12-16 16:05] Takaichi briefs Trump on planned changes to Japan’s security policies
+  One of Prime Minister Sanae Takaichi's goals was to convey that Japan is working to meet U.S. demands that allies spend more on defense.
+  https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/
+- [12-16 15:54] How to help left-behind regions
+  A better approach to public investment would concentrate investment in areas with the potential to become high-productivity hubs.
+  https://www.japantimes.co.jp/commentary/2026/12/16/world/helping-left-behind-regions/
+- [12-16 15:39] Japan’s trade deficit widens as energy imports offset exports
+  The value of imports rose 27.5% from a year earlier, a tad higher than estimated, while exports advanced 11.5%, missing the median forecast.
+  https://www.japantimes.co.jp/business/2026/12/16/economy/trade-deficit-november/
+- [12-16 15:16] 2026 was a quietly surprising year for high-ranked men in sumo
+  Sumo results over the past year were generally in line with what would have been expected in January, but there were twists and turns along the way.
+  https://www.japantimes.co.jp/sports/2026/12/16/sumo/2026-sumo-aonishiki-onosato/

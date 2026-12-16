@@ -1,32 +1,40 @@
 {
- "generated_utc": "2026-12-16T03:58:18Z",
- "generated_kst": "2026-12-16 12:58",
+ "generated_utc": "2026-12-16T08:59:53Z",
+ "generated_kst": "2026-12-16 17:59",
  "groups": {
   "us": {
-   "items": 331,
-   "sources_ok": 32,
-   "sources_failed": [
-    "ESPN — Top",
-    "ESPN — NFL",
-    "ESPN — NBA",
-    "ESPN — NHL",
-    "ESPN — MLB"
-   ]
+   "items": 367,
+   "sources_ok": 37,
+   "sources_failed": []
   },
   "jp": {
-   "items": 189,
-   "sources_ok": 16,
-   "sources_failed": []
+   "items": 79,
+   "sources_ok": 7,
+   "sources_failed": [
+    "NHK 主要",
+    "NHK 社会",
+    "NHK 政治",
+    "NHK 経済",
+    "NHK 国際",
+    "NHK 科学・医療",
+    "NHK スポーツ",
+    "NHK 文化・エンタメ",
+    "朝日新聞 ヘッドライン"
+   ]
   },
   "kr_market": {
-   "items": 139,
-   "sources_ok": 8,
-   "sources_failed": []
+   "items": 125,
+   "sources_ok": 7,
+   "sources_failed": [
+    "한국경제 — 증권"
+   ]
   },
   "disaster": {
    "items": 113,
-   "sources_ok": 11,
-   "sources_failed": []
+   "sources_ok": 10,
+   "sources_failed": [
+    "NHK 科学・医療(災害 含む)"
+   ]
   },
   "shorts": {
    "items": 90,
