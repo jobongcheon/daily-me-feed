@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-15T14:50:42Z",
- "generated_kst": "2026-12-15 23:50",
+ "generated_utc": "2026-12-16T03:58:18Z",
+ "generated_kst": "2026-12-16 12:58",
  "groups": {
   "us": {
    "items": 331,
@@ -14,17 +14,17 @@
    ]
   },
   "jp": {
-   "items": 185,
+   "items": 189,
    "sources_ok": 16,
    "sources_failed": []
   },
   "kr_market": {
-   "items": 140,
+   "items": 139,
    "sources_ok": 8,
    "sources_failed": []
   },
   "disaster": {
-   "items": 112,
+   "items": 113,
    "sources_ok": 11,
    "sources_failed": []
   },
