@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-17T01:08:00Z",
- "generated_kst": "2026-12-17 10:08",
+ "generated_utc": "2026-12-17T15:25:09Z",
+ "generated_kst": "2026-12-18 00:25",
  "hyOas": {
-  "date": "2026-12-15",
-  "value": 3.91,
-  "prev": 3.85,
+  "date": "2026-12-16",
+  "value": 3.89,
+  "prev": 3.91,
   "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
  },
  "nfci": {

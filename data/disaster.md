@@ -1,125 +1,130 @@
 # 재난 시나리오 플레이북 자료 (최근 10일)
-모은 때: 2026-12-17 10:08 (한국 시간) · 최근 264시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-18 00:25 (한국 시간) · 최근 264시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 일본 기상청 지진 목록 요약은 numbers.json 의 jmaQuakes 에 있다.
 
 ## 南海トラフ (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-16 21:04] [高知新聞] ２０２７年度の高知県予算見積額５２７０億円 南海トラフ地震対策２８・７％増
-- [12-16 18:20] [au Webポータル] 地震保険をテーマにしたセミナー 県南は干拓や埋め立てが多く液状化のリスクも【岡山】
-- [12-16 17:58] [Excite エキサイト] 三重・尾鷲市の高校で「防災DAY」 南海トラフ地震や災害に備え“自ら考え行動する力を”
-- [12-16 17:57] [日テレNEWS NNN] 三重・尾鷲市の高校で「防災DAY」 南海トラフ地震や災害に備え“自ら考え行動する力を”（2026年12月16日掲載）
-- [12-16 15:51] [AERA DIGITAL] 写真・図版（1枚目）| 南海トラフ「地震発生後すぐ避難して」と専門家 30m級の津波が7分後に到達も 誰とどこに逃げるか決めていますか？〈2026年特選スペシャル〉
-- [12-16 15:00] [AERA DIGITAL] 南海トラフ「地震発生後すぐ避難して」と専門家 30m級の津波が7分後に到達も 誰とどこに逃げるか決めていますか？〈2026年特選スペシャル〉
-- [12-16 13:47] [愛媛新聞] 西条高など４校が合同避難訓練 南海トラフ地震に備え児童・生徒1000人が参加
-- [12-16 13:31] [TVer] 南海トラフ巨大地震を想定 上関町で住民参加の避難所開設訓練
-- [12-16 13:26] [ライブドアニュース] 南海トラフ巨大地震を想定 上関町で住民参加の避難所開設訓練 (2026年12月16日掲載)
-- [12-16 11:53] [Yahoo!ニュース] 南海トラフ巨大地震を想定 上関町で住民参加の避難所開設訓練（ＫＲＹ山口放送）
-- [12-16 11:00] [朝日新聞] アマ無線+スターリンク、津波避難タワーに中継局 災害時の命綱に [高知県] [南海トラフ地震]
-- [12-16 10:50] [au Webポータル] 熊本県で最大震度2の地震 熊本県・芦北町
-- [12-16 10:45] [Yahoo!ニュース] 滋賀県が地震被害想定を見直し 震度6強～7 県南西部を中心に拡大（朝日新聞）
-- [12-16 10:07] [au Webポータル] 東京都で最大震度2の地震 東京都・小笠原村
-- [12-16 05:56] [TBS NEWS DIG] ｢国家の命運をかけた戦いになる｣ 防災庁発足で一人一人の備えを呼びかけ 南海トラフ巨大地震や首都直下地震への“事前防災”を
+- [12-17 21:10] [ライブドアニュース] もしも南海トラフ地震が発生したら…被災した高齢者や障害者を守るため ビジネスホテルを活用し“福祉避難所”を継続させる訓練 愛知･豊橋市 (2026年12月17日掲載)
+- [12-17 19:50] [TBS NEWS DIG] もしも南海トラフ地震が発生したら…被災した高齢者や障害者を守るため ビジネスホテルを活用し“福祉避難所”を継続させる訓練 愛知･豊橋市 | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web
+- [12-17 18:53] [Yahoo!ニュース] 静岡県焼津沖 南海トラフ地震で海底地すべりが起きる可能性を指摘 海底地すべりにより沿岸部の沈降や津波発生の恐れ 静岡大学・北村晃寿教授ら（静岡朝日テレビ）
+- [12-17 18:47] [Excite エキサイト] 【南海トラフ巨大地震】防災庁が発足後初の訓練 大阪と東京をオンラインで結び対応を確認
+- [12-17 18:45] [日テレNEWS NNN] 【南海トラフ巨大地震】防災庁が発足後初の訓練 大阪と東京をオンラインで結び対応を確認
+- [12-17 17:20] [TBS NEWS DIG] 南海トラフ地震を想定「災害対策本部」運営訓練 防災庁が発足後初 被害状況の把握や救援部隊の配置など手順を確認
+- [12-17 17:20] [ライブドアニュース] 【画像】南海トラフ地震を想定「災害対策本部」運営訓練 防災庁が発足後初 被害状況の把握や救援部隊の配置など手順を確認
+- [12-17 17:20] [Infoseek] 南海トラフ地震を想定「災害対策本部」運営訓練 防災庁が発足後初 被害状況の把握や救援部隊の配置など手順を確認
+- [12-17 17:02] [静岡新聞DIGITAL] 南海トラフ地震から48時間後を想定 政府が緊急災害対策本部運営訓練 支援の流れなど確認
+- [12-17 16:14] [愛媛新聞] 南海トラフ巨大地震に備え 西予・三瓶中で愛媛大院生と防災授業
+- [12-17 15:14] [TBS NEWS DIG] 政府が防災庁発足から初となる南海トラフを想定した緊急災害対策本部訓練
+- [12-17 15:14] [TBS NEWS DIG] 政府が防災庁発足から初となる南海トラフを想定した緊急災害対策本部訓練
+- [12-17 15:14] [Infoseek] 政府が防災庁発足から初となる南海トラフを想定した緊急災害対策本部訓練
+- [12-17 15:12] [Yahoo!ニュース] 政府が防災庁発足から初となる南海トラフを想定した緊急災害対策本部訓練（TBS NEWS DIG Powered by JNN）
+- [12-17 14:37] [au Webポータル] 北海道で最大震度1の地震 北海道・新ひだか町
 
 ## 地震調査委員会・気象庁 発表 (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-17 18:49] [沖縄タイムス社] 震度＝気象庁発表（１７日１８時４９分）震度順・市区町村別 ：地震
+- [12-17 16:38] [沖縄タイムス社] 震度＝気象庁発表（１７日１６時３８分）震度順・市区町村別 ：地震
+- [12-17 16:38] [京都新聞デジタル] 震度＝気象庁発表（１７日１６時３８分）震度順・市区町村別 ：地震
+- [12-17 14:48] [沖縄タイムス社] 震度＝気象庁発表（１７日１４時４８分）震度順・市区町村別 ：地震
+- [12-17 14:48] [山陰中央新報デジタル] 震度＝気象庁発表（１７日１４時４８分）震度順・市区町村別 ：地震
+- [12-17 14:48] [琉球新報デジタル] 震度＝気象庁発表（１７日１４時４８分）震度順・市区町村別 ：地震
+- [12-17 14:37] [沖縄タイムス社] 震度＝気象庁発表（１７日１４時３７分）震度順・市区町村別 ：地震
+- [12-17 14:37] [京都新聞デジタル] 震度＝気象庁発表（１７日１４時３７分）震度順・市区町村別 ：地震
+- [12-17 14:37] [信濃毎日新聞デジタル] 震度＝気象庁発表（17日14時37分）震度順・市区町村別 ：地震
+- [12-17 14:14] [京都新聞デジタル] 震度＝気象庁発表（１７日１４時１４分）震度順・市区町村別 ：地震
+- [12-17 11:34] [京都新聞デジタル] 震度＝気象庁発表（１７日１１時３４分）震度順・市区町村別 ：地震
 - [12-17 06:45] [大分合同新聞] 震度＝気象庁発表（１７日６時３９分）震度順・市区町村別 ：地震
-- [12-17 06:40] [Excite エキサイト] 福井県で最大震度1の地震 福井県・福井おおい町
-- [12-17 06:39] [沖縄タイムス社] 震度＝気象庁発表（１７日６時３９分）震度順・市区町村別 ：地震
-- [12-17 06:39] [琉球新報デジタル] 震度＝気象庁発表（１７日６時３９分）震度順・市区町村別 ：地震
-- [12-17 06:39] [佐賀新聞] 震度＝気象庁発表（１７日６時３９分）震度順・市区町村別 ：地震
-- [12-17 06:26] [沖縄タイムス社] 震度＝気象庁発表（１７日６時２６分）震度順・市区町村別 ：地震
-- [12-17 06:26] [山陰中央新報デジタル] 震度＝気象庁発表（１７日６時２６分）震度順・市区町村別 ：地震
-- [12-17 01:04] [京都新聞デジタル] 震度＝気象庁発表（１７日１時４分）震度順・市区町村別 ：地震
-- [12-17 01:04] [琉球新報デジタル] 震度＝気象庁発表（１７日１時４分）震度順・市区町村別 ：地震
-- [12-16 18:17] [沖縄タイムス社] 震度＝気象庁発表（１６日１８時１７分）震度順・市区町村別 ：地震
-- [12-16 18:17] [信濃毎日新聞デジタル] 震度＝気象庁発表（16日18時17分）震度順・市区町村別 ：地震
-- [12-16 16:28] [佐賀新聞] 震度＝気象庁発表（１６日１６時２８分）震度順・市区町村別 ：地震
 
 ## 首都直下・富士山・千島海溝 (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-17 18:01] [日本経済新聞] 鎌田浩毅 超想定外を生きる智恵
+- [12-17 16:15] [日本経済団体連合会] 企業の災害対応に期待 (2026年12月17日 No.3756)
+- [12-17 10:58] [ｄメニューニュース] 静岡市の国道１５０号で軽乗用車と自転車が衝突 ６０歳医師が死亡
+- [12-17 10:58] [ｄメニューニュース] 静岡市の国道１５０号で軽乗用車と自転車が衝突 ６０歳医師が死亡
 - [12-16 20:00] [Howl.Link] 日本の某所で目撃された「空飛ぶ何者か」 ※ゲスト・マシンガンジョーさん。
 - [12-16 18:36] [Infoseek] 首都直下地震、死者17％減少と都が推計
-- [12-16 16:06] [Howl.Link] 須走期（過去8000年間）の富士山｜早川由紀夫
 - [12-16 12:11] [ｄメニューニュース] 「ヒト・モノ・カネが大きく動く時期」年末特別警戒スタート 静岡県知事や県警本部長が繁華街を視察
 - [12-16 12:11] [ｄメニューニュース] 家電量販店を展開するコジマが静岡市内の幼稚園におもちゃを贈呈 （静岡）
 - [12-16 12:09] [ｄメニューニュース] 「煙と炎がみえる」マンション火災…火元の部屋から1人の遺体 住人の70代女性と連絡が取れず（テレビ静岡ニュース）
 - [12-16 12:05] [ｄメニューニュース] 静岡ガスグループの島田ガスが警察に地域の安全・安心活動に向け「防犯対策協力宣言書」を提出 点検や修理通じ防犯呼び掛け（静岡）
-- [12-16 12:00] [ｄメニューニュース] 熱海銀座の「大二郎の小籠包」が夜営業を開始！名物・爆汁小籠包や30種類以上の中華メニュー、午後10時まで
-- [12-16 12:00] [ｄメニューニュース] 老舗干物店がホテルに!?熱海に新施設「L.L.L ATAMI」 駅から徒歩5分、キッチン完備で1泊1万7,800円〜
-- [12-16 12:00] [ｄメニューニュース] 12月に入り静岡県西部の3市に市長かたる不審メールが企業に届く 各市は警察に相談するとともに企業や市民に注意呼びかけ（静岡）
 
 ## 백두산 화산 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-15 20:54] [대학지성 In&Out] 지하 410 km 맨틀 속 물이 한반도 화산을 형성하는 원리 밝혀
+- [12-15 17:31] [스포트라이트유] 연세대 이창열 교수팀, 백두산·한탄강 등 동북아 판 내부 화산 형성 원리 새 모델 제시
 - [12-15 16:35] [파이낸셜뉴스] 백두산·한탄강 화산, 지하 410km 속 '물'이 만들었다
 - [12-15 16:35] [부산파이낸셜뉴스] 백두산·한탄강 화산, 지하 410km 속 '물'이 만들었다
 - [12-15 14:50] [DongA Science] "지하 깊은 곳 물, 한반도 화산 형성에 영향"
-- [12-15 11:07] [연세소식] 연세소식
 - [12-15 10:00] [지디넷코리아] 백두산·한탄강 화산 폭발은 맨틀속 물이 원인
 - [12-14 18:08] [Dosya Haber] 백두산·한탄강 화산 폭발, 열기둥 아닌 「맨틀 속 물」이 주원인
-- [12-13 08:56] [뉴스1] 北, 백두산지구의 풍부한 생태관광자원 소개
 - [12-13 07:21] [SPN 서울평양뉴스] [北 포토] 백두산을 배경으로 한 삼지연
 
 ## 난카이·일본 대지진 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-17 04:30] [동아일보] 트럼프와 35분 만난 다카이치, 시진핑과는 90초 대화
+- [12-17 18:35] [충청매일] 충주 출신 역사학자 조호연, 일본 학술상 '최고상' 수상
+- [12-17 16:46] [미주중앙일보] 퀀타리움, 가족안전 앱 ‘니어유’ TV 앱 출시
+- [12-17 14:49] [IT조선] 퀀타리움, 가족 안전 앱에 TV 연동·지진 알림 추가
+- [12-17 13:36] [NHKニュース] 일본과 타이완의 창구기관, 기술혁신과 방재 등 협력 위해 '대화의 틀' 마련하기로
+- [12-17 13:36] [NHKニュース] 아시아나항공이 대한항공과 통합, 38년의 역사에 막 내려
+- [12-17 11:50] [YTN] 이틀 연속 대화했는데...중국의 싸늘한 반응 [자막뉴스]
+- [12-17 10:35] [블록체인투데이] 퀀타리움 '니어유' TV 앱 출시… 아이의 긴급 신호, 거실 TV로도 받는다
 - [12-17 00:31] [YTN] 시진핑-다카이치, 첫 90초 대화...중국 매체 '무관심'
 - [12-16 21:52] [얼리어답터뉴스] 조희대 탄핵심판 29일 첫 준비기일…이상민 징역 9년 확정 [12월 15일 오늘의 뉴스]
 - [12-16 19:33] [데일리안] 다카이치, G20서 이틀 연속 시진핑에 다가갔지만…정상회담은 불발
+- [12-16 17:05] [한겨레] ‘기웃’ 다카이치, 다가가 90초 대화…시진핑, 이 대통령과는 16분 회동
 - [12-16 15:05] [아주경제] [G20 정상회의] 트럼프 친분 앞세워 시진핑에 다가간 다카이치…정식 회담은 불발
-- [12-16 14:56] [다나와 자동차] 자동차 전문 견적, 가격비교 NO.1 플랫폼
-- [12-16 14:24] [뉴시스] [마이애미 G20] 다카이치, 시진핑과 악수·대화…관계 개선 손짓(종합)
-- [12-16 14:12] [전남일보|진일보] 시진핑·다카이치 G20서 90초 대화…중일 관계 냉각 이후 처음
-- [12-16 13:54] [한겨레] ‘기웃’ 다카이치, 다가가 90초 대화…시진핑, 이 대통령과는 16분 회동
-- [12-16 13:32] [나우뉴스] 도쿄 대지진 땐 최대 1만 8000명 사망…건물 붕괴보다 더 위험한 건? [핫이슈]
-- [12-16 13:29] [울산종합일보] 中日정상, 관계냉각 후 첫 90초 대화…中매체는 대일 비판 지속
-- [12-16 12:58] [머니투데이] "간쑤 지진 도울 일 있나요?"…다카이치, 시진핑과 G20서 90초 대화
 
 ## 북한·한반도 안보 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-17 11:32] [연합뉴스] 北 미사일 쏜날 김정은 군수공장 방문…'불새-4' 추정 무기도 공개(종합2보)
+- [12-17 10:20] [자유일보] 한미 정상회담 앞두고 또 미사일 쏜 김정은…‘핵 보유 굳히기’ 노골화
+- [12-17 10:10] [리버티코리아포스트] 잇단 미사일 발사 함구한 북한, 군수공장 시찰만 부각한 속내는
 - [12-17 10:03] [기독일보] 근거리탄도미사일 서해로 쏜 북한, G20 기간 무력시위
+- [12-17 09:40] [코나스넷] 北 서해로 탄도미사일…G20 美中 한반도논의·한미회담 발표직후(종합2보)
+- [12-17 09:12] [Chosunbiz] 北, 이달에만 탄도미사일 세 차례 발사… 관영매체는 침묵
 - [12-17 09:10] [애드뉴스인천] 북한, 서해상 탄도미사일 발사…한미 정상회담 앞두고 도발
 - [12-17 08:30] [연합뉴스TV] 북한, 이달 들어 탄도미사일 세 차례 발사…모두 보도 안 해
-- [12-17 08:08] [SPN 서울평양뉴스] 北, 서해상 미사일 발사 내용 언급 안해
+- [12-17 08:08] [SPN 서울평양뉴스] 北, 서해상 미사일 발사 내용 언급 안 해
 - [12-17 07:38] [뉴시스] 北, 탄도미사일 쏘고도 보도 안 해…최근 세 차례 발사 모두 함구
-- [12-17 07:34] [M이코노미뉴스] 北, 이달 세 차례 탄도미사일 발사하고도 침묵...한미 정상회담 앞두고 수위 조절하나
-- [12-17 07:28] [연합뉴스] 北, 이달 들어 탄도미사일 세 차례 발사하고 '침묵' 이어가
-- [12-17 06:14] [연합뉴스] 北, 서해로 근거리 탄도미사일 발사…한미정상회담 발표 직후
-- [12-17 06:14] [연합뉴스TV] 北, 서해로 근거리 탄도미사일 발사…한미정상회담 발표 직후
-- [12-17 05:00] [조선일보] [단독] 北이 미사일 쏠 때도 오물 풍선 보낼 때도… 김규하, 골프장 갔다
 
 ## 미중 관세·디커플링·대만 (Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-17 21:08] [Global Times] Trump’s latest remarks on Taiwan a stern warning to Lai against pursuing ‘Taiwan independence’: expert
+- [12-17 18:27] [The Straits Times] China says it will work with US to extend trade truce before Jan 10 expiry
+- [12-17 17:40] [The Straits Times] Taiwan says it reached agreement with China on new airport to ensure flight safety
+- [12-17 17:24] [Free Press Kashmir] Taiwan accuses Beijing of distorting US position after Trump-Xi meeting
+- [12-17 10:52] [The Straits Times] Trump says Taiwan wasn’t discussed much in his meeting with China’s Xi
+- [12-17 07:20] [The Straits Times] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
 - [12-17 07:00] [South China Morning Post] Exclusive | A reunified Taiwan could keep its electoral practices, mainland academics suggest
+- [12-17 06:40] [Council on Foreign Relations] Religious Communities and Civil Defense in Taiwan
 - [12-17 03:24] [The Diplomat – Asia-Pacific Current Affairs Magazine] After China-US Summit, Beijing Speaks for Trump on Taiwan
+- [12-17 00:49] [The Diplomat – Asia-Pacific Current Affairs Magazine] China and the Geopolitics of Undersea War
 - [12-16 23:19] [NBC News] Chips and Taiwan: What China says Trump told Xi at their G20 dinner
 - [12-16 23:15] [The Straits Times] A year of Trump-Xi diplomacy draws to a close. Will the calm hold?
-- [12-16 21:31] [Tasnim] China Warns of 'Resolute' Measures If 'Taiwan Independence' Forces Cross Red Line
-- [12-16 19:26] [Taiwan News] ‘One China’ principle cited in denying entry to Strait Exchange Foundation officials
-- [12-16 18:19] [The Taiwan Times] Taipei mayor vows annual Shanghai forum will continue amid cross-strait chill
-- [12-16 16:13] [China Daily] Mainland urges cross-Strait cooperation to address Taiwan's economic challenges
-- [12-16 15:54] [chinadailyhk] Mainland warns of resolute measures if Taiwan separatists cross red line
-- [12-16 15:33] [The Straits Times] China enters 2027 with upper hand as US trade tensions rumble on
-- [12-16 11:04] [The Straits Times] Trump, Xi depart from private dinner as leaders wrap up G20 summit
-- [12-16 05:53] [The National Interest] To Keep Taiwan at Peace, the US Must Offer China More Than Deterrence
 
 ## 우크라이나 전쟁·종전 협상 (Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-17 22:05] [Meduza] Journalists found Russian billionaire Roman Abramovich’s secret business jet. Its flights coincide with Ukraine peace talks and Iran negotiations.
+- [12-17 21:34] [The Moscow Times] Lukashenko Urges Decisive Step Toward Ukraine Peace After Major POW Swap
+- [12-17 16:01] [Euronews.com] Europe Today: Zelenskyy seeks EU support as ceasefire talks intensify
+- [12-17 13:45] [Reuters] EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war
+- [12-17 12:17] [The Kyiv Independent] 'These are dangerous signals' — Zelensky slams Trump for saying Kyiv doesn't want peace
 - [12-17 09:23] [Radio Free Europe/Radio Liberty] Former US Ambassador William Taylor: Pressuring Ukraine Won't Bring Peace
 - [12-17 08:18] [The New York Times] Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap
 - [12-17 03:29] [Al Jazeera] Russia hits Ukraine with deadly attacks as biggest prisoner swap continues
-- [12-17 03:22] [UNITED24 Media] Macron Says Ukraine Has Made Greatest Efforts for Peace Since 2014, Warns Against Capitulation
-- [12-17 01:30] [AFP.com] Macron vows interceptors for Ukraine, jabs at Trump over peace talks
-- [12-16 23:41] [France 24] Macron pledges interceptors for Ukraine as Zelensky says Russia stepping up attacks on civilians
-- [12-16 23:30] [Modern Diplomacy] Zelenskiy Offers to Step Down if It Would Secure Peace With Russia
-- [12-16 22:45] [NBC News] Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine
 
 ## 재난 관련 산업·시장 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-17 01:34] [Vietnam.vn] 다낭: 재난 구호 지원이 확대되어 주민들을 위한 주택 건설 및 수리에 334억 VND가 배정되었습니다.
-- [12-16 23:30] [녹색경제신문] 이용우 부여군수 “농작물 재해보험 미수금 776억…농가 이탈 땐 밥상물가 위협”
-- [12-16 15:41] [한국재난뉴스] [한국재난뉴스_신협] 신협 어부바, 히어로로 변신... 신협보험 신규 광고 공개
-- [12-16 15:24] [뉴스프리존] 남해군, ‘겨울철 대설·한파·산불 대비 대책회의’
-- [12-16 13:17] [뉴스N제주] “1년 농사 망쳤는데 고작 185만 원?”…한동훈 의원, 우박 피해 감귤 산지폐기 지원단가 현실화 촉구
-- [12-16 11:35] [MBC 강원영동] 속초시 사고·재난 23종 보장, '시민안전보험' 운영 > 뉴스데스크
-- [12-16 11:10] [강원도민일보] 속초시민이라면 자동 가입… 시민안전보험 혜택 확인하세요
-- [12-16 10:43] [비즈니스플러스] SH, 재난 대응 국제표준 'ISO 22301' 인증 획득
-- [12-16 10:34] [신아일보] 재난에도 서비스 공백 최소화…SH, 국제표준 인증 획득
-- [12-16 10:27] [글로벌이코노믹] 속초시민 자동가입 '시민안전보험' 운영...재난·대중교통 사망 최대 2천만원 지급
+- [12-17 17:38] [라이센스뉴스] 화재보험협회, 마을회관 보험 사각지대 해소…재난 안전망 강화
+- [12-17 17:33] [뉴시스] 화재보험협회, 영덕 마을회관 9곳에 AI 안전설비 지원
+- [12-17 17:02] [한국보험신문] 화재보험협회, 경북 영덕군 마을회관에 AI CCTV 지원… 화재·낙상 조기 감지
+- [12-17 16:27] [보험신보] 화재보험협회, 경북 영덕군 마을회관에 'AI 지능형 CCTV' 기증
+- [12-17 16:23] [세이프투데이] 화재보험협회 – 행안부 ‘안전물품 기증식’ 개최
+- [12-17 16:08] [핀포인트뉴스] 화재보험협회·행정안전부, ‘마을회관 배상책임’ 사각지대 해소 추진
+- [12-17 15:46] [오토투데이] 강신욱·서울의회, 초고층·지하연계 건축물 재난 대응에 3차원 공간정보 활용 근거 마련
+- [12-17 15:36] [에너지데일리] 행안부·화재보험협회, 마을회관 배상책임 사각지대 해소 나선다
+- [12-17 15:16] [안전신문] 화재보험협회, 영덕군 마을회관에 3000만원 상당 안전물품 기증
+- [12-17 14:58] [인사이트에너지뉴스] 행안부·화재보험協, 마을회관 배상책임 사각지대 해소
 
 ## USGS — significant earthquakes (30 days)
+- [12-17 15:09] M 6.8 - 102 km NE of Lospalos, Timor Leste
+  PAGER - GREEN ShakeMap - V DYFI? - IV Time 2026-11-21 09:42:08 UTC 2026-11-21 09:42:08 UTC at epicenter Location 7.754°S 127.526°E Depth 128.67 km (79.95 mi)
+  https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucij
+- [12-17 14:10] M 5.2 - 8 km NNW of Minto, Alaska
+  PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-12-11 05:00:44 UTC 2026-12-11 05:00:44 UTC at epicenter Location 65.228°N 149.400°W Depth 5.00 km (3.11 mi)
+  https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv
 - [12-17 06:15] M 6.4 - Mauritius - Reunion region
   PAGER - GREEN ShakeMap - I Time 2026-11-24 11:06:13 UTC 2026-11-24 11:06:13 UTC at epicenter Location 17.738°S 65.690°E Depth 10.00 km (6.21 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h
@@ -135,9 +140,6 @@
 - [12-16 16:31] M 5.7 - 239 km SW of Yanglong, China
   PAGER - YELLOW ShakeMap - VII Time 2026-11-21 10:45:33 UTC 2026-11-21 10:45:33 UTC at epicenter Location 37.201°N 96.619°E Depth 10.00 km (6.21 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly
-- [12-16 14:10] M 5.2 - 8 km NNW of Minto, Alaska
-  PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-12-11 05:00:44 UTC 2026-12-11 05:00:44 UTC at epicenter Location 65.228°N 149.400°W Depth 5.00 km (3.11 mi)
-  https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv
 - [12-16 12:17] M 7.4 - 295 km ESE of Attu Station, Alaska
   PAGER - GREEN ShakeMap - VIII DYFI? - IV Time 2026-11-30 03:07:41 UTC 2026-11-30 03:07:41 UTC at epicenter Location 51.769°N 177.149°E Depth 10.00 km (6.21 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5
@@ -162,9 +164,6 @@
 - [12-11 15:59] M 4.5 - 7 km WSW of Manhattan Beach, CA
   PAGER - GREEN ShakeMap - V DYFI? - VI Time 2026-11-28 19:41:21 UTC 2026-11-28 19:41:21 UTC at epicenter Location 33.852°N 118.470°W Depth 12.75 km (7.92 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512
-- [12-11 07:56] M 6.8 - 3 km S of Nueva Palestina, Mexico
-  PAGER - GREEN ShakeMap - VI DYFI? - V Time 2026-11-30 13:35:59 UTC 2026-11-30 13:35:59 UTC at epicenter Location 16.465°N 93.634°W Depth 127.00 km (78.91 mi)
-  https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4
 
 ## NHK 科学・医療(災害 含む)
 (새 글 없음)
