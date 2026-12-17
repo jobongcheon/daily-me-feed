@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-12-16T08:59:53Z",
- "generated_kst": "2026-12-16 17:59",
+ "generated_utc": "2026-12-17T01:08:00Z",
+ "generated_kst": "2026-12-17 10:08",
  "hyOas": {
-  "date": "2026-12-14",
-  "value": 3.85,
-  "prev": 3.8,
+  "date": "2026-12-15",
+  "value": 3.91,
+  "prev": 3.85,
   "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
  },
  "nfci": {
-  "date": "2026-12-04",
-  "value": -0.422,
-  "prev": -0.423,
+  "date": "2026-12-11",
+  "value": -0.433,
+  "prev": -0.429,
   "source": "https://fred.stlouisfed.org/series/NFCI"
  },
  "us10y_fred": {
-  "date": "2026-12-14",
-  "value": 4.86,
-  "prev": 4.88,
+  "date": "2026-12-15",
+  "value": 4.84,
+  "prev": 4.86,
   "source": "https://fred.stlouisfed.org/series/DGS10"
  },
  "auction10y": {
