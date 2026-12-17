@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-17T15:25:09Z",
- "generated_kst": "2026-12-18 00:25",
+ "generated_utc": "2026-12-17T23:08:01Z",
+ "generated_kst": "2026-12-18 08:08",
  "groups": {
   "us": {
-   "items": 346,
+   "items": 352,
    "sources_ok": 32,
    "sources_failed": [
     "ESPN — Top",
@@ -14,7 +14,7 @@
    ]
   },
   "jp": {
-   "items": 187,
+   "items": 184,
    "sources_ok": 16,
    "sources_failed": []
   },
@@ -24,7 +24,7 @@
    "sources_failed": []
   },
   "disaster": {
-   "items": 112,
+   "items": 113,
    "sources_ok": 11,
    "sources_failed": []
   },

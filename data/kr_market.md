@@ -1,11 +1,9 @@
 # 경제 위기와 기회 판독기 자료 (한국 시장·세계 큰 뉴스)
-모은 때: 2026-12-18 00:25 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-18 08:08 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 외국인 순매수 금액·코스피 종가는 마감 시황 기사 제목·요약에 있는 숫자만 쓴다. 신용융자 잔고는 '○일 기준'이 분명한 것만.
 
 ## 코스피 마감 시황·외국인 수급 (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-17 19:00] [티스토리] 12월 17일 장 마감 시황 | 코스피 5,153 기관 매수에 2.26% 상승
-- [12-17 18:48] [https://www.ppss.kr/] 코스피, 2.26% 상승한 5153.66 마감…반도체·보험주 강세에 5100선 회복
 - [12-17 18:26] [공감신문] 코스피 2.26% 올라 5,100대 회복…코스닥도 1.49% 상승 마감
 - [12-17 17:27] [위클리오늘] [위클리오늘] 코스피 5153.66 마감···美 반도체 급반등에 2.26% 상승
 - [12-17 17:21] [굿모닝경제] 코스피, 기관 9640억 순매수에 5153.66 마감…이틀째 상승
@@ -14,7 +12,10 @@
 - [12-17 16:50] [자본시장뉴스] [마감시황] 코스피 5100선 회복…기관 8367억 순매수
 - [12-17 16:40] [증권일보] 코스피, 기관 '사자'에 5150선 탈환...외국인 열흘째 순매도
 - [12-17 16:15] [https://www.theconnectmoney.com/] 미국 반도체 훈풍에 코스피 5150선 회복…외국인 10일째 팔고 기관 8375억원 샀다
+- [12-17 16:12] [파이낸셜뉴스] 외국인 10거래일째 '팔자'에도 코스피 5150선 회복…반도체주 강세 [fn마감시황]
 - [12-17 16:05] [데일리안] "기관 8000억 넘게 샀다"…코스피 5150선 회복 마감 [시황]
+- [12-17 16:05] [뉴스투데이] (마감시황) 코스피, 반도체주 강세에 2%대 상승…삼전닉스 동반 강세
+- [12-17 16:03] [네이버 프리미엄콘텐츠] [장 마감 브리핑] 코스피 5,153 2%↑·외국인 10일째 매도, SK하이닉스 4% 상승
 - [12-17 15:54] [재경일보] 코스피, 2.26% 올라 5,153.66…이틀째 상승
 - [12-17 15:54] [MTN 머니투데이방송] 美 AI 반도체 강세에 코스피 5150선…코스닥도 1.4↑ [MTN 마감시황]
 - [12-17 15:50] [매일경제 마켓] ‘이틀 연속 상승’ 코스피, 2.3% 뛴 5153 마감…코스닥도 올라
@@ -23,9 +24,20 @@
 - [12-17 15:46] [네이버 프리미엄콘텐츠] [시황발자국] 12월 17일(목) 마감시황 : 코스피 5,153(+2.26%)·코스닥 743(+1.49%) 동반 급등! 보안주 폭발적 반등 & 내일 전략
 - [12-17 15:32] [메트로신문] [마감시황] 美 반도체 훈풍에 코스피 2%대 상승…5150선 회복
 - [12-17 14:29] [데일리바이트] 코스피 기관 매수세에 힘입어 이틀 연속 상승, 5153.66 마감
-- [12-17 09:34] [한국면세뉴스] 코스피, 3%대 상승 출발하며 5100선 회복…개인·기관 매수세
 
 ## 연합뉴스 — 마켓+
+- [12-18 06:56] 뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합)
+  (뉴욕=연합뉴스) 임수정 특파원 = 인공지능(AI) 관련 반도체주가 이틀째 급등세를 이어가면서 뉴욕증시 3대 지수가 17일(현지시간) 일제히 큰...
+  https://www.yna.co.kr/view/AKR20261218011951072
+- [12-18 06:10] 뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑
+  (뉴욕=연합뉴스) 임수정 특파원 = 인공지능(AI) 관련 반도체주가 이틀째 급등세를 이어가면서 뉴욕증시 3대 지수가 17일(현지시간) 일제히 큰...
+  https://www.yna.co.kr/view/AKR20261218011900072
+- [12-18 06:05] [코스피·코스닥 전 거래일(17일) 주요공시]
+  ▲ 폴라리스AI파마[041910], 75억유증…폴라리스오피스 등에 3자 배정
+  https://www.yna.co.kr/view/AKR20261217181000008
+- [12-18 06:00] 외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도
+  (서울=연합뉴스) 강류나 기자 = 지난달 외국인 투자자들이 20조원 가까이 국내 주식을 순매도하며 3개월 연속 매도세를 이어갔다.
+  https://www.yna.co.kr/view/AKR20261217176200002
 - [12-18 00:08] 뉴욕증시, 기술주 강세에 상승 출발
   ·
   https://www.yna.co.kr/view/AKR20261218000600009
@@ -104,20 +116,38 @@
 - [12-17 15:30] [외환] 원/달러 환율 5.2원 내린 1,344.8원(15:30 기준가)
   (
   https://www.yna.co.kr/view/AKR20261217139500002
-- [12-17 14:48] 美재무 "백미러 너무 본다"…연준에 과잉긴축 경계 촉구
-  (서울=연합뉴스) 박상돈 기자 = 스콧 베선트 미국 재무부 장관은 미국 중앙은행인 연방준비제도(Fed·연준)가 기준금리를 결정하며 미래지향적인 ...
-  https://www.yna.co.kr/view/AKR20261217124800009
-- [12-17 14:10] 금호전기 "21세기 주식 40억원어치 취득…지분율 7.4%"
-  (서울=연합뉴스) 코스피 상장사 금호전기[001210]는 MLCC, 정밀절삭공구와 금형기계부품의 제조 및 판매 업체 21세기의 주식 1만368주...
-  https://www.yna.co.kr/view/AKR20261217116100008
-- [12-17 13:21] 조선내화 "인도네시아 계열사 주식 199억원에 취득…지분율 70%"
-  (서울=연합뉴스) 코스피 상장사 조선내화[462520]는 인도네시아의 내화물 제조 판매 계열사(IPCR)의 주식 952만주를 약 199억원에 취...
-  https://www.yna.co.kr/view/AKR20261217102800008
-- [12-17 11:43] 공모시장 문턱 높아진 A급이하·취약업종…사모채·영구채 발길
-  (서울=연합뉴스) 강수지 기자 = 올해 고금리와 신용 이슈로 회사채 공모시장 문턱이 높아지면서 신용등급 A급 이하 기업과 건설·석유화학·캐피탈 ...
-  https://www.yna.co.kr/view/AKR20261217089100008
 
 ## 연합뉴스 — 경제
+- [12-18 08:00] 동두천시 범시민 대책위원회 '지역발전 포럼' 열어
+  (동두천=연합뉴스) 노승혁 기자 = 경기 동두천시 지역발전 범시민 대책위원회(위원장 심우현, 이하 범대위)는 동두천시 평생학습관에서 '주한미군 ...
+  https://www.yna.co.kr/view/AKR20261218023300060
+- [12-18 07:30] 경제인협회, 국제회계기준위원장 초청 주요그룹 CFO 간담회
+  (서울=연합뉴스) 임성호 기자 = 한국경제인협회(한경협·FKI)는 18일 서울 여의도 FKI타워에서 한국회계기준원과 함께 샘 우즈 국제회계기준위...
+  https://www.yna.co.kr/view/AKR20261217143800003
+- [12-18 07:30] [연합뉴스 이 시각 헤드라인] - 07:30
+  ■ 고려대 학생총회 2년 만에 개최…'曺탄핵 규탄' 새벽 채택
+  https://www.yna.co.kr/view/AKR20261218017800011
+- [12-18 07:17] 영종 바이오특화단지 조성 본격화…산업부 경제자유구역위 심의
+  (인천=연합뉴스) 홍현기 기자 = 인천 영종도에 대규모 바이오 특화단지를 조성하는 사업이 산업통상부 심의를 거쳐 본격화될 것으로 예상된다.
+  https://www.yna.co.kr/view/AKR20261217083200065
+- [12-18 06:01] "제발 사라지지 마"…'아마스빈 되살리기 운동'에 매출 두배
+  (서울=연합뉴스) 김수연 기자 = 학창 시절 즐겨 찾던 버블티 전문점이 하나둘 자취를 감추자 소비자들이 직접 브랜드 살리기에 나섰다.
+  https://www.yna.co.kr/view/AKR20261217178800030
+- [12-18 06:00] 작년 부동산서비스업 매출 212조원…사업체·종사자 모두 줄어
+  (세종=연합뉴스) 오진송 기자 = 지난해 부동산서비스산업의 사업체 수와 매출액, 종사자 수가 일제히 감소한 것으로 나타났다.
+  https://www.yna.co.kr/view/AKR20261217155200003
+- [12-18 06:00] 가덕신공항 관계기관 협력체계 개편…내년 본공사 착공 준비
+  (서울=연합뉴스) 임성호 기자 = 정부가 부산 가덕도신공항의 내년 본공사 착공, 2035년 개항이라는 목표를 차질 없이 준비하기 위해 관계기관 ...
+  https://www.yna.co.kr/view/AKR20261217121200003
+- [12-18 06:00] 서울 중장년의 지역 상생 창업…제품·서비스 47건 개발
+  (서울=연합뉴스) 유한주 기자 = 서울시는 18일 시청 서소문2청사에서 지역상생 중장년 창업 지원사업 '넥스트로컬 40+' 성과공유회를 연다고 ...
+  https://www.yna.co.kr/view/AKR20261217169000004
+- [12-18 06:00] 외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도
+  (서울=연합뉴스) 강류나 기자 = 지난달 외국인 투자자들이 20조원 가까이 국내 주식을 순매도하며 3개월 연속 매도세를 이어갔다.
+  https://www.yna.co.kr/view/AKR20261217176200002
+- [12-18 06:00] 여기어때서 엘포인트 사용·적립 가능해져…롯데멤버스와 제휴
+  (서울=연합뉴스) 정수연 기자 = 여행·여가 플랫폼 여기어때에서 숙소·렌터카 상품을 예약할 때 엘포인트를 사용할 수 있게 됐다.
+  https://www.yna.co.kr/view/AKR20261217161500030
 - [12-17 20:53] HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모
   (서울=연합뉴스) 김승욱 기자 = 콜마그룹 계열사 HK이노엔[195940]이 위식도역류질환 신약 케이캡(성분명 테고프라잔)을 유럽 47개국에 기...
   https://www.yna.co.kr/view/AKR20261217186300017
@@ -148,70 +178,46 @@
 - [12-17 17:28] 보이스피싱 피해 때 카드사 한 곳에 신고…모든 카드 정지 가능
   (서울=연합뉴스) 김지연 기자 = 앞으로 보이스피싱 피해를 봤거나 피해가 의심될 때 카드사 한 곳에만 신고해도 다른 카드사의 카드까지 한꺼번에 ...
   https://www.yna.co.kr/view/AKR20261217168700002
-- [12-17 17:19] 양구군, 지방세정 종합 평가 2년 연속 장려상 받아
-  (양구=연합뉴스) 양지웅 기자 = 강원 양구군은 17일 도청에서 열린 '2026년 지방세정 운영 종합 평가'에서 우수 시군으로 선정돼 2년 연속...
-  https://www.yna.co.kr/view/AKR20261217167400062
-- [12-17 17:16] 한은 "세종 이전에 최소 9천600억원…본점 신축에만 8년 이상"
-  (서울=연합뉴스) 한지훈 기자 = 한국은행이 본점을 서울에서 세종시로 옮기려면 1조원 안팎의 비용이 들고 금고 등 화폐 수급 시설을 갖춘 건물을...
-  https://www.yna.co.kr/view/AKR20261217163400002
-- [12-17 17:15] 우리은행, 희망퇴직 실시…기본급 최대 31개월치 특별퇴직금
-  (서울=연합뉴스) 이도흔 기자 = 우리은행이 올해 희망퇴직 조건을 공개했다.
-  https://www.yna.co.kr/view/AKR20261217164600002
-- [12-17 17:14] KB자산운용 대표에 이현경 미래에셋운용 부사장
-  (서울=연합뉴스) 한지훈 기자 = KB금융지주 계열사대표이사후보추천위원회(이하 대추위)는 17일 이현경(53) 미래에셋자산운용 AI금융공학운용부...
-  https://www.yna.co.kr/view/AKR20261217165900002
-- [12-17 17:13] 4대 은행 모두 해킹 피해…AI 공격 진화에 금융권 비상(종합)
-  (서울=연합뉴스) 이도흔 강류나 기자 = KB국민은행, 신한은행, 하나은행에 이어 우리은행에서도 해킹에 따른 개인정보 유출 사고가 발생하면서 국...
-  https://www.yna.co.kr/view/AKR20261217145451002
-- [12-17 17:11] SK이노베이션, 인천석화 지분 50% 비톨에 9천억원 매각
-  (서울=연합뉴스) 박초롱 기자 = SK이노베이션은 17일 이사회를 열고 100% 자회사인 SK인천석유화학의 지분 50%를 9천185억원에 매각하...
-  https://www.yna.co.kr/view/AKR20261217162300003
-- [12-17 17:02] 청주도시공사 개발 '소각시설 폐열 회수 시스템' 특허 취득
-  (청주=연합뉴스) 전창해 기자 = 청주도시공사는 자체 개발한 '폐가스를 이용한 소각시설의 폐열 회수 시스템'이 특허청으로부터 특허 결정을 받았다...
-  https://www.yna.co.kr/view/AKR20261217162900064
-- [12-17 17:02] [바이오스냅] 셀트리온, 안과질환 치료제 '아이덴젤트' 브라질 출시
-  (서울=연합뉴스) 김승욱 기자 = 셀트리온[068270]은 안과질환 치료제인 '아이덴젤트'를 중남미 최대 제약 시장인 브라질에 출시했다고 17일...
-  https://www.yna.co.kr/view/AKR20261217156700017
-- [12-17 17:00] 기업공시 개선부터 보이스피싱 대응까지…금융위 8명 포상
-  (서울=연합뉴스) 강류나 기자 = 금융위원회는 올해 하반기 적극행정 우수공무원으로 8명을 시상했다고 17일 밝혔다.
-  https://www.yna.co.kr/view/AKR20261217087300002
-- [12-17 17:00] 대전시, 주민세 자치구에 환원…"생활밀접 사업 추진"
-  (대전=연합뉴스) 박주영 기자 = 대전시가 내년부터 주민세를 5개 자치구에 환원해 주민 생활과 밀접한 사업을 추진한다.
-  https://www.yna.co.kr/view/AKR20261217138500063
 
 ## 한국경제 — 증권
+- [12-18 07:47] "천보, 흑자전환 내년 하반기로 늦어져…목표가↓"-키움
+  https://www.hankyung.com/article/2026121877026
+- [12-18 07:41] 마이크론 매출 역대 최대…"내년 HBM 완판"
+  https://www.hankyung.com/article/2026121876787
+- [12-18 07:29] "삼전닉스, 2년 내 공급과잉 우려 시기상조…신규 팹도 시간 필요"-KB
+  https://www.hankyung.com/article/2026121876726
+- [12-18 07:21] 중동 유조선 피격에…국제유가 4% 넘게 급등
+  https://www.hankyung.com/article/2026121876667
+- [12-18 07:10] "삼성E&A, 2029년까지 계열사 일감만 29조원…목표가↑"-하나
+  https://www.hankyung.com/article/2026121876696
+- [12-18 06:58] AI 반도체 이틀째 질주에…상무장관 옹호에 엔비디아 12%↑ [뉴욕증시 브리핑]
+  https://www.hankyung.com/article/2026121876376
+- [12-18 06:49] 러트닉 "앨리스 황 곧 기소…'상무부 책임' 베선트 주장 틀려"
+  https://www.hankyung.com/article/2026121876367
+- [12-18 06:41] 700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락
+  https://www.hankyung.com/article/202612187634i
+- [12-18 06:30] 뉴욕 증시 급등했지만...'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운]
+  https://www.hankyung.com/article/202612187622i
+- [12-18 06:30] "배당 못한 53조 풀린다"…'하루새 15% 급등' 개미 환호 [종목+]
+  https://www.hankyung.com/article/2026121768016
+- [12-18 06:30] CES 활약 기대로 질주한 '로봇주'…과거 성적표 보니 [이수의 ETF줌인]
+  https://www.hankyung.com/article/2026121768366
+- [12-18 06:00] 외국인, 11월 K주식 20조 던졌다…석 달째 '팔자'
+  https://www.hankyung.com/article/2026121766486
+- [12-18 06:00] "1억 굴리려다 1600만원 증발"…석 달 새 비명 터졌다
+  https://www.hankyung.com/article/2026121771621
+- [12-18 05:15] 마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운]
+  https://www.hankyung.com/article/202612187587i
 - [12-17 22:00] AI 신사업으로 승부수 던졌는데…네카오 개미 속 타는 이유 [분석+]
   https://www.hankyung.com/article/2026121768026
-- [12-17 21:58] 빌 애크먼 “美 주식 터무니없이 싸다”…기술주에 몰리는 저가 매수세 [월가 업&다운]
-  https://www.hankyung.com/article/202612177480i
-- [12-17 17:58] "28일까지 사야" 수익률 8% 배당주 [한경 프리미엄9 TODAY]
-  https://www.hankyung.com/article/2026121771791
-- [12-17 17:56] 건설업 꺾이면 내수 못 살리는데…정부는 지원 대신 규제 늘렸다
-  https://www.hankyung.com/article/2026121771961
-- [12-17 17:56] 1년 새 일자리 16만개 증발한 '이곳'…26년 만의 최악 불황
-  https://www.hankyung.com/article/2026121772671
-- [12-17 17:49] "달리는 말에 올라타면 다친다"…증시 고수들이 찍은 종목
-  https://www.hankyung.com/article/2026121772241
-- [12-17 17:47] "내년 로봇·증권·바이오주 유망"
-  https://www.hankyung.com/article/2026121772701
-- [12-17 17:47] OCI, 한달새 28% 껑충…태양광·반도체 쌍끌이
-  https://www.hankyung.com/article/2026121771611
-- [12-17 17:41] "원·달러 환율 1250원이 적정…막대한 경상흑자가 떠받칠 것"
-  https://www.hankyung.com/article/2026121772271
-- [12-17 17:19] "비행기 주문하면 10년 기다린다"…순이익 2배 '껑충'
-  https://www.hankyung.com/article/202612176682i
-- [12-17 17:18] "쉬고 있는 천리마 올라타라…증권·바이오·화장품 주목"
-  https://www.hankyung.com/article/202612176887i
-- [12-17 16:20] 오늘의 프리미엄9 콘텐츠 다이제스트(12월 17일)
-  https://www.hankyung.com/article/202612176853i
-- [12-17 16:20] '2년째 무배당' 설움 터나…현대해상·한화손보 동반 급등
-  https://www.hankyung.com/article/202612176856i
-- [12-17 16:06] 자사주 매입 진심인 SK하이닉스…내년 추가 매수 시나리오
-  https://www.hankyung.com/article/202612176667i
-- [12-17 16:00] 네이버 승부수 'AI 비서' 내놨는데…"제 살 깎아먹기" 엇갈린 전망
-  https://www.hankyung.com/article/202612176364i
 
 ## 매일경제 — 증권
+- [12-18 15:17] 11월 국내 주식 20조원 가까이…외국인, 3개월째 순매도
+  외국인 투자자들이 지난달 국내 주식시장에서 20조원 가까이 순매도하며 3개월 연속 매도세를 이어갔다. 외국인 보유 주식 비중도 33%로 떨어져 지난 6월 기록한 역대 최고치보다 3..
+  https://www.mk.co.kr/news/stock/12237353
+- [12-18 15:16] 수억원 ‘예금’ 신고한 공직자…뜯어보니 삼전·닉스 담은 ETF
+  시장 상황과 동떨어진 고위 공직자 재산공개한성숙 국무총리는 후보자 시절이던 지난 6월 인사청문 재산부속서류를 제출하며 약 103억원의 예금을 신고했다. 이 가운데 가장 큰 비중을 ..
+  https://www.mk.co.kr/news/stock/12237349
 - [12-18 07:26] “오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재
   코스피 2.26% 올라 5153 마감 美반도체지수 5.99% 상승영향 삼성 美투자확대·보안주 랠리도국내 증시가 미국발 반도체 훈풍에 힘입어 2거래일 연속 상승했다. 반도체 대형주,..
   https://www.mk.co.kr/news/stock/12237217
@@ -251,12 +257,6 @@
 - [12-18 00:28] 마이크론 실적 잘 나오면 삼전닉스도 오른다?…지난 성적표 뜯어보니
   삼전·닉스 동반 상승 5차례에 그쳐 평균 상승률 하이닉스가 삼전의 3배 “차기 분기 매출·수익성 전망이 관건”반도체 업계 ‘풍향계’로 불리는 미국 마이크론의 실적 발표를 하루 앞두..
   https://www.mk.co.kr/news/stock/12236692
-- [12-18 00:23] 메가박스·콘텐트리중앙 회생안 제출…자회사 매각시계 빨라진다
-  중앙그룹 5개 회생사 첫 제출 중앙피앤아이·홀딩스는 22일까지 회생계획안 마감 JTBC는 18일 조사보고서 주목[본 기사는 12월 17일(15:19) 매일경제 자본시장 전문 유료..
-  https://www.mk.co.kr/news/stock/12236689
-- [12-18 00:08] 스틱인베, 국민성장펀드 첫 투자처로 전력·냉각社 이온 낙점
-  ‘케이스케일업 펀드’ 1호 투자 신주·구주 병행… 내년 IPO[본 기사는 12월 17일(15:09) 매일경제 자본시장 전문 유료매체인 ‘레이더M’에 보도 된 기사입니다] 사모펀드(..
-  https://www.mk.co.kr/news/stock/12236676
 
 ## 신용거래융자 잔고 (구글 뉴스 경유, 최근 10일) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-17 15:03] [뉴스워커] 삼성전자 ‘빚투’ 막아섰던 하나증권, 두 달 반 만에 신용매수 한도 풀었다
@@ -271,65 +271,65 @@
 - [12-10 16:43] [이데일리] 빚내 투자했다 호되게 당한 개미들…90조 실탄 쌓고도 '눈치만'
 
 ## 세계 시장 큰 뉴스 — CNBC
-- [12-18 00:21] Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement
-  Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.
-  https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html
-- [12-18 00:11] U.S. and South Korean officials reject claims Washington wanted a piece of Samsung
-  U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.
-  https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html
-- [12-18 00:09] European Central Bank follows Fed with rate hike after surprise UK hold
-  In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.
-  https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html
-- [12-18 00:08] Anthropic's Daniela Amodei becomes the richest self-made woman in America
-  Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.
-  https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html
-- [12-18 00:04] Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial
-  The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.
-  https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html
-- [12-17 23:46] Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains
-  While Chipotle is getting rid of nonstick grill liners, there's no guarantee other chains that use them will follow suit.
-  https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html
-- [12-17 23:39] New York City Council votes on delivery bill Amazon has fought for months
+- [12-18 08:02] Micron beats on earnings as revenue more than quadruples. Stock still drops
+  Micron is in the midst of a growth surge due to AI demand and price hikes for memory.
+  https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html
+- [12-18 07:55] FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.
+  Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.
+  https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html
+- [12-18 07:15] Nike misses earnings and revenue estimates as sales drop in all key markets
+  Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.
+  https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html
+- [12-18 07:08] Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide
+  Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.
+  https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html
+- [12-18 06:40] GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts
+  SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.
+  https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html
+- [12-18 06:33] NYC Council passes delivery bill that targets Amazon’s package network
   Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to "lose their jobs."
   https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html
-- [12-17 23:32] Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat
-  The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane
-  https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html
-- [12-17 23:30] JPMorgan's bankers for the ultra rich are getting a small army of AI agents
-  JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.
-  https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html
-- [12-17 23:25] SpaceX shares could reach Trump Accounts Tuesday, Musk says
-  Trump Account holders are expected to receive SpaceX shares next week, CEO Elon Musk said in a post on X late Wednesday.
-  https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html
-- [12-17 23:11] The VIP events topping the calendar for the ultra-wealthy in 2027
-  CNBC is launching the Inside Wealth Calendar — your guide to the most intriguing events on the global wealth circuit in 2027.
-  https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html
-- [12-17 23:04] Proptech funding falls in 2026, but construction is a clear winner
-  Venture capital investment in property technology fell sharply in 2026, but construction tech attracted funding support.
-  https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html
-- [12-17 23:04] Jim Cramer's top 10 things to watch in the stock market Thursday
-  Nvidia is up big premarket, and Micron reports earnings tonight.
-  https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html
-- [12-17 22:53] Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids
-  Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?
-  https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html
-- [12-17 22:27] Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote
-  Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.
-  https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html
+- [12-18 06:15] 'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel
+  Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.
+  https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html
+- [12-18 06:14] Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays
+  Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.
+  https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html
+- [12-18 06:13] Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise
+  Stellantis said it "firmly denies the rumors of a capital increase" and is "not considering a capital increase."
+  https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html
+- [12-18 06:10] Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review
+  Schwab said it found "activity" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.
+  https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html
+- [12-18 05:56] Anthropic's Daniela Amodei becomes the richest self-made woman in America
+  Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.
+  https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html
+- [12-18 05:54] Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know
+  Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.
+  https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html
+- [12-18 05:37] Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions
+  Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
+  https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html
+- [12-18 04:53] OpenAI eyes retail investors in new job posting ahead of expected IPO
+  The person hired will report to OpenAI's head of investor relations and "shape how retail investors understand OpenAI's business and long-term strategy."
+  https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html
+- [12-18 04:47] Oil prices surge 4% as Iran escalates attacks on Middle East tankers
+  At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.
+  https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html
 
 ## 세계 시장 큰 뉴스 — Reuters (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-17 23:52] [Reuters] ECB raises interest rates again under "cloud of uncertainty"
-- [12-17 23:40] [Reuters] Wall St opens higher on chips boost; Lutnick testimony in focus
-- [12-17 22:53] [Reuters] Dollar retreats, pound seesaws after BoE meeting
-- [12-17 22:46] [Reuters] US weekly jobless claims lowest in more than 57 years
-- [12-17 22:42] [Reuters] VIEW ECB raises rates for third time this year
-- [12-17 22:28] [Reuters] Oil prices extend gains as Middle East tanker attacks fan supply concerns
-- [12-17 22:12] [Reuters] UK PM Burnham sets out plan to abolish House of Lords
-- [12-17 22:11] [Reuters] ECB readies hike after pound downed by BoE rate hold
-- [12-17 22:06] [Reuters] Bank of England wrong-foots investors by holding rates but could move in February
-- [12-17 22:01] [Reuters] FTSE 100 extends gains after BoE holds rates at 4%
-- [12-17 21:23] [Reuters] Bank of England policymakers set out views after December rates decision
-- [12-17 21:23] [Reuters] What's in Andy Burnham's 10-year plan for Britain, and is it achievable?
-- [12-17 21:18] [Reuters] IKEA to roll out more than 200 city-centre stores in two years
-- [12-17 21:17] [Reuters] PODCAST: ECB and BOE face rate decisions
-- [12-17 21:09] [Reuters] EXCLUSIVE: Volkswagen investors challenge Porsche-Piech dynasty over succession
+- [12-18 06:45] [Reuters] US House votes to approve Chinese car ban, sends to Trump
+- [12-18 06:44] [Reuters] Stocks surge, Nasdaq leaps more than 4% as tech powers rally
+- [12-18 06:42] [Reuters] US FCC votes to ease ownership limits on local TV, radio stations
+- [12-18 06:21] [Reuters] Micron forecasts second-quarter revenue above estimates on steady memory chip demand
+- [12-18 05:33] [Reuters] Lutnick's close friendship with Trump tested at contentious Senate hearing
+- [12-18 05:28] [Reuters] Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt
+- [12-18 05:28] [Reuters] Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate
+- [12-18 05:01] [Reuters] Oil prices settle up 4% as Middle East tanker attacks fan supply concerns
+- [12-18 04:33] [Reuters] EXCLUSIVE: Canada's WestJet to cut flights, citing fuel costs and government loans to rivals
+- [12-18 04:31] [Reuters] Russia says holiday ceasefires with Ukraine will extend to Black Sea
+- [12-18 04:22] [Reuters] Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows
+- [12-18 04:19] [Reuters] AT&T pays $59 million to settle state lawsuits over data breaches
+- [12-18 04:11] [Reuters] Nvidia shares jump as Lutnick defends China chip controls
+- [12-18 04:08] [Reuters] Gold rises from two-week low as dollar eases, Fed outlook caps gains
+- [12-18 04:02] [Reuters] US Senate on track to override Trump veto of Epstein bill
