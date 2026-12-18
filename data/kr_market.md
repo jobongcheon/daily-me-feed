@@ -1,5 +1,5 @@
 # 경제 위기와 기회 판독기 자료 (한국 시장·세계 큰 뉴스)
-모은 때: 2026-12-19 00:25 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-19 08:08 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 외국인 순매수 금액·코스피 종가는 마감 시황 기사 제목·요약에 있는 숫자만 쓴다. 신용융자 잔고는 '○일 기준'이 분명한 것만.
 
@@ -15,6 +15,7 @@
 - [12-18 17:08] [인포스탁데일리] [1218마감체크] 코스피, 마이크론 악재·日 금리 인상에 약보합... 5150선 마감
 - [12-18 17:02] [애드뉴스인천] 코스피, 사흘 만에 하락…5150선 턱걸이
 - [12-18 17:00] [현대경제신문] [증시in&put] 코스피, 외인 매도에 5150선 약보합 마감
+- [12-18 16:59] [더나은미래] 코스피, 美 반도체 훈풍에도 하락 마감…외국인 11일 연속 ‘팔자’
 - [12-18 16:54] [시사저널e] [e마켓클로징] 외국인 11일째 매도, 코스피 사흘 만에 하락
 - [12-18 16:51] [https://www.ppss.kr/] [증시마감] 코스피, 외국인 11거래일째 ‘팔자’에도 5150선 방어…조선·원전주 강세
 - [12-18 16:50] [한국면세뉴스] [KDF 시황] 코스피, 3거래일 만에 하락 마감… 외국인 11거래일 순매도에 5150선
@@ -22,10 +23,18 @@
 - [12-18 16:43] [코리아리포트] 코스피, 외국인 11거래일째 순매도에 소폭 하락…5151 마감
 - [12-18 16:32] [글로벌에픽] 외국인 11일째 ‘팔자’에도 버틴 코스피…조선·원전 순환매에 5,150선 사수
 - [12-18 16:30] [데일리25] [오늘 증시] 美 나스닥 4% 급등에도 코스피 하락…외국인 11일째 ‘팔자’, 삼성전자 17만원대
-- [12-18 16:18] [뉴스1] '힘 없는' 코스피 5150선 하락 마감…美 AI주 강세에도 삼전닉스 보합[시황종합]
-- [12-18 16:14] [www.twig24.com] [마감시황]코스피, 기관 매수에도 5150.48 마감…외국인·개인 동반 매도
+- [12-18 16:21] [Chosunbiz] [마켓뷰] 美 반도체 훈풍에도… 코스피, 약보합 마감
 
 ## 연합뉴스 — 마켓+
+- [12-19 08:00] [머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아'
+  (서울=연합뉴스) 김태종 기자 = 해외 증시에 투자하는 개인 투자자(서학 개미)들이 12월 들어서도 미국 기업들의 주식을 대거 매집하면서 순매수...
+  https://www.yna.co.kr/view/AKR20261218137400008
+- [12-19 07:25] 뉴욕증시, AI 불안 완화에 사흘째 상승…나스닥 1.9%↑(종합)
+  (뉴욕=연합뉴스) 임수정 특파원 = 미국과 중국 간 반도체 갈등 완화 기대 속에 기술주가 반등세를 이어가면서 뉴욕증시 3대 지수가 18일(현지시...
+  https://www.yna.co.kr/view/AKR20261219008951072
+- [12-19 06:14] 뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑
+  (뉴욕=연합뉴스) 임수정 특파원 = 뉴욕증시 3대 지수가 18일(현지시간) 미중 관계를 둘러싼 불확실성 완화와 기술주 강세에 힘입어 사흘 연속 ...
+  https://www.yna.co.kr/view/AKR20261219008900072
 - [12-19 00:01] 뉴욕증시, 마이크론 가이던스 실망감에도 상승 출발
   ·
   https://www.yna.co.kr/view/AKR20261219000200009
@@ -107,17 +116,47 @@
 - [12-18 15:41] SK네트웍스 "에프에스케이엘앤에스 주식 1천280억원에 취득"
   (서울=연합뉴스) 코스피 상장사 SK네트웍스[001740]는 화물운송 주선업 및 물류 컨설팅사업 계열사 에프에스케이엘앤에스의 주식 402만6천2...
   https://www.yna.co.kr/view/AKR20261218125800008
-- [12-18 15:39] [특징주] 다비오, 코스닥 신규 상장일 180% 급등(종합)
-  (서울=연합뉴스) 임은진 기자 = 다비오[0012G0]가 코스닥 시장 신규 상장일인 18일 주가가 공모가 대비 3배 가까이 상승했다.
-  https://www.yna.co.kr/view/AKR20261218038651008
-- [12-18 15:37] 코스피, 0.06% 내려 5,150선 마감…코스닥 0.5% 상승
-  (서울=연합뉴스) 곽윤아 기자 = 코스피가 18일 소폭 하락해 5,150선에서 마감했다.
-  https://www.yna.co.kr/view/AKR20261218124900008
-- [12-18 15:33] [코스닥] 3.46p(0.47%) 오른 746.92(장종료)
-  (
-  https://www.yna.co.kr/view/AKR20261218123800008
 
 ## 연합뉴스 — 경제
+- [12-19 07:55] 경남·부산은행 합병 추진에 들끓는 경남…연일 반대 목소리
+  (창원=연합뉴스) 김선경 기자 = BNK금융지주가 경남은행과 부산은행 통합 추진을 공식화하면서 경남 각계가 연일 반대 목소리를 높인다.
+  https://www.yna.co.kr/view/AKR20261218074300052
+- [12-19 07:44] 부산시민공원 인근 재개발구역서 또 오염토…정밀조사 명령
+  (부산=연합뉴스) 김재홍 기자 = 부산시민공원 인근 대규모 재개발 구역에서 토양 오염 사례가 이어지고 있다.
+  https://www.yna.co.kr/view/AKR20261218123100051
+- [12-19 07:30] 부산교육청, 학원·개인과외서 성범죄자 취업제한 위반 2건 적발
+  (부산=연합뉴스) 민영규 기자 = 성범죄로 확정판결을 받고도 부산지역 아동·청소년 기관에서 근무하는 사례가 2건 적발됐다.
+  https://www.yna.co.kr/view/AKR20261218080100051
+- [12-19 07:30] "중국 바이오의약품 시장, 2029년까지 연평균 16.1% 급성장"
+  (서울=연합뉴스) 김승욱 기자 = 중국의 바이오의약품 시장이 2029년까지 연평균 16.1%의 성장률을 기록하며 급성장할 것이라는 전망이 나왔다...
+  https://www.yna.co.kr/view/AKR20261218158700017
+- [12-19 07:13] "JP모건 내년 7월 PQC 전환 목표"…사이버보안주 줄상승
+  (서울=연합뉴스) 정주호 기자 = 미국 최대 은행 JP모건 체이스가 내년 7월 1일까지 양자컴퓨터 공격에도 견디도록 설계된 양자내성암호(PQC)...
+  https://www.yna.co.kr/view/AKR20261219014800009
+- [12-19 07:00] [인터뷰] "반도체 초호황 '28년까지"…'韓르네상스' 모간스탠리 보고서 공동저자
+  (서울=연합뉴스) 정회인 기자 = "한국 경제에 대해 낙관적이라기보다 오히려 보수적으로 보고 있습니다. 낙관적으로 본다면 내년 경제성장률은 4%...
+  https://www.yna.co.kr/view/AKR20261218085900008
+- [12-19 07:00] [금주핫템] 쌍용C&B '코디 겨울에디션'·파타고니아 '스노우 컬렉션'
+  ▲ 생활위생 전문 기업 쌍용C&amp;B는 겨울철 감성의 디자인을 입힌 '코디 내추럴 겨울에디션' 미용티슈를 출시했다. 제품은 100% 천연펄프...
+  https://www.yna.co.kr/view/AKR20261218142800030
+- [12-19 07:00] [신상잇슈] 동원F&B '페이스 브이 이지샷'·해태 '오예스 빅위시케이크'
+  ▲ 동원F&amp;B의 이너뷰티 브랜드 '뷰틱'은 인플루언서 김무비와 공동 개발한 액상 스틱형 제품 '페이스 브이 이지 샷'을 출시했다.
+  https://www.yna.co.kr/view/AKR20261218087000030
+- [12-19 06:31] 어린이 장난감에 어른들 '오픈런'…치이카와 열풍에 업계 '들썩'
+  (서울=연합뉴스) 홍국기 정수연 김세린 김수연 기자 = 일본 인기 캐릭터 '치이카와'(국내명 먼작귀) 열풍이 식품·외식업계부터 편의점과 백화점에...
+  https://www.yna.co.kr/view/AKR20261218156400030
+- [12-19 06:30] 한겨울에도 아이스크림 케이크 인기…1만원대 제품 조기 완판
+  (서울=연합뉴스) 김세린 기자 = 크리스마스를 앞둔 한겨울에도 아이스크림 케이크가 인기를 끌고 있다.
+  https://www.yna.co.kr/view/AKR20261218123000030
+- [12-19 06:01] [부동산캘린더] 남한산성입구역 한신더휴 아르크엘 등 전국 3천900가구 분양
+  (세종=연합뉴스) 오진송 기자 = 다음 주에는 전국에서 4천가구가량이 공급된다.
+  https://www.yna.co.kr/view/AKR20261218152500003
+- [12-19 06:00] 주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대
+  (서울=연합뉴스) 송정은 기자 = 전국 주유소 기름값이 31주 연속 하락했다. 서울 휘발유 평균 가격은 5주 연속 1천800원대를 기록했다.
+  https://www.yna.co.kr/view/AKR20261218153700003
+- [12-19 05:47] 李대통령,한은에 "지방이전 협조해야…정책독립, 예외근거 아냐"
+  (마이애미=연합뉴스) 임형섭 기자 = 미국을 방문 중인 이재명 대통령은 18일(현지시간) 한국은행 임직원들이 본점 지방 이전에 반발하는 것과 관...
+  https://www.yna.co.kr/view/AKR20261219005200001
 - [12-18 22:10] "한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려"
   (서울=연합뉴스) 이도흔 기자 = 한국은행과 주요 금융 공공기관의 지방 이전이 금융기관 간 집적 효과를 약화시켜 서울의 국제금융허브 경쟁력에 부...
   https://www.yna.co.kr/view/AKR20261218176200002
@@ -139,50 +178,17 @@
 - [12-18 19:38] DI동일, 100억원 제3자배정 유상증자
   (서울=연합뉴스) 코스피 상장사 DI동일[001530]은 타법인증권취득자금 등 약 100억원을 조달하고자 제3자배정 유상증자를 결정했다고 18일...
   https://www.yna.co.kr/view/AKR20261218162800008
-- [12-18 18:32] "한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐"(종합)
-  (세종=연합뉴스) 양영석 기자 = 한국은행의 세종시 이전 가능성을 두고 한국은행 내부에서 중앙은행의 독립성을 훼손할 수 있다는 반발이 나오는 상...
-  https://www.yna.co.kr/view/AKR20261218150751063
-- [12-18 18:21] 서대문구, '담뱃불 화재' 빌라 불법 용도변경 확인…조치 예정
-  (서울=연합뉴스) 김준태 기자 = 서대문구에서 담뱃불에서 시작된 화재로 7명이 다치는 사고가 발생한 가운데 해당 빌라의 불법 용도변경이 적발됐다...
-  https://www.yna.co.kr/view/AKR20261218162200004
-- [12-18 18:05] 아이텍, 900억원 주주배정 유상증자 결정
-  (서울=연합뉴스) 코스닥 상장사 아이텍[119830]은 운영자금 등 약 900억원을 조달하고자 주주배정후 실권주 일반공모 유상증자를 결정했다고 ...
-  https://www.yna.co.kr/view/AKR20261218158300008
-- [12-18 18:02] 우리금융, 정보보호센터 신설…포용금융·AI 전환 강화
-  (서울=연합뉴스) 이도흔 기자 = 우리금융그룹이 정보보호센터를 신설하고 포용금융과 인공지능(AI) 전환 기능을 강화하는 방향으로 조직을 개편했다...
-  https://www.yna.co.kr/view/AKR20261218159400002
-- [12-18 18:00] [연합뉴스 이 시각 헤드라인] - 18:00
-  ■ '부동산시장 아직 불안' 판단에 정부는 토허구역 연장 카드
-  https://www.yna.co.kr/view/AKR20261218152300011
-- [12-18 17:54] 분단으로 끊긴 금강산 순례길 복원…강원 고성군·민추본 맞손
-  (강원 고성=연합뉴스) 류호준 기자 = 강원 고성군은 대한불교조계종 민족공동체추진본부와 분단으로 단절된 금강산 순례길 복원에 협력하기로 했다.
-  https://www.yna.co.kr/view/AKR20261218158500062
-- [12-18 17:38] 효성티앤에스, 영국 2위 ATM 운영업체 2천514억원에 인수
-  (서울=연합뉴스) 박초롱 기자 = 효성의 현금자동입출금기(ATM) 제조 계열사인 효성티앤에스가 영국 ATM 운영업체를 2천514억원에 인수한다.
-  https://www.yna.co.kr/view/AKR20261218156100003
-- [12-18 17:38] 美 UC버클리 동아시아도서관, 한국 특별자료에 '김구 문고' 명명
-  (서울=연합뉴스) 홍국기 기자 = 미국 UC버클리대가 현재 소장하고 있거나 앞으로 수집할 한국 특별자료 전체에 백범 김구의 이름을 딴 '김구 문...
-  https://www.yna.co.kr/view/AKR20261218152700030
-- [12-18 17:35] 위례∼과천선·충청권 광역급행철도 본격 추진…8.5조원 규모(종합)
-  (세종·서울=연합뉴스) 이미령 김윤구 기자 = 총 8조5천억원 규모의 위례∼과천 광역철도와 충청권 광역급행철도(CTX) 건설 사업이 정부 심의를...
-  https://www.yna.co.kr/view/AKR20261218130251002
-- [12-18 17:28] "한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐"
-  (세종=연합뉴스) 양영석 기자 = 한국은행의 세종시 이전 가능성을 두고 한국은행 내부에서 중앙은행의 독립성을 훼손할 수 있다는 반발이 나오는 상...
-  https://www.yna.co.kr/view/AKR20261218150700063
-- [12-18 17:16] 노사정, 초광역특구 노동시간·기간제 완화 논의…접점 못 찾아
-  (서울=연합뉴스) 한혜원 기자 = 노사정이 18일 초광역특구에 주 52시간 근로 예외 적용과 기간제 고용 규제 완화 등 노동 특례 적용 여부를 ...
-  https://www.yna.co.kr/view/AKR20261218151000530
-- [12-18 17:13] [영상] 한은 지방 이전 반발 확산…직원 절반 이상 거리로 나왔다
-  (서울=연합뉴스) 한국은행 본점의 지방 이전 움직임에 신현송 총재와 노동조합, 부서장들에 이어 중간관리자인 팀·부장들과 일반 팀원들까지 반발하고...
-  https://www.yna.co.kr/view/AKR20261218138500704
-- [12-18 17:12] 일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)
-  (도쿄·서울=연합뉴스) 조성미 특파원 김병규 기자 = 일본은행이 18일 금융정책결정회의를 열어 기준금리인 정책금리를 현재의 '1.25% 수준'에...
-  https://www.yna.co.kr/view/AKR20261218084753073
 
 ## 한국경제 — 증권
 (못 읽음: HTTPError: HTTP Error 403: Forbidden)
 
 ## 매일경제 — 증권
+- [12-19 15:04] 삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?
+  메모리 반도체 슈퍼사이클 지속 기간 놓고 시각차 낙관론 “AI 투자 확대에 2028년까지 공급 부족” 신중론 “생산시설 증설에 메모리 가격 하락 우려”삼성전자와 SK하이닉스의 향후..
+  https://www.mk.co.kr/news/stock/12238221
+- [12-19 15:00] “내년에도 원화 강세·저유가”라는데 … 그렇다면 4종목 나눠 담아 볼까
+  원화강세·유가하락 수혜 4인방산타 랠리 기대에도 투자자들은 쉽게 ‘매수’ 버튼을 누르지 않는다. 실적 대비 주가가 싸다는 이유만으로는 부족하다. ‘삼전닉스’(삼성전자·SK하이닉스)..
+  https://www.mk.co.kr/news/business/12237859
 - [12-19 04:10] “현대모비스 40층 얼마만입니까”…시총 4.5% 소각소식에 급등
   램프사업 물적분할 예정대로 추진 1.6조 규모 자사주 주주환원 활용 18일 주가 5.6%올라 41만2000원현대모비스가 자동차용 램프사업의 물적분할과 매각을 예정대로 추진한다. 물..
   https://www.mk.co.kr/news/business/12238072
@@ -222,12 +228,6 @@
 - [12-18 23:19] 타임X AI, 반도체 리퍼비시 첫 장비 납품 완료
   타임X AI는 신사업으로 추진 중인 반도체 장비 리퍼비시 사업에서 첫 장비 납품을 마쳤다고 18일 밝혔다. 회사는 지난달 24일 체결한 공급계약에 따라 텅스텐 화학기상증착(W-CV..
   https://www.mk.co.kr/news/stock/12237727
-- [12-18 23:17] 한은 이어 공제회도 지방이전 강력반발…“공공기관 아닌데 왜”
-  공제회노조, 18일 성명 발표 현장에 조합원 300원 운집해 “공제회, 연기금과 성격달라 대체투자 네트워크 타격우려”공제회 노동조합들이 제2차 공공기관 지방이전 추진에 반발해 ..
-  https://www.mk.co.kr/news/stock/12237724
-- [12-18 23:12] 금융 블록체인 인젝티브, 기관급 토큰화 펀드 3종 추가
-  탈중앙화 금융 블록체인 인젝티브에서 토큰화 전문 기업인 시큐리타이즈가 발행한 기관급 토큰화 투자 펀드 3종을 자체 생태계에 선보였다. 인젝티브는 누버거 시큐리타이즈 하이인컴 토큰화..
-  https://www.mk.co.kr/news/stock/12237715
 
 ## 신용거래융자 잔고 (구글 뉴스 경유, 최근 10일) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-18 17:00] [아시아투데이] ‘검은 금요일’에도 빚투 늘었다…증권사 신용융자 다시 꿈틀
@@ -237,69 +237,70 @@
 - [12-16 15:38] [매일경제 마켓] '증시 대기자금' 예탁금 10거래일 만에 다시 90조원 하회
 - [12-16 11:02] [www.ebn.co.kr] 주식 사는 빚보다 주식 담보로 낸 빚 더 많아졌다
 - [12-16 07:00] [CEO스코어데일리] 증권사 ‘빚투’ 이자수익 2조 돌파…미래에셋·키움·삼성·NH 과반 점유
-- [12-15 18:34] [graynews.co.kr] 월급 294만원에 주식으로 2억 4000만원 날렸다…빚투 25조원 시대의 그늘
-- [12-14 06:01] [Chosunbiz] 원금은 녹고 이자는 연 10% 육박… 폭락장 빚투 개미 ‘이중고’
+- [12-14 06:00] [Chosunbiz] 원금은 녹고 이자는 연 10% 육박… 폭락장 빚투 개미 ‘이중고’
 - [12-14 05:00] [이투데이] 4700억원 다시 불어난 ‘빚투’⋯변동성 키울 변수되나
+- [12-10 16:43] [이데일리] 빚내 투자했다 호되게 당한 개미들…90조 실탄 쌓고도 '눈치만'
 
 ## 세계 시장 큰 뉴스 — CNBC
-- [12-19 00:21] Airlines bet on the rich like never before to fuel profits for years to come
-  Airlines including United and Delta say premium travel is the key to steady profits in the future.
-  https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html
-- [12-19 00:15] An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry
-  https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html
-- [12-19 00:08] Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know
-  Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.
-  https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html
-- [12-19 00:02] The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?
-  The central bank's famous "dot plot" faces an uncertain future.
-  https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html
-- [12-19 00:00] Anthropic is set to join the Nasdaq-100. The shares should be in demand
-  Shares could pop despite expiring lock-ups and hedge fund dumping.
-  https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html
-- [12-18 23:54] Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound
-  Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.
-  https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html
-- [12-18 23:48] New York Fed President Williams says AI-driven inflation likely will require higher interest rates
-  Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.
-  https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html
-- [12-18 23:43] Micron offers year-end reassurance on AI buildout. But skepticism remains
+- [12-19 07:43] Prediction market odds of Lutnick leaving Commerce fall after Senate hearing
+  Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.
+  https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
+- [12-19 07:13] Anthropic soars 12% to close above $2 trillion market cap for the first time
+  Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.
+  https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
+- [12-19 06:47] Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'
+  The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.
+  https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html
+- [12-19 06:38] Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing
+  The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.
+  https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html
+- [12-19 06:27] Micron offers year-end reassurance on AI buildout. But skepticism remains
   Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.
   https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html
-- [12-18 23:38] CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting
-  Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.
-  https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html
-- [12-18 23:32] Copper price forecast for 2027: Can the metals market's fading AI trade rally?
-  Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.
-  https://www.cnbc.com/2026/12/18/copper-price-forecast.html
-- [12-18 23:21] Inside Wealth: Family offices butt heads as they try to boost headcount
-  As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.
-  https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html
-- [12-18 23:05] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz
-  Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about supply disruptions.
+- [12-19 06:26] Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet
+  After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?
+  https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html
+- [12-19 05:06] Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz
+  Iran's Revolutionary Guards Navy on Wednesday declared a "new phase" of management of the strategically vital Strait of Hormuz.
   https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html
-- [12-18 23:02] Our top 10 things to watch in the stock market Friday
-  Micron shares are falling after earnings didn't check all our boxes.
-  https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html
-- [12-18 22:24] What’s next for Nvidia after Lutnick’s grilling in Congress
-  Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.
-  https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html
-- [12-18 22:15] Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access
-  Alternative asset managers have long wanted to edge into 401(k)-type plans. A new Labor Department rule aims to grant more access.
-  https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html
+- [12-19 04:58] Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning
+  The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.
+  https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html
+- [12-19 04:54] New York Fed President Williams says AI-driven inflation likely will require higher interest rates
+  Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.
+  https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html
+- [12-19 04:31] Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain
+  Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
+  https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html
+- [12-19 04:25] Amazon signs deal with rival Zipline to boost drone deliveries
+  Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.
+  https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html
+- [12-19 04:20] Google launches Gemini Helium AI model that can cut coding costs
+  Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.
+  https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html
+- [12-19 02:50] Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend
+  Disney's and Marvel's "Avengers: Doomsday" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.
+  https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html
+- [12-19 02:11] The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?
+  The central bank's famous "dot plot" faces an uncertain future.
+  https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html
+- [12-19 01:59] We're buying again in a market still oversold even after Thursday's incredible rally
+  We first started putting money to work when the market tipped into oversold on Tuesday.
+  https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html
 
 ## 세계 시장 큰 뉴스 — Reuters (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-18 23:44] [Reuters] Drowned infants wash ashore as 15 migrants die off Lampedusa
-- [12-18 23:32] [Reuters] PODCAST: Japan hikes, Europe hesitates
-- [12-18 23:07] [Reuters] Trump to review White House report on Fed's Cook "soon," Hassett says
-- [12-18 22:54] [Reuters] Wall St set for lower open as Micron results stall chip-led rally; Nike slides
-- [12-18 22:54] [Reuters] Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes
-- [12-18 22:52] [Reuters] Canada to commit $250 billion in India investments under trade deal, minister says
-- [12-18 22:43] [Reuters] US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say
-- [12-18 22:26] [Reuters] Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount
-- [12-18 22:06] [Reuters] Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen
-- [12-18 21:57] [Reuters] Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire
-- [12-18 21:56] [Reuters] CVC nears takeover bid for H&F-backed Verisure a year after IPO, sources say
-- [12-18 21:45] [Reuters] Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength
-- [12-18 21:43] [Reuters] Volvo Cars to sell stakes in Belgian, Chinese plants in Geely restructuring
-- [12-18 21:34] [Reuters] Yellow Cake and SPUT in talks to create $10 billion uranium fund
-- [12-18 21:33] [Reuters] EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry
+- [12-19 07:05] [Reuters] US Senate passes farm bill, sending bipartisan legislation to Trump's desk
+- [12-19 06:44] [Reuters] Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally
+- [12-19 06:44] [Reuters] Stocks close higher for third day but Micron weighs on chip rally
+- [12-19 06:18] [Reuters] Hundreds attend funeral for Chinese immigrant killed on New York subway
+- [12-19 05:26] [Reuters] Bitcoin likely to remain subdued next year after a painful 2026
+- [12-19 05:23] [Reuters] Oil set for weekly gain on Middle East tanker attacks
+- [12-19 04:21] [Reuters] Gold set for second weekly fall as hawkish Fed keeps investors wary
+- [12-19 04:11] [Reuters] Los Angeles container port set to break volume record after US-China trade truce
+- [12-19 04:11] [Reuters] Security group Verisure in talks with CVC over takeover approach
+- [12-19 03:22] [Reuters] Iran's economy is under siege, but resisting collapse
+- [12-19 02:55] [Reuters] Stock indexes up more than 1%; yen briefly strengthens after BoJ hike
+- [12-19 02:55] [Reuters] Death toll in Serbia's explosives factory blast rises to 16
+- [12-19 02:33] [Reuters] Eight nations call for end to attacks on commercial shipping after talks in Berlin
+- [12-19 02:12] [Reuters] Trump to review White House report on Fed's Cook 'soon,' Hassett says
+- [12-19 01:50] [Reuters] Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire

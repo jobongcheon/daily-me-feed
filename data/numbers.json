@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-18T15:25:08Z",
- "generated_kst": "2026-12-19 00:25",
+ "generated_utc": "2026-12-18T23:08:45Z",
+ "generated_kst": "2026-12-19 08:08",
  "hyOas": {
-  "date": "2026-12-16",
-  "value": 3.89,
-  "prev": 3.91,
+  "date": "2026-12-17",
+  "value": 3.71,
+  "prev": 3.89,
   "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
  },
  "nfci": {
@@ -13,12 +13,7 @@
   "prev": -0.429,
   "source": "https://fred.stlouisfed.org/series/NFCI"
  },
- "us10y_fred": {
-  "date": "2026-12-16",
-  "value": 4.9,
-  "prev": 4.84,
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
+ "us10y_fred": null,
  "auction10y": {
   "aucDate": "2026-10-07",
   "aucTerm": "10년물(재발행)",

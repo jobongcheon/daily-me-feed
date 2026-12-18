@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-18T15:25:08Z",
- "generated_kst": "2026-12-19 00:25",
+ "generated_utc": "2026-12-18T23:08:45Z",
+ "generated_kst": "2026-12-19 08:08",
  "groups": {
   "us": {
-   "items": 393,
+   "items": 386,
    "sources_ok": 37,
    "sources_failed": []
   },
   "jp": {
-   "items": 186,
+   "items": 182,
    "sources_ok": 16,
    "sources_failed": []
   },
@@ -33,7 +33,7 @@
  "numbers": {
   "hyOas": "ok",
   "nfci": "ok",
-  "us10y_fred": "ok",
+  "us10y_fred": "HTTPError: HTTP Error 403: Forbidden",
   "auction10y": "ok",
   "jmaQuakes": "ok"
  }
