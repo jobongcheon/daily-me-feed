@@ -1,110 +1,125 @@
 # 데일리 미 미국판 자료 (The Daily Me, U.S.)
-모은 때: 2026-12-18 08:08 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-19 00:25 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 면: Top Stories(Nation·Politics) → Business & Money → World → Tech & AI → Science & Health → Sports → Arts & Entertainment
 
 ## AP (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-18 07:16] [AP News] Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal
-- [12-18 07:14] [AP News] James Taylor speaks for the first time about the ‘shocking news’ that fire destroyed his home
-- [12-18 07:06] [AP News] The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown
-- [12-18 06:52] [AP News] Congress votes to ban Chinese vehicles for at least 15 years. It’s a boon for US automakers
-- [12-18 06:46] [AP News] S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying
-- [12-18 06:45] [AP News] US life expectancy hit another record high in 2025
-- [12-18 06:43] [AP News] FedEx pilots said the brakes didn't seem to slow plane before it overran a Miami runway last month
-- [12-18 06:37] [AP News] Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies
-- [12-18 06:33] [AP News] Fishermen say sharks are stealing their catch. Is killing sharks the answer?
-- [12-18 06:33] [AP News] Puerto Rico's ailing grid connected to island's largest solar energy and battery storage project
-- [12-18 06:27] [AP News] Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai
-- [12-18 06:17] [AP News] Holy Land’s top Catholic leader visits flooded camp in Gaza
-- [12-18 06:11] [AP News] Israel advances approval for more settler homes in the West Bank, and other Mideast news
-- [12-18 05:50] [AP News] Turning Point opens AmericaFest as it confronts a post-Trump Republican Party
-- [12-18 05:45] [AP News] Analysis: Howard Lutnick shifts from brash New York financier to victim during Senate testimony
-- [12-18 05:43] [AP News] Texas Tech QB Castellanos files lawsuit asking court to restore eligibility before playoff game
-- [12-18 05:41] [AP News] Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto
-- [12-18 05:38] [AP News] House ethics panel refers GOP Rep. Andy Ogles for possible prosecution
-- [12-18 05:35] [AP News] Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing
-- [12-18 05:30] [AP News] Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation
-- [12-18 05:30] [AP News] School districts and school boards sue to block rules for federal school choice tax credit
-- [12-18 05:24] [AP News] MLB, union don’t discuss key salary cap proposal in final bargaining of 2026
-- [12-18 05:09] [AP News] Christopher Browne named new acting secretary of Smithsonian Institution
-- [12-18 05:02] [AP News] Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants
-- [12-18 04:55] [AP News] Oklahoma man who had 3 ‘last meals’ on death row is back in court and hopes to stay free
-- [12-18 04:48] [AP News] Deliberations begin at trial of US Special Forces soldier who won $400K betting on Maduro's ouster
-- [12-18 04:46] [AP News] Trump’s nominations for 2 top military posts are likely to fail, AP sources say
-- [12-18 04:19] [AP News] Donald Trump
-- [12-18 04:19] [AP News] How Congress overrode Trump’s veto of the bill to release more files on Jeffrey Epstein
-- [12-18 04:12] [AP News] Carney says cyberattacks could cut off cities as Canada urges citizens to prepare
-- [12-18 04:09] [AP News] Romania says it foiled Russian sabotage plots targeting its defense and energy sectors
-- [12-18 04:05] [AP News] Record-setting Saint John’s QB offensive player of year on AP Division III All-America team
-- [12-18 04:03] [AP News] Congress approves $1.8 billion for national park and public land maintenance backlog
-- [12-18 03:55] [AP News] Nigeria faces widespread electricity outage after national power grid failure
-- [12-18 03:47] [AP News] AP reporter explored how Venezuelans banded together to search for loved ones in earthquake ruins
-- [12-18 03:41] [AP News] Harvey Goldsmith, British music promoter behind Live Aid concert, has died at 80
-- [12-18 03:33] [AP News] Trump weighs turning Red Cross building in DC into a presidential library museum bearing his name
-- [12-18 03:22] [AP News] Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims
-- [12-18 03:08] [AP News] Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil
-- [12-18 02:59] [AP News] Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine
+- [12-19 00:11] [AP News] Ukraine strikes Crimea's Kerch Bridge again but causes no critical damage, a Russian official says
+- [12-19 00:07] [AP News] Luigi Mangione is set to be sentenced in the killing of UnitedHealthcare’s CEO
+- [12-19 00:02] [AP News] Mourners gather at funeral to remember Chinese chef fatally beaten in subway station
+- [12-18 23:34] [AP News] Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children
+- [12-18 23:18] [AP News] Death toll at explosion-hit coal mine in eastern India rises to 42
+- [12-18 23:09] [AP News] Floating data center will operate off Norway to show how offshore wind could power AI
+- [12-18 23:08] [AP News] He spent 23 years in jail. He's one of dozens who say a Chicago police detective framed them
+- [12-18 22:29] [AP News] Burnham denies rift with King Charles III over UK leader’s plan to replace House of Lords
+- [12-18 22:21] [AP News] Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity
+- [12-18 22:19] [AP News] Latest news
+- [12-18 22:11] [AP News] A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says
+- [12-18 21:55] [AP News] Ex-Philippine vice president accepts her removal from office and asks followers not to protest
+- [12-18 21:35] [AP News] US futures mostly lower as AI-related stocks slip
+- [12-18 21:23] [AP News] Iran-backed Houthi rebels say airstrike in Yemen kills 2 children, and other Mideast news
+- [12-18 20:57] [AP News] Medicaid recipients can volunteer to meet new work requirements. Millions could still lose coverage
+- [12-18 20:51] [AP News] Trump’s defeat over the Epstein files may signal a weakening grip on his own party
+- [12-18 20:50] [AP News] Cholera outbreak in central Mozambique leaves 150 hospitalized
+- [12-18 20:44] [AP News] Taiwan receives 3 more delayed US fighter jets
+- [12-18 19:47] [AP News] Ukraine broadens its EU negotiations in a major symbolic step toward membership
+- [12-18 19:12] [AP News] Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says
+- [12-18 19:03] [AP News] Why cartels are gunning down social media influencers in Mexico
+- [12-18 18:16] [AP News] National power grid failure plunges much of Nigeria into darkness
+- [12-18 18:04] [AP News] This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72
+- [12-18 16:51] [AP News] Italy’s $208 billion pandemic recovery plan marks a breakthrough in public spending
+- [12-18 16:43] [AP News] Japan’s central bank raises its benchmark interest rate to around 1.5%
+- [12-18 14:42] [AP News] Lawmakers from both parties scrutinize U.S. Commerce Secretary Lutnick over Nvidia chip exports to China, in photos
+- [12-18 14:40] [AP News] Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start
+- [12-18 14:09] [AP News] Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting
+- [12-18 14:08] [AP News] Texas Tech QB Thomas Castellanos gets court order allowing him to play in CFP game vs. Miami
+- [12-18 14:05] [AP News] UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon
+- [12-18 14:01] [AP News] Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case
+- [12-18 14:01] [AP News] 2026 was the year more people stood up to Big Tech and pushed back against AI proliferation
+- [12-18 14:01] [AP News] Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice
+- [12-18 13:59] [AP News] Israel advances approval for more settler homes in the West Bank, and other Mideast news
+- [12-18 13:51] [AP News] Turning Point opens AmericaFest as it confronts a post-Trump Republican Party
+- [12-18 13:32] [AP News] Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution
+- [12-18 13:31] [AP News] San Jose Sharks call convicted rapper’s locker room visit ‘regrettable’
+- [12-18 13:12] [AP News] Cooper Flagg gets his first career triple-double at age 19 and impresses even LeBron James
+- [12-18 12:40] [AP News] DC sues over Trump administration efforts to ease approval process for president’s projects
+- [12-18 12:38] [AP News] Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people
 
 ## Reuters (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-18 07:34] [Reuters] Defying Trump, Republican Congress quickly overrides his Epstein veto
-- [12-18 07:09] [Reuters] EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say
-- [12-18 06:47] [Reuters] Focus: Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy
-- [12-18 06:45] [Reuters] US House votes to approve Chinese car ban, sends to Trump
-- [12-18 06:44] [Reuters] Stocks surge, Nasdaq leaps more than 4% as tech powers rally
-- [12-18 06:40] [Reuters] US State Department takes some systems offline following 'potential security incident,' internal memo shows
-- [12-18 06:39] [Reuters] New York City approves safety bill regulating Amazon package deliveries
-- [12-18 06:35] [Reuters] DOJ threatens to challenge Epstein files law, backing Trump
-- [12-18 06:28] [Reuters] Lutnick says chip-tracking requirement in the works
-- [12-18 06:21] [Reuters] Micron forecasts second-quarter revenue above estimates on steady memory chip demand
-- [12-18 06:20] [Reuters] Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal
-- [12-18 05:53] [Reuters] PM Burnham unveils 10-year plan to reshape Britain, revive state
-- [12-18 05:46] [Reuters] Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein
-- [12-18 05:33] [Reuters] Lutnick's close friendship with Trump tested at contentious Senate hearing
-- [12-18 05:28] [Reuters] Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt
-- [12-18 05:05] [Reuters] Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports
-- [12-18 05:04] [Reuters] Trump's Board of Peace signs Egypt deal to train new Gaza police force
-- [12-18 05:01] [Reuters] Oil prices settle up 4% as Middle East tanker attacks fan supply concerns
-- [12-18 04:59] [Reuters] Venezuela's Maduro urges US judge to dismiss criminal case, citing sovereign immunity
-- [12-18 04:33] [Reuters] EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports
-- [12-18 04:33] [Reuters] EXCLUSIVE: Canada's WestJet to cut flights, citing fuel costs and government loans to rivals
-- [12-18 04:31] [Reuters] Russia says holiday ceasefires with Ukraine will extend to Black Sea
-- [12-18 04:22] [Reuters] Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows
-- [12-18 04:21] [Reuters] TikTok fined record $2 billion by EU over harmful addictive designs
-- [12-18 04:11] [Reuters] Nvidia shares jump as Lutnick defends China chip controls
+- [12-18 23:55] [Reuters] Iraqi leader visits militia stronghold after ordering fighters to disarm
+- [12-18 23:55] [Reuters] Micron slides as consumer market weakness, looming data-center regulations cloud outlook
+- [12-18 23:44] [Reuters] Drowned infants wash ashore as 15 migrants die off Lampedusa
+- [12-18 23:27] [Reuters] Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan
+- [12-18 23:09] [Reuters] Mangione due for sentencing in health insurance CEO killing case
+- [12-18 23:01] [Reuters] A day of Republican defiance exposes the limits of Trump's power
+- [12-18 22:54] [Reuters] German upper house supports review that could lead to AfD ban
+- [12-18 22:54] [Reuters] Wall St set for lower open as Micron results stall chip-led rally; Nike slides
+- [12-18 22:54] [Reuters] Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes
+- [12-18 22:52] [Reuters] Canada to commit $250 billion in India investments under trade deal, minister says
+- [12-18 22:43] [Reuters] US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say
+- [12-18 22:27] [Reuters] Ukraine's Zelenskiy says European response this week was like first day of the war
+- [12-18 22:26] [Reuters] Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount
+- [12-18 22:16] [Reuters] Qualcomm confirms job cuts amid smartphone chip slump
+- [12-18 22:06] [Reuters] Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen
+- [12-18 21:59] [Reuters] 'Offered a job, not a war': Southeast Asians duped into Russia's fight
+- [12-18 21:57] [Reuters] Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire
+- [12-18 21:45] [Reuters] Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength
+- [12-18 21:44] [Reuters] Oil prices pull back after gains on Middle East tanker attacks
+- [12-18 21:37] [Reuters] EXCLUSIVE: India weighs $3.6 billion plan to get airlines buy locally made smaller jets
+- [12-18 21:34] [Reuters] Yellow Cake and SPUT in talks to create $10 billion uranium fund
+- [12-18 21:33] [Reuters] EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry
+- [12-18 21:19] [Reuters] Rule of law key for advancing Ukraine's EU membership talks, commissioner says
+- [12-18 21:19] [Reuters] Yen wavers after BOJ delivers expected hike, dollar on best run since 2023
+- [12-18 20:56] [Reuters] China confirms first MERS cases since 2015, with one death
 
 ## NPR — Top
-- [12-18 07:09] The EU fines TikTok $2 billion over its 'addictive' design
-  European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.
-  https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok
-- [12-18 04:04] Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law
-  After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.
-  https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency
-- [12-18 03:25] In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia
-  Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.
-  https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia
-- [12-18 01:34] U.S. population growth slows sharply as 17 states and Washington, D.C. see declines
-  A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.
-  https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows
-- [12-18 01:00] After taking abortion pills, most who go to the doctor want to know the drugs worked
-  A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.
-  https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher
-- [12-17 21:13] Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
-  President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.
-  https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick
-- [12-17 21:00] Forget the resolutions. 5 shifts to unlock joy
-  This New Year's instead of trying to optimize your life, learn what it means to "rest in what you already have." Here's advice for shifting your mindset from a psychiatrist and Zen priest.
-  https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger
-- [12-17 19:22] Philippine senators find Sara Duterte guilty of having unexplained wealth
-  Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and perma…
-  https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial
-- [12-17 19:06] 'Walking soccer' keeps athletes on the field into old age
-  The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.
-  https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging
-- [12-17 19:00] The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?
-  Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?
-  https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai
+- [12-18 23:15] Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk
+  A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.
+  https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk
+- [12-18 23:01] 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy
+  Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.
+  https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt
+- [12-18 22:12] Remembering artist, writer and filmmaker Frank Miller
+  Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005.
+  https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller
+- [12-18 22:03] The organization Charlie Kirk founded looks to a post-Trump future
+  An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.
+  https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future
+- [12-18 21:24] Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing
+  Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.
+  https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony
+- [12-18 21:00] How does parental leave affect consumption habits?
+  How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.
+  https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits
+- [12-18 20:00] Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'
+  António Guterres says he's "deeply troubled by the state of our world," but keeps an "abiding faith in the power of multilateralism," as he prepares to leave the job of U.N. chief at the end of the m…
+  https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres
+- [12-18 19:00] As data centers boom in Brazil, some Brazilians worry about climate impacts
+  Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backw…
+  https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas
+- [12-18 19:00] Large states say they won't enforce the federal hemp THC ban. How will that work?
+  The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.
+  https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce
+- [12-18 19:00] Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!
+  Plus: How well do you know the Ten Commandments?
+  https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket
 
 ## NPR — Politics
+- [12-18 22:03] The organization Charlie Kirk founded looks to a post-Trump future
+  An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.
+  https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future
+- [12-18 21:24] Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing
+  Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.
+  https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony
+- [12-18 19:00] Large states say they won't enforce the federal hemp THC ban. How will that work?
+  The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.
+  https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce
+- [12-18 19:00] Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss
+  The killing of UnitedHealthcare CEO Brian Thompson has been described by prosecutors as a political execution. Letters from Thompson's family and Mangione's relatives detail personal devastation.
+  https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo
+- [12-18 08:28] Citing sovereign immunity, Venezuela's Maduro urges U.S. judge to end his criminal case
+  Nicolas Maduro and his wife appeared in a New York courthouse to try to stop the administration's case against them by arguing Maduro is protected from prosecution as a head of state.
+  https://www.npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case
 - [12-18 06:30] Sen. Cortez Masto says Commerce Secretary Lutnick failed to enforce U.S. export laws
   NPR's Ailsa Chang talks with Sen. Catherine Cortez Masto, D-Nev., about her biggest takeaways from Secretary of Commerce Howard Lutnick's testimony to the Senate Banking Committee.
   https://www.npr.org/2026/12/17/nx-s1-6080219/sen-cortez-masto-says-commerce-secretary-lutnick-failed-to-enforce-u-s-export-laws
@@ -120,164 +135,152 @@
 - [12-17 21:13] Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
   President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.
   https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick
-- [12-17 19:00] Federal prisons are at a breaking point. The head of the system says he has a plan
-  Staff shortages at federal prisons are at what the employee union calls "a catastrophic point." NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.
-  https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director
-- [12-17 19:00] Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal
-  Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor gia…
-  https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia
-- [12-17 18:25] Swing voters weigh in on Nvidia scandal
-  As Commerce Secretary Howard Lutnick takes questions about the Nvidia scandal in the U.S. Senate, NPR checks in with swing voters to see what they think of it all.
-  https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal
-- [12-17 18:20] Former U.S. trade official discusses Lutnick's role in Nvidia and export controls
-  NPR's Michel Martin speaks with former Deputy Assistant U.S. Trade Representative Emily Kilcrease about Commerce Secretary Howard Lutnick and Nvidia AI chips that wound up in China.
-  https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls
-- [12-17 14:26] House overrides Trump's veto of Epstein transparency bill, setting up Senate vote
-  The veto was only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes.
-  https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein
 
 ## PBS NewsHour
+- [12-18 23:40] Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers
+  Congress gave final approval Thursday to a bill that would ban Chinese vehicles from the United States for at least 15 years, a major victory for American automakers and labor unions that proponents…
+  https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers
+- [12-18 23:19] Mourners gather at funeral to remember Chinese chef fatally beaten in subway station
+  Mourners gathered at a Brooklyn funeral home Friday for memorial services for Liang Jiecai, an immigrant chef whose American dream ended with a shocking fatal beating in a New York City subway statio…
+  https://www.pbs.org/newshour/nation/mourners-gather-at-funeral-to-remember-chinese-chef-fatally-beaten-in-subway-station
+- [12-18 09:20] Australian antisemitism inquiry finds no intelligence failures before Bondi Beach shooting
+  A major independent inquiry into antisemitism in Australia has said in its final report that there was no intelligence failure among the country's security and law enforcement agencies that could hav…
+  https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting
+- [12-18 09:10] Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party
+  A decade after Charlie Kirk cofounded Turning Point USA, the influential conservative group is at a potentially perilous crossroads, fighting to retain its sway within a demoralized Republican Party…
+  https://www.pbs.org/newshour/politics/turning-point-usa-convenes-americafest-as-it-confronts-a-post-trump-republican-party
+- [12-18 08:55] Congress pushes back against Trump, overriding his Epstein files veto
+  A bill that aims to force the release of more Epstein files has now become law. In a rare act of defiance, Congress voted swiftly and overwhelmingly to override President Trump's veto for the first t…
+  https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto
+- [12-18 08:50] Epstein survivor on Trump's veto and the fight to make files public
+  Dani Bensky is an Epstein survivor who has testified before Congress about her abuse. Lauren Hersh is the CEO of World Without Exploitation, a national coalition of groups working to end human traffi…
+  https://www.pbs.org/newshour/show/epstein-survivor-on-trumps-veto-and-the-fight-to-make-files-public
+- [12-18 08:45] Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China
+  On Capitol Hill, Commerce Secretary Howard Lutnick sat before a Senate committee looking into how China obtained cutting-edge computer chips from Nvidia. That technology has massive military and econ…
+  https://www.pbs.org/newshour/show/lutnick-defiant-as-bipartisan-scrutiny-grows-over-nvidia-chips-reaching-china
+- [12-18 08:40] U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says
+  Republican Sen. Jim Banks has been a vocal critic of both Nvidia and the Trump administration over the flow of advanced American chips to China. Thursday, he pressed Commerce Secretary Lutnick on why…
+  https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says
+- [12-18 08:39] Richard Glossip sentenced in Oklahoma to time served and probation in 1997 motel killing
+  A judge on Thursday sentenced former Oklahoma death row prisoner Richard Glossip to time served and probation over a 1997 motel killing that put him on the brink of execution three times.
+  https://www.pbs.org/newshour/nation/richard-glossip-sentenced-in-oklahoma-to-time-served-and-probation-in-1997-motel-killing
+- [12-18 08:35] Sen. Kim alleges Lutnick 'slow-played' Nvidia probes for financial gain
+  For more perspective on Commerce Secretary Howard Lutnick's Capitol Hill testimony, Amna Nawaz spoke with Democratic Sen. Andy Kim of New Jersey, a member of the Senate Banking Committee.
+  https://www.pbs.org/newshour/show/sen-kim-alleges-lutnick-slow-played-nvidia-probes-for-financial-gain
+- [12-18 08:30] News Wrap: Farm bill clears procedural hurdle in Senate
+  In our news wrap Thursday, the Senate overwhelmingly cleared the final procedural hurdle to passing a five-year farm bill, President Trump fired Deputy U.N. Ambassador Tammy Bruce today amid reports…
+  https://www.pbs.org/newshour/show/news-wrap-farm-bill-clears-procedural-hurdle-in-senate
+- [12-18 08:25] UNICEF marks 80 years as children's needs grow and aid budgets shrink
+  This month, the United Nations Children's Fund, or UNICEF, turns 80. Born from the ashes of World War II, it has helped cut child deaths by 60% since 1990. But last year, its international government…
+  https://www.pbs.org/newshour/show/unicef-marks-80-years-as-childrens-needs-grow-and-aid-budgets-shrink
+- [12-18 08:20] 'Unaccustomed Earth' star Freida Pinto on family and South Asian representation
+  Freida Pinto stars in the new Netflix drama series "Unaccustomed Earth." Inspired by Jhumpa Lahiri's 2008 short story collection of the same name, the show follows two Indian American families in Cam…
+  https://www.pbs.org/newshour/show/unaccustomed-earth-star-freida-pinto-on-family-and-south-asian-representation
+- [12-18 08:15] How a warming climate is reshaping this winter wonderland
+  Twinkling lights, Alpine rooftops and a fresh blanket of snow. For millions, it's the picture-perfect holiday scene. Decades ago, a small town reinvented itself to bring that vision to life. But as w…
+  https://www.pbs.org/newshour/show/how-a-warming-climate-is-reshaping-this-winter-wonderland
 - [12-18 07:58] Arkansas Supreme Court suspends chief justice amid fallout from bar exam scandal
   The chief justice of the Arkansas Supreme Court was suspended Thursday, the latest fallout from a scandal involving the tampering with dozens of exams taken by aspiring lawyers.
   https://www.pbs.org/newshour/politics/arkansas-supreme-court-suspends-chief-justice-amid-fallout-from-bar-exam-scandal
-- [12-18 07:41] Judge releases 15-year-old girl arrested after NYC subway beating that killed Liang Jiecai
-  A 15-year-old girl who was arrested after the New York City subway beating that killed Chinese cook Liang Jiecai was released by a judge Thursday and will be allowed to live with her mother in Connec…
-  https://www.pbs.org/newshour/nation/judge-releases-15-year-old-girl-arrested-after-nyc-subway-beating-that-killed-liang-jiecai
-- [12-18 07:27] Average U.S. 30-year mortgage rate eased to 7.15%, lowest level since mid-November
-  The average long-term U.S. mortgage rate eased this week to a five-week low, a welcome shift for homebuyers at a time when a mostly upward march in home loan borrowing costs this year remains a drag…
-  https://www.pbs.org/newshour/economy/average-u-s-30-year-mortgage-rate-eased-to-7-15-lowest-level-since-mid-november
-- [12-18 07:07] 4 key takeaways from Howard Lutnick's testimony about Nvidia, AI and China
-  Secretary of Commerce Howard Lutnick faced intense bipartisan criticism from Senate lawmakers on Thursday about his failure to take responsibility to protect U.S. interests in the artificial intellig…
-  https://www.pbs.org/newshour/politics/4-key-takeaways-from-howard-lutnicks-testimony-about-nvidia-ai-and-china
-- [12-18 06:11] What to expect from the 120th Congress starting in January, led by Democrats
-  On Jan. 3, the 120th Congress is poised to begin its work, which runs through the 2028 presidential election. Here's what to expect on Capitol Hill.
-  https://www.pbs.org/newshour/politics/what-to-expect-from-the-120th-congress-starting-in-january-led-by-democrats
-- [12-18 05:46] AI doomsday fears have existed for years. In 2026, they went mainstream
-  The corporate race toward powerful artificial intelligence has never been about the mundane. Increasing productivity and creating glorified search engines were, for many tech leaders, mere pit stops…
-  https://www.pbs.org/newshour/world/ai-doomsday-fears-have-existed-for-years-in-2026-they-went-mainstream
-- [12-18 05:25] WATCH: 'Do you take any accountability?' Blunt Rochester asks Lutnick on China chip exports, AI race
-  "Right now, in this AI race, China is six to nine months behind us and we're seeing that gap close because of smuggling and exporting of our chips," Blunt Rochester said during a Thursday Senate Bank…
-  https://www.pbs.org/newshour/politics/watch-do-you-take-any-accountability-blunt-rochester-asks-lutnick-on-china-chip-exports-ai-race
-- [12-18 05:12] Rep. Andy Ogles referred for possible prosecution by House ethics panel
-  The report found substantial evidence that Ogles knowingly inflated his campaign fundraising totals during his 2022 run for Congress and sought to conceal the misreporting for two years.
-  https://www.pbs.org/newshour/politics/rep-andy-ogles-referred-for-possible-prosecution-by-house-ethics-panel
-- [12-18 05:12] WATCH: Lutnick 'hurting' Trump and the U.S., Sen. Kennedy says
-  "It's not personal. I think, Mr. Secretary that you're really hurting the president of the United States. And I think you're hurting your country," Kennedy said. The senator later added, "I may be wr…
-  https://www.pbs.org/newshour/politics/watch-lutnick-hurting-trump-and-the-u-s-sen-kennedy-says
-- [12-18 05:06] Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters
-  The Supreme Court on Wednesday tossed out a lower court decision that found an Alabama congressional map intentionally diluted the voting power of Black citizens, the latest action in a long-running…
-  https://www.pbs.org/newshour/politics/supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters
-- [12-18 04:57] WATCH: 'Do you just sit at the kiddie table?' Warren slams Lutnick for deflecting blame in hearing
-  As he had throughout the hourslong hearing, Lutnick shifted the responsibility to other administration officials, saying that Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson G…
-  https://www.pbs.org/newshour/politics/watch-do-you-just-sit-at-the-kiddie-table-warren-slams-lutnick-for-deflecting-blame-in-hearing
-- [12-18 04:22] Epstein files bill becomes law after Senate and House swiftly override Trump's veto
-  A bill designed to force the release of more Jeffrey Epstein records became law Thursday as the Senate swiftly followed House action to easily override President Donald Trump's last-minute veto the n…
-  https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto
-- [12-18 03:41] Report says Learjet turned to avoid bad weather before fatal crash but flew into turbulence
-  The Learjet that crashed in Florida last month, killing nine people, had turned to avoid the worst of the weather in its original path, but its pilots didn't heed additional warnings about storms ahe…
-  https://www.pbs.org/newshour/nation/report-says-learjet-turned-to-avoid-bad-weather-before-fatal-crash-but-flew-into-turbulence
-- [12-18 03:17] Trump administration is ending Temporary Protected Status for Sudanese nationals
-  President Donald Trump's administration said Wednesday it was ending a temporary status that had protected nearly 1,800 nationals of Sudan from deportation and allowed them to work legally in the Uni…
-  https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals
-- [12-18 02:39] EU fines TikTok $2 billion as regulators target features that keep users scrolling
-  The EU's executive arm said its investigation found that TikTok neglected to assess the "serious risks" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc,…
-  https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling
 
 ## ABC News — Top
-- [12-18 08:05] California church leader arrested, accused of defrauding members
-  A 55-year-old church leader was arrested at his Huntington Beach home after federal authorities accused him of defrauding members of his congregation.
-  https://abcnews.com/US/matthew-wirgler-california-church-leader-arrested-accused-defrauding/story?id=139021574
-- [12-18 07:47] WATCH: What to know about popular skin care trends
-  Facial plastic surgeon Dr. Michael Bassiri-Tehrani discusses skin care and aesthetic trends on the rise and board-certified dermatologist Dr. Ellen Marmur shares a few skin care tips.
-  https://abcnews.com/video/139020435/
-- [12-18 06:47] 'He follows orders' defense tells jury at trial of soldier who bet on Maduro raid
-  Gannon Van Dyke misused classified information about the U.S. raid to oust Nicolas Maduro for his own profit, prosecutors told a jury during closing arguments.
-  https://abcnews.com/US/common-sense-prosecutor-tells-jury-trial-soldier-bet/story?id=139005851
-- [12-18 06:28] ICE reviews case of detained nurse Ann Lawani amid mounting calls for her release
-  As nurse Ann Lawani spends more than ninety days in ICE detention, her family is hoping that the San Francisco University nursing professor could be released this week.
-  https://abcnews.com/US/ice-reviews-case-detained-nurse-ann-lawani-amid/story?id=139013026
-- [12-18 06:20] 1 suspect in fatal NYC subway beating of chef to be released from custody
-  One of three teenage suspects arrested and charged in connection with the New York City subway beating death of Jie Cia "Jacky" Liang appeared in family court Thursday.
-  https://abcnews.com/US/15-year-suspect-fatal-nyc-subway-beating-chef/story?id=139001915
-- [12-18 05:52] Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants
-  Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican
-  https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564
-- [12-18 05:13] Congress overrides Trump veto of 2nd Epstein Files Transparency Act
+- [12-19 00:14] Convictions in Delphi murder case overturned by appeals court
+  Richard Allen was accused of killing Abby Williams and Libby German in 2017.
+  https://abcnews.com/US/convictions-delphi-murder-case-overturned-appeals-court/story?id=139037868
+- [12-18 23:21] WATCH: Music teacher gets life-changing Grammys surprise
+  Dr. Justin Antos is the latest recipient of the Grammy Museum's Music Educator Award, which honors a current teacher each year.
+  https://abcnews.com/video/139034775/
+- [12-18 23:05] Crimean Bridge shut down following reported overnight attack
+  The 12-mile-long bridge has come under attack several times since last month.
+  https://abcnews.com/International/crimean-bridge-shut-reported-overnight-attack/story?id=139031078
+- [12-18 22:52] Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO
+  After admitting to stalking and killing UnitedHealthcare CEO Brian Thompson, Luigi Mangione will learn on Friday whether he could spend the rest of his life in prison.
+  https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090
+- [12-18 22:45] 'We didn't really get to the truth': Senators frustrated over Lutnick’s blame game
+  Warren told reporters that "everything was a variation on 'not me.'"
+  https://abcnews.com/Politics/truth-senators-frustrated-lutnicks-blame-game/story?id=139018696
+- [12-18 22:17] WATCH: Soccer star Erling Haaland goes undercover as Santa
+  Haaland dressed up as Santa Claus and visited the biggest mall in Manchester, England, handing out Christmas gifts. See the reactions from children as they realize Santa is actually a World Cup star.
+  https://abcnews.com/video/139032794/
+- [12-18 21:32] WATCH: Baby goes home for Christmas after 88 days in hospital NICU
+  A New Jersey couple received an early Christmas present this week after their daughter was discharged from a hospital neonatal intensive care unit after 88 days.
+  https://abcnews.com/video/139032795/
+- [12-18 20:43] WATCH: Passenger jet nearly collides with van on runway in Australia
+  Officials say the driver got lost trying to deliver a package to the airport's fire station.
+  https://abcnews.com/video/139022364/
+- [12-18 20:32] WATCH: Roger the chimp gets 1st-of-its-kind pacemaker
+  A medical team treating Roger, a chimpanzee in Florida, says he is the first of his kind in the world to receive a pacemaker in a first-of-its-kind procedure.
+  https://abcnews.com/video/139032080/
+- [12-18 20:32] WATCH: This real-life Dr. Doom is no villain
+  Dr. Jena Doom dedicates her life's work to fighting childhood stress and teaching children how to build their own superpowers to navigate the world around them.
+  https://abcnews.com/video/139032253/
+- [12-18 20:17] WATCH: Major last-mile shipper abruptly suspends US shipments amid holiday peak
+  A last-mile shipping company called UniUni has temporarily suspended new U.S. shipments until further notice, according to a notice to retailers.
+  https://abcnews.com/video/139031912/
+- [12-18 12:30] DC sues to block last-minute push to approve Trump projects before new Congress
+  The District of Columbia has filed a lawsuit seeking to block a scheduled New Year’s Eve vote on some of the Trump administration’s proposed D.C development projects.
+  https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733
+- [12-18 12:02] House Ethics Committee sends criminal referral to DOJ from Rep. Ogles investigation
+  House Ethics Committee refers “substantial evidence” to DOJ from its investigation into Rep. Andy Ogles over allegations he violated federal campaign finance law.
+  https://abcnews.com/Politics/house-ethics-committee-sends-criminal-referral-substantial-evidence/story?id=139022221
+- [12-18 11:10] Key takeaways from Lutnick's Senate grilling over Nvidia chip scandal
+  The Commerce secretary repeatedly passed the blame to others.
+  https://abcnews.com/Politics/key-takeaways-howard-lutnicks-senate-grilling-nvidia-chip/story?id=139013374
+- [12-18 11:09] Congress overrides Trump veto of 2nd Epstein Files Transparency Act
   With the override votes, the bill now becomes law.
   https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561
-- [12-18 04:48] WATCH: Woman paralyzed for 12 years walks again using new robotic exoskeleton
-  Jessica Tawil and clinical researcher and board-certified neurologic physical therapist Josh Breighner discuss how a hands-free robotic exoskeleton called Eve is helping people with paralysis walk.
-  https://abcnews.com/video/139009045/
-- [12-18 04:16] Lutnick testimony updates: Lutnick deflects blame in hearing on Nvidia chips
-  Sen. Tim Scott called on Bessent and Greer to testify in the future.
-  https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567
-- [12-18 04:15] LIVE: ABC News Live
-  24/7 coverage of breaking news and live events
-  https://abcnews.com/video/41463246/
-- [12-18 03:24] Raskin blasts Blanche and Patel over Jensen Huang investigation; demands briefing
-  The Democrat claims the DOJ "buried" the case.
-  https://abcnews.com/Politics/raskin-blasts-blanche-patel-jensen-huang-investigation-demands/story?id=138989344
-- [12-18 03:17] WATCH: The 'Avengers: Doomsday' cast reveal stories from the set
-  Robert Downey Jr. returns to the Marvel Cinematic Universe as the villainous Doctor Doom, along with a star-studded cast of "Avengers," "X-Men" and "Fantastic Four" members.
-  https://abcnews.com/video/138997538/
-- [12-18 02:31] WATCH: Tips on how you can save on last-minute gifts
-  With Christmas just eight days away, ABC News' Rebecca Jarvis is here with some tips on how you can still save on your holiday shopping. Plus, the shipping deadlines you need to know.
-  https://abcnews.com/video/139000087/
-- [12-18 01:42] WATCH: 'Avengers: Doomsday' expected to shatter records at the box office
-  Theaters around the world are bracing for a major movie weekend as fans get ready for the release of "Avengers: Doomsday."
-  https://abcnews.com/video/139000088/
-- [12-18 01:28] Iran live updates: Tanker hit by projectile in Strait of Hormuz, UKMTO says
-  Iranian forces have continued to claim attacks on shipping in the Strait of Hormuz.
-  https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700
 
 ## CBS News — Latest
-- [12-18 08:00] Nvidia's "no-sell" list isn't the same as U.S. blacklist, experts say
-  Experts say the U.S. blacklist carries legal implications if violated, including hefty fines and criminal charges.
-  https://www.cbsnews.com/news/lutnick-nvidia-no-sell-list-entity-list-megaspeed/
-- [12-18 07:58] 9-year-old girl dies after being found inside school HVAC system
-  A large HVAC fan fatally injured the child, the St. Louis Metropolitan Police Department said. It's unclear how the third grader accessed the HVAC system.
-  https://www.cbsnews.com/news/girl-dies-hvac-system-st-louis-elementary-school/
-- [12-18 07:42] 15-year-old charged in the Jacky Liang attack to be released from custody
-  A New York judge ruled that the 15-year-old charged in connection with the killing of Jacky Liang will be released from custody.
-  https://www.cbsnews.com/news/jacky-liang-murder-parole-court-hearing-teen-charged/
-- [12-18 07:29] Heiress tied to pardon controversy appeared at Trump's G20 dinner
-  Isabela Herrera, who donated millions to a pro-Trump super PAC before her father was pardoned, dined at Mar-a-Lago on Monday.
-  https://www.cbsnews.com/news/billionaire-heiress-trump-pardon-controversy-g20-dinner/
-- [12-18 07:23] Expert explains difference between federal entity list and Nvidia no-sell list amid Lutnick hearing
-  Commerce Secretary Howard Lutnick claimed there is technically no difference between the federal entity list and Nvidia's no-sell list as he was grilled by senators on AI chip exports Thursday. Multi…
-  https://www.cbsnews.com/video/expert-explains-the-difference-between-an-entity-list-and-a-no-sell-list-amid-lutnick-hearing/
-- [12-18 07:11] After 17 years at $7.25, the federal minimum wage faces a $25 push
-  Democratic lawmakers argue that a higher minimum wage is necessary to keep up with the rising cost of living across the U.S.
-  https://www.cbsnews.com/news/federal-minimum-wage-25-dollars-democrats-7-25/
-- [12-18 07:11] AI solved an Epstein files mystery, and maybe killed a privacy tool
+- [12-19 00:20] AI solved an Epstein files mystery, and maybe killed a privacy tool
   The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 reconstructed panels.
   https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/
-- [12-18 07:04] Why schizophrenia is often misunderstood
-  About 3 million Americans live with schizophrenia, according to a recent JAMA Psychiatry study, yet the complex brain condition remains widely misunderstood. Board-certified psychiatric nurse practit…
-  https://www.cbsnews.com/video/why-schizophrenia-is-often-misunderstood/
-- [12-18 06:56] Republican pollster shows GOP could benefit from reinstating Obamacare tax credits, Axios reports
-  A survey by a Republican pollster shows that the Republican Party would gain support if the government reinstated Affordable Care Act subsidies, Axios reports. CBS News contributor Marc Caputo, who c…
-  https://www.cbsnews.com/video/republican-pollster-shows-gop-could-benefit-from-reinstating-aca-tax-credits-axios/
-- [12-18 06:54] 15-year-old suspect charged in Jacky Liang's death to be released from custody, judge rules
-  A judge on Thursday ordered the release of the 15-year-old suspect charged in last month's fatal beating of Jacky Liang. CBS News correspondent Shanelle Kaul reports.
-  https://www.cbsnews.com/video/15-year-old-suspect-charged-in-jacky-liangs-death-be-released-from-custody-judge-rules/
-- [12-18 06:43] House panel refers GOP Rep. Ogles to DOJ for alleged FEC violations
-  The House Ethics Committee on Thursday found "substantial evidence" that Republican Rep. Andy Ogles violated campaign finance laws by falsely claiming to lend his campaign hundreds of thousands of do…
-  https://www.cbsnews.com/news/house-ethics-committee-refers-gop-rep-andy-ogles-doj/
-- [12-18 06:37] A California law was supposed to protect your drink at bars. Has it?
-  CBS California Investigates went undercover at more than a dozen bars and nightclubs in Los Angeles and found many bartenders don't even know the law exists.
-  https://www.cbsnews.com/losangeles/news/california-law-alcohol-drink-lids-safety-bars-nighclubs-ab-2375/
-- [12-18 05:55] A timeline of the Karen Read case
-  Here's a look at how events have unfolded in the Karen Read case.
-  https://www.cbsnews.com/news/karen-read-trial-timeline-john-okeefe/
-- [12-18 05:48] House and Senate override Trump's veto of bill to release more Epstein files
-  The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.
-  https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/
-- [12-18 05:28] Best life insurance companies of December 2026: Top picks for term, whole and no-exam coverage
-  The best life insurance companies pair strong coverage options with financial stability and useful policy features.
-  https://www.cbsnews.com/moneywatch/insurance/life/
+- [12-19 00:16] Ukraine strikes bridge linking Russia to Crimea, Moscow says
+  Ukraine strikes 12-mile bridge linking Russia to Crimea, Moscow says. The bridge, a symbol of Russia's occupation, has been a key target for Kyiv.
+  https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/
+- [12-19 00:16] Anthropic's Daniela Amodei now richest self-made woman in U.S.
+  The president and co-founder of the AI company behind Claude is now worth more than $33 billion, according to Bloomberg's Billionaires Index.
+  https://www.cbsnews.com/news/daniela-amodei-net-worth-anthropic-richest-self-made-woman/
+- [12-19 00:10] Luigi Mangione faces possible life sentence
+  Luigi Mangione pleaded guilty to federal charges in the murder of UnitedHealthcare CEO Brian Thompson. Now, a federal court in Manhattan will sentence him.
+  https://www.cbsnews.com/video/luigi-mangione-faces-possible-life-sentence/
+- [12-19 00:08] New investigation into deadly Florida campsite shooting
+  Florida officials indicated plans to renew their investigation into the deadly shooting of a 19-year-old college student at a campsite, based on new developments in the case.
+  https://www.cbsnews.com/video/new-investigation-into-deadly-florida-campsite-shooting/
+- [12-19 00:02] Teen girl arrested after Jacky Liang's fatal NYC subway beating released
+  A 15-year-old girl who was arrested after the fatal New York City subway beating of chef Jacky Liang has been released on a judge's order.
+  https://www.cbsnews.com/video/teen-girl-arrested-after-jacky-liangs-fatal-nyc-subway-beating-released/
+- [12-18 23:57] New questions after Lutnick shifts blame for Nvidia chip smuggling scandal
+  Commerce Secretary Howard Lutnick testified about his part in the Nvidia chip smuggling scandal.
+  https://www.cbsnews.com/video/new-questions-after-lutnick-shifts-blame-for-nvidia-chip-smuggling-scandal/
+- [12-18 23:56] Andy Burnham's stunning plan to abolish the House of Lords, a 700-year-old institution
+  Prime Minister Andy Burnham announced plans for a major overhaul of the British government. CBS News' Ramy Inocencio explains.
+  https://www.cbsnews.com/video/andy-burnhams-stunning-plan-to-abolish-the-house-of-lords-700-year-old-institution/
+- [12-18 23:54] Congress defies Trump over Epstein files bill
+  The House and Senate voted to override President Trump's veto of a bill to release additional information in the case of Jeffrey Epstein.
+  https://www.cbsnews.com/video/congress-defies-trump-over-epstein-files-bill/
+- [12-18 23:51] Dangerous storms snarl holiday travel rush
+  Severe weather is disrupting travel for some making their way home for the holidays. Kris Van Cleave and Rob Marciano have more on this.
+  https://www.cbsnews.com/video/dangerous-storms-snarl-holiday-travel-rush/
+- [12-18 23:48] Congress rebukes Trump's veto on Epstein files bill within hours of shocking decision
+  Republicans and Democrats in Congress decried President Trump's decision to veto the bill that would compel the Justice Department to release its remaining files on Jeffrey Epstein. Within hours, bot…
+  https://www.cbsnews.com/video/congress-rebukes-trumps-veto-on-epstein-files-bill-within-hours-of-shocking-decision/
+- [12-18 23:46] Eye Opener: Lawmakers press Lutnick
+  Commerce Secretary Howard Lutnick was grilled by lawmakers over his part in the Nvidia scandal. All that and all that matters in today's Eye Opener.
+  https://www.cbsnews.com/video/eye-opener-lawmakers-press-lutnick/
+- [12-18 23:37] Lutnick takes on lawmakers probing Nvidia chip smuggling scandal: "That's not nice"
+  Commerce Secretary Howard Lutnick took questions from senators seeking answers on an apparent AI chip smuggling operation into China. CBS News' Caitlin Huey-Burns reports.
+  https://www.cbsnews.com/video/lutnick-takes-on-lawmakers-probing-nvidia-chip-smuggling-scandal-thats-not-nice/
+- [12-18 23:31] Clashes spark in Israel as Netanyahu fuels anti-government protests
+  Anti-government protests prompted by Benjamin Netanyahu are fueling tensions in Israel as Prime Minister Gadi Eisenkot takes power. CBS News' Dov Lieber reports.
+  https://www.cbsnews.com/video/clashes-spark-in-israel-as-netanyahu-fuels-anti-government-protests/
+- [12-18 23:24] Trump administration reawakens ire over Epstein files as Lutnick faces grilling on Nvidia
+  Lawmakers reacted with anger after President Trump vetoed the Epstein files bill that both chambers of Congress had approved. Meanwhile, Commerce Secretary Howard Lutnick testified before a panel of…
+  https://www.cbsnews.com/video/trump-administration-reawakens-ire-over-epstein-files-as-lutnick-faces-grilling-on-nvidia/
 
 ## NPR — Business
+- [12-18 21:00] How does parental leave affect consumption habits?
+  How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.
+  https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits
 - [12-18 07:09] The EU fines TikTok $2 billion over its 'addictive' design
   European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.
   https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok
@@ -287,61 +290,66 @@
 - [12-17 19:00] Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal
   Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor gia…
   https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia
-- [12-17 07:50] Who's behind a firm profiting from U.S. rare earth investments? Not even Congress knows
-  Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.
-  https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows
-- [12-17 03:37] A blue 5-gallon bucket went viral over the weekend. Yep, a bucket
-  When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enoug…
-  https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail
 
 ## CNBC — Top
-- [12-18 08:02] Micron beats on earnings as revenue more than quadruples. Stock still drops
-  Micron is in the midst of a growth surge due to AI demand and price hikes for memory.
-  https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html
-- [12-18 07:55] FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.
-  Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.
-  https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html
+- [12-19 00:21] Airlines bet on the rich like never before to fuel profits for years to come
+  Airlines including United and Delta say premium travel is the key to steady profits in the future.
+  https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html
+- [12-19 00:15] An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry
+  https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html
+- [12-19 00:08] Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know
+  Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.
+  https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html
+- [12-19 00:02] The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?
+  The central bank's famous "dot plot" faces an uncertain future.
+  https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html
+- [12-19 00:00] Anthropic is set to join the Nasdaq-100. The shares should be in demand
+  Shares could pop despite expiring lock-ups and hedge fund dumping.
+  https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html
+- [12-18 23:54] Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound
+  Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.
+  https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html
+- [12-18 23:48] New York Fed President Williams says AI-driven inflation likely will require higher interest rates
+  Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.
+  https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html
+- [12-18 23:43] Micron offers year-end reassurance on AI buildout. But skepticism remains
+  Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.
+  https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html
+- [12-18 23:38] CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting
+  Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.
+  https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html
+- [12-18 23:32] Copper price forecast for 2027: Can the metals market's fading AI trade rally?
+  Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.
+  https://www.cnbc.com/2026/12/18/copper-price-forecast.html
+- [12-18 23:21] Inside Wealth: Family offices butt heads as they try to boost headcount
+  As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.
+  https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html
+- [12-18 23:05] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz
+  Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about supply disruptions.
+  https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html
+- [12-18 23:02] Our top 10 things to watch in the stock market Friday
+  Micron shares are falling after earnings didn't check all our boxes.
+  https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html
+- [12-18 22:24] What’s next for Nvidia after Lutnick’s grilling in Congress
+  Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.
+  https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html
+- [12-18 22:15] Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access
+  Alternative asset managers have long wanted to edge into 401(k)-type plans. A new Labor Department rule aims to grant more access.
+  https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html
+
+## CNBC — Economy/Finance
+- [12-19 00:21] Airlines bet on the rich like never before to fuel profits for years to come
+  Airlines including United and Delta say premium travel is the key to steady profits in the future.
+  https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html
+- [12-18 23:54] Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound
+  Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.
+  https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html
+- [12-18 22:22] Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel
+  Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.
+  https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html
 - [12-18 07:15] Nike misses earnings and revenue estimates as sales drop in all key markets
   Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.
   https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html
-- [12-18 07:08] Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide
-  Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.
-  https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html
-- [12-18 06:40] GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts
-  SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.
-  https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html
-- [12-18 06:33] NYC Council passes delivery bill that targets Amazon’s package network
-  Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to "lose their jobs."
-  https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html
-- [12-18 06:15] 'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel
-  Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.
-  https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html
-- [12-18 06:14] Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays
-  Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.
-  https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html
-- [12-18 06:13] Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise
-  Stellantis said it "firmly denies the rumors of a capital increase" and is "not considering a capital increase."
-  https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html
-- [12-18 06:10] Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review
-  Schwab said it found "activity" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.
-  https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html
-- [12-18 05:56] Anthropic's Daniela Amodei becomes the richest self-made woman in America
-  Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.
-  https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html
-- [12-18 05:54] Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know
-  Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.
-  https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html
-- [12-18 05:37] Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions
-  Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
-  https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html
-- [12-18 04:53] OpenAI eyes retail investors in new job posting ahead of expected IPO
-  The person hired will report to OpenAI's head of investor relations and "shape how retail investors understand OpenAI's business and long-term strategy."
-  https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html
-- [12-18 04:47] Oil prices surge 4% as Iran escalates attacks on Middle East tankers
-  At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.
-  https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html
-
-## CNBC — Economy/Finance
 - [12-18 06:13] Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise
   Stellantis said it "firmly denies the rumors of a capital increase" and is "not considering a capital increase."
   https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html
@@ -357,9 +365,6 @@
 - [12-18 03:10] Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant
   Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.
   https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html
-- [12-18 02:13] Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel
-  Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.
-  https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html
 - [12-17 23:46] Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains
   While Chipotle is getting rid of nonstick grill liners, there's no guarantee other chains that use them will follow suit.
   https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html
@@ -369,166 +374,155 @@
 - [12-17 22:22] Senate passes bill banning Chinese automakers in U.S. until at least 2042
   The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.
   https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html
-- [12-17 08:48] Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken
-  U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.
-  https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html
-- [12-17 04:02] Universal is bringing a Sphere venue to its Orlando Epic Universe park
-  The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.
-  https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html
-- [12-17 03:35] Can the government, and billions of dollars, make flying safer and more efficient?
-  The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.
-  https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html
 
 ## Cost of living (mortgage rates, gas prices, inflation — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-18 07:03] [WJAR] Airfare remains high, even as gas prices fall
-- [12-18 06:58] [Coinpaper] Mortgage Rates Today: 30-Year Rate Falls to 7.15% as Trump Voices Disappointment With Warsh
-- [12-18 06:51] [WXYZ Channel 7] US mortgage rates ease to lowest level since mid-November
-- [12-18 06:51] [KPAX News] US mortgage rates ease to lowest level since mid-November
-- [12-18 06:44] [KOLO | 8 News Now] Nevada gas prices drop another 14 cents
-- [12-18 06:17] [10News.com] US mortgage rates ease to lowest level since mid-November
-- [12-18 06:14] [Driving] Gas prices to rise with return of Federal Fuel Excise Tax in early 2027
-- [12-18 06:12] [WGMD - The Talk of Delmarva] Gas Prices Continue to Drop Providing Relief for Drivers at the Pumps
-- [12-18 06:06] [Leader Publications] Mortgage Rates Lower This Week As We Look Ahead to 2027
-- [12-18 06:06] [The Moore County News-Press] Mortgage Rates Lower This Week As We Look Ahead to 2027
+- [12-19 00:04] [WMTW] Gas prices continue to fall in Maine as holiday travel begins
+- [12-18 23:32] [FITSNews] Gas Prices Continue Plummeting Ahead of Christmas Travel
+- [12-18 22:59] [Bloomberg.com] Canada Retail Sales Cool as Autos Fall, Gas Prices Ease
+- [12-18 22:32] [The Conversation] After Iran war began, Americans sought transportation options less dependent on costly gas
+- [12-18 22:04] [Travel Pulse] Gas Prices Drop Ahead of Christmas Travel Rush
+- [12-18 22:01] [ConsumerAffairs] Gas prices are falling to near prewar levels, but how long will it last?
+- [12-18 21:20] [KFIZ] Mortgage rates remain high in November, softening the housing market
+- [12-18 21:17] [WHIO TV] Drivers face busy roads, maintenance needs, gas prices ahead of holiday travel
+- [12-18 21:15] [Amarillo Country Radio] Driving to Grandma's for Christmas? Check This Before You Fill Up
+- [12-18 21:15] [Casper Star-Tribune] Wyoming gas prices are falling. Here's what drivers are paying now
 
 ## BBC — World
-- [12-18 07:21] New Epstein files bill becomes law after US Congress overrides Trump veto
-  The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
-  https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss
-- [12-18 07:13] Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry
-  It comes as Vox continues talks on forming a potential coalition government as a junior partner.
-  https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss
-- [12-18 06:20] US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing
-  The US commerce secretary said senators were citing "fake news" while one Republican told him: "You're hurting your country."
-  https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss
-- [12-18 05:51] At least 13 killed by mudslide in Peruvian Andes
-  Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.
-  https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss
-- [12-18 03:26] Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again
-  The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.
+- [12-19 00:16] Ukraine strikes Russian bridge to Crimea, Russia says
+  Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
+  https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss
+- [12-18 23:43] US man who faced nine execution dates told by judge he can walk free from court
+  Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.
+  https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss
+- [12-18 23:21] US fans enjoy 'Dunesday' as blockbuster films released on same day
+  The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
+  https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss
+- [12-18 23:01] German states back commission to assess possible ban on far-right AfD
+  Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
+  https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss
+- [12-18 21:49] Justin Timberlake tells documentary he was abused as a toddler
+  A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
+  https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss
+- [12-18 21:34] Eight people die as floods hit Tanzania's main city
+  Weather agencies have warned that more rainfall is expected in the country in the coming days.
+  https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss
+- [12-18 20:57] At least 14 migrants dead as dinghy hits rocks off Italian island
+  Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.
+  https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss
+- [12-18 20:56] We have never seen this many cyber-attacks. This is why they're happening
+  There has been an explosion in hacking in the last two months, hitting services and big brands alike.
+  https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss
+- [12-18 17:22] Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says
+  The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.
+  https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss
+- [12-18 16:48] Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed
+  Lawyers for the disgraced former Theranos CEO have alleged evidence "central to Holmes' defence" was "suppressed" by prosecutors.
+  https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss
+- [12-18 16:06] Anthropic unveils hundreds of potential biological AI discoveries
+  The tech giant is offering scientists up to $100m in grants to investigate its findings.
+  https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss
+- [12-18 16:05] Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction
+  Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.
+  https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss
+- [12-18 11:38] Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down
+  Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Z…
   https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss
-- [12-18 02:46] Nigeria hit by nationwide blackouts after power grid collapse
-  Two collapses in as many days expose long-standing challenges in the country's electricity sector.
-  https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss
-- [12-18 01:38] Five countries first to receive cash from UN loss and damage climate fund
-  Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.
-  https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss
-- [12-18 00:55] Israel's new government condemned for advancing plans for 3,000 settler homes
-  Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is "committed to strengthening settlements”.
-  https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss
-- [12-18 00:54] Sicily to offer €500 a month to stop young people leaving
-  The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.
-  https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss
-- [12-17 23:55] Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says
-  The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was "taking Russia's side".
-  https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss
-- [12-17 23:42] Seven missing after fire breaks out on tanker off Djibouti's coast
-  Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.
-  https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss
-- [12-17 23:03] TikTok fined €1.9bn and told to stop 'addictive features'
-  The social media platform said it strongly disagreed with the decision and would be appealing.
-  https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss
-- [12-17 22:52] Pilots were warned of bad weather before fatal Florida jet crash
-  A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.
-  https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss
-- [12-17 21:55] Teacher fined for taping children's mouths in Swedish preschool class
-  The teacher was also found to have placed sticky notes on two of the children’s foreheads.
-  https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss
-- [12-17 20:20] Sara Duterte ousted as Philippines vice-president and banned from politics
-  The Senate impeachment court convicts the 48-year-old of unexplained wealth.
-  https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss
+- [12-18 10:30] Judge orders release of girl, 15, arrested after fatal New York subway attack
+  The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.
+  https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss
+- [12-18 09:34] Tragedy of a social media moderator in Spain and her family's fight for justice
+  Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.
+  https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss
 
 ## Al Jazeera
-- [12-18 07:40] Tunisians march against Saied on Arab Spring’s 16th anniversary
-  Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.
-  https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss
-- [12-18 07:31] Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist
-  A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.
-  https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss
-- [12-18 07:16] Trump blasts Congress for overriding his Epstein files bill
-  President Donald Trump criticised Congress after lawmakers overrode his veto.
-  https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss
-- [12-18 06:46] Newsweek sues OpenAI, alleging copyright violations in training its models
-  OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.
-  https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss
-- [12-18 06:18] US Census shows lowest migration rate in 72 years amid deportation blitz
-  Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.
-  https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss
-- [12-18 05:44] US deputy ambassador to UN departs, leaving looming leadership gap
-  Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.
-  https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss
-- [12-18 05:39] UN envoys demand Israeli withdrawal from Syria after peacekeepers killed
-  UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.
-  https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss
-- [12-18 05:27] US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report
-  Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.
-  https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss
-- [12-18 05:26] Congress overrides Trump’s Epstein files veto: What happens next?
-  The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.
-  https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss
-- [12-18 05:26] India and the EU sign landmark free trade agreement
-  Deal will eventually affect billions of dollars in goods.
-  https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss
-- [12-18 05:22] Dune 3: Why Hollywood embraces Islamic culture but erases its roots
-  Dune draws heavily on Islamic history and Middle Eastern culture. But does the sci-fi franchise challenge colonialism?
-  https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss
-- [12-18 05:21] ‘You’re hurting your country’: Lutnick grilled over Nvidia scandal
-  The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.
-  https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss
+- [12-18 23:55] Shipwreck off Italy’s Lampedusa kills at least 15 migrants
+  Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.
+  https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss
+- [12-18 23:49] Marseille ordered to play European games in empty stadium over fan violence
+  French club also handed a one-competition ban from European tournaments, suspended for a two-year probationary period.
+  https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss
+- [12-18 23:46] Al Jazeera tracks growth of Israeli weapons factories overseas
+  https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss
+- [12-18 23:22] Garbage piles up in Beirut amid Hezbollah protests
+  Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.
+  https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss
+- [12-18 23:18] IPL vs PSL: The battle for cricket’s biggest stars
+  The Pakistan Super League is attracting major international cricket stars with lucrative deals.
+  https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss
+- [12-18 23:16] Liverpool vs Tottenham Hotspur: Premier League – Predictions, teams, form
+  Fresh off reaching the League Cup semifinal, fourth-placed Liverpool host 12th-placed Spurs in the Premier League.
+  https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form?traffic_source=rss
+- [12-18 22:54] Baby’s death in Gaza highlights Israel’s restrictions on essential supplies
+  One-month-old Rajaa Abu Hatab is the third Palestinian child to die from extreme cold in Gaza this winter.
+  https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss
+- [12-18 22:45] Israel strike on peacekeepers in Syria: What the investigation shows so far
+  Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.
+  https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss
+- [12-18 22:38] Why Iran is demanding compensation from five Arab countries over Iran war
+  Tehran has also warned it will act against any country supporting the US naval blockade of its ports.
+  https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss
+- [12-18 22:27] Israeli forces fire stun grenades at Al Jazeera crew
+  https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss
+- [12-18 21:31] Pochettino seeks ‘whole package’ in January to save Man Utd from relegation
+  United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.
+  https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss
+- [12-18 21:30] Putin defends war. Days later, Ukraine hits his prized Crimea bridge
+  Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.
+  https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss
 
 ## Just Security
+- [12-19 00:00] OLC’s Unconvincing Effort to Facilitate the Unlawful Exclusion of Millions of Foreign U.S. Residents from the Census Count
+  An expert examines the recent OLC memo on whether the executive branch is required to count undocumented foreign nationals in the census. The post OLC’s Unconvincing Effort to Facilitate the Unlawful…
+  https://www.justsecurity.org/179802/olc-unlawful-exclusion-foreign-residents-census/?utm_source=rss&utm_medium=rss&utm_campaign=olc-unlawful-exclusion-foreign-residents-census
+- [12-18 23:04] In Third-Country Deportation Case, Supreme Court Should Reject False Analogy to Expedited Removal
+  The Trump administration’s policy of third country deportations bears no resemblance to expedited removal. The post In Third-Country Deportation Case, Supreme Court Should Reject False Analogy to Exp…
+  https://www.justsecurity.org/179477/third-country-deportation-case-scotus-false-analogy/?utm_source=rss&utm_medium=rss&utm_campaign=third-country-deportation-case-scotus-false-analogy
+- [12-18 22:49] Congress Needs a Foreign Assistance Commission
+  Congress should establish a dedicated, bipartisan commission on foreign assistance with a mandate to assess the gaps in the current model. The post Congress Needs a Foreign Assistance Commission appe…
+  https://www.justsecurity.org/179376/congress-needs-a-foreign-assistance-commission/?utm_source=rss&utm_medium=rss&utm_campaign=congress-needs-a-foreign-assistance-commission
+- [12-18 22:23] Early Edition: December 18, 2026
+  Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: IRAN WAR The USS George H.W. Bush’s deploy…
+  https://www.justsecurity.org/179779/early-edition-december-18-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-18-2026
+- [12-18 14:01] Timeline of Boat Strikes and Related Actions
+  A timeline that chronicles major events in the Trump administration’s campaign of lethal strikes against suspected drug traffickers in the Caribbean and Eastern Pacific. The post Timeline of Boat Str…
+  https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions
 - [12-17 23:14] The ITAR Needs a Capability Test, Not an “Autonomy” Test
   The State Department should revise its autonomy software guidelines to protect military assets and avoid getting outpaced by AI. The post The ITAR Needs a Capability Test, Not an “Autonomy” Test appe…
   https://www.justsecurity.org/166640/itar-capability-test-autonomous-technology/?utm_source=rss&utm_medium=rss&utm_campaign=itar-capability-test-autonomous-technology
-- [12-17 23:04] The Trust Deficit: How U.S Foreign Policy is Reshaping Global AI Procurement
-  The incoming Congress has an opportunity to shape the global market share and influence of American AI companies in the coming years. The post The Trust Deficit: How U.S Foreign Policy is Reshaping G…
-  https://www.justsecurity.org/177981/foreign-policy-global-ai-procurement/?utm_source=rss&utm_medium=rss&utm_campaign=foreign-policy-global-ai-procurement
-- [12-17 22:51] Another Russian Demand to Stymie the Peace Process?
-  Russia's attempt to tie Ukraine peace talks to Putin's demands on broader European security arrangements appears to be an effort to further stall negotiations. The post Another Russian Demand to Stym…
-  https://www.justsecurity.org/179135/russian-demand-europe-peace-process/?utm_source=rss&utm_medium=rss&utm_campaign=russian-demand-europe-peace-process
-- [12-17 22:15] Early Edition: December 17, 2026
-  Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: IRAN WAR Iran’s Islamic Revolutionary Guar…
-  https://www.justsecurity.org/179308/early-edition-december-17-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-17-2026
-- [12-17 00:07] What the AFGE v. Trump Settlement Does — and Doesn’t — Do for Federal Workers
-  Expert analysis of what the AFGE v. Trump settlement means for federal workers and those affected by the reductions in force driven by DOGE. The post What the <i>AFGE v. Trump</i> Settlement Does — a…
-  https://www.justsecurity.org/179093/afge-v-trump-settlement-federal-workers/?utm_source=rss&utm_medium=rss&utm_campaign=afge-v-trump-settlement-federal-workers
-- [12-16 23:41] The Persistent U.S. Position on Precautions for Civilians in Armed Conflict
-  Experts examine the historical record of the United States' longstanding position on precautions against civilian harm in armed conflict. The post The Persistent U.S. Position on Precautions for Civi…
-  https://www.justsecurity.org/179082/persistent-us-position-precautions-civilians-armed-conflict/?utm_source=rss&utm_medium=rss&utm_campaign=persistent-us-position-precautions-civilians-armed-conflict
 
 ## The Verge
-- [12-18 07:00] Googlebooks are getting a new Apps Lab for running Linux apps
-  Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we te…
-  https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab
-- [12-18 06:56] Congress found a guy they’re madder at than Jensen Huang
-  Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy. But over three hours, his attempt to redirect blame for the…
-  https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing
-- [12-18 06:37] I’ve tested many Switch 2 controllers, and these are the best
-  If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the c…
-  https://www.theverge.com/tech/791574/best-switch-2-controllers
-- [12-18 05:01] People are going viral turning GPT-6.3 Astra into a surveillance machine
-  From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to u…
-  https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
-- [12-18 04:55] Hoto’s electric PixelDrive screwdriver is matching its lowest price to date
-  If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s exce…
-  https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale
-- [12-18 04:08] The latest MacBook Air is now as cheap as it was on Black Friday
-  Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to inve…
-  https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale
-- [12-18 03:38] You can use Claude to dictate text in other apps and websites now
-  A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the…
-  https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation
-- [12-18 03:17] Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays
-  If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which i…
-  https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026
-- [12-18 01:32] The Fitbit Air and Fitbit Edge are both on sale for the first time
-  For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on eithe…
-  https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals
-- [12-18 01:02] The Halide camera app is now faster at capturing photos
-  Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Proces…
-  https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora
+- [12-19 00:21] Amazon’s latest streaming sticks are over 50 percent off right now
+  If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest…
+  https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
+- [12-19 00:18] 007 First Light is getting a sequel
+  Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-…
+  https://www.theverge.com/entertainment/1059072/007-first-light-sequel
+- [12-19 00:09] The Snap Specs are a disaster
+  In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy th…
+  https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses
+- [12-18 23:54] The first live-action Zelda movie footage is coming next week
+  Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action…
+  https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date
+- [12-18 23:18] Leaked specs reveal a better processor and battery life for the Google Pixel 11a
+  An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements comi…
+  https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak
+- [12-18 22:00] Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’
+  Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real…
+  https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
+- [12-18 20:55] TP-Link changed its name to Arqorem in the US
+  TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its "…
+  https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban
+- [12-18 07:07] Rivian thinks it can shrink Tesla’s self-driving lead — here’s how
+  Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its f…
+  https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day
+- [12-18 04:30] Silksong’s first expansion feels like a grand pirate adventure
+  Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world usin…
+  https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review
 
 ## Ars Technica
+- [12-18 21:00] Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?
+  "Could there be a spot that could do that without putting the population at risk?"
+  https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/
 - [12-18 06:45] OpenAI reportedly delays smart speaker as it mulls potential business use
   OpenAI canceled plans to unveil the gadget this year.
   https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/
@@ -562,11 +556,14 @@
 - [12-17 21:15] ESA member states approve 1% of funding required for human spaceflight program
   The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.
   https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/
-- [12-17 21:00] Open models had a moment this year: Here's what you need to know about them.
-  Experts explain why open models don’t work quite like open source software.
-  https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/
 
 ## TechCrunch
+- [12-18 10:32] Thinking Machines launches its real-time AI model in limited preview
+  After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.
+  https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
+- [12-18 10:02] India’s deep tech ambitions collide with its VCs’ risk appetite
+  Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
+  https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/
 - [12-18 07:55] Tesla Cybercab crash in Texas comes amid robotaxi expansion
   The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.
   https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/
@@ -597,14 +594,29 @@
 - [12-18 03:09] Lovable now lets you vibe-code native iOS and Android apps
   The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.
   https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
-- [12-18 03:00] Meta’s Muse wants to be the voice of your app
-  The same model powering Muse's voice interactions is now available to developers.
-  https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/
-- [12-18 03:00] Claude will now let you trigger tasks and write emails by voice
-  Claude can also now live translate a conversation with another person
-  https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
 
 ## ScienceDaily — Science
+- [12-18 21:40] One of earth’s toughest creatures could survive on Mars for over 1,000 years
+  Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along…
+  https://www.sciencedaily.com/releases/2026/12/261215010450.htm
+- [12-18 21:08] Ancient Romans may have loved this mysterious plant into extinction
+  Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resiste…
+  https://www.sciencedaily.com/releases/2026/12/261213004709.htm
+- [12-18 20:32] How prehistoric poop may have changed life on Earth forever
+  One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped…
+  https://www.sciencedaily.com/releases/2026/12/261214013835.htm
+- [12-18 19:47] Your voice may reveal how fast your brain and body are aging
+  Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found t…
+  https://www.sciencedaily.com/releases/2026/12/261213035442.htm
+- [12-18 13:27] This australian frog has a hidden color-shifting superpower
+  An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of li…
+  https://www.sciencedaily.com/releases/2026/12/261215075930.htm
+- [12-18 11:54] Scientists discover a hidden threat to the Arctic’s elusive narwhals
+  Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly…
+  https://www.sciencedaily.com/releases/2026/12/261215075921.htm
+- [12-18 09:41] Antibiotic use from childhood linked to higher odds of IBS in young adulthood
+  Repeated antibiotic use during childhood and early adulthood has been linked to significantly higher odds of developing IBS by age 24. Scientists suspect that persistent changes to the gut microbiome…
+  https://www.sciencedaily.com/releases/2026/12/261213035423.htm
 - [12-17 21:15] Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant
   A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorpora…
   https://www.sciencedaily.com/releases/2026/12/261216074049.htm
@@ -614,29 +626,26 @@
 - [12-17 17:16] Astronomers accidentally discover the most chemically pristine galaxy ever seen
   Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the ea…
   https://www.sciencedaily.com/releases/2026/12/261217005624.htm
-- [12-17 14:50] Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength
-  Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of…
-  https://www.sciencedaily.com/releases/2026/12/261216061907.htm
-- [12-17 11:57] NASA’s Roman Space Telescope just captured 300 million stars in a single image
-  NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create…
-  https://www.sciencedaily.com/releases/2026/12/261212012820.htm
-- [12-17 11:04] Ancient cave walls have been hiding human DNA for thousands of years
-  Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets abo…
-  https://www.sciencedaily.com/releases/2026/12/261213004702.htm
-- [12-16 21:38] 146,000-year-old discovery reveals the hidden genius of ancient humans
-  Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice ag…
-  https://www.sciencedaily.com/releases/2026/12/261216061748.htm
-- [12-16 21:15] Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets
-  Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence,…
-  https://www.sciencedaily.com/releases/2026/12/261214013834.htm
-- [12-16 21:03] NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk
-  NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both…
-  https://www.sciencedaily.com/releases/2026/12/261214013827.htm
-- [12-16 20:41] Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy
-  Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages…
-  https://www.sciencedaily.com/releases/2026/12/261215075924.htm
 
 ## ScienceDaily — Health
+- [12-18 22:09] Scientists reveal the hidden cost of losing weight too quickly
+  Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a…
+  https://www.sciencedaily.com/releases/2026/12/261216074037.htm
+- [12-18 21:53] AI could spot early signs of Alzheimer’s in under a minute
+  Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cog…
+  https://www.sciencedaily.com/releases/2026/12/261215225746.htm
+- [12-18 21:08] Ancient Romans may have loved this mysterious plant into extinction
+  Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resiste…
+  https://www.sciencedaily.com/releases/2026/12/261213004709.htm
+- [12-18 19:47] Your voice may reveal how fast your brain and body are aging
+  Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found t…
+  https://www.sciencedaily.com/releases/2026/12/261213035442.htm
+- [12-18 13:48] A few days of high-fat eating could fuel inflammation for weeks
+  Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices…
+  https://www.sciencedaily.com/releases/2026/12/261215075919.htm
+- [12-18 09:41] Antibiotic use from childhood linked to higher odds of IBS in young adulthood
+  Repeated antibiotic use during childhood and early adulthood has been linked to significantly higher odds of developing IBS by age 24. Scientists suspect that persistent changes to the gut microbiome…
+  https://www.sciencedaily.com/releases/2026/12/261213035423.htm
 - [12-17 22:07] Fluctuating blood pressure may be more dangerous than previously thought
   Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels. People with type 2 diabetes and large blood pressure f…
   https://www.sciencedaily.com/releases/2026/12/261214215242.htm
@@ -646,49 +655,37 @@
 - [12-17 21:49] Your pet may not be the stress reliever you think it is
   Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the po…
   https://www.sciencedaily.com/releases/2026/12/261215225742.htm
-- [12-16 21:50] Scientists make healthier bread using an ingredient we usually throw away
-  A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be inc…
-  https://www.sciencedaily.com/releases/2026/12/261214013837.htm
-- [12-16 21:15] Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets
-  Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence,…
-  https://www.sciencedaily.com/releases/2026/12/261214013834.htm
-- [12-16 20:50] COVID-19 vaccines generated a stunning $809 in value for every dollar spent
-  COVID-19 vaccines proved to be an extraordinary economic investment, generating up to $809 in value for every dollar spent during their first year of use. An analysis of 173 countries estimated that…
-  https://www.sciencedaily.com/releases/2026/12/261213035437.htm
-- [12-16 20:12] A deadly toxin has exposed bacteria’s hidden Achilles’ heel
-  Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help…
-  https://www.sciencedaily.com/releases/2026/12/261214013824.htm
-- [12-16 19:42] The secret to a longer life may involve less protein, not fewer calories
-  Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordi…
-  https://www.sciencedaily.com/releases/2026/12/261214215244.htm
-- [12-16 13:25] Fish, chicken, or beef? One is linked to a 17% lower risk of depression
-  Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry g…
-  https://www.sciencedaily.com/releases/2026/12/261215010427.htm
-- [12-16 12:15] Scientists discover the brain’s secret weapon against cancer
-  Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth,…
-  https://www.sciencedaily.com/releases/2026/12/261211205622.htm
 
 ## NASA
-- [12-18 07:05] Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles
-  Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay par…
-  https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/
-- [12-18 02:13] Northern Coalsack Nebula
-  This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in…
-  https://www.nasa.gov/image-article/northern-coalsack-nebula/
-- [12-18 01:52] NASA Updates Exploration Architecture to Align with Space Policy
-  NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academ…
-  https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/
-- [12-17 14:05] APOD: 2026 December 17 – Geminids Between Winter Walnut Trees
-  APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a differ…
-  https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/
-- [12-17 14:00] Terra’s Parting Shot
-  The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.
-  https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/
+- [12-18 22:00] Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form
+  NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Research…
+  https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/
+- [12-18 15:12] Perseverance Update: The Martian Graffiti Artist
+  Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists t…
+  https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/
+- [12-18 14:05] APOD: 2026 December 18 – Candidate GRB Lens Pair
+  APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a differ…
+  https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/
+- [12-18 14:01] A Gold View of the Blue Planet
+  After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.
+  https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/
+- [12-18 08:11] NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control
+  During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston.…
+  https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/
 
 ## NPR — Science
 (새 글 없음)
 
 ## NPR — Health
+- [12-18 19:00] Measles, AI and robots, unspent HIV money: Our top global health stories of 2026
+  Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.
+  https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026
+- [12-18 18:10] How to manage stress over the holidays?
+  The holiday season can bring joy, and stress. Two psychologists offer advice for how to weather this time of the year.
+  https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress-over-the-holidays
+- [12-18 08:28] Why a military healthcare program is denying histotripsy, a new liver tumor treatment
+  The FDA has approved a non-invasive procedure to liquify liver tumors with high-frequency sound waves, called histotripsy. One patient who wanted it was denied. Here's why, and what happened next.
+  https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment
 - [12-18 01:00] After taking abortion pills, most who go to the doctor want to know the drugs worked
   A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.
   https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher
@@ -698,75 +695,87 @@
 - [12-17 19:06] 'Walking soccer' keeps athletes on the field into old age
   The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.
   https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging
-- [12-17 18:24] U.S. life expectancy hits another all-time high
-  After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics.
-  https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high
 
 ## CBS Sports — Top
-- [12-18 07:39] Fantasy football rankings Week 15: Dave Richard's tough start/sit calls for the first round of the playoffs
-  Every NFL team is playing as the postseason draws near, making key backfield splits, target distributions, and matchup trends essential for setting lineups
-  https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-15-dave-richards-tough-startsit-calls-for-the-first-round-of-the-playoffs/
-- [12-18 07:33] Chargers vs. 49ers prediction: Can LA build off last week's strong showing as it faces NFC West champs?
-  Justin Herbert looks to stay hot against the best team in the NFC.
-  https://www.cbssports.com/nfl/news/chargers-49ers-prediction-justin-herbert-offense-best-performance-season/
-- [12-18 07:22] 49ers vs. Chargers odds, picks, prediction: NFL Week 15 best bets, player props for Thursday Night Football
-  CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 15
-  https://www.cbssports.com/betting/news/49ers-vs-chargers-odds-picks-prediction-nfl-week-15-best-bets-player-props-for-thursday-night-football/
-- [12-18 06:57] Chargers vs. 49ers prediction, odds, time: NFL 'Thursday Night Football' picks from advanced model
-  SportsLine's model reveals its San Francisco 49ers vs. Los Angeles Chargers picks for 'Thursday Night Football'
-  https://www.cbssports.com/betting/news/chargers-49ers-prediction-odds-time-week-15-nfl-thursday-night-football-picks-tnf-best-bets/
-- [12-18 06:57] Use FanDuel promo code to get $200 bonus bets for 49ers vs. Chargers, Thursday Night Football, NFL Week 15
-  Sign up with the latest FanDuel promo code to get your bonus bets when you wager on Thursday Night Football
-  https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-49ers-vs-chargers-thursday-night-football-nfl-week-15/
-- [12-18 06:28] Week 15 rankings
-  Early look at Week 15 rankings
-  https://www.cbssports.com/
-- [12-18 06:18] Kawhi Leonard injury update: Raptors star undergoes knee surgery, return to court unclear
-  Leonard has played in only two games since returning to Toronto
-  https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/
-- [12-18 06:09] Is Polymarket Legal in California? December 2026 Status
-  Find out if Polymarket is legal in California, how it's regulated, and what you can trade there in 2026.
-  https://www.cbssports.com/prediction/news/polymarket-california/
-- [12-18 06:04] Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown
-  (5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday
-  https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/
-- [12-18 06:03] Tennessee vs. Iowa prediction, pick, odds, spread: Two defensive-minded teams meet in first-round CFP clash
-  Tennessee and Iowa bring two of college football's best defenses to the first round of the College Football Playoff on Saturday
-  https://www.cbssports.com/college-football/news/tennessee-iowa-prediction-picks-cfp-first-round-2026/
-- [12-18 06:02] Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash
-  The Hurricanes and Red Raiders close out the first round Saturday night, with quarterback issues in Lubbock taking center stage
-  https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/
-- [12-18 06:02] Where to watch Indiana vs. BYU: College Football Playoff first round live stream, TV, kickoff time, prediction
-  The College Football Playoff kicks off on Friday night in Provo when Indiana meets BYU
-  https://www.cbssports.com/college-football/news/indiana-byu-where-to-watch-cfp-2026/
+- [12-18 23:56] College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn
+  SportsLine's model has revealed its college football bowl picks and CFP predictions after 10,000 simulations of every game
+  https://www.cbssports.com/betting/news/college-football-bowl-game-odds-lines-spreads-playoff-first-round-picks-2026-27/
+- [12-18 23:50] Brandon Aiyuk's Commanders debut remains on hold as Adam Peters addresses WR's status
+  Commanders GM Adam Peters says the team has no timetable for Aiyuk's return as the former All-Pro continues working toward his first NFL appearance since 2024
+  https://www.cbssports.com/nfl/news/brandon-aiyuks-commanders-debut-gm-adam-peters/
+- [12-18 23:46] NFL DFS, Eagles-Seahawks, Bears-Bills: Daily Fantasy picks, lineups, for Week 15, Saturday
+  DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for the two-game Saturday slate in Week 15
+  https://www.cbssports.com/betting/news/nfl-dfs-eagles-seahawks-bears-bills-daily-fantasy-picks-fanduel-draftkings-lineups-week-15-saturday/
+- [12-18 23:46] UConn vs. FAU odds, prediction, time: 2026 Boca Raton Bowl picks from proven model
+  SportsLine's model has locked in best bets for the CURE Auto Insurance Boca Raton Bowl 2026 on Friday between the Connecticut Huskies and Florida Atlantic Owls
+  https://www.cbssports.com/betting/news/uconn-fau-odds-prediction-game-time-2026-boca-raton-bowl-picks-best-bets/
+- [12-18 23:30] Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs
+  Allen and Williams are as threatening with their legs as their arms, and Saturday's winner will take a step toward his first Super Bowl
+  https://www.cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs/
+- [12-18 23:29] NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders
+  Patrick Mahomes could make unwanted history, Shedeur Sanders faces a reality check and two rookies could deliver stunning performances in Week 15
+  https://www.cbssports.com/nfl/news/nfl-week-15-bold-predictions-patrick-mahomes-shedeur-sanders/
+- [12-18 23:15] UWCL knockout draw results, bracket: Arsenal face PSG, Man City play Benfica before potential Barcelona clash
+  The knockout phase playoffs will take place in early February, while the winners will advance to quarterfinals that begin in late March
+  https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash/
+- [12-18 22:56] 2027 Fantasy baseball prospects: Top 25 at starting pitcher puts Ryan Sloan ahead of Kade Anderson
+  Pitchers are so volatile by nature that you might as well sell out for upside while planning for the future
+  https://www.cbssports.com/fantasy/baseball/news/2027-fantasy-baseball-prospects-top-25-at-starting-pitcher/
+- [12-18 22:56] BYU vs. Indiana picks, spread, line: 2026 CFP First Round prediction, best bets by expert on 26-14 run
+  SportsLine expert Mike Tierney has revealed his best bets for No. 9 Indiana vs. No. 8 BYU in College Football Playoff matchup on Friday
+  https://www.cbssports.com/betting/news/byu-indiana-picks-spread-line-2026-cfp-first-round-prediction-expert-best-bets/
+- [12-18 22:54] Save the Caps: How Vancouver Whitecaps supporters are fighting to preserve 50 years of soccer history
+  Inside the fight to keep the Whitecaps in Vancouver
+  https://www.cbssports.com/soccer/news/save-the-caps-how-vancouver-whitecaps-supporters-are-fighting-to-preserve-50-years-of-soccer-history/
+- [12-18 22:51] Week 15 ATS picks, best bets: Caleb Williams bests Josh Allen, Commanders keep rolling in NFC East
+  Jordan Dajani gives his picks for this week's slate, including who takes Bengals at Panthers
+  https://www.cbssports.com/nfl/news/nfl-week-15-picks-odds-best-bets-caleb-williams-josh-allen-commanders/
+- [12-18 22:50] Indiana vs. BYU picks: First College Football Playoff game likely low-scoring, defensive battle in cold Provo
+  The College Football Playoff kicks off Friday night with Indiana at BYU in the latest home game in Cougars history
+  https://www.cbssports.com/betting/news/indiana-vs-byu-picks-first-college-football-playoff-game-likely-low-scoring-defensive-battle-in-cold-provo/
 
 ## CBS Sports — NFL
-- [12-18 07:58] Week 15 NFL odds, lines, totals, spreads for every game, including Chargers-49ers, Bears-Bills, more
-  Check out the latest Week 15 NFL odds, lines, and spreads for every matchup, including 49ers-Chargers and Bills-Bears.
-  https://www.cbssports.com/betting/news/week-15-nfl-betting-lines-odds-totals-spreads/
-- [12-18 07:33] Chargers vs. 49ers prediction: Can LA build off last week's strong showing as it faces NFC West champs?
-  Justin Herbert looks to stay hot against the best team in the NFC.
-  https://www.cbssports.com/nfl/news/chargers-49ers-prediction-justin-herbert-offense-best-performance-season/
-- [12-18 07:22] 49ers vs. Chargers odds, picks, prediction: NFL Week 15 best bets, player props for Thursday Night Football
-  CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 15
-  https://www.cbssports.com/betting/news/49ers-vs-chargers-odds-picks-prediction-nfl-week-15-best-bets-player-props-for-thursday-night-football/
-- [12-18 06:57] Use FanDuel promo code to get $200 bonus bets for 49ers vs. Chargers, Thursday Night Football, NFL Week 15
-  Sign up with the latest FanDuel promo code to get your bonus bets when you wager on Thursday Night Football
-  https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-49ers-vs-chargers-thursday-night-football-nfl-week-15/
-- [12-18 05:30] Today's top games to watch, best bets, odds: 49ers at Chargers NFL Week 15 TNF, Mavericks at 76ers and more
-  Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts
-  https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-49ers-at-chargers-nfl-week-15-tnf-mavericks-at-76ers-and-more/
-- [12-18 05:26] Giants forced to bench their kicker over bizarre issue: One glaring weakness the team couldn't fix
-  All eight of Dominc Zvada's missed kicks this season had one thing in common
-  https://www.cbssports.com/nfl/news/giants-bench-kicker-bizarre-issue-one-glaring-weakness-couldnt-fix/
-- [12-18 05:04] Beyonce will reportedly join Jay-Z for the 2027 halftime show performance
-  The Super Bowl could be a family affair
-  https://www.cbssports.com/nfl/news/beyonce-join-jay-z-2027-halftime-show-performance-report/
-- [12-18 03:38] Pick Six: Full NFL Week 15 picks, plus playoff clinch scenarios and 49ers-Chargers predictions for TNF
-  Here's everything you need to know about the NFL for Dec. 17
-  https://www.cbssports.com/nfl/news/pick-six-full-nfl-week-15-picks-playoff-clinch-scenarios-49ers-chargers-predictions-tnf/
+- [12-18 23:50] Brandon Aiyuk's Commanders debut remains on hold as Adam Peters addresses WR's status
+  Commanders GM Adam Peters says the team has no timetable for Aiyuk's return as the former All-Pro continues working toward his first NFL appearance since 2024
+  https://www.cbssports.com/nfl/news/brandon-aiyuks-commanders-debut-gm-adam-peters/
+- [12-18 23:30] Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs
+  Allen and Williams are as threatening with their legs as their arms, and Saturday's winner will take a step toward his first Super Bowl
+  https://www.cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs/
+- [12-18 23:29] NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders
+  Patrick Mahomes could make unwanted history, Shedeur Sanders faces a reality check and two rookies could deliver stunning performances in Week 15
+  https://www.cbssports.com/nfl/news/nfl-week-15-bold-predictions-patrick-mahomes-shedeur-sanders/
+- [12-18 22:51] Week 15 ATS picks, best bets: Caleb Williams bests Josh Allen, Commanders keep rolling in NFC East
+  Jordan Dajani gives his picks for this week's slate, including who takes Bengals at Panthers
+  https://www.cbssports.com/nfl/news/nfl-week-15-picks-odds-best-bets-caleb-williams-josh-allen-commanders/
+- [12-18 22:46] College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured
+  Plus uncertainty around Kawhi Leonard and Bucky Irving
+  https://www.cbssports.com/college-football/news/college-football-playoff-picks-cfp-thomas-castellanos-texas-tech-49ers-chargers-tnf-mike-evans-injury/
+- [12-18 22:16] Earthmovers and shakers: Jeffery Simmons and heavyweights leading a pass rush revolution
+  Elite defensive tackles are the new championship blueprint the Bears and the rest of the league are following
+  https://www.cbssports.com/nfl/news/defensive-tackles-bears-jeffery-simmons-leading-pass-rush-revolution/
+- [12-18 22:11] Should Dak Prescott consider his future with the Cowboys? What potential trades, landing spots look like
+  Would Prescott consider following in Stafford's footsteps at 33-years-old?
+  https://www.cbssports.com/nfl/news/should-dak-prescott-consider-future-with-cowboys-potential-trades-landing-spots/
+- [12-18 21:51] NFL Week 15 expert picks, best bets, odds: Bears or Bills in Buffalo? Can Vikings get revenge vs. Lions?
+  CBSSports.com and SportsLine break down every single NFL game in Week 15 table
+  https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/
 
 ## CBS Sports — NBA
+- [12-19 00:17] 2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 18
+  Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet
+  https://www.cbssports.com/betting/news/2026-nba-betting-promos-4000-bonuses-top-online-betting-apps-sportsbooks-december-18/
+- [12-19 00:14] Use FanDuel promo code to claim $150 bonus bets for Indiana-BYU, College Football Playoff betting on Friday
+  Sign up with the latest FanDuel promo code to get your bonus bets when you wager on the College Football Playoff and more Friday
+  https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-claim-150-bonus-bets-indiana-byu-college-football-playoff-betting-friday/
+- [12-18 22:46] College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured
+  Plus uncertainty around Kawhi Leonard and Bucky Irving
+  https://www.cbssports.com/college-football/news/college-football-playoff-picks-cfp-thomas-castellanos-texas-tech-49ers-chargers-tnf-mike-evans-injury/
+- [12-18 08:29] Kings landing spots: Best fits as Sacramento reportedly takes calls on Domantas Sabonis, Zach LaVine, more
+  The Sacramento Kings have been open for business since Scott Perry took over as general manager in 2025
+  https://www.cbssports.com/nba/news/kings-landing-spots-best-fits-domantas-sabonis-zach-lavine-more/
+- [12-18 08:04] NBA expansion: Explaining new draft, roster-building proposals as votes on Las Vegas, Seattle franchises near
+  A vote welcoming Las Vegas into the NBA is expected next week, with Seattle to follow in 2027
+  https://www.cbssports.com/nba/news/nba-expansion-draft-roster-building-proposals-las-vegas-seattle/
 - [12-18 06:18] Kawhi Leonard injury update: Raptors star undergoes knee surgery, return to court unclear
   Leonard has played in only two games since returning to Toronto
   https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/
@@ -776,31 +785,16 @@
 - [12-18 03:34] Luka Dončić's 'absurd' first quarter breaks Kobe Bryant's Lakers record, makes point guard history
   Dončić outscored the Timberwolves by himself in the opening frame on Wednesday
   https://www.cbssports.com/nba/news/luka-doncic-first-quarter-lakers-record-kobe-bryant-timberwolves/
-- [12-18 03:06] Kings landing spots: Best fits as Sacramento reportedly takes calls on Domantas Sabonis, Zach LaVine, more
-  The Sacramento Kings have been open for business since Scott Perry took over as general manager in 2025
-  https://www.cbssports.com/nba/news/kings-landing-spots-best-fits-domantas-sabonis-zach-lavine-more/
-- [12-18 02:30] Aaron Gordon's Nuggets tenure should be remembered as one of the all-time great player transformations
-  Gordon completely changed his play style in Denver, and they don't win a title without him doing so
-  https://www.cbssports.com/nba/news/aaron-gordon-nuggets-all-time-great-player-transformations-nikola-jokic/
-- [12-18 01:29] 2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks, December 17
-  Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet
-  https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-december-17/
-- [12-18 00:59] NBA rumors: Latest on Anthony Davis trade speculation, plus what could be next for Aaron Gordon
-  Here's what's going on around the league on Thursday, Dec. 17
-  https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-wizards-sixers-celtics-aaron-gordon-clippers-kawhi-leonard/
-- [12-18 00:33] Brad Stevens signs contract extension to remain Boston Celtics president of basketball operations
-  Stevens will remain in charge of the Celtics' front office for years to come
-  https://www.cbssports.com/nba/news/brad-stevens-signs-contract-extension-celtics-president-basketball-operations/
 
 ## CBS Sports — NHL
 - [12-18 05:30] Today's top games to watch, best bets, odds: 49ers at Chargers NFL Week 15 TNF, Mavericks at 76ers and more
   Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts
   https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-49ers-at-chargers-nfl-week-15-tnf-mavericks-at-76ers-and-more/
-- [12-17 05:30] Today's top games to watch, best bets, odds: Mavericks vs. Nets, San Juan Bowl and more
-  Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts
-  https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-mavericks-vs-nets-san-juan-bowl-and-more/
 
 ## CBS Sports — MLB
+- [12-18 22:35] Baseball Hall of Fame: Why this could be Chase Utley's best chance to secure his plaque in Cooperstown
+  Utley has seen significant gains to 59.1% and this isn't a crowded ballot
+  https://www.cbssports.com/mlb/news/baseball-hall-of-fame-chase-utley-case/
 - [12-18 05:14] MLB CBA negotiations timeline: Where everything stands as the lockout drags on
   With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations
   https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/
@@ -816,159 +810,280 @@
 - [12-17 23:04] Ranking the best MLB trade deadline moves of the century: Yoenis Cespedes, CC Sabathia and an August surprise
   We're focused on the buying teams who went all in during the season with their eye on a postseason run (and then some)
   https://www.cbssports.com/mlb/news/best-mlb-trade-deadline-moves-of-the-century/
-- [12-17 23:00] Ranking the worst MLB trade deadline moves of the century: Javier Báez, Chris Archer, James Shields and more
-  We're focused less on process (should the team have bought at all) and more on the actual pieces of the deals
-  https://www.cbssports.com/mlb/news/worst-mlb-trade-deadline-moves-of-the-century/
 
 ## Yahoo Sports
-- [12-18 08:00] [Backfire Racing] Kaulig’s Danica Pitch Isn’t Really About Trucks. It’s Pre-Selling Dodge’s 2027 Cup Return
-  Sports car veteran Colin Braun took his turn in the No. 25 free-agent Ram at Lime Rock Park in July. Photo: Tyman9348 via Wikimedia Commons (CC BY 4.0) Kaulig's celebrity wish list for the No. 25 Ram…
-  https://sports.yahoo.com/nascar/articles/kaulig-danica-pitch-isn-t-230000382.html
-- [12-18 08:00] [SB Nation] 2026 Week 15 rooting guide for Cowboys fans
-  We’re rooting for the Cowboys to get a higher draft pick
-  https://sports.yahoo.com/nfl/articles/2026-week-15-rooting-guide-230000028.html
-- [12-18 08:00] [SB Nation] ‘This was the right place’: Jake Dickert details decision to become Michigan Football’s head coach
-  “I knew this was the right place”: Jake Dickert detailed his decision to become Michigan Football’s head coach at his introductory press conference.
-  https://sports.yahoo.com/college-football/articles/place-jake-dickert-details-decision-230000112.html
-- [12-18 08:00] [Austin American-Statesman] Zelus Hicks will leave Texas football after the season but is still practicing for CFP
-  Texas football has had a handful of players announce their intentions to transfer. Are any practicing for Boise State in the College Football Playoff?
-  https://sports.yahoo.com/college-football/articles/zelus-hicks-leave-texas-football-230000918.html
-- [12-18 08:00] [SB Nation] How Drew Stevens ‘built trust over time’ to become Commanders long-term kicker
-  Drew Stevens has hit four field goals that have tied or won games for the Commanders in the fourth quarter or later
-  https://sports.yahoo.com/nfl/articles/drew-stevens-built-trust-over-230000903.html
-- [12-18 08:00] [SB Nation] Tommy Lloyd speaks out against international roster cap in Protect College Sports Act
-  The Protect College Sports Act has become a major topic of discussion after The House of Representatives passed the amended bipartisan federal legislation on Tuesday. The bill was first introduced in…
-  https://sports.yahoo.com/mens-college-basketball/articles/tommy-lloyd-speaks-against-international-230000160.html
-- [12-18 07:59] [The Independent] Liverpool and Everton denied derby showdown in Carabao Cup semi-final draw
-  The Merseyside rivals could end up clashing in a Wembley final for the first time since 1989
-  https://sports.yahoo.com/soccer/articles/liverpool-everton-denied-derby-showdown-225954438.html
-- [12-18 07:59] [SB Nation] What we learned from the ZiPS projections for the Giants
-  What can the computers tell us about next season?
-  https://sports.yahoo.com/mlb/articles/learned-zips-projections-giants-225911599.html
-- [12-18 07:58] [USA TODAY Sports] NCAA isn't a victim of college football chaos. It's the architect | Opinion
-  You want a conspiracy? How's this: NCAA intentionally sowed legal chaos to pressure Congress into granting it enforcement power.
-  https://sports.yahoo.com/college-football/articles/ncaa-isnt-victim-college-football-225834767.html
-- [12-18 07:58] [Milwaukee Journal Sentinel] Wisconsin volleyball vs Pittsburgh live updates, highlights in Final Four
-  Wisconsin volleyball is competing in another Final Four. The Journal Sentinel has live coverage from the Alamodome before, during and after the match.
-  https://sports.yahoo.com/womens-college-basketball/articles/wisconsin-volleyball-vs-pittsburgh-live-225807247.html
-- [12-18 07:58] [Milwaukee Journal Sentinel] Wisconsin volleyball vs Pittsburgh live updates, highlights in Final Four
-  Wisconsin volleyball is competing in another Final Four. The Journal Sentinel has live coverage from the Alamodome before, during and after the match.
-  https://sports.yahoo.com/womens-college-basketball/articles/wisconsin-volleyball-vs-pittsburgh-live-225807247.html
-- [12-18 07:57] [USA TODAY Sports] Adonai Mitchell upgraded to full practice
-  Jets WR Adonai Mitchell records a full practice Thursday and seems to be on track to play in Week 15
-  https://sports.yahoo.com/nfl/articles/adonai-mitchell-upgraded-full-practice-225708088.html
+- [12-19 00:22] [Yahoo Sports] Mississippi State CB Kelley Jones declares for the 2027 NFL Draft
+  Mississippi State star cornerback Kelley Jones has declared for the 2027 NFL Draft, per ESPN’s Pete Thamel.
+  https://sports.yahoo.com/college-football/article/mississippi-state-cb-kelley-jones-declares-for-the-2027-nfl-draft-152228424.html
+- [12-19 00:18] [LSU Tigers Wire] LSU football in the race for elite 2028 defensive line recruit
+  Four-star DL Jameer Whyce reopened his recruitment, and LSU and Miami are among the teams to watch. Ohio State isn't out of it.
+  https://sports.yahoo.com/college-football/articles/lsu-football-race-elite-2028-151846140.html
+- [12-19 00:18] [Yahoo Sports] Roberto Martínez reportedly will be named next USMNT coach
+  Martínez most recently managed Portugal since 2023.
+  https://sports.yahoo.com/soccer/breaking-news/article/roberto-martinez-reportedly-will-be-named-next-usmnt-coach-151839916.html
+- [12-19 00:17] [Yahoo Sports] Will college football's bowl tradition survive a 24-team playoff?
+  With the College Football Playoff doubling in size next season, traditional bowl games face a shrinking pool of eligible teams and an uncertain future.
+  https://sports.yahoo.com/college-football/article/will-college-footballs-bowl-tradition-survive-a-24-team-playoff-151733024.html
+- [12-19 00:16] [SB Nation] Jumbo Package: Gasparilla Bowl previews and predictions
+  Your latest Crimson Tide news and notes.
+  https://sports.yahoo.com/college-football/articles/jumbo-package-gasparilla-bowl-previews-151623952.html
+- [12-19 00:16] [SB Nation] What Scheyer Said After The Grambling Game
+  Here’s what Coach Scheyer had to say about, well, several important things
+  https://sports.yahoo.com/mens-college-basketball/articles/scheyer-said-grambling-game-151621360.html
+- [12-19 00:16] [SB Nation] Raiders newss: OC Andrew Janocko loves Fernando Mendoza’s toughness
+  The Las Vegas Raiders coaching staff is impressed with Fernando Mendoza’s toughness
+  https://sports.yahoo.com/nfl/articles/raiders-newss-oc-andrew-janocko-151611700.html
+- [12-19 00:15] [The Big Lead] Bold running back predictions in NFL Week 15: Kenneth Walker III, Jonathan Taylor & more
+  Bold predictions for big name RBs around the league in Week 15.
+  https://sports.yahoo.com/nfl/articles/bold-running-back-predictions-nfl-151500459.html
+- [12-19 00:13] [Packers Wire] Packers vs. Dolphins: 5 things to watch and a prediction for Week 15
+  Five things to watch and a prediction for the Packers' Week 15 showdown with the Dolphins.
+  https://sports.yahoo.com/nfl/articles/packers-vs-dolphins-5-things-151337489.html
+- [12-19 00:13] [SB Nation] Rutgers Football Continues Trend In The Wide Receiver Room
+  The Scarlet Knights brought back three WRs to go with a strong recruiting class.
+  https://sports.yahoo.com/college-football/articles/rutgers-football-continues-trend-wide-151314527.html
+- [12-19 00:13] [SB Nation] Friday morning Rangers things
+  Texas Rangers update for Friday, Dec. 18.
+  https://sports.yahoo.com/mlb/articles/friday-morning-rangers-things-151303040.html
+- [12-19 00:12] [Ravens Wire] 5 key matchups that could decide Ravens vs. Steelers in Week 15
+  Several matchups could help determine whether the Ravens end their losing streak against the Steelers in Week 15.
+  https://sports.yahoo.com/nfl/articles/5-key-matchups-could-decide-151218294.html
 
 ## ESPN — Top
-(못 읽음: ParseError: no element found: line 1, column 0)
+- [12-19 00:21] CJ Carr to the Falcons? Yates predicts every Round 1 pick in his new 2027 NFL mock draft
+  Field Yates projects which draft prospects could go in Round 1 -- including four QBs in the top 10.
+  https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions
+- [12-19 00:20] 49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue
+  Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.
+  https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers
+- [12-19 00:20] Aiyuk likely won't make Commanders debut this week, GM says
+  Commanders GM Adam Peters said he doesn't think wide receiver Brandon Aiyuk will make his season debut this week.
+  https://www.espn.com/nfl/story/_/id/50818514/brandon-aiyuk-likely-make-commanders-debut-week
+- [12-19 00:20] Arizona's Lloyd rips revised PCSA, calls international cap 'discrimination'
+  Arizona men's basketball coach Tommy Lloyd says he "vehemently" opposes the revised PCSA's proposed cap on international athletes, calling the provision "an act of discrimination."
+  https://www.espn.com/mens-college-basketball/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments
+- [12-19 00:20] Bucs OC supporting Irving as RB says on IG, 'I'm not a football player anymore'
+  Buccaneers offensive coordinator Zac Robinson said Thursday that everyone on the team is supporting the star running back.
+  https://www.espn.com/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving
+- [12-19 00:20] Embiid shines with 30, declares 'I'm not getting traded' after Sixers win
+  Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.
+  https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win
+- [12-19 00:20] Sources: NBA floats plan for teams to protect full rosters in expansion draft
+  Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.
+  https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure
+- [12-19 00:20] Babcock helps Pitt get over hump, reach NCAA volleyball final for first time
+  Olivia Babcock had a season-high 29 kills to help Pittsburgh beat Wisconsin 3-1 to advance to the championship match of the NCAA tournament for the first time in program history.
+  https://www.espn.com/college-sports/story/_/id/50815556/pittsburgh-beats-wisconsin-first-ncaa-volleyball-women-tournament-final
+- [12-19 00:20] 💰 Tracking Floyd Mayweather's fortune: Billions to bankruptcy?
+  Creditors seek financial clarity as many of the boxer's debts and court judgments go unpaid.
+  https://www.espn.com/boxing/story/_/id/50811801/floyd-mayweather-creditors-demand-financial-clarity
+- [12-19 00:20] Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP
+  A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.
+  https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos
+- [12-19 00:11] 49ers ride hot start to a win over Chargers, inch closer to NFC No. 1 seed
+  San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.
+  https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf
+- [12-18 23:51] Who will be Ferrari's next F1 boss? MotoGP mastermind, Horner and the leading candidates
+  From MotoGP champion Massimo Rivola to former Red Bull chief Christian Horner, ESPN assesses the contenders to replace Fred Vasseur at Ferrari.
+  https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner
+- [12-18 23:46] A different kind of catch: Inside Travis Hunter's aquatic collection
+  The Jaguars CB/WR has bass, catfish and more in outdoor ponds and indoor tanks at his home.
+  https://www.espn.com/nfl/story/_/id/50812014/travis-hunter-jacksonville-jaguars-fish
+- [12-18 23:46] Christmas came early: Natalia Bryant surprises USC men's and women's hoops with Kobes
+  Bryant, who graduated from USC in 2025, handed out the new Nike Kobe 6 Protro Black and Venom Green, nicknamed "Coals."
+  https://www.espn.com/mens-college-basketball/story/_/id/50812599/natalia-bryant-usc-mens-womens-basketball-shoes
+- [12-18 23:45] Connelly: Breaking down the keys to victory for the CFP's first-round games
+  We cover all the angles for Indiana-BYU, Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami.
+  https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview
 
 ## ESPN — NFL
-(못 읽음: ParseError: no element found: line 1, column 0)
+- [12-19 00:17] 49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue
+  Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.
+  https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers
+- [12-19 00:17] Bucs OC supporting Irving as RB says on IG, 'I'm not a football player anymore'
+  Buccaneers offensive coordinator Zac Robinson said Thursday that everyone on the team is supporting the star running back.
+  https://www.espn.com/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving
+- [12-19 00:17] Aiyuk likely won't make Commanders debut this week, GM says
+  Commanders GM Adam Peters said he doesn't think wide receiver Brandon Aiyuk will make his season debut this week.
+  https://www.espn.com/nfl/story/_/id/50818514/brandon-aiyuk-likely-make-commanders-debut-week
+- [12-19 00:17] Steelers' Metcalf explains root of MNF sideline frustration: 'I hate losing'
+  Steelers wide receiver DK Metcalf on Thursday explained the root of his frustrations Monday night and downplayed the tense moment.
+  https://www.espn.com/nfl/story/_/id/50811905/steelers-dk-metcalf-explains-root-mnf-sideline-frustration
+- [12-19 00:17] Dak says he'll scoreboard-watch as Cowboys need to win out, get help
+  The Cowboys, at 5-8 and in third place in the NFC East, will need help from the Giants and Commanders if they want to win the division.
+  https://www.espn.com/nfl/story/_/id/50812451/dak-prescott-check-scoreboard-cowboys-need-help
+- [12-19 00:17] Lions RB Gibbs says ankle feels '90-95%,' trending toward return vs. Vikings
+  Lions star Jahmyr Gibbs is trending toward playing Sunday night against the Vikings after missing last week's win over the Titans due to a low ankle sprain.
+  https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings
+- [12-19 00:17] Seahawks expect Charbonnet (knee) to play despite questionable tag; Lawrence out
+  The Seahawks expect Zach Charbonnet to play against the Eagles on Saturday at Lincoln Financial Field despite listing the running back as questionable.
+  https://www.espn.com/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles
+- [12-19 00:17] Mahomes expects to play Monday, says hamstring strain shouldn't limit him
+  Chiefs QB Patrick Mahomes expects to play vs. the Patriots, and he said he doesn't anticipate that he'll have any limitations despite straining his hamstring.
+  https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots
 
 ## ESPN — NBA
-(못 읽음: ParseError: no element found: line 1, column 0)
+- [12-18 22:29] Embiid shines with 30, declares 'I'm not getting traded' after Sixers win
+  Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.
+  https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win
+- [12-18 22:29] Sources: NBA floats plan for teams to protect full rosters in expansion draft
+  Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.
+  https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure
+- [12-18 22:29] Nuggets' Adelman feels sting of Gordon trade: 'Going to miss coaching him'
+  Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night.
+  https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon
+- [12-18 22:29] NBA to hold annual preseason game in Doha amid Europe league ambitions
+  The NBA has announced plans to hold an annual preseason game in Doha as part of a collaboration with Qatar Sports Investments that could have a wider impact on a proposed European league.
+  https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions
+- [12-18 22:29] Raptors lose Kawhi for at least 2 months after knee procedure
+  Raptors star Kawhi Leonard underwent an arthroscopic procedure to address his swelling left knee and will miss at least two months, the team announced Thursday.
+  https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure
+- [12-18 22:29] Celtics re-sign president of basketball ops Stevens to multiyear extension
+  The Celtics have re-signed president of basketball operations Brad Stevens to a multiyear extension, continuing his ties to the franchise for a 15th season and beyond.
+  https://www.espn.com/nba/story/_/id/50809331/celtics-re-sign-brad-stevens-multiyear-extension
+- [12-18 22:29] Sources: NBA, union negotiated minimized Kawhi punishment
+  The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all.
+  https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer
+- [12-18 22:29] Nuggets' Jokic, Blazers' Morant fined $25K each for late-game scuffle
+  Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant were each fined $25,000 by the NBA for their roles in a late-game scuffle Tuesday night.
+  https://www.espn.com/nba/story/_/id/50809853/nuggets-nikol-jokic-blazers-ja-morant-fined-25k-each
 
 ## ESPN — NHL
-(못 읽음: ParseError: no element found: line 1, column 0)
+- [12-18 22:24] Five logical trades that we'd love to see: Karlsson, Michkov, O'Reilly on the move
+  There have already been blockbuster deals this season. Here are a handful of others that make too much sense.
+  https://www.espn.com/nhl/story/_/id/50813295/nhl-2026-27-trades-top-players-prospects-karlsson-michkov-oreilly-binnington
+- [12-18 22:24] Power Rankings: A lucky or unlucky player for all 32 teams
+  Which players are due for a rebound -- or a downturn? Here's one for each club, plus the new 1-32 poll.
+  https://www.espn.com/nhl/story/_/id/50810555/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections
+- [12-18 21:44] 🏆 NHL Awards Watch: Cole Hutson-mania has arrived
+  Our panel of PHWA voters identify their finalists for all the awards, with some tight races in a few spots.
+  https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke
+- [12-18 21:44] Bowness watches Jackets' OT win from press box due to ongoing health issue
+  Blue Jackets coach Rick Bowness wasn't behind the bench for Thursday night's 4-3 OT win over Seattle as he continues to deal with an undisclosed health issue.
+  https://www.espn.com/nhl/story/_/id/50815800/ongoing-health-issue-keeps-blue-jackets-rick-bowness-away
+- [12-18 21:44] Ovechkin asked to be left off All-Star ballot: Wouldn't be 'fair' to take spot
+  Alex Ovechkin confirmed he asked the NHL to leave him off the All-Star ballot, saying it "would be not fair to take that spot" from a more deserving candidate.
+  https://www.espn.com/nhl/story/_/id/50809771/sources-alex-ovechkin-asked-left-nhl-all-star-ballot
+- [12-18 21:44] Leafs associate coach Alfredsson takes leave of absence for personal reasons
+  Leafs associate coach Daniel Alfredsson is stepping back from his role for personal reasons, the team announced Thursday.
+  https://www.espn.com/nhl/story/_/id/50813652/maple-leafs-daniel-alfredsson-takes-leave-personal-reasons
 
 ## ESPN — MLB
-(못 읽음: ParseError: no element found: line 1, column 0)
+- [12-18 21:37] AL East: Judge an MVP? Blue Jays bounce back?
+  The deepest division in baseball has sent a different team to the World Series each of the past three seasons.
+  https://www.espn.com/mlb/story/_/id/50782972/al-east-state-yankees-blue-jays-red-sox-orioles-rays
+- [12-18 21:36] State of the AL Central: Is Cleveland still the class of a close division?
+  We look at a division with all five of its teams trying to win -- which hasn't always been the case.
+  https://www.espn.com/mlb/story/_/id/50809736/al-central-guardians-tigers-royals-twins-white-sox
+- [12-18 15:36] ↔️ Free agency tracker: Offseason trades, moves
+  We've got you covered on all the major MLB hot stove signings and trades.
+  https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027
+- [12-18 15:36] Sources: MLB, union stick to details as lockout talks end for 2026
+  No movement was made toward a deal to end the MLB lockout as the league and players' union held their final talks of the year.
+  https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement
+- [12-18 15:36] Japanese sensation Oda, 18, to pitch in NPB ahead of potential MLB move
+  Shoki Oda is taking his near-100 mph fastball next season to Tokyo's Yomiuri Giants of Nippon Professional Baseball.
+  https://www.espn.com/mlb/story/_/id/50816115/mlb-hopeful-shoki-oda-pitch-npb-yomiuri-giants
+- [12-18 15:36] Skenes denies long-term deal with Pirates is 'off the board'
+  After saying he hasn't engaged with the Pirates about a new contract for over two years, Paul Skenes said he hasn't ruled out a long-term extension with the team.
+  https://www.espn.com/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board
 
 ## Variety
-- [12-18 07:44] ‘Gilded Age’ Hits New Viewership High With Season 4 Penultimate Episode
-  In what is almost becoming a cliche at this point, “The Gilded Age” has once again hit a new series high in viewership. Season 4 Episode 7 of the hit HBO period drama pulled in 5.4 million U.S. viewe…
-  https://variety.com/2026/tv/news/gilded-age-viewership-high-season-4-episode-7-1236978487/
-- [12-18 07:44] Marva Nabili, Iranian American Director of ‘The Sealed Soil,’ Dies at 85
-  Marva Nabili, an Iranian American filmmaker, died at her home in New York City on Nov. 21. She was 85. Born in Tehran in 1941, Nabili was a director, screenwriter, painter and poet. Her work reflecte…
-  https://variety.com/2026/film/news/marva-nabili-dead-sealed-soil-1236978404/
-- [12-18 07:30] Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners
-  Peacock has officially greenlit the drama series “The Chairman” starring Eddie Murphy, Variety has learned. The show was first reported to be in the works at the streamer in October. Guy Ritchie has…
-  https://variety.com/2026/tv/news/eddie-murphy-the-chairman-peacock-guy-ritchie-butterworth-1236978377/
-- [12-18 07:29] How to Watch iHeartRadio’s Jingle Ball Holiday Special Live Online
-  Sombr, Olivia Rodrigo and the Jonas Brothers are just a few of the artists set to perform during iHeartRadio’s Jingle Ball on Thursday night. Featuring performances across the annual nationwide conce…
-  https://variety.com/2026/shopping/news/how-to-watch-jingle-ball-2026-special-live-online-1236978420/
-- [12-18 07:07] Letitia Wright Says ‘Hella Fight Scenes Were Cut’ From ‘Avengers: Doomsday’ and Tells Upset Fan to ‘Talk to the Studio’
-  “Black Panther” star Letitia Wright is returning as the Wakandan hero in “Avengers: Doomsday,” but she has a much smaller role than she did in her original 2018 film and the 2022 sequel. On Instagram…
-  https://variety.com/2026/film/news/letitia-wright-avengers-doomsday-fight-scenes-cut-1236978417/
-- [12-18 07:03] Charlamagne Tha God Talks AI, Midterm Politics and Trump, Media Consolidation and the Death of Monoculture: ‘All That Infrastructure Means Nothing if You Don’t Have the Creators’
-  Charlamagne Tha God has a 360-degree perspective on the year in media as a multihyphenate who works in front of and behind the microphone and is running a growing portfolio of media and consumer busi…
-  https://variety.com/2026/biz/news/charlamagne-tha-god-ai-trump-druski-kai-cenat-strictly-1236978343/
-- [12-18 07:00] How Netflix’s ‘Unaccustomed Earth’ Puts Jhumpa Lahiri’s Characters Around One Thanksgiving Table – and Why Its Creative Team Doubts Hollywood Has Changed
-  Madhuri Shekar, a playwright who wrote on Netflix’s “3 Body Problem,” had a puzzle on her hands. She had signed on to adapt Jhumpa Lahiri’s “Unaccustomed Earth,” a 2008 collection of self-contained s…
-  https://variety.com/2026/tv/news/unaccustomed-earth-jhumpa-lahiri-stories-netflix-1236975039/
-- [12-18 07:00] Australia’s $1.7 Billion Drama Production Spend Is Second-Highest on Record as International Shoots Climb
-  Drama production in Australia generated AUD2.7 billion ($1.73 billion) in spending across 146 titles in the 2025-26 financial year, the second-best result on record, according to the annual Drama Rep…
-  https://variety.com/2026/tv/news/australia-1-7-billion-drama-spend-second-highest-record-1236977963/
-- [12-18 07:00] Netflix Announces FIFA Men’s World Cup Deal; 2030 and 2034 Tournaments to Stream on All Subscriber Tiers in U.S.
-  Netflix has confirmed that it’s going big on the beautiful game — announcing a landmark pact for U.S. rights to the 2030 and 2034 men’s FIFA World Cup tournaments. The deal is Netflix’s biggest ever…
-  https://variety.com/2026/tv/news/netflix-announces-fifa-men-world-cup-deal-2030-2034-1236978381/
-- [12-18 06:15] Gold House Reaches $10 Million Deployment Goal
-  Asian Pacific cultural institution Gold House has surpassed $10 million in funding via Gold House Labs, including direct grants, investments, paid work opportunities and program value across the ente…
-  https://variety.com/2026/biz/news/gold-house-10-million-deployment-goal-1236978117/
+- [12-19 00:02] ‘007 First Light’ Sequel Announced: Next Bond Video Game Will Have a Storyline ‘Completely Different’ from Robert Pattinson Movie
+  A second light is coming: IO Interactive and Amazon MGM Studios have confirmed that a sequel to 2026’s hit James Bond game “007 First Light” is in active development. “We are super proud of what we a…
+  https://variety.com/2026/gaming/news/007-first-light-sequel-storyline-details-1236978766/
+- [12-18 23:42] How to Mount a BAFTA Awards Campaign After Your Distributor Goes Bust
+  Trying to make any sort of noise during awards season as a low-budget film with limited resources is, as any fraught-looking indie producer will explain, no easy feat. But having your distributor go…
+  https://variety.com/2026/film/global/how-to-mount-bafta-campaign-when-your-distributor-goes-bust-1236977821/
+- [12-18 23:30] ‘Clayface’ Breakout Star Tom Rhys Harries Joins Lead Cast of Joao Pedro Rodrigues’ ‘Afonso’s Smile’ (EXCLUSIVE)
+  Tom Rhys Harries, recently seen as the title role in DC Studios’ R-rated body horror “Clayface,” has landed his next film. The Welsh actor, who landed critical acclaim for his breakout turn as the sh…
+  https://variety.com/2026/tv/global/clayface-star-tom-rhys-harries-joins-afonsos-smile-film-1236978473/
+- [12-18 23:00] ‘The Odyssey,’ ‘Michael’ and ‘The Devil Wears Prada 2’ Land Costume Designers Guild Nominations
+  The Costume Designers Guild has announced nominations for the 29th Costume Designers Guild Awards. “The Odyssey,” “Michael,” “The Devil Wears Prada 2″ and “La Bola Negra” are among the titles landing…
+  https://variety.com/2026/artisans/awards/costume-designers-guild-nominations-full-list-2027-1236978572/
+- [12-18 21:39] ‘You Can See Everything’s’ Elizabeth Holmes Files Motion to Vacate Conviction: ‘I Believe to This Day Our Inventions Worked’
+  Elizabeth Holmes, the star of buzzy documentary “You Can See Everything,” has filed a motion to vacate her conviction for fraud. Holmes was found guilty of eight counts of fraud in 2022 after her bio…
+  https://variety.com/2026/politics/global/elizabeth-holmes-files-motion-vacate-conviction-1236978720/
+- [12-18 21:13] Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in ‘The Popinjay Cavalier’ Rehearsal Footage (EXCLUSIVE)
+  Quentin Tarantino has shared the first behind-the-scenes rehearsal footage from his upcoming West End play “The Popinjay Cavalier.” Starring Sacha Baron Cohen in the title role, the swashbuckling com…
+  https://variety.com/2026/theater/global/quentin-tarantino-sacha-baron-cohen-popinjay-cavalier-1236978702/
+- [12-18 20:03] ‘Foundation’ Star Cassian Bilton Sets Directorial Debut ‘The Missing Piece,’ Starring Honor Swinton Byrne and Mila Jankovic (EXCLUSIVE)
+  Cassian Bilton, best known for playing Brother Dawn in Apple TV’s sci-fi series “Foundation,” has unveiled his directorial debut, “The Missing Piece,” starring Honor Swinton Byrne (“War,” “The Souven…
+  https://variety.com/2026/film/global/cassian-bilton-directorial-debut-the-missing-piece-1236978693/
+- [12-18 20:00] Imelda Staunton Joins Tanya Reynolds, James Norton and Hugh Bonneville in ‘Dog Person’ (EXCLUSIVE)
+  “Sex Education” and “Ted Lasso” star Tanya Reynolds has wrapped principal photography on her feature directorial debut “Dog Person,” with Oscar nominee Imelda Staunton (“The Crown,” “Vera Drake”) rev…
+  https://variety.com/2026/film/global/imelda-staunton-james-norton-hugh-bonneville-dog-person-1236978312/
+- [12-18 20:00] Yamada Yoji’s ‘Tokyo Taxi,’ Ken Watanabe’s ‘Samurai Vengeance’ Set for Record Japan Foundation U.K. Film Tour (EXCLUSIVE)
+  Yamada Yoji, the 95-year-old director of Japan’s long-running “Tora-san” film series, will have his latest feature, “Tokyo Taxi,” on the road across Britain early next year as part of the Japan Found…
+  https://variety.com/2026/film/news/yamada-yoji-tokyo-taxi-record-uk-tour-japanese-films-1236977944/
+- [12-18 19:51] ‘Big Brother’ is U.K.’s Most Complained About Show of 2026 Thanks to Contestants Omar and Rhianna’s ‘Toxic’ Relationship
+  ITV2’s “Big Brother” has achieved the dubious honor of being the U.K.’s most complained about show of the year. An Oct. 19 episode of the series, which was resurrected by ITV in 2023 following a five…
+  https://variety.com/2026/tv/global/big-brother-uk-most-complained-2026-1236978690/
 
 ## Deadline
-- [12-18 08:00] ‘The Invite’: Read The Screenplay By Will McCormack & Rashida Jones That Finds Comedy In The Uncomfortable Realities Of Marriage
-  Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with The Invite, director Olivia Wilde’s dark comedy written by Will McCormack and Rashida Jones, bas…
-  https://deadline.com/2026/12/the-invite-script-read-the-screenplay-olivia-wilde-movie-1237253511/
-- [12-18 07:30] Eddie Murphy’s ‘The Chairman’ Gets Peacock Series Order As John-Henry Butterworth & Georgia Lee Take Over As Drama’s Showrunners; Guy Ritchie Newly Aboard As Director-EP
-  Peacock has given a series order to its anticipated Eddie Murphy drama series The Chairman amid the emergence of new showrunners in John-Henry Butterworth (Ford v Ferrari) and Georgia Lee (Laird). Th…
-  https://deadline.com/2026/12/eddie-murphy-the-chairman-gets-new-showrunners-guy-ritchie-1237253574/
-- [12-18 07:28] Seth Rogen Wants To “Keep Making” ‘The Muppet Show’: “Would Love Nothing More”
-  Nearly a year later, Seth Rogen is holding out for more episodes of The Muppet Show following the 50th anniversary variety special. In response to the Sabrina Carpenter-led special landing on a list…
-  https://deadline.com/2026/12/seth-rogen-wants-keep-making-the-muppet-show-1237253606/
-- [12-18 07:04] Netflix And FIFA Confirm Streaming Exclusive For 2030 And 2034 World Cup Tournaments
-  Netflix and FIFA have confirmed the streaming giant’s exclusive deal for rights to the 2030 and 2034 World Cup soccer tournaments in both English and Spanish in the U.S. The agreement, previously est…
-  https://deadline.com/2026/12/netflix-fifa-world-cup-rights-2030-2034-1237253586/
-- [12-18 07:00] ‘Who’s In The Band?’: Louis Tomlinson, Mel B, Ray Daniels & Savan Kotecha Set As Judges For ABC Music Competition Series
-  EXCLUSIVE: ABC has lined up a star-studded panel of judges for its upcoming music competition series Who’s In The Band? One Direction’s Louis Tomlinson, Spice Girl Mel B, music executive Ray Daniels,…
-  https://deadline.com/2026/12/whos-in-the-band-louis-tomlinson-mel-b-ray-daniels-1237253307/
-- [12-18 07:00] HBO Orders ‘Sunken Meadow’ Pilot From Mac Smullen And North Road TV Studios With Antonio Campos Directing; LuckyChap Joining As Producers
-  EXCLUSIVE: HBO has given a pilot order to Sunken Meadow, an elevated horror series rooted in a dynamic family drama from writer Mac Smullen. The Beast In Me director Antonio Campos will direct, and S…
-  https://deadline.com/2026/12/hbo-sunken-meadow-mac-smullen-antonio-campos-luckychap-1237253369/
-- [12-18 06:45] ‘Free Bert’: Netflix Comedy Series Unveils Season 2 Trailer & Photos
-  Netflix has unveiled the Season 2 trailer for Free Bert ahead of its January 28 premiere. The streamer also released some first-look photos for the upcoming season, which you can see below. In Season…
-  https://deadline.com/2026/12/free-bert-netflix-season-2-trailer-photos-release-date-1237253554/
-- [12-18 05:32] Former Endeavor, WWE & ESPN Exec Will Staeger To Lead Live TV Production For X Games League
-  Will Staeger, a veteran producer and executive who has held key posts at Endeavor Streaming, the WWE and ESPN, will oversee live TV production for the next phase of evolution for the X Games. Earlier…
-  https://deadline.com/2026/12/x-games-league-img-wwe-espn-will-staeger-live-tv-production-1237253411/
-- [12-18 05:15] J.A. Bayona To Direct & Produce Feature Take Of Manga Series ‘Attack On Titan’ For Warner Bros
-  EXCLUSIVE: Oscar-nominated filmmaker J.A. Bayona is set to direct and produce the feature take of bestselling Japanese manga series, Attack on Titan for Warner Bros. The Kodansha-published, Hajime Is…
-  https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/
-- [12-18 05:00] Stephen Colbert To Present Roadside Attractions’ ‘99th Oscar-Nominated Shorts’ Program: “There Are No Small Films, Just Big Films That Are Short”
-  EXCLUSIVE: Coming soon to a theater near you – Stephen Colbert, and the best short films of the year. Roadside Attractions announced Thursday the former Late Show host will present the 99th Oscar-Nom…
-  https://deadline.com/2026/12/99th-oscar-nominated-shorts-program-stephen-colbert-1237252956/
+- [12-19 00:15] Watermelon Pictures Takes North America For Naveen Chaubal’s Iraqi-American Cross-Culture Doc ‘Pinball’
+  EXCLUSIVE: Watermelon Pictures has acquired North American rights to Pinball, the award-winning feature documentary from director Naveen Chaubal and producer Bryn Silverman. The intimate coming-of-ag…
+  https://deadline.com/2026/12/watermelon-pictures-north-america-naveen-chaubal-pinball-1237253387/
+- [12-19 00:00] SPC Signals Involvement In Berlinale-Bound Randy Newman Bio-Doc ‘I Think It’s Going To Rain Today’
+  Sony Pictures Classics has officially revealed its involvement in upcoming bio-doc I Think It’s Going To Rain Today about singer-songwriter and composer Randy Newman, ahead of its world premiere at t…
+  https://deadline.com/2026/12/spc-berlinale-randy-newman-biodoc-rain-today-1237254200/
+- [12-18 23:50] Amazon Nearing International Deal For Jeremy Renner & Thunder Road Action-Thriller ’12 Bullets’
+  EXCLUSIVE: Amazon MGM Studios is nearing a lucrative deal for international rights — excluding the UK — to Jeremy Renner action-thriller 12 Bullets, which the two-time Oscar nominee is due to shoot n…
+  https://deadline.com/2026/12/amazon-jeremy-renner-movie-12-bullets-big-deal-london-1237254190/
+- [12-18 23:00] Costume Designers Guild Sews Up Its 2027 CDGA Nominees: ‘Odyssey,’ ‘Dune 3,’ ‘Michael,’ ‘La Bola Negra’ & More
+  The Costume Designers Guild on Friday fitted the nominees for its 2027 CDG Awards in nine categories spanning movies and television. See the full list below. Pics in the mix range from such big hits…
+  https://deadline.com/2026/12/costume-designers-guild-awards-2027-nominations-list-1237253797/
+- [12-18 22:36] Justin Timberlake Tells Apple TV Series He Was Sexually Abused As A Toddler
+  Justin Timberlake has alleged in his Apple TV documentary series that he was sexually abused as a three-year-old child. In an emotional interview in the third episode of Timberlake, the Trolls star d…
+  https://deadline.com/2026/12/justin-timberlake-apple-tv-sexually-abused-as-toddler-1237254199/
+- [12-18 22:00] International Insider: Potter Mania; Oscar Shortlists; BBC Funding Deal
+  Good afternoon, it’s nearly Christmas and we have a final dose of Insider for you before wrapping up. Max Goldbart here at the wheel. This will be the last newsletter of 2026 so to all those who give…
+  https://deadline.com/2026/12/harry-potter-premiere-oscar-shortlist-international-insider-1237252994/
+- [12-18 20:58] Kevin Connolly Leads Horror Film ‘Break’
+  EXCLUSIVE: Convergence Entertainment has wrapped production on Break, an upcoming horror film directed by James Cullen Bressack (Darkness of Man) and produced by Randall Emmett (The Irishman), with K…
+  https://deadline.com/2026/12/kevin-connolly-break-randall-emmett-1237254184/
+- [12-18 20:51] Shiver Vertical Locks Licensing Deal With ‘Sharknado’ Studio The Asylum
+  EXCLUSIVE: Shiver Vertical has locked a multipicture licensing deal with independent film studio and distributor The Asylum, securing vertical streaming rights to a selection of the company’s titles,…
+  https://deadline.com/2026/12/shiver-vertical-sharknado-the-asylum-1237254180/
+- [12-18 20:26] Working Title Films Appoints Ruby Kaye Senior Talent & Development Executive
+  EXCLUSIVE: Ruby Kaye has been appointed Senior Talent & Development Executive at Working Title Films. According to the company, “the hire makes official her new role and reflects her ongoing work in…
+  https://deadline.com/2026/12/working-title-hire-ruby-kaye-talent-development-executive-1237254147/
+- [12-18 19:36] ‘Big Brother’ “Controlling Behavior” Ep Is UK’s Most Complained About TV Of 2026
+  A Big Brother episode during which a contestant was accused of exhibiting “controlling behavior” toward his partner was comfortably the most complained about ep of British TV in 2026, a year that saw…
+  https://deadline.com/2026/12/ofcom-most-complained-2026-big-brother-controlling-behavior-1237254156/
 
 ## NPR — Arts
+- [12-18 23:01] 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy
+  Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.
+  https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt
+- [12-18 22:13] Springsteen's label was about to drop him. Then came 'Born to Run'
+  Biographer Peter Ames Carlin describes the making of Born to Run as an "existential moment" for Springsteen. Carlin's book is Tonight in Jungleland. Originally broadcast Aug. 7, 2025.
+  https://www.npr.org/2026/12/18/nx-s1-6083903/springsteens-label-was-about-to-drop-him-then-came-born-to-run
+- [12-18 22:12] Remembering artist, writer and filmmaker Frank Miller
+  Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005.
+  https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller
+- [12-18 22:11] Gary Shteyngart's essays are 'pure pleasure' in 'The Sensualist'
+  Shteyngart turns his attention to capybaras, fine watches and cruise ships (among other things) in The Sensualist, an essay collection curated for quality and maximum absurdity.
+  https://www.npr.org/2026/12/18/nx-s1-6060137/gary-shteyngart-the-sensualist-review
+- [12-18 19:00] A Dunesday primer: Your guide to the new 'Dune' and 'Avengers' movies
+  What are they even about? Which is better? Let critic Glen Weldon guide you through this weekend's blockbuster face-off.
+  https://www.npr.org/2026/12/18/nx-s1-6071888/dune-part-three-avengers-doomsday-dunesday-guide
+- [12-18 18:14] An unexpected gift
+  A son speaks with his father about growing up and living apart for StoryCorps' Brightness in Black project.
+  https://www.npr.org/2026/12/18/nx-s1-6079678/an-unexpected-gift
 - [12-18 06:41] Welcome to 'Dunesday.' May the best blockbuster win
   Denis Villeneuve's Dune: Part 3 opens on the same day as Marvel's Avengers: Doomsday in a blockbuster mashup fans have called "Dunesday."
   https://www.npr.org/2026/12/17/nx-s1-6066488/welcome-to-dunesday-avengers-doomsday-dune-part-three
 - [12-18 02:01] Carrie Coon: Acting is a 'great escape from my apocalypse rumination'
   Coon says thinking about the end of the world comes naturally to her: "I'm Catholic. … I was raised that way." She plays a Holocaust survivor who joins a cult in the film The Liberation.
   https://www.npr.org/2026/12/17/nx-s1-6078299/carrie-coon-the-liberation-gilded-age
-- [12-17 21:00] Forget the resolutions. 5 shifts to unlock joy
-  This New Year's instead of trying to optimize your life, learn what it means to "rest in what you already have." Here's advice for shifting your mindset from a psychiatrist and Zen priest.
-  https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger
-- [12-17 19:06] 'Walking soccer' keeps athletes on the field into old age
-  The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.
-  https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging
-- [12-17 19:00] He created a homeschooling empire. Then came the abuse allegations
-  Bill Gothard, who died on December 15, resigned 12 years ago in the wake of abuse allegations, though he never faced criminal charges.
-  https://www.npr.org/2026/12/17/nx-s1-6081096/he-created-a-homeschooling-empire-then-came-the-abuse-allegations
-- [12-17 19:00] The best movies and TV of the year, picked for you by NPR critics
-  Whether you plan to head to a cinema or binge from your couch — feasting on ancient myths, unconventional docs, or streamable passions — we've got you covered.
-  https://www.npr.org/2026/12/17/nx-s1-5929439/best-movies-tv-2026
-- [12-17 07:50] A BBC interview with 2 schoolgirls in 1971 has gone viral. Here's why
-  In 1971, two schoolgirls told the BBC "women should be able to do men's jobs," and "wait until I'm grown up, I'll show you." 55 years later, their video has gone viral. Where are they now?
-  https://www.npr.org/2026/12/16/nx-s1-6080854/a-bbc-interview-with-2-schoolgirls-in-1971-has-gone-viral-heres-why
-- [12-17 06:52] Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict
-  The Supreme Court revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll.
-  https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court
 
 ## Weather (major storms, cold, heat — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-18 07:43] [Sacramento Bee] Sierra could get 18 inches of snow. When’s the best time to drive to Tahoe?
-- [12-18 07:08] [WMTW] CMP says it will take days to restore power to customers after winter storm
-- [12-18 06:55] [WorkBoat] Zodiac Hurricane awarded $65.9 million contract for Canadian Navy boats
-- [12-18 06:46] [MPR News] Warmer temperatures ahead before some weekend snowfall
-- [12-18 06:33] [Sacramento Bee] Winter storm watch active for Interior Del Norte from Sunday to Tuesday
-- [12-18 06:17] [Substack] North Atlantic Hurricane-Force Warning
-- [12-18 06:15] [KTVN] Next winter storm will bring strong winds and accumulating snow
-- [12-18 06:05] [Newswise] UAH deploys advanced drone technology to provide disaster support to Alabama communities following Hurricane Isaias | Newswise
+- [12-19 00:21] [KATU] Storm brings heavy rain, mountain snow to Western Oregon; flooding, landslides possible
+- [12-19 00:00] [The Watchers - Watching the world evolve and transform] Taylor Swift’s Rhode Island mansion had its seawall damaged by Hurricane Sandy. The state-approved rebuild put boulders on sand long treated as public beach, in a state whose constitution guarantees shoreline access.
+- [12-18 23:56] [Detroit Free Press] Holiday week winter storm developing. How it will impact Michigan
+- [12-18 23:37] [Nonstop Local News] Heavy snow, gusty winds expected
+- [12-18 23:35] [Audio Ink Radio] New Winter Storm Watches Issued as 3 Feet of Snow, 60 mph Winds Approach
+- [12-18 23:25] [IowaWeather.com] Iowa Weather: Warmer Temperatures Return Before Potential Pre-Christmas Winter Storm
+- [12-18 23:24] [Beinsure] Idaho winter storm warning forecasts 24 inches of snow and 40 mph gusts
+- [12-18 23:14] [The Weather Channel] Winter storm brings heavy rain, mountain snow to Northwest
