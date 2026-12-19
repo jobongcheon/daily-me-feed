@@ -1,14 +1,14 @@
 # 경제 위기와 기회 판독기 자료 (한국 시장·세계 큰 뉴스)
-모은 때: 2026-12-19 23:43 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-20 07:35 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 외국인 순매수 금액·코스피 종가는 마감 시황 기사 제목·요약에 있는 숫자만 쓴다. 신용융자 잔고는 '○일 기준'이 분명한 것만.
 
 ## 코스피 마감 시황·외국인 수급 (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-19 10:35] [기독일보] 코스피 5200선 반납 뒤 5150.48 약보합 마감
 - [12-19 03:48] [마켓잉크] 코스피, 외국인 11일째 순매도에도 5150선 지켜…이번 주 1.7%, 코스닥은 5.5% 상승
 - [12-18 22:30] [데일리25] 코스피 5150선 소폭 하락…외국인 11거래일 연속 순매도
 - [12-18 21:04] [https://www.newscenterkorea.com/] 코스피 0.06% 내린 5,150 보합권…외국인 10거래일째 순매도, 기관 4,220억 매수
 - [12-18 20:10] [베타뉴스] 코스피, 개인 외인 순매도세에 약보합 마감
-- [12-18 19:00] [티스토리] 12월 18일 장 마감 시황 | 코스피 5,150 약보합, 코스닥 상승
 - [12-18 18:26] [위클리오늘] [위클리오늘] 코스피 5150.48···美 반도체 급등에도 0.06% 하락
 - [12-18 17:50] [굿모닝경제] 코스피, 5150선 약보합 마감…‘검은 금요일’ 벗어났지만 산타랠리 불확실
 - [12-18 17:37] [서울신문] 5200선 찍고 밀린 코스피…외국인 11거래일째 ‘팔자’
@@ -26,6 +26,33 @@
 - [12-18 16:50] [한국면세뉴스] [KDF 시황] 코스피, 3거래일 만에 하락 마감… 외국인 11거래일 순매도에 5150선
 
 ## 연합뉴스 — 마켓+
+- [12-20 07:01] 맥쿼리 "韓 이익 늘고 주가는 뚝…이미 싸진 주가가 버틸지 관건"
+  (서울=연합뉴스) 강수지 기자 = 맥쿼리증권은 20일 한국 증시가 내년에 눈높이 조정과 주가 재평가 가능성이 있는 시장이라면서도, 실제 투자 여...
+  https://www.yna.co.kr/view/AKR20261218163200008
+- [12-20 07:00] [뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목
+  (뉴욕=연합뉴스) 최진우 연합인포맥스 특파원 = 이번 주(12월 21~25일, 이하 미 동부시간) 뉴욕증시는 연말 '산타 랠리'에 대한 기대감 ...
+  https://www.yna.co.kr/view/AKR20261220005900009
+- [12-20 06:40] 자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐
+  (서울=연합뉴스) 곽윤아 기자 = 금융당국이 증시 안정을 위해 자사주 일일 매입 한도 규제를 완화한 지 한 달 가까이 됐지만, 이를 활용해 자사...
+  https://www.yna.co.kr/view/AKR20261219057400008
+- [12-20 06:35] AI 투자붐 지속이 '돈줄죄기' 근거…딜레마 직면한 증시
+  (서울=연합뉴스) 이지헌 기자 = 인공지능(AI) 투자의 지속성 논란과 AI 인프라 사업 관련 자금조달 우려로 연말 증시 불확실성이 커진 가운데...
+  https://www.yna.co.kr/view/AKR20261219049000008
+- [12-20 06:30] 국고채 강세에 '단기 과열' 경계…단기채·인버스 ETF에 매수세
+  (서울=연합뉴스) 강수지 기자 = 최근 국내 국고채 금리가 빠르게 하락하며 단기 과열 경계감이 커지자, 채권 상장지수펀드(ETF) 시장에서 금리...
+  https://www.yna.co.kr/view/AKR20261219031800008
+- [12-20 06:15] AI 불확실성에 지수·대형주는 내렸는데…'순환매'에 웃은 중소형주
+  (서울=연합뉴스) 김유아 기자 = 이달 인공지능(AI) 산업 생태계와 수익성을 둘러싼 우려가 시장을 덮친 데 따라 코스피 지수가 내리고 대형주도...
+  https://www.yna.co.kr/view/AKR20261219000600008
+- [12-20 06:10] 외국인 언제 돌아올까…"내년에도 수급 측면 최대 변수"
+  (서울=연합뉴스) 조현영 기자 = 코스피 시장에서 외국인의 매도세가 11거래일째 이어진 가운데 이들의 행보가 내년 주가 상승을 결정지을 최대 변...
+  https://www.yna.co.kr/view/AKR20261219030200008
+- [12-20 06:05] 기타법인 올해 순매수 90조 웃돌듯…삼전 자사주 추가 매입 주목
+  (서울=연합뉴스) 임은진 기자 = 올해 코스피 시장에서 기타법인의 순매수 금액이 90조원을 웃돌 것으로 전망된다.
+  https://www.yna.co.kr/view/AKR20261219022300008
+- [12-20 06:00] [마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까
+  (서울=연합뉴스) 황철환 기자 = 지난 한 주간 국내 주식시장은 5,000선 초반에서 등락을 거듭하며 지지부진한 흐름을 이어갔다.
+  https://www.yna.co.kr/view/AKR20261219000700008
 - [12-19 09:43] 앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑
   (서울=연합뉴스) 정주호 기자 = 뉴욕증시가 인공지능(AI) 낙관론에 힘입어 18일(현지시간) 사흘 연속 오르며 한 주간 나스닥종합지수는 5.5...
   https://www.yna.co.kr/view/AKR20261219027300009
@@ -89,97 +116,72 @@
 - [12-18 16:40] 국고채 금리 일제히 상승…3년물 연 3.543%
   (서울=연합뉴스) 18일 국고채 금리가 일제히 상승했다.
   https://www.yna.co.kr/view/AKR20261218142500008
-- [12-18 16:31] [표] 코스피 지수선물·옵션 시세표(18일)-3
-  ◇주가지수옵션 (C:콜옵션,P:풋옵션) (단위:포인트,계약)
-  https://www.yna.co.kr/view/AKR20261218138800008
-- [12-18 16:31] [표] 코스피 지수선물·옵션 시세표(18일)-2
-  ◇개별주식선물(기초자산 기준 시총 상위 100개) (단위:원,계약)
-  https://www.yna.co.kr/view/AKR20261218138900008
-- [12-18 16:30] [표] 코스피 지수선물·옵션 시세표(18일)-1
-  ◇주가지수선물 (단위:포인트,계약)
-  https://www.yna.co.kr/view/AKR20261218139000008
-- [12-18 16:09] 코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)
-  (서울=연합뉴스) 곽윤아 기자 = 코스피가 18일 소폭 하락해 5,150선에서 마감했다.
-  https://www.yna.co.kr/view/AKR20261218124951008
-- [12-18 16:06] 원/달러 환율, 달러 약세에 이틀째 하락…1,338.1원
-  (서울=연합뉴스) 이도흔 기자 = 원/달러 환율이 18일 유럽과 일본의 금리 인상에 따른 달러화 약세 영향으로 이틀 연속 하락해 1,330원대로...
-  https://www.yna.co.kr/view/AKR20261218132100002
-- [12-18 16:00] [특징주] 비만치료제 기술이전 기대감?…관련 제약·바이오주 강세 마감(종합)
-  (서울=연합뉴스) 조현영 기자 = 비만치료제 후보물질에 대한 기술이전 기대감이 높아지면서 18일 관련 주식이 강세 마감했다.
-  https://www.yna.co.kr/view/AKR20261218074951008
-- [12-18 15:47] [표] 코스닥 외국인 순매수도 상위종목(18일)
-  (단위:만원, 주)
-  https://www.yna.co.kr/view/AKR20261218127100008
-- [12-18 15:47] [표] 코스닥 기관 순매수도 상위종목(18일)
-  (단위:만원, 주)
-  https://www.yna.co.kr/view/AKR20261218127200008
-- [12-18 15:47] [표] 거래소 외국인 순매수도 상위종목(18일)
-  (단위:억원, 만주)
-  https://www.yna.co.kr/view/AKR20261218127300008
 
 ## 연합뉴스 — 경제
-- [12-19 17:39] [부고] 오미영(한국주택금융공사 전 부실장)씨 부친상
-  ▲ 오운섭(향년 94세)씨 별세, 오미영(한국주택금융공사 전 부실장)씨 부친상= 19일 오전 9시 13분, 서울성모병원장례식장 22호실(20일 ...
-  https://www.yna.co.kr/view/AKR20261219054600002
-- [12-19 16:28] 한은 노조, 정부·여당에 "지방 이전 공개 토론 촉구"
-  (서울=연합뉴스) 한지훈 기자 = 한국은행 노동조합은 19일 정부와 여당을 향해 "다음 주 중앙은행 지방 이전을 발표하기 전에 노조와 공개 토론...
-  https://www.yna.co.kr/view/AKR20261219050600002
-- [12-19 16:18] 도공, 여주휴게소 청년창업 매장에 '사라다빵'…공개 경연 선정
-  (김천=연합뉴스) 윤관식 기자 = 한국도로공사는 여주휴게소 청년창업 매장 공개 경연을 통해 입점 업체를 선정했다고 19일 밝혔다.
-  https://www.yna.co.kr/view/AKR20261219049900053
-- [12-19 14:45] BIS, 한은 이전 논란에 "중앙은행 독립성이 통화정책 보호"
-  (서울=연합뉴스) 한지훈 기자 = 국제결제은행(BIS)은 19일 "중앙은행의 독립성은 통화정책을 부당한 영향력으로부터 보호하기 위해 마련된 것"...
-  https://www.yna.co.kr/view/AKR20261219044600002
-- [12-19 13:00] [코인프리즘] 코인도 주식처럼 위탁매매?…중개시장 주목
-  (서울=연합뉴스) 유동현 기자 = 앞으로 개인 투자자도 주식을 사고팔 때처럼 중개업자를 통해 가상자산을 매매할 수 있게 될지 주목된다.
-  https://www.yna.co.kr/view/AKR20261218173800002
-- [12-19 10:50] [부고] 정성두(검사, 금융위원회 자본시장조사단 파견)씨 부친상
-  ▲ 정용식(변호사, 전 검사·향년 86세)씨 별세, 최영숙씨 남편상, 정혜인(SK텔레콤 AI 정책연구원 수석연구원)·정윤이(공인회계사)·정지연(...
-  https://www.yna.co.kr/view/AKR20261219031400002
-- [12-19 10:30] [연합뉴스 이 시각 헤드라인] - 10:30
-  ■ 李대통령, 전작권 "스스로 방어"…트럼프 "적자지속되면 미군철수"
-  https://www.yna.co.kr/view/AKR20261219029800011
-- [12-19 10:23] 단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과
-  (서울=연합뉴스) 옥성구 기자 = 단기 고용을 반복하거나 해고가 잦아 실업급여 수급자가 많이 발생하는 사업장에 고용보험료율을 최대 40% 더 부...
-  https://www.yna.co.kr/view/AKR20261219029700530
-- [12-19 09:31] [다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도
-  (서울·세종=연합뉴스) 이세원 한지훈 배영경 기자 = 다음주(21∼25일)에는 정부의 내년 경제정책방향이 윤곽을 드러낸다. 한국은행은 국내 금융...
-  https://www.yna.co.kr/view/AKR20261218177800002
-- [12-19 09:00] 기보, 꼬마 과학자 양성·진로체험…지역 상생형 교육기부
-  (부산=연합뉴스) 오수희 기자 = 기술보증기금은 국립부산과학관, 지역 과학 전문서점인 동주책방, 부산 서구 대신지역아동센터와 함께 지난 9월 3...
-  https://www.yna.co.kr/view/AKR20261218028300051
-- [12-19 09:00] [민선9기 서울] 유보화 성동구청장 "성수·왕십리·마장 잇는 경제축 조성"
-  (서울=연합뉴스) 정준영 유한주 기자 = 유보화 서울 성동구청장은 "성수동의 성장이 특정 지역에만 머물러서는 안 된다"며 성수·왕십리·마장을 잇...
-  https://www.yna.co.kr/view/AKR20261218114600004
-- [12-19 09:00] 한은 간부 "지방 이전 안 된다는 게 아냐…일 잘할 곳이 서울"
-  (서울=연합뉴스) 한지훈 기자 = 장정수 한국은행 부총재보는 "제대로 된 의견 수렴이나 사회적 공감대 없이 중앙은행을 이전하면, 시장에서는 정부...
-  https://www.yna.co.kr/view/AKR20261218171800002
-- [12-19 09:00] 금융연 "은행 건전성 4년 넘게 악화…중기 연체율 3.5배로"
-  (서울=연합뉴스) 이도흔 기자 = 국내 은행의 대출자산 건전성이 4년 넘게 악화하는 가운데 중소기업 대출 연체율이 3.5배 수준으로 높아진 것으...
-  https://www.yna.co.kr/view/AKR20261218173600002
-- [12-19 07:55] 경남·부산은행 합병 추진에 들끓는 경남…연일 반대 목소리
-  (창원=연합뉴스) 김선경 기자 = BNK금융지주가 경남은행과 부산은행 통합 추진을 공식화하면서 경남 각계가 연일 반대 목소리를 높인다.
-  https://www.yna.co.kr/view/AKR20261218074300052
-- [12-19 07:44] 부산시민공원 인근 재개발구역서 또 오염토…정밀조사 명령
-  (부산=연합뉴스) 김재홍 기자 = 부산시민공원 인근 대규모 재개발 구역에서 토양 오염 사례가 이어지고 있다.
-  https://www.yna.co.kr/view/AKR20261218123100051
-- [12-19 07:30] 부산교육청, 학원·개인과외서 성범죄자 취업제한 위반 2건 적발
-  (부산=연합뉴스) 민영규 기자 = 성범죄로 확정판결을 받고도 부산지역 아동·청소년 기관에서 근무하는 사례가 2건 적발됐다.
-  https://www.yna.co.kr/view/AKR20261218080100051
-- [12-19 07:30] "중국 바이오의약품 시장, 2029년까지 연평균 16.1% 급성장"
-  (서울=연합뉴스) 김승욱 기자 = 중국의 바이오의약품 시장이 2029년까지 연평균 16.1%의 성장률을 기록하며 급성장할 것이라는 전망이 나왔다...
-  https://www.yna.co.kr/view/AKR20261218158700017
-- [12-19 07:13] "JP모건 내년 7월 PQC 전환 목표"…사이버보안주 줄상승
-  (서울=연합뉴스) 정주호 기자 = 미국 최대 은행 JP모건 체이스가 내년 7월 1일까지 양자컴퓨터 공격에도 견디도록 설계된 양자내성암호(PQC)...
-  https://www.yna.co.kr/view/AKR20261219014800009
-- [12-19 07:00] [인터뷰] "반도체 초호황 '28년'까지"…'韓르네상스' 모간스탠리 보고서 공동저자
-  (서울=연합뉴스) 정회인 기자 = "한국 경제에 대해 낙관적이라기보다 오히려 보수적으로 보고 있습니다. 낙관적으로 본다면 내년 경제성장률은 4%...
-  https://www.yna.co.kr/view/AKR20261218085900008
-- [12-19 07:00] [금주핫템] 쌍용C&B '코디 겨울에디션'·파타고니아 '스노우 컬렉션'
-  ▲ 생활위생 전문 기업 쌍용C&amp;B는 겨울철 감성의 디자인을 입힌 '코디 내추럴 겨울에디션' 미용티슈를 출시했다. 제품은 100% 천연펄프...
-  https://www.yna.co.kr/view/AKR20261218142800030
+- [12-20 07:30] 국내 신용평가사, LG전자 신용등급 전망 잇따라 상향
+  (서울=연합뉴스) 송정은 기자 = 최근 국내 3대 신용평가사가 LG전자 신용등급 전망을 잇따라 상향하고 있다.
+  https://www.yna.co.kr/view/AKR20261218136000003
+- [12-20 07:15] AI가전 고객선호 1위는 LG…"삼성은 효도용·LG는 신혼부부용"
+  (서울=연합뉴스) 조성흠 기자 = 인공지능(AI) 기능을 탑재한 제품이 국내 가전 시장의 주류가 된 가운데 고객 선호도가 가장 높은 브랜드는 L...
+  https://www.yna.co.kr/view/AKR20261218145500003
+- [12-20 07:13] 내년 실손보험료 8∼9% 오를 듯…자동차보험도 인상 추진
+  (서울=연합뉴스) 배영경 기자 = 내년도 실손의료보험 보험료가 전 세대 평균 8∼9% 오를 것으로 전망된다.
+  https://www.yna.co.kr/view/AKR20261219036100002
+- [12-20 07:01] 맥쿼리 "韓 이익 늘고 주가는 뚝…이미 싸진 주가가 버틸지 관건"
+  (서울=연합뉴스) 강수지 기자 = 맥쿼리증권은 20일 한국 증시가 내년에 눈높이 조정과 주가 재평가 가능성이 있는 시장이라면서도, 실제 투자 여...
+  https://www.yna.co.kr/view/AKR20261218163200008
+- [12-20 06:55] 금융권, 양자컴퓨터 위협에 공동 대응…양자내성암호 전환 논의
+  (서울=연합뉴스) 김지연 기자 = 금융당국과 금융권이 양자컴퓨터의 등장으로 기존 암호체계가 무력화될 가능성에 대비해 공동 대응에 나선다.
+  https://www.yna.co.kr/view/AKR20261219054300002
+- [12-20 06:45] "국내 소비자 10명 중 7명, 전기차 하면 테슬라 먼저 떠올려"
+  (서울=연합뉴스) 임성호 기자 = 국내 소비자들이 전기차라는 말을 듣고 가장 먼저 떠올리는 자동차 브랜드는 미국 테슬라라는 조사 결과가 나왔다.
+  https://www.yna.co.kr/view/AKR20261218164900003
+- [12-20 06:45] 농협금융 회장 후보 23일 면접…금감원 현직 임원도 참여
+  (서울=연합뉴스) 채새롬 기자 = 금융감독원 현직 고위 임원이 차기 회장 후보에 포함된 NH농협금융지주가 오는 23일 후보자 면접을 실시한다.
+  https://www.yna.co.kr/view/AKR20261219051600002
+- [12-20 06:40] 자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐
+  (서울=연합뉴스) 곽윤아 기자 = 금융당국이 증시 안정을 위해 자사주 일일 매입 한도 규제를 완화한 지 한 달 가까이 됐지만, 이를 활용해 자사...
+  https://www.yna.co.kr/view/AKR20261219057400008
+- [12-20 06:35] AI 투자붐 지속이 '돈줄죄기' 근거…딜레마 직면한 증시
+  (서울=연합뉴스) 이지헌 기자 = 인공지능(AI) 투자의 지속성 논란과 AI 인프라 사업 관련 자금조달 우려로 연말 증시 불확실성이 커진 가운데...
+  https://www.yna.co.kr/view/AKR20261219049000008
+- [12-20 06:35] [반려동물] "밥도 커피도 함께"…펫 동반 음식점 9개월 만에 10배 급증
+  (서울=연합뉴스) 김세린 기자 = 반려동물과 함께 식사할 수 있는 음식점이 정부의 '반려동물 동반출입 음식점' 제도 시행 9개월여 만에 전국 3...
+  https://www.yna.co.kr/view/AKR20261219048500030
+- [12-20 06:33] 새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정
+  (서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 금융당국이 내년에도 가계부채 관리 기조를 유지할 방침이지만 새해 은행별 가계대출 한도가 새로 설...
+  https://www.yna.co.kr/view/AKR20261219058200002
+- [12-20 06:33] 집값 내리고 성장전망 밝은데…내년 대출규제 어떻게
+  (서울=연합뉴스) 배영경 기자 = 서울 집값이 하락세로 돌아서고 내년 경제성장률 전망치가 큰 폭으로 상향되면서 금융당국의 가계대출 규제에 변화가...
+  https://www.yna.co.kr/view/AKR20261219034500002
+- [12-20 06:30] 국고채 강세에 '단기 과열' 경계…단기채·인버스 ETF에 매수세
+  (서울=연합뉴스) 강수지 기자 = 최근 국내 국고채 금리가 빠르게 하락하며 단기 과열 경계감이 커지자, 채권 상장지수펀드(ETF) 시장에서 금리...
+  https://www.yna.co.kr/view/AKR20261219031800008
+- [12-20 06:25] 1월부터 중소형주 리포트 늘어난다…대형증권사 4건 중 1건 발간
+  (서울=연합뉴스) 김태종 기자 = 내년 1월부터 증권사들의 중소형 종목에 대한 리서치 보고서가 쏟아진다.
+  https://www.yna.co.kr/view/AKR20261219045000008
+- [12-20 06:15] AI 불확실성에 지수·대형주는 내렸는데…'순환매'에 웃은 중소형주
+  (서울=연합뉴스) 김유아 기자 = 이달 인공지능(AI) 산업 생태계와 수익성을 둘러싼 우려가 시장을 덮친 데 따라 코스피 지수가 내리고 대형주도...
+  https://www.yna.co.kr/view/AKR20261219000600008
+- [12-20 06:11] 마이크론, 미국내 첫 HBM 패키징공장…한국 장비업계에 새 기회
+  (서울=연합뉴스) 박초롱 기자 = 미국 메모리 반도체 기업 마이크론이 자국 내 첫 고대역폭 메모리(HBM) 첨단 패키징 공장 건설에 나서면서 국...
+  https://www.yna.co.kr/view/AKR20261219026300003
+- [12-20 06:10] 외국인 언제 돌아올까…"내년에도 수급 측면 최대 변수"
+  (서울=연합뉴스) 조현영 기자 = 코스피 시장에서 외국인의 매도세가 11거래일째 이어진 가운데 이들의 행보가 내년 주가 상승을 결정지을 최대 변...
+  https://www.yna.co.kr/view/AKR20261219030200008
+- [12-20 06:01] 토허구역 6개월 더…전셋집 귀해지고 월세 부담 커질까
+  (세종=연합뉴스) 오진송 기자 = 서울 전역과 경기 12개 지역의 토지거래허가구역(토허구역) 지정이 내년 6월 말까지 연장되면서 전셋집 구하기가...
+  https://www.yna.co.kr/view/AKR20261219059500003
+- [12-20 06:00] [마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까
+  (서울=연합뉴스) 황철환 기자 = 지난 한 주간 국내 주식시장은 5,000선 초반에서 등락을 거듭하며 지지부진한 흐름을 이어갔다.
+  https://www.yna.co.kr/view/AKR20261219000700008
+- [12-20 05:43] 62세 은퇴하면 10명 중 6명 노후자금 부족…연금 강화 필요
+  (세종=연합뉴스) 이미령 기자 = 은퇴를 앞둔 우리나라 중장년층이 62세에 은퇴할 경우 10명 중 6명은 보유 자산과 연금 등으로 노후 생활비를...
+  https://www.yna.co.kr/view/AKR20261219054500002
 
 ## 한국경제 — 증권
+- [12-20 07:26] 지난주 5000선 지킨 코스피…연말 산타 랠리 가능할까 [주간전망]
+  https://www.hankyung.com/article/2026121896566
 - [12-19 21:13] "18만전자 다시 보려면 30년 걸려"…삼전닉스에 충격 전망 [종목+]
   https://www.hankyung.com/article/2026121904797
 - [12-19 20:53] 삼전닉스 팔 때 됐다고?…증권가가 '2028년' 주목한 이유 [분석+]
@@ -208,8 +210,6 @@
   https://www.hankyung.com/article/202612189145i
 - [12-19 07:45] "코스피 5000 밑이면 안 살 이유 없다...내년엔 홈런보다 안타 노려야"
   https://www.hankyung.com/article/202612176918i
-- [12-19 07:00] 최고 90% 넘는 반도체 이익률…대형 5사 비교해보니
-  https://www.hankyung.com/article/202612189231i
 
 ## 매일경제 — 증권
 - [12-20 04:52] 2주 남은 병오년…‘KDB생명 매각’, ‘중앙피앤아이·홀딩스 회생’ 성과 낼까 [M&A복덕방]
@@ -262,14 +262,23 @@
 - [12-18 17:00] [아시아투데이] ‘검은 금요일’에도 빚투 늘었다…증권사 신용융자 다시 꿈틀
 - [12-17 15:03] [뉴스워커] 삼성전자 ‘빚투’ 막아섰던 하나증권, 두 달 반 만에 신용매수 한도 풀었다
 - [12-17 08:20] [KB Think] 하나증권, '삼전닉스' 신용거래 한도 풀었다…증권사 '빚투' 완화 확산
-- [12-17 05:00] [이투데이] 증시 대기자금 40조 빠졌다…‘빚투’도 13조 감소 [증시 유동성 경고등③]
 - [12-16 15:38] [매일경제 마켓] '증시 대기자금' 예탁금 10거래일 만에 다시 90조원 하회
 - [12-15 18:34] [graynews.co.kr] 월급 294만원에 주식으로 2억 4000만원 날렸다…빚투 25조원 시대의 그늘
 - [12-14 06:00] [Chosunbiz] 원금은 녹고 이자는 연 10% 육박… 폭락장 빚투 개미 ‘이중고’
-- [12-10 16:43] [이데일리] 빚내 투자했다 호되게 당한 개미들…90조 실탄 쌓고도 '눈치만'
-- [12-10 04:58] [한국금융경제신문] [기획] 예탁금↑…증권가 ‘1분기 반등’?
+- [12-11 03:35] [데일리25] 증권계좌에 90조원 쌓였는데 주식은 안 산다…‘빚투’ 14조 줄어든 개미들, 무엇을 기다리나
+- [12-10 17:25] [뉴스웨이] 반대매매 완화 한 달···증권사별 '빚투' 관리 온도차
+- [12-10 17:00] [이데일리] 빚내 투자했다 호되게 당한 개미들…90조 실탄 쌓고도 '눈치만'
 
 ## 세계 시장 큰 뉴스 — CNBC
+- [12-20 03:19] From market rout to rally: How we navigated Wall Street's wild week in stocks
+  Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.
+  https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html
+- [12-20 00:30] You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it
+  Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.
+  https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html
+- [12-19 23:59] How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI
+  Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.
+  https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html
 - [12-19 23:30] Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table
   Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.
   https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html
@@ -285,9 +294,6 @@
 - [12-19 21:00] 'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus
   Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.
   https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html
-- [12-19 18:46] How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI
-  Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.
-  https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html
 - [12-19 15:00] Countries are racing to build small nuclear reactors. They disagree on who should pay
   Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.
   https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html
@@ -309,26 +315,20 @@
 - [12-19 06:38] Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing
   The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.
   https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html
-- [12-19 06:27] Micron offers year-end reassurance on AI buildout. But skepticism remains
-  Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.
-  https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html
-- [12-19 06:26] Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet
-  After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?
-  https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html
 
 ## 세계 시장 큰 뉴스 — Reuters (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-19 22:33] [Reuters] Republican-led state becomes first to sue DOJ over Epstein after Trump veto override
-- [12-19 22:26] [Reuters] Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania
-- [12-19 22:12] [Reuters] Romanian president blames Russia for drone strikes on ships in the Black Sea
-- [12-19 21:29] [Reuters] Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO
-- [12-19 21:10] [Reuters] China cancels premiere, early screenings of "Dune: Part Three" over reported Dalai Lama link
-- [12-19 20:57] [Reuters] EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says
-- [12-19 20:39] [Reuters] French cities ramp up defences on concern new unrest could disrupt Christmas shopping
-- [12-19 20:15] [Reuters] Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls
-- [12-19 19:53] [Reuters] Fire at Safran's aerospace plant in eastern France is under control, authorities say
-- [12-19 19:02] [Reuters] Australian retailers Kmart, Aldi disclose cyberattacks
-- [12-19 18:17] [Reuters] US Treasury lifts sanctions on six companies and nine tankers
-- [12-19 18:00] [Reuters] Young people fear AI is taking their jobs. Mounting evidence suggests they're right
-- [12-19 17:52] [Reuters] Cambridge University chancellor steps back from duties over 'serious misconduct' allegations
-- [12-19 17:36] [Reuters] Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say
-- [12-19 17:27] [Reuters] India watchdog proposes social media curbs, not ban, for children
+- [12-20 06:35] [Reuters] Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files
+- [12-20 06:13] [Reuters] Trump says he wants group probing alleged China interference to work longer
+- [12-20 06:10] [Reuters] Vance tests 2028 message with young conservatives after Republican midterm losses
+- [12-20 05:34] [Reuters] Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage
+- [12-20 05:28] [Reuters] Innovator Emerging Markets Power Buffer ETF - Jul (EJUL.N) | Stock Price & Latest News
+- [12-20 05:24] [Reuters] T Rowe Price Dynamic Emerging Markets Bond ETF (TDEM.OQ) | Stock Price & Latest News
+- [12-20 05:23] [Reuters] PODCAST: Luigi Mangione, Rubio moves to deport Somali refugees and AI squeezes young workers
+- [12-20 05:21] [Reuters] US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports
+- [12-20 04:47] [Reuters] Yemen's Houthis threaten Saudi ports after Ras Isa operation
+- [12-20 04:42] [Reuters] Mexican waterways choked with waste from booming tequila industry
+- [12-20 04:26] [Reuters] Police arrest hundreds as anti-government protests erupt across France amid Christmas rush
+- [12-20 03:51] [Reuters] Costa Rica extradites suspected drug trafficking ringleader to US
+- [12-20 03:13] [Reuters] Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers
+- [12-20 03:11] [Reuters] Grief and anger mount as death toll rises to 50 in India mine blast
+- [12-20 02:47] [Reuters] Ohio Supreme Court upholds ban on gender-transition drugs for minors

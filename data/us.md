@@ -1,84 +1,88 @@
 # 데일리 미 미국판 자료 (The Daily Me, U.S.)
-모은 때: 2026-12-19 23:43 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-20 07:35 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 면: Top Stories(Nation·Politics) → Business & Money → World → Tech & AI → Science & Health → Sports → Arts & Entertainment
 
 ## AP (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-19 23:06] [AP News] Latest news
-- [12-19 23:01] [AP News] Ukraine charges suspect in Kyiv car bomb that killed a military commander
-- [12-19 22:57] [AP News] Vance is taking center stage at the Turning Point conference as he considers a run for president
-- [12-19 22:27] [AP News] Scallops are in. Sharks are out. Why Trump can’t stop talking about the water
+- [12-20 06:49] [AP News] Men’s college basketball
+- [12-20 06:48] [AP News] College Basketball News: Rankings, Scores, Stats & More
+- [12-20 06:36] [AP News] Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth
+- [12-20 06:08] [AP News] Deportes
+- [12-20 05:43] [AP News] Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding
+- [12-20 05:37] [AP News] A massive storm threatens travel ahead of Christmas across the Eastern half of the US
+- [12-20 05:31] [AP News] 3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific
+- [12-20 05:06] [AP News] Small crowds in France defy bans on cost of living protests as 70,000 police are deployed
+- [12-20 04:47] [AP News] Latest news
+- [12-20 04:46] [AP News] The last Saturday before Christmas means it’s time for millions of people to go shopping
+- [12-20 04:44] [AP News] Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office
+- [12-20 04:34] [AP News] WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response
+- [12-20 04:30] [AP News] New Jersey
+- [12-20 04:26] [AP News] Second Google engineer resigns publicly amid AI concerns
+- [12-20 04:23] [AP News] A’ja Wilson and Bam Adebayo announce they are expecting their first child together
+- [12-20 04:05] [AP News] Colorado
+- [12-20 04:04] [AP News] Serbia seeks international help to investigate blasts at an explosives factory
+- [12-20 03:58] [AP News] College sports
+- [12-20 03:45] [AP News] Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank, and other Mideast news
+- [12-20 03:06] [AP News] NFL Scores, News & Stats | Latest Super Bowl News
+- [12-20 02:52] [AP News] Wake Forest hires Fresno State’s Matt Entz to replace Jake Dickert as coach
+- [12-20 02:47] [AP News] No. 10 BYU earns first CFP win by taking down Indiana with top-ranked Georgia up next
+- [12-20 02:26] [AP News] North Carolina
+- [12-20 02:12] [AP News] Serbia
+- [12-20 02:07] [AP News] Ukraine charges a suspect in the Kyiv car bomb that killed a military commander
+- [12-20 01:55] [AP News] Romanian president blames Russia for drone attacks on 3 ships in Black Sea
+- [12-20 01:23] [AP News] - AP News
+  AP News
+- [12-20 01:15] [AP News] 5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina
+- [12-20 01:10] [AP News] A look inside the Rhode Island factory that creates the White House ornament
+- [12-20 00:46] [AP News] Benjamin Netanyahu
+- [12-20 00:40] [AP News] Los Angeles Rams
+- [12-20 00:25] [AP News] MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed
+- [12-19 23:36] [AP News] - AP News
+  AP News
+- [12-19 23:24] [AP News] JESSE BEDAYN
+- [12-19 23:09] [AP News] - AP News
+  AP News
+- [12-19 22:57] [AP News] Vance faces difficult reception at Turning Point as he tries to rally crowd after midterm defeats
+- [12-19 22:52] [AP News] Scallops are in. Sharks are out. Why Trump can’t stop talking about the water
 - [12-19 22:25] [AP News] Death toll in migrant shipwreck off Italy rises to 19, including 9 children
 - [12-19 22:12] [AP News] Trump's DC National Guard mission is poised to rely on fewer Republican-run states for troops
-- [12-19 21:38] [AP News] France deploys 70,000 police and imposes restrictions ahead of cost of living protests
-- [12-19 21:13] [AP News] Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news
-- [12-19 21:00] [AP News] Trump’s border wall threatens cacti of spiritual importance for a Native American tribe
-- [12-19 21:00] [AP News] The ‘Christmas coronary’ is real. Here’s how to avoid heart trouble during the holidays
-- [12-19 20:58] [AP News] China cancels ‘Dune: Part Three’ screenings after comments by costume designer on the Dalai Lama
-- [12-19 20:13] [AP News] Fire contained at a major aviation and defense company in eastern France
-- [12-19 18:01] [AP News] Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news
-- [12-19 16:23] [AP News] Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents
-- [12-19 16:02] [AP News] Second Google engineer resigns publicly amid AI concerns
-- [12-19 14:54] [AP News] Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup
-- [12-19 14:47] [AP News] Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana
-- [12-19 14:03] [AP News] A look inside the Rhode Island factory that creates the White House ornament
-- [12-19 14:01] [AP News] Why NeeDoh squishies have made ‘every month like Christmas’ for small toy stores
-- [12-19 14:00] [AP News] Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy
-- [12-19 13:28] [AP News] NHL Scores, News & Stats | Latest NHL News
-- [12-19 13:12] [AP News] Judges grant new restraining orders, restoring eligibility for LSU's Clark and Mizzou's Mitchell
-- [12-19 12:46] [AP News] Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson
-- [12-19 12:41] [AP News] - AP News
-  AP News
-- [12-19 12:40] [AP News] - AP News
-  AP News
-- [12-19 12:23] [AP News] Broken water main causes large sinkhole in Brooklyn, leading to building evacuations
-- [12-19 12:09] [AP News] - AP News
-  AP News
-- [12-19 11:59] [AP News] Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido
-- [12-19 11:54] [AP News] MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed
-- [12-19 11:25] [AP News] - AP News
-  AP News
-- [12-19 10:44] [AP News] Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times
-- [12-19 10:31] [AP News] Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay
-- [12-19 10:30] [AP News] Judge dubious of timing of Dec. 31 commission hearing on Trump’s DC projects
-- [12-19 10:05] [AP News] Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal
-- [12-19 09:51] [AP News] Driver who killed woman in road rage encounter called 911 after firing gun, San Francisco police say
-- [12-19 09:42] [AP News] Rubio determines Somali refugees without permanent residence can be deported
-- [12-19 08:42] [AP News] UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon
-- [12-19 08:32] [AP News] 2 Michigan deputies shot, critically wounded while making welfare check at home
-- [12-19 08:29] [AP News] College football postseason kicks off during a week filled with off-field drama and chaos
-- [12-19 08:18] [AP News] - AP News
-  AP News
+- [12-19 21:36] [AP News] Heavy snow and fog on World Cup ski circuit cancels a women's super-G and men's downhill
 
 ## Reuters (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-19 22:33] [Reuters] Republican-led state becomes first to sue DOJ over Epstein after Trump veto override
-- [12-19 22:26] [Reuters] Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania
-- [12-19 22:24] [Reuters] Grief and anger mount as death toll rises to 50 in India mine blast
-- [12-19 22:12] [Reuters] Romanian president blames Russia for drone strikes on ships in the Black Sea
-- [12-19 21:52] [Reuters] Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest
-- [12-19 21:29] [Reuters] Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO
-- [12-19 21:10] [Reuters] China cancels premiere, early screenings of "Dune: Part Three" over reported Dalai Lama link
-- [12-19 20:57] [Reuters] EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says
-- [12-19 20:39] [Reuters] French cities ramp up defences on concern new unrest could disrupt Christmas shopping
-- [12-19 20:15] [Reuters] Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls
-- [12-19 19:53] [Reuters] Fire at Safran's aerospace plant in eastern France is under control, authorities say
-- [12-19 19:02] [Reuters] Australian retailers Kmart, Aldi disclose cyberattacks
-- [12-19 18:17] [Reuters] US Treasury lifts sanctions on six companies and nine tankers
-- [12-19 18:00] [Reuters] Young people fear AI is taking their jobs. Mounting evidence suggests they're right
-- [12-19 17:52] [Reuters] Cambridge University chancellor steps back from duties over 'serious misconduct' allegations
-- [12-19 17:36] [Reuters] Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say
-- [12-19 17:27] [Reuters] India watchdog proposes social media curbs, not ban, for children
-- [12-19 16:21] [Reuters] China summons city officials over alleged sale of sick pig meat
-- [12-19 15:27] [Reuters] Trump administration moves to send Israel $7 billion in arms, NY Times reports
-- [12-19 14:28] [Reuters] Trump presses South Korea on trade gap, troop costs at summit
-- [12-19 14:19] [Reuters] Anthropic expands Claude safeguards on AI research
-- [12-19 14:18] [Reuters] FAA officials push for AI to take some air traffic control duties, NYT reports
-- [12-19 12:52] [Reuters] Rubio lays groundwork to deport Somali refugees from US
-- [12-19 11:34] [Reuters] FAA imposes ground stop at Los Angeles airport over radar outage
-- [12-19 11:15] [Reuters] 'Offered a job, not a war': Southeast Asians duped into Russia's fight
+- [12-20 07:01] [Reuters] Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent
+- [12-20 06:35] [Reuters] Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files
+- [12-20 06:13] [Reuters] Trump says he wants group probing alleged China interference to work longer
+- [12-20 06:10] [Reuters] Vance tests 2028 message with young conservatives after Republican midterm losses
+- [12-20 05:46] [Reuters] Brazil’s Raizen to tap Moelis, Citigroup to run sale of fuel distribution unit, sources say
+- [12-20 05:34] [Reuters] Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage
+- [12-20 05:23] [Reuters] PODCAST: Luigi Mangione, Rubio moves to deport Somali refugees and AI squeezes young workers
+- [12-20 05:21] [Reuters] US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports
+- [12-20 05:17] [Reuters] South Africa's Pretorius ruled out of England series with broken thumb
+- [12-20 05:12] [Reuters] Thunder G Ajay Mitchell (ACL, MCL) out for season
+- [12-20 05:01] [Reuters] Reuters
+- [12-20 04:47] [Reuters] Yemen's Houthis threaten Saudi ports after Ras Isa operation
+- [12-20 04:42] [Reuters] Mexican waterways choked with waste from booming tequila industry
+- [12-20 04:26] [Reuters] Police arrest hundreds as anti-government protests erupt across France amid Christmas rush
+- [12-20 04:06] [Reuters] GraniteShares Autocallable AMD ETF (DAU.OQ) | Stock Price & Latest News
+- [12-20 03:51] [Reuters] Costa Rica extradites suspected drug trafficking ringleader to US
+- [12-20 03:13] [Reuters] Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers
+- [12-20 03:11] [Reuters] Grief and anger mount as death toll rises to 50 in India mine blast
+- [12-20 03:02] [Reuters] Wake Forest hires Fresno State's Matt Entz as head coach
+- [12-20 02:47] [Reuters] Ohio Supreme Court upholds ban on gender-transition drugs for minors
+- [12-20 02:36] [Reuters] China cancels premiere, early screenings of "Dune: Part Three" over reported Dalai Lama link
+- [12-20 02:18] [Reuters] Aces' Wilson and Heat's Adebayo announce engagement and pregnancy
+- [12-20 02:12] [Reuters] India coal mine disaster prompts review of private mining contract, safety audits
+- [12-20 02:01] [Reuters] MLB no longer allowing special Pride Night uniforms
+- [12-20 01:38] [Reuters] Gaza’s new gunmen: Inside the Palestinian militias working for Israel
 
 ## NPR — Top
-- [12-19 20:58] These widows lost nearly everything. They want to ensure that never happens to others
+- [12-20 07:31] 'Pack your patience,' DOT says, as storms threaten holiday travel
+  Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.
+  https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast
+- [12-20 06:00] Rubio says Somali refugees are a 'threat,' moves to deport thousands
+  Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.
+  https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat
+- [12-19 20:58] As in-laws take their property, these widows have no time to mourn
   In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.
   https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya
 - [12-19 20:00] High fuel costs are eating into city budgets, which has a domino effect
@@ -93,23 +97,14 @@
 - [12-19 08:47] House ethics panel refers Rep. Cory Mills for criminal investigation
   The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.
   https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash
-- [12-19 00:53] Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts
-  The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.
-  https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts
-- [12-19 00:52] Is cheaper gasoline on the way? Congress votes to make E15 legal year-round
-  The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.
-  https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill
-- [12-19 00:26] In the fight over the Epstein files, Thomas Massie gets the last word over Trump
-  The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.
-  https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override
-- [12-18 23:15] Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk
-  A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.
-  https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk
-- [12-18 23:01] 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy
-  Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.
-  https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt
 
 ## NPR — Politics
+- [12-20 07:27] Tense moments at Turning Point USA's 'America Fest'
+  Tense moments for Vice President JD Vance when he spoke at Turning Point USA's annual America Fest conference, where thousands of young conservatives are meeting to discuss the future of the Republic…
+  https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest
+- [12-20 06:00] Rubio says Somali refugees are a 'threat,' moves to deport thousands
+  Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.
+  https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat
 - [12-19 21:37] Howard Lutnick had a rough week before Congress. What did his testimony reveal?
   Commerce Secretary Howard Lutnick did himself few favors before Congress this week. But what did we actually learn from his testimony?
   https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal
@@ -122,31 +117,43 @@
 - [12-19 08:07] The Nvidia scandal is coming for the Trump administration
   In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.
   https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration
-- [12-19 00:53] Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts
-  The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.
-  https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts
-- [12-19 00:52] Is cheaper gasoline on the way? Congress votes to make E15 legal year-round
-  The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.
-  https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill
-- [12-19 00:26] In the fight over the Epstein files, Thomas Massie gets the last word over Trump
-  The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.
-  https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override
-- [12-18 22:03] The organization Charlie Kirk founded looks to a post-Trump future
-  An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.
-  https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future
-- [12-18 21:24] Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing
-  Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.
-  https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony
-- [12-18 19:00] Large states say they won't enforce the federal hemp THC ban. How will that work?
-  The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.
-  https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce
 
 ## PBS NewsHour
+- [12-20 07:12] Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding
+  At least nine people died on Friday in San Vicente, on the coast in the western province of Manabi, after hours of continuous rainfall, overflowing streams and a flash flood. Three people died in the…
+  https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding
+- [12-20 05:51] WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix
+  The raucous greeting for Vance, which included competing chants from his supporters and frequent interruptions from dissidents, was a sign of the deep divisions on the right as he contemplates runnin…
+  https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix
+- [12-20 05:35] Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office
+  Netanyahu, who led Israel's most nationalistic government ever, addressed the protest by livestream from a nearby location after originally saying he would attend in person. He encouraged the crowd t…
+  https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office
+- [12-20 05:08] The last Saturday before Christmas means it's time for millions of people to go shopping
+  The retail industry calls it "Super Saturday," and it's likely to be the nation's second-busiest day of the holiday shopping season after Black Friday, according to Sensormatic Solutions, which track…
+  https://www.pbs.org/newshour/economy/the-last-saturday-before-christmas-means-its-time-for-millions-of-people-to-go-shopping
+- [12-20 04:47] What parents should know about the federal school choice tax credit taking effect in 2027
+  The administration has called the Education Freedom Tax Credit initiative "America's first nationwide school choice program." But state governors are largely split along party lines on the controvers…
+  https://www.pbs.org/newshour/education/what-parents-should-know-about-the-federal-school-choice-tax-credit-taking-effect-in-2027
+- [12-20 04:06] Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.
+  Forecasters are warning travelers to monitor the potential impact in the coming days, as the massive storm system still carries some uncertainty around the timing and magnitude of rainfall or snowfal…
+  https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s
+- [12-20 02:26] Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops
+  Since Trump signed an emergency order in 2025, National Guard troops have become a highly visible reminder of the Republican president's outsize influence on a Democratic-run city that has limited se…
+  https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops
+- [12-20 02:04] WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response
+  Speaking upon arrival in the eastern Congolese city of Bunia, Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health workers can reach affected…
+  https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response
+- [12-20 01:52] Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times
+  Sitting in his Oklahoma City apartment with his wife Friday, a day after a judge ruled he will remain free, Glossip could hardly believe that life was behind him.
+  https://www.pbs.org/newshour/nation/richard-glossip-says-he-was-called-the-cat-man-of-death-row-after-avoiding-execution-9-times
+- [12-20 01:24] Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects
+  A federal judge pressed a Trump administration lawyer Friday over a meeting of a key panel set to approve several of the president's projects in Washington, D.C., expressing skepticism over the admin…
+  https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects
 - [12-19 09:31] Somali refugees without permanent residence can be deported, Rubio determines
   The State Department said Rubio made the decision Friday and it would allow the Department of Homeland Security to begin removal proceedings of all Somali refugees who have not become lawful permanen…
   https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines
 - [12-19 09:13] U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela
-  A Manhattan federal court jury returned the guilty verdict Friday against U.S. Special Forces soldier Gannon Ken Van Dyke. It acquitted him of four other charges, including allegations that he used m…
+  A Manhattan federal court jury returned the guilty verdict Friday against U.S. Special Forces soldier Gannon Ken Van Dyke. It acquitted him of four other charges involving allegations that he used mi…
   https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela
 - [12-19 09:07] Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice
   Some AI-powered talking toys have landed on the naughty lists of major U.S. retailers this holiday season for veering into sexually explicit topics, offering dangerous suggestions and potentially har…
@@ -157,50 +164,23 @@
 - [12-19 08:50] Congo races to contain Ebola as outbreak nears city of 17 million
   The Democratic Republic of the Congo is in the grip of the second-largest Ebola outbreak on record, with more than 13,000 confirmed cases, over 6,500 deaths and no approved vaccine for the rare strai…
   https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million
-- [12-19 08:45] What's in the Protect College Sports Act and how it could transform the NCAA
-  College football's playoffs are underway, but another battle is brewing off the field. As soon as this weekend, the Senate could vote on the Protect College Sports Act. This sweeping bill would give…
-  https://www.pbs.org/newshour/show/whats-in-the-protect-college-sports-act-and-how-it-could-transform-the-ncaa
-- [12-19 08:42] As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?
-  In recent weeks, Trump administration officials have ramped up their rhetoric and actions against Cuba's leaders, leading analysts to wonder whether a military action could be launched over the Chris…
-  https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade
-- [12-19 08:40] Poland prepares for possible battle with Russia on NATO's eastern flank
-  Last month, three Russian cruise missiles crashed inside Poland, putting Polish forces on heightened alert. Warsaw is now pressing Washington for a permanent U.S. military base as Russia continues it…
-  https://www.pbs.org/newshour/show/poland-prepares-for-possible-battle-with-russia-on-natos-eastern-flank
-- [12-19 08:35] Brooks and Capehart the political consequences of Trump's Epstein files veto
-  David Brooks of The Atlantic and Jonathan Capehart of MS NOW join Amna Nawaz to discuss the week in politics, including President Trump's veto of the second Epstein files bill, Commerce Secretary How…
-  https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto
-- [12-19 08:30] The standout movies of 2026, selected by two leading film critics
-  The holidays are a great time to catch up on the year's best films, whether streaming at home or heading to the theater. To highlight some of the best movies of the year, Jeffrey Brown sat down with…
-  https://www.pbs.org/newshour/show/the-standout-movies-of-2026-selected-by-two-leading-film-critics
-- [12-19 08:07] Peak darkness arrives with the winter solstice on Monday, but it gets brighter from there
-  There's still plenty of cold in store for the coming winter, but at least it will start getting brighter soon.
-  https://www.pbs.org/newshour/science/peak-darkness-arrives-with-the-winter-solstice-on-monday-but-it-gets-brighter-from-there
-- [12-19 07:43] Arkansas Supreme Court chief justice challenges suspension over bar exam scandal
-  The chief justice of the Arkansas Supreme Court has challenged her suspension from the bench following a grade tampering scandal that elevated bar exam scores of dozens of aspiring attorneys.
-  https://www.pbs.org/newshour/politics/arkansas-supreme-court-chief-justice-challenges-suspension-over-bar-exam-scandal
-- [12-19 07:33] Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached
-  President Donald Trump said Friday during a meeting with South Korean President Lee Jae Myung that he could pull U.S. troops from the Korean Peninsula unless Seoul reaches a deal with his administrat…
-  https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached
-- [12-19 06:34] Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO
-  Luigi Mangione was sentenced to more than 35 years in prison on Friday for fatally stalking UnitedHealthcare CEO Brian Thompson, whose family tearfully told the court he wasn't a symbol of corporate…
-  https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo
-- [12-19 06:17] House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress
-  It's an ambitious undertaking for the Democrats, who swept to power after the blowout midterm elections and won a 260-seat House majority, one of the biggest for either party in more than 30 years.
-  https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress
 
 ## ABC News — Top
-- [12-19 22:43] 3 arrested, 1 sought in connection with fatal shooting of teen camping with friends
-  Three people have been arrested and one is being sought in connection with the fatal shooting of a teenager who was struck by gunfire while camping in Florida last month.
+- [12-20 05:57] Woman who went missing ahead of family cruise found dead in retention pond
+  Nancy Keck, 76, was found dead inside her vehicle in a retention pond near Lake Monroe on Friday, days after she was last seen, police said.
+  https://abcnews.com/US/woman-missing-ahead-family-cruise-found-dead-florida/story?id=139064944
+- [12-20 03:02] Romanian president blames Russia for drone attacks on 3 ships in Black Sea
+  There were drone attacks on three commercial vessels in the Black Sea.
+  https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914
+- [12-20 02:45] 4 arrested in connection with fatal shooting of teen camping with friends
+  The victim, 19-year-old Carey Washington "Wash" Vinson, was camping with friends when he was struck by gunfire near the Blackwater River in Florida.
   https://abcnews.com/US/3-arrested1-sought-connection-fatal-shooting-teen-camping/story?id=139054581
-- [12-19 22:41] Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO
-  After admitting to stalking and killing UnitedHealthcare CEO Brian Thompson, Luigi Mangione will learn on Friday whether he could spend the rest of his life in prison.
-  https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090
-- [12-19 13:51] Pentagon ramps up military planning for potential operation targeting Cuba: Officials
-  High-level Pentagon officials held a meeting this week to review and update plans related to a potential military operation targeting Cuba, two U.S. officials said.
-  https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930
-- [12-19 13:30] WATCH: Holiday travel tips for flying and driving during the busiest season in 20 years
-  With air travel expected to be the busiest in 20 years, travel expert Colleen Kelly shares tips for flying, packing a carry-on kit, handling delays and navigating the roads this holiday season.
-  https://abcnews.com/video/139052658/
+- [12-20 01:32] WATCH: DOT expects busiest holiday air travel season in 20 years
+  Travelers should be prepared to deal with messy winter weather, which can lead to delays or cancelations.
+  https://abcnews.com/video/139061427/
+- [12-20 00:43] WATCH: Toys you can still order in time for Christmas
+  Lifestyle and parenting expert Amanda Mushro shares some great toys you can still order in time for Christmas.
+  https://abcnews.com/video/139059735/
 - [12-19 11:13] WATCH: Sinkhole triggers emergency evacuations in Brooklyn
   In New York City, a massive sinkhole opened up in Brooklyn's Sunset Park neighborhood in the middle of the night – triggering emergency evacuations.
   https://abcnews.com/video/139049516/
@@ -231,56 +211,53 @@
 - [12-19 01:46] WATCH: Music teacher gets life-changing Grammys surprise
   Dr. Justin Antos is the latest recipient of the Grammy Museum's Music Educator Award, which honors a current teacher each year.
   https://abcnews.com/video/139034775/
-- [12-19 01:46] WATCH: Soccer star Erling Haaland goes undercover as Santa
-  Haaland dressed up as Santa Claus and visited the biggest mall in Manchester, England, handing out Christmas gifts. See the reactions from children as they realize Santa is actually a World Cup star.
-  https://abcnews.com/video/139032794/
 
 ## CBS News — Latest
-- [12-20 09:00] The Missing Fiancée | Post Mortem
-  "48 Hours" correspondents Anne-Marie Green and Natalie Morales discuss the case of Laura Costa, who went missing while on vacation with her fiancé, Luis Akay. Police discovered surveillance footage t…
-  https://www.cbsnews.com/video/121926-48-hours-post-mortem-episode-9/
-- [12-19 23:06] 19 migrants, including 9 children, dead in shipwreck off Italian island
-  Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.
-  https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/
-- [12-19 22:18] Trump vetoes Epstein files bill minutes before midnight deadline
-  Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.
-  https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/
-- [12-19 22:16] Blanche says DOJ will challenge new Epstein files law in court
-  The Justice Department plans to mount legal challenges against a new law aimed at forcing the release of more Epstein files, Attorney General Todd Blanche said.
-  https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/
-- [12-19 22:00] Woman diagnosed with rare, painful condition after "weird" rash
-  Krista Sasek began experiencing strange symptoms in August 2025. It took months to learn why — and to make them stop.
-  https://www.cbsnews.com/news/adult-onset-stills-disease-cleveland-clinic-chronic-pain-autoimmune/
-- [12-19 21:24] "Dune" screening cancellations in China linked to Dalai Lama comments
-  The cancellations of the highly anticipated film were linked to a costume designer saying the Dalai Lama was an inspiration for a robe which appears on screen.
-  https://www.cbsnews.com/news/dune-part-three-china-cancelled-dalai-lama/
-- [12-19 13:29] Rubio says Somalis without permanent residence can be deported
-  Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may…
-  https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/
-- [12-19 13:22] Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing
-  Luigi Mangione was sentenced Friday to 35 years and five months in prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson.
-  https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/
-- [12-19 12:36] Mike Waltz says if U.S. decides to intervene in Cuba, its people "will be far better for it"
-  Incoming White House press secretary Mike Waltz said the Trump administration's plans for Cuba are "ultimately [Mr. Trump's] choice," but pointed to the operation to remove Nicolas Maduro from power…
-  https://www.cbsnews.com/video/mike-waltz-says-if-u-s-decides-to-intervene-in-cuba-its-people-will-be-far-better-for-it/
-- [12-19 12:32] Waltz: If U.S. intervenes in Cuba, its people "will be far better"
+- [12-20 07:20] Waltz: If U.S. intervenes in Cuba, its people "will be far better"
   Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said "it's not just military action," pointing to the charges against Raúl Castro.
   https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/
-- [12-19 11:14] 3 inmates on work detail rescue family from burning home
-  Three inmates were headed to a work detail in Russellville, Kentucky, when they saw heavy flames and smoke coming from a nearby home and jumped into action.
-  https://www.cbsnews.com/news/kentucky-inmates-rescue-family-burning-home/
-- [12-19 11:01] Why a kindergarten class sent a gingerbread man around the world
-  When Jerry the gingerbread man "escaped" from the play oven of a Missouri kindergarten class, the teacher made sure he got a trip around the world.
-  https://www.cbsnews.com/news/jerry-gingerbread-man-missouri-kindergarten-adventure-pilot-grove/
-- [12-19 10:42] Nvidia board offers Congress new details on why Huang was rehired
-  The Nvidia board of directors and its representative spoke with multiple Trump administration officials in the 11-day period between CEO Jensen Huang's resignation and reinstatement, the company conf…
-  https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/
-- [12-19 10:38] 3 arrests made in deadly campsite shooting
-  Three people have been arrested, and a fourth person is wanted, in connection with the fatal shooting​ of a 19-year-old college student last month at a campsite in the Florida Panhandle, sheriff's of…
+- [12-20 07:19] Republicans divided on Vance at Turning Point USA's AmericaFest
+  Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.
+  https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/
+- [12-20 07:18] Watch: Mike Waltz talks Trump administration's plans in Cuba
+  Ambassador to the United Nations Mike Waltz sat down with CBS News' Aaron MacLean on the "School of War" podcast to discuss the Trump administration's plans in Cuba amid reports that U.S. troops are…
+  https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/
+- [12-20 06:52] Diplomats sounded alarms before firm added to chip smuggling blacklist
+  The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of helping China…
+  https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/
+- [12-20 06:50] Potential cross-country storm threatens holiday travel ahead of Christmas
+  Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country
+  https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/
+- [12-20 04:26] 3 people rescued after U.S. strike on alleged drug boat near Colombia
+  The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.
+  https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/
+- [12-20 03:30] Pride Night uniforms no longer allowed, MLB commissioner memo says
+  In June, several Giants players added Bible verses to their rainbow-themed caps as San Francisco hosted its annual game celebrating LGBTQ+ fans.
+  https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms/
+- [12-20 03:28] Rubio says Somalis without permanent residence can be deported
+  Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may…
+  https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/
+- [12-20 02:47] 4 arrests made in deadly campsite shooting
+  Four people have been arrested in connection with the fatal shooting​ of a 19-year-old college student last month at a campsite in the Florida Panhandle, sheriff's officials said.
   https://www.cbsnews.com/news/carey-vinson-florida-campsite-shooting-arrests/
-- [12-19 10:37] Recapping the movies, music and moments that shaped 2026
-  This year saw celebrity weddings and funerals, box-office obsessions and record-breaking hits. SiriusXM host Lamar Dawson joins CBS News to break it all down.
-  https://www.cbsnews.com/video/recapping-the-movies-music-and-moments-that-shaped-2026/
+- [12-20 02:46] Woman diagnosed with rare, painful condition after "weird" rash
+  Krista Sasek began experiencing strange symptoms in August 2025. It took months to learn why — and to make them stop.
+  https://www.cbsnews.com/news/adult-onset-stills-disease-cleveland-clinic-chronic-pain-autoimmune/
+- [12-20 02:28] "48 Hours" show schedule
+  "48 Hours" uncovers the narrative behind true crime cases with unmatched reporting and suspense.
+  https://www.cbsnews.com/48-hours/episode-schedule/
+- [12-20 01:48] Mentalist Oz Pearlman talks new special, "Magic of the Mind"
+  Mentalist and magician Oz Pearlman is known for his ability to appear to read minds. Pearlman talks about his new special, "Magic of the Mind."
+  https://www.cbsnews.com/video/mentalist-oz-pearlman-talks-new-special-magic-of-the-mind/
+- [12-20 01:48] This NYC Indian restaurant won a Michelin star in its first year
+  NYC fine-dining Indian mainstay Junoon opened in 2010 and earned a Michelin star within its first year. Chef Akshay Bhardwaj looks back on Junoon's history and reflects on his own journey.
+  https://www.cbsnews.com/video/this-nyc-indian-restaurant-won-a-michelin-star-in-its-first-year/
+- [12-20 01:41] Saturday Sessions: Kat Edmonson performs "It's Snowing"
+  Kat Edmonson's hit jazz albums and airy vocals have earned her awards and renown. Her album "Have Your Merry Christmas With Me" is a heartfelt, cozy soundtrack to the holiday season. Here's Kat Edmon…
+  https://www.cbsnews.com/video/saturday-sessions-kat-edmonson-performs-its-snowing/
+- [12-20 01:40] Saturday Sessions: Kat Edmonson sings "Have Your Merry Christmas With Me"
+  Kat Edmonson's hit jazz albums and airy vocals have earned her awards and renown. Her album "Have Your Merry Christmas With Me" is a heartfelt, cozy soundtrack to the holiday season. Here's Kat Edmon…
+  https://www.cbsnews.com/video/saturday-sessions-kat-edmonson-sings-have-your-merry-christmas-with-me/
 
 ## NPR — Business
 - [12-19 21:37] Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing
@@ -289,14 +266,17 @@
 - [12-19 21:37] Consumer expert Katie Thomas on what holiday spending says about the economy
   NPR's Alina Selyukh talks with Katie Thomas of the Kearney Consumer Institute about what spending during this holiday shopping season can tell us about the state of the economy.
   https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy
-- [12-19 00:52] Is cheaper gasoline on the way? Congress votes to make E15 legal year-round
-  The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.
-  https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill
-- [12-18 21:00] How does parental leave affect consumption habits?
-  How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.
-  https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits
 
 ## CNBC — Top
+- [12-20 03:19] From market rout to rally: How we navigated Wall Street's wild week in stocks
+  Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.
+  https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html
+- [12-20 00:30] You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it
+  Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.
+  https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html
+- [12-19 23:59] How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI
+  Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.
+  https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html
 - [12-19 23:30] Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table
   Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.
   https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html
@@ -312,9 +292,6 @@
 - [12-19 21:00] 'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus
   Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.
   https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html
-- [12-19 18:46] How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI
-  Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.
-  https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html
 - [12-19 15:00] Countries are racing to build small nuclear reactors. They disagree on who should pay
   Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.
   https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html
@@ -336,40 +313,40 @@
 - [12-19 06:38] Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing
   The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.
   https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html
-- [12-19 06:27] Micron offers year-end reassurance on AI buildout. But skepticism remains
-  Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.
-  https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html
-- [12-19 06:26] Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet
-  After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?
-  https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html
 
 ## CNBC — Economy/Finance
 - [12-19 02:50] Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend
   Disney's and Marvel's "Avengers: Doomsday" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.
   https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html
-- [12-19 00:57] Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound
-  Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.
-  https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html
-- [12-19 00:21] Airlines bet on the rich like never before to fuel profits for years to come
-  Airlines including United and Delta say premium travel is the key to steady profits in the future.
-  https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html
-- [12-18 22:22] Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel
-  Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.
-  https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html
 
 ## Cost of living (mortgage rates, gas prices, inflation — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-20 06:30] [Benzinga] Opendoor Stock Jumps in Short Squeeze as Mortgage Rates Fall and an Insider Buys: Will the Gains Hold?
+- [12-20 04:00] [NerdWallet] Today’s Refinance Mortgage Rates | Rates Chart
+- [12-20 02:42] [MyNewsLA.com] LA, Orange County Gas Prices Tick Up Slightly
+- [12-20 02:00] [www.yourvalley.net] Gas prices fall in the Valley, Cave Creek as holiday season arrives
+- [12-20 01:43] [Local 3 News] RAW: FILE- AAA: GAS PRICES FALL BEFORE HOLIDAY TRAVEL
+- [12-20 01:42] [MyNewsLA.com] Riverside County Gas Prices Increase, Back Over $5 a Gallon
+- [12-20 00:00] [Your Valley] Find the cheapest gas prices in Queen Creek
+- [12-19 23:08] [StockInvest.us] KB Home Earnings Preview: Can Orders Recover While Mortgage Rates Stay Above 7%?
+- [12-19 22:56] [Motor1.com] As Gas Prices Climb, Hybrid Sales Are Booming
 - [12-19 20:23] [Anadolu Ajansı] Spot market natural gas prices for Friday, Dec. 18
-- [12-19 19:00] [Bay to Bay News] Gas prices still tumbling in Delaware
-- [12-19 17:07] [The Lewiston Tribune] Lewiston gas prices dip below $3 per gallon
-- [12-19 13:30] [KPTV] Oregon gas prices lower ahead of holiday travel week
-- [12-19 13:16] [Fox 10 News] Gas and diesel prices drop in Alabama as red-dyed diesel use is extended
-- [12-19 12:38] [Coinbase] US gas prices tomorrow | Prediction Markets
-- [12-19 11:23] [Yahoo Finance] Freddie Mac Stock Gets A Lift As Mortgage Rates Hit A One Month Low
-- [12-19 10:36] [WDAM-TV] Church offering $1 off gas prices at 5 Hub City locations Saturday
-- [12-19 09:54] [WDAM-TV] Church offering $1 off gas prices at 5 Hub City locations Saturday
-- [12-19 08:59] [12newsnow.com] Gas Prices Drop Across Beaumont-Port Arthur Area Ahead of Christmas
 
 ## BBC — World
+- [12-20 05:38] First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'
+  Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
+  https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss
+- [12-20 04:12] Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel
+  The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.
+  https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss
+- [12-20 04:07] Anglo American copper mine in Chile ordered to suspend operations after spill
+  Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.
+  https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss
+- [12-20 02:22] Romania accuses Russia of attacking three cargo ships in Nato country's waters
+  Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+  https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss
+- [12-20 00:59] Ukraine says it has identified suspect in Kyiv car bomb that killed senior general
+  Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.
+  https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss
 - [12-19 22:01] Sydney to host William's environmental Earthshot Prize in 2027
   The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
   https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss
@@ -388,72 +365,61 @@
 - [12-19 12:33] Release of new Epstein files faces uncertain path even with new law, legal experts say
   The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
   https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss
-- [12-19 12:10] Japan approves major defence spending boost in response to 'strong sense of crisis'
-  The plan said China was Japan's "greatest strategic challenge", prompting Beijing to accuse Tokyo of threatening regional peace.
-  https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss
 - [12-19 10:58] How Tulum's 'barefoot-luxury' tourism boom went bust
   Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.
   https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss
 - [12-19 10:13] I make unsettling, spiky outfits out of the tools I used as a child labourer
   Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
   https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss
-- [12-19 09:33] 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony
-  The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.
-  https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss
 - [12-19 09:28] 'I feel like a beggar' - the financial burden cancer patients face in Kenya
   A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.
   https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss
 - [12-19 09:16] Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
   Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
   https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss
-- [12-19 09:12] US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal
-  Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.
-  https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss
-- [12-19 09:01] A little boy's thank you letter takes this Indian film to Oscars
-  The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.
-  https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss
-- [12-19 08:54] Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
-  Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
-  https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss
 
 ## Al Jazeera
-- [12-19 23:28] Mahjong revival: Why young Americans are trading phones for tiles
-  Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.
-  https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss
-- [12-19 23:07] Russian strike kills a child in Ukraine’s Zaporizhzhia
-  https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss
-- [12-19 22:41] Nepal, Syria press Israel for accountability over peacekeepers’ deaths
-  Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.
-  https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss
-- [12-19 22:33] Is Israel funding five Palestinian armed groups accused of Gaza war crimes?
-  Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.
-  https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss
-- [12-19 22:29] Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?
-  The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.
-  https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss
-- [12-19 22:26] France deploys police nationwide ahead of cost-of-living protests
-  Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.
-  https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss
-- [12-19 22:21] Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia
-  Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.
-  https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss
-- [12-19 21:58] Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting
-  South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.
-  https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss
-- [12-19 21:35] Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US
-  Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.
-  https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss
-- [12-19 21:27] Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers
-  Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.
-  https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss
-- [12-19 21:10] Displaced Iraqis return home as Kataib Hezbollah withdraws
-  Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Nasr in central Iraq.
-  https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss
-- [12-19 20:55] Mourinho rules out Endrick exit from Real Madrid amid game time concerns
-  Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.
-  https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss
+- [12-20 07:11] Arsenal vs Manchester United: Premier League – teams, prediction, lineups
+  Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.
+  https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss
+- [12-20 07:00] Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests
+  Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.
+  https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss
+- [12-20 06:53] Police fire tear gas as anti-government protests sweep France
+  Police fired tear gas and arrested hundreds as anti-government protests swept across France.
+  https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss
+- [12-20 06:10] Three survivors rescued after US boat strike in Pacific
+  Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.
+  https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss
+- [12-20 05:56] Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise
+  Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.
+  https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss
+- [12-20 05:52] Israel imposes sweeping movement restrictions across West Bank
+  Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.
+  https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss
+- [12-20 05:24] Spain’s rail operator hit by cyberattack, compromising personal data
+  Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.
+  https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss
+- [12-20 05:02] Houthis claim strikes on Saudi power stations, urge port evacuations
+  Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.
+  https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss
+- [12-20 05:00] Spotify Wrapped: How much does it know about you?
+  How Spotify Wrapped turned personal listening data into a global marketing phenomenon.
+  https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss
+- [12-20 04:53] Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace
+  Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.
+  https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss
+- [12-20 04:52] Why does London say Wallahi?
+  Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.
+  https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss
+- [12-20 04:33] Why Nigeria’s battleground state is split ahead of January elections
+  Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.
+  https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss
 
 ## Just Security
+- [12-19 14:01] Timeline of Boat Strikes and Related Actions
+  A timeline that chronicles major events in the Trump administration’s campaign of lethal strikes against suspected drug traffickers in the Caribbean and Eastern Pacific. The post Timeline of Boat Str…
+  https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions
 - [12-19 00:00] OLC’s Unconvincing Effort to Facilitate the Unlawful Exclusion of Millions of Foreign U.S. Residents from the Census Count
   An expert examines the recent OLC memo on whether the executive branch is required to count undocumented foreign nationals in the census. The post OLC’s Unconvincing Effort to Facilitate the Unlawful…
   https://www.justsecurity.org/179802/olc-unlawful-exclusion-foreign-residents-census/?utm_source=rss&utm_medium=rss&utm_campaign=olc-unlawful-exclusion-foreign-residents-census
@@ -466,11 +432,20 @@
 - [12-18 22:23] Early Edition: December 18, 2026
   Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: IRAN WAR The USS George H.W. Bush’s deploy…
   https://www.justsecurity.org/179779/early-edition-december-18-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-18-2026
-- [12-18 14:01] Timeline of Boat Strikes and Related Actions
-  A timeline that chronicles major events in the Trump administration’s campaign of lethal strikes against suspected drug traffickers in the Caribbean and Eastern Pacific. The post Timeline of Boat Str…
-  https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions
 
 ## The Verge
+- [12-20 03:42] Our favorite Installer things of 2026
+  Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Install…
+  https://www.theverge.com/tech/1059462/best-things-installer-2026
+- [12-20 03:00] These are our favorite on-sale gifts you can still grab ahead of Christmas
+  With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorit…
+  https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026
+- [12-20 00:22] The Verge’s 2026 holiday gift guide for kids
+  Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a…
+  https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026
+- [12-19 14:56] The year AI got better, and the backlash got worse
+  Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went…
+  https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
 - [12-19 09:45] Of course AI can’t make GTA VI
   The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in th…
   https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
@@ -489,20 +464,11 @@
 - [12-19 05:18] Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday
   Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until Dec…
   https://www.theverge.com/games/1059335/vampire-survivors-party-poncle
-- [12-19 04:59] Our favorite Installer things of 2026
-  Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Install…
-  https://www.theverge.com/tech/1059462/best-things-installer-2026
-- [12-19 03:26] The Snap Specs are a disaster
-  In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy th…
-  https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses
-- [12-19 00:42] Amazon’s latest streaming sticks are over 50 percent off right now
-  If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest…
-  https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
-- [12-19 00:22] 007 First Light is getting a sequel
-  Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-…
-  https://www.theverge.com/entertainment/1059072/007-first-light-sequel
 
 ## Ars Technica
+- [12-20 06:46] Review: With Dune Part III, we have a sci-fi trilogy for the ages
+  The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc
+  https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/
 - [12-19 21:15] Trump aims to cement lax methane rules for oil and gas
   The administration hopes to end a long battle over emissions from oilfield infrastructure.
   https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/
@@ -536,11 +502,23 @@
 - [12-19 02:23] A new era of meaner, stealthier payment card skimming attacks is dawning
   A raft of reports document that more than 100 sites have been infected in recent weeks.
   https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/
-- [12-19 02:00] Anthropic wants to solve biology. It needs scientists’ help.
-  A new program offers up to $100 million to pursue biology conjectures generated by Claude.
-  https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
 
 ## TechCrunch
+- [12-20 06:26] Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban
+  NYC passed a separate ban on December 12.
+  https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/
+- [12-20 05:43] FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’
+  An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
+  https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
+- [12-20 05:05] Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
+  Anthropic said, "We expect this approach to be unpopular."
+  https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+- [12-20 03:00] The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free
+  For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.
+  https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/
+- [12-20 02:23] The best gadgets to make traveling easier this holiday season
+  Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.
+  https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/
 - [12-19 11:45] Cybersecurity leaders are not alright
   A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to…
   https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/
@@ -562,12 +540,6 @@
 - [12-19 04:29] TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt
   In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.
   https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/
-- [12-19 02:04] AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’
-  The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.
-  https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/
-- [12-19 01:00] OpenAI adds live video chat to ChatGPT
-  This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.
-  https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
 
 ## ScienceDaily — Science
 - [12-19 13:11] Honeybee semen contains a secret weapon against a deadly parasite
@@ -638,81 +610,90 @@
 (새 글 없음)
 
 ## NPR — Health
-- [12-19 20:58] These widows lost nearly everything. They want to ensure that never happens to others
+- [12-20 07:27] California bans quartz countertop fabrication
+  California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that…
+  https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication
+- [12-20 07:27] AI toys and why child development experts are concerned about them
+  There's a slew of new AI companion toys on the market. Some experts warn parents to think twice before buying them for their kids.
+  https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them
+- [12-19 20:58] As in-laws take their property, these widows have no time to mourn
   In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.
   https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya
-- [12-18 19:00] Measles, AI and robots, unspent HIV money: Our top global health stories of 2026
-  Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.
-  https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026
-- [12-18 18:10] How to manage stress over the holidays?
-  The holiday season can bring joy, and stress. Two psychologists offer advice for how to weather this time of the year.
-  https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress-over-the-holidays
 
 ## CBS Sports — Top
-- [12-19 23:27] Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami-Texas Tech, Bears-Bills, Seahawks-Eagles on Saturday
-  New Kalshi users can get a $55 bonus after making $25+ in trades on Saturday's college football and NFL games
-  https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-miami-texas-tech-bears-bills-seahawks-eagles-saturday/
-- [12-19 23:25] Use FanDuel promo code to get $150 bonus bets for College Football Playoff, Bills-Bears, NFL on Saturday
-  Sign up to wager on a huge Saturday sports slate with the latest FanDuel promo code to get your bonus bets
-  https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-college-football-playoff-bills-bears-nfl-saturday/
-- [12-19 23:23] Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction
-  After a distracting week of court battles, the Hurricanes and Red Raiders will get a chance to settle their College Football Playoff first-round game on the field
-  https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/
-- [12-19 23:22] Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash
-  The Hurricanes and Red Raiders close out the first round Saturday night, with quarterback issues in Lubbock taking center stage
-  https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/
-- [12-19 23:22] Where to watch Iowa vs. Tennessee: College Football Playoff first round live stream, TV, kickoff, predict
-  The Hawkeyes are heading to the road to face the Volunteers in their first CFP game
-  https://www.cbssports.com/college-football/news/iowa-tennessee-prediction-pick-odds-spread-hawkeyes-volunteers-cfp/
-- [12-19 23:21] Tennessee vs. Iowa prediction, pick, odds, spread: Two defensive-minded teams meet in first-round CFP clash
-  Tennessee and Iowa bring two of college football's best defenses to the first round of the College Football Playoff on Saturday
-  https://www.cbssports.com/college-football/news/tennessee-iowa-prediction-picks-cfp-first-round-2026/
-- [12-19 23:15] All-in-one CBS Sports Classic preview: Keys, X-Factors, early grades for Kansas-Ohio State, Kentucky-UNC
-  A blue blood showdown between surging Kentucky and North Carolina headlines Saturday's CBS Sports Classic, featuring an appetizer of potential No. 1 pick Tyran Stokes and Kansas vs. Ohio State.
-  https://www.cbssports.com/college-basketball/news/cbs-sports-classic-preview-kansas-ohio-state-kentucky-north-carolina-tyran-stokes/
-- [12-19 23:11] Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model
+- [12-20 07:30] Mikel Arteta on 'delaying' the start of his Arsenal tenure and why he 'feels great to continue' with champions
+  The Arsenal boss reflects on his time with the Gunners as the seventh anniversary of hiring approaches
+  https://www.cbssports.com/soccer/news/mikel-arteta-on-delaying-the-start-of-his-arsenal-tenure-and-why-he-feels-great-to-continue-with-champions/
+- [12-20 07:28] Bills vs. Bears odds, picks, spread, line: 2026 NFL Week 15 Saturday predictions by expert on 22-12 roll
+  Mike Tierney reveals his picks for Chicago Bears vs. Buffalo Bills in the 2026 Week 15 Saturday night matchup
+  https://www.cbssports.com/betting/news/bills-bears-odds-picks-spread-line-2026-nfl-week-15-saturday-expert-predictions-best-bets/
+- [12-20 06:53] What's next for Tennessee? Josh Heupel must reckon with costly decision, roll with George MacIntyre at QB
+  A gut-wrenching loss sends Tennessee into offseason mode with plenty of questions, but the quarterback shouldn't be one of them
+  https://www.cbssports.com/college-football/news/tennessee-josh-heupel-costly-decision-george-macintyre-qb/
+- [12-20 06:50] Michigan State vs. Gonzaga prediction, pick, odds, spread: Spartans meet Bulldogs in marquee matchup
+  The No. 4-ranked Spartans carry a six-game winning streak into Palm Springs, while an unranked Mark Few squad searches for a signature upset to turn around its season
+  https://www.cbssports.com/college-basketball/news/michigan-state-gonzaga-prediction-pick-odds-spread-acrisure/
+- [12-20 06:43] Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model
   SportsLine's model reveals its Buffalo vs. Chicago best bets for Saturday's matchup on CBS and Paramount+
-  https://www.cbssports.com/betting/news/bears-bills-prediction-odds-time-2026-week-15-nfl-saturday-picks-best-bets/
-- [12-19 23:07] Week 15 NFL odds, lines, totals, spreads for every game, including Bears-Bills, Seahawks-Eagles, more
-  Check out the latest Week 15 NFL odds, lines, and spreads for every matchup, including Eagles-Seahawks and Bills-Bears.
-  https://www.cbssports.com/betting/news/week-15-nfl-betting-lines-odds-spreads-totals/
-- [12-19 23:05] College football score predictions for CFP and bowls in 2026-27: Model backs Miami, Oregon
-  SportsLine's model has revealed its college football score predictions for every 2026-27 postseason game
-  https://www.cbssports.com/betting/news/college-football-score-predictions-picks-for-bowl-games-playoff-first-round-saturday-2026-27/
-- [12-19 22:59] Cowboys vs. Rams prediction, odds, time: 2026 Week 15 NFL picks from proven model
-  SportsLine's model reveals its Dallas Cowboys vs. Los Angeles Rams picks and NFL best bets
-  https://www.cbssports.com/betting/news/cowboys-rams-prediction-odds-time-2026-week-15-nfl-picks/
-- [12-19 22:55] NFL odds, picks: Brinson's Week 15 best bets, player props, anytime TD scorers for Sunday's matchups
-  CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 15
-  https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-week-15-best-bets-player-props-anytime-td-scorers-for-sundays-matchups/
+  https://www.cbssports.com/betting/news/bears-bills-prediction-odds-spread-game-time-2026-week-15-nfl-saturday-picks-best-bets/
+- [12-20 06:25] Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense
+  The Knicks have lost seven of 10 and may be willing to break up their championship core
+  https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/
+- [12-20 06:24] 2026 College Football Playoff bracket: Full schedule, scores for 12-team field with dates, times, locations
+  How the 11 games of the 12-team College Football Playoff are set up as the postseason begins
+  https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/
+- [12-20 06:21] College Football Playoff schedule: 12-team bracket, scores, games, kickoff times, locations for 2026-27 CFP
+  Breaking down the schedule for the 12-team College Football Playoff bracket
+  https://www.cbssports.com/college-football/news/college-football-playoff-schedule-scores-2026-27/
+- [12-20 06:20] Notre Dame vs. Iowa: Cotton Bowl preview, odds as Hawkeyes advance to face Fighting Irish in CFP quarterfinals
+  Iowa stunned Tennessee on the road in the first round to earn a shot at Notre Dame in the Cotton Bowl on New Year's Day
+  https://www.cbssports.com/college-football/news/notre-dame-iowa-cotton-bowl-2027-preview-odds-college-football-playoff/
+- [12-20 06:15] Kalshi promo code CBSSPORTS55: Claim $55 bonus for Seahawks-Eagles, Miami-Texas Tech, Bills-Bears on Saturday
+  New Kalshi users can get a $55 bonus after making $25+ in trades during Saturday's college football and NFL games
+  https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-seahawks-eagles-miami-texas-tech-bills-bears-on-saturday/
+- [12-20 06:11] 2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels
+  The full schedule for the 2026-27 college football bowl season
+  https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/
+- [12-20 06:05] Use DraftKings promo code to get $150 bonus bets for Bills-Bears, Miami-Texas Tech, Eagles-Seahawks, NFL
+  DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football and NFL betting on Saturday
+  https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bills-bears-miami-texas-tech-eagles-seahawks-nfl/
 
 ## CBS Sports — NFL
-- [12-19 23:27] Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami-Texas Tech, Bears-Bills, Seahawks-Eagles on Saturday
-  New Kalshi users can get a $55 bonus after making $25+ in trades on Saturday's college football and NFL games
-  https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-miami-texas-tech-bears-bills-seahawks-eagles-saturday/
-- [12-19 23:25] Use FanDuel promo code to get $150 bonus bets for College Football Playoff, Bills-Bears, NFL on Saturday
+- [12-20 06:15] Kalshi promo code CBSSPORTS55: Claim $55 bonus for Seahawks-Eagles, Miami-Texas Tech, Bills-Bears on Saturday
+  New Kalshi users can get a $55 bonus after making $25+ in trades during Saturday's college football and NFL games
+  https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-seahawks-eagles-miami-texas-tech-bills-bears-on-saturday/
+- [12-20 06:05] Use DraftKings promo code to get $150 bonus bets for Bills-Bears, Miami-Texas Tech, Eagles-Seahawks, NFL
+  DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football and NFL betting on Saturday
+  https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bills-bears-miami-texas-tech-eagles-seahawks-nfl/
+- [12-20 05:47] Use FanDuel promo code to get $150 bonus bets for College Football Playoff, Eagles-Seahawks, Bills-Bears
   Sign up to wager on a huge Saturday sports slate with the latest FanDuel promo code to get your bonus bets
-  https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-college-football-playoff-bills-bears-nfl-saturday/
-- [12-19 23:07] Week 15 NFL odds, lines, totals, spreads for every game, including Bears-Bills, Seahawks-Eagles, more
-  Check out the latest Week 15 NFL odds, lines, and spreads for every matchup, including Eagles-Seahawks and Bills-Bears.
-  https://www.cbssports.com/betting/news/week-15-nfl-betting-lines-odds-spreads-totals/
-- [12-19 22:55] NFL odds, picks: Brinson's Week 15 best bets, player props, anytime TD scorers for Sunday's matchups
-  CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 15
-  https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-week-15-best-bets-player-props-anytime-td-scorers-for-sundays-matchups/
-- [12-19 14:40] Week 15 ATS picks, best bets: Caleb Williams bests Josh Allen, Commanders keep rolling in NFC East
-  Jordan Dajani gives his picks for this week's slate, including who takes Bengals at Panthers
-  https://www.cbssports.com/nfl/news/nfl-week-15-picks-odds-best-bets-caleb-williams-josh-allen-commanders/
-- [12-19 14:39] Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs
-  Allen and Williams are as threatening with their legs as their arms, and Saturday's winner will take a step toward his first Super Bowl
-  https://www.cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs/
-- [12-19 14:36] Pick Six: Full NFL Week 15 picks, plus playoff clinch scenarios and 49ers-Chargers predictions for TNF
-  Here's everything you need to know about the NFL for Dec. 17
-  https://www.cbssports.com/nfl/news/pick-six-full-nfl-week-15-picks-playoff-clinch-scenarios-49ers-chargers-predictions-tnf/
-- [12-19 14:35] NFL Week 15 best bets: Lots of points in Bills-Bears, Joe Burrow goes off as Bengals grab back-to-back wins
-  Plus, picks for every game this week
-  https://www.cbssports.com/nfl/news/nfl-week-15-best-bets-bills-bears-joe-burrow-bengals/
+  https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-for-college-football-playoff-eagles-seahawks-bills-bears/
+- [12-20 05:10] Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts
+  SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today
+  https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-betting-lines-today-for-week-15-2026/
+- [12-20 04:49] Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft
+  Willis sat out the last five games due to a groin injury
+  https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/
+- [12-20 04:05] Agent's Take: The economic fallout of a potential Bucky Irving retirement
+  The fallout and potential retirement from the Bucky Irving situation could have financial implications for the Buccaneers going forward.
+  https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/
+- [12-20 03:45] Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense
+  Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action
+  https://www.cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense/
+- [12-20 03:42] Bears vs. Bills odds, NFL picks, prediction, start time: Use Polymarket promo code CBSSPORTS for $25 bonus
+  Get a $25 bonus with the Polymarket promo code CBSSPORTS for Bills vs. Bears on Saturday night
+  https://www.cbssports.com/prediction/news/bears-vs-bills-odds-nfl-picks-prediction-start-time-use-polymarket-promo-code-cbssports-for-25-bonus/
 
 ## CBS Sports — NBA
+- [12-20 06:25] Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense
+  The Knicks have lost seven of 10 and may be willing to break up their championship core
+  https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/
+- [12-20 05:27] Ajay Mitchell suffers season-ending knee injury: What's next for Thunder as team loses another key player
+  Mitchell tore the ACL and MCL in his left knee during the Thunder's loss to the Hornets Friday night
+  https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/
+- [12-20 04:10] Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo
+  Wilson, 30, is coming off her third consecutive MVP season
+  https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/
 - [12-19 06:13] Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury
   Indiana hoped to return to contention in the East with Haliburton back on the court, but things have not gone according to plan
   https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/
@@ -725,64 +706,58 @@
 - [12-19 03:57] 2027 NBA Mock Draft: Tyran Stokes maintains No. 1 spot, Illinois phenom Quentin Coleman jumps to No. 2
   One consistent about the 2027 NBA Draft has been Kansas star Tyran Stokes' place at the top. The money of college basketball and revamped lottery odds have made the rest of the draft tricky to project
   https://www.cbssports.com/nba/news/nba-mock-draft-2027-tyran-stokes-quentin-coleman-caleb-holt/
-- [12-19 01:05] NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley
-  We're just under two months from the deadline, but the trade market is already heating up
-  https://www.cbssports.com/nba/news/nba-rumors-joel-embiid-trade-cavaliers-donovan-mitchell-evan-mobley/
-- [12-19 00:28] What's next for Nuggets, Clippers after Aaron Gordon trade? Why several more deals could be on the horizon
-  Denver is in position to further reshape its roster around Nikola Jokić while the Clippers work to rebuild
-  https://www.cbssports.com/nba/news/nuggets-clippers-aaron-gordon-trade-whats-next/
-- [12-19 00:17] 2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 18
-  Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet
-  https://www.cbssports.com/betting/news/2026-nba-betting-promos-4000-bonuses-top-online-betting-apps-sportsbooks-december-18/
-- [12-18 22:46] College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured
-  Plus uncertainty around Kawhi Leonard and Bucky Irving
-  https://www.cbssports.com/college-football/news/college-football-playoff-picks-cfp-thomas-castellanos-texas-tech-49ers-chargers-tnf-mike-evans-injury/
 
 ## CBS Sports — NHL
 (새 글 없음)
 
 ## CBS Sports — MLB
-- [12-18 22:35] Baseball Hall of Fame: Why this could be Chase Utley's best chance to secure his plaque in Cooperstown
-  Utley has seen significant gains to 59.1% and this isn't a crowded ballot
-  https://www.cbssports.com/mlb/news/baseball-hall-of-fame-chase-utley-case/
+- [12-20 01:38] Japanese pitching sensation Shoki Oda signs with NPB's Yomiuri Giants despite strong interest from MLB teams
+  Oda, 18, is widely considered one of the top amateur pitchers in the world
+  https://www.cbssports.com/mlb/news/shoki-oda-mlb-japanese-pitching-phenom-npb-yomiuri-giants/
+- [12-20 01:25] MLB CBA negotiations timeline: Where everything stands as the lockout drags on
+  With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations
+  https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/
+- [12-20 00:35] MLB says teams can no longer wear Pride Night uniforms, citing 'needless, counterproductive controversy'
+  Teams can continue hosting Pride Night events, but without uniform alterations
+  https://www.cbssports.com/mlb/news/mlb-prohibits-pride-night-uniforms-controversy/
 
 ## Yahoo Sports
-- [12-19 23:32] [SB Nation] Arizona volleyball adds two Power 4 transfers
-  Melia Johnson and Taryn Kirsch announce their commitments to the Wildcats
-  https://sports.yahoo.com/college-sports/articles/arizona-volleyball-adds-two-power-143220163.html
-- [12-19 23:31] [Reading Eagle, Pa.] Berks basketball roundup (Dec. 18): Reading High loses first game; Hamburg girls win
-  Reading High is not afraid to play any team in the state, or the region for that matter. Friday night, the Red Knights ventured out of Berks County into Chester County to face perrenial District 1 po…
-  https://sports.yahoo.com/high-school-sports/articles/berks-basketball-roundup-dec-18-143100445.html
-- [12-19 23:30] [Vols Wire] Tennessee running back Justin Baker questionable for Iowa game
-  Tennessee sophomore running back Justin Baker is questionable for the Iowa game.
-  https://sports.yahoo.com/college-football/articles/tennessee-running-back-justin-baker-143017676.html
-- [12-19 23:30] [SB Nation] The 49ers have a kicking problem. Again.
-  Eddy Piñeiro is tied for the NFL lead in missed kicks, and Kyle Shanahan's patience could be wearing thin.
-  https://sports.yahoo.com/nfl/articles/49ers-kicking-problem-again-143000324.html
-- [12-19 23:30] [SB Nation] Liverpool vs. Tottenham Hotspur: game time, live blog, and how to watch online
-  Bubble, bubble, toil and trouble
-  https://sports.yahoo.com/soccer/articles/liverpool-vs-tottenham-hotspur-game-143000935.html
-- [12-19 23:30] [Detroit Hockey Now] The Daily: Red Wings Fall Back to Earth; Montembeault Makes First Start
-  The Detroit Red Wings dropped a 5-2 decision against the Philadelphia Flyers last night as the Flyers moved on to […]
-  https://sports.yahoo.com/nhl/articles/daily-red-wings-fall-back-143000830.html
-- [12-19 23:30] [SB Nation] New role for Padres’ Jake Cronenworth
-  His eighth season will look different.
-  https://sports.yahoo.com/mlb/articles/role-padres-jake-cronenworth-143000793.html
-- [12-19 23:30] [Yahoo Sports] Claim $3,100 in Sportsbook Bonuses for the College Football Playoffs and NFL Week 15
-  It's a smart bankroll strategy to take advantage of bonuses. Claim all of these sportsbook promos to unlock up to $3,100 in bonus incentives for the College Football Playoffs and NFL Week 15.
-  https://sports.yahoo.com/betting/promos/article/claim-3100-in-sportsbook-bonuses-for-the-college-football-playoffs-and-nfl-week-15-143000576.html
-- [12-19 23:30] [Get Italian Football News] Milan starlet Alpahdjo Cisse handed starting spot in Como clash
-  Milan rising star Alphadjo Cisse has been handed the starting spot in the clash against Como this evening in match-week 15 of the Serie A.La Gazzetta dello Sport reports that the 20 year-old will be…
-  https://sports.yahoo.com/soccer/articles/milan-starlet-alpahdjo-cisse-handed-143000860.html
-- [12-19 23:29] [BringMeTheSports] Back-to-back losses provide Wolves with reality check against Western Conference contenders
-  Minnesota probably needs its superstar in order to consistently beat the best teams in the Western Conference.
-  https://sports.yahoo.com/nba/articles/back-back-losses-wolves-reality-142922949.html
-- [12-19 23:28] [USA TODAY Sports] Quinn Ewers confirmed as Week 15 starter
-  Quinn Ewers to face Texans in Week 15
-  https://sports.yahoo.com/nfl/articles/quinn-ewers-confirmed-week-15-142812272.html
-- [12-19 23:28] [OneFootball] Premier League: Brentford humiliated at home by Newcastle
-  What a missed opportunity.Brentford had the chance to move provisionally into second place, pending Manchester City's match, with a win over Newcastle on Saturday. And the Bees got off to the perfect…
-  https://sports.yahoo.com/soccer/articles/premier-league-brentford-humiliated-home-142800966.html
+- [12-20 07:30] [Houston Chronicle] After 'good lesson' in loss, No. 3 UH looks to rediscover its strengths against Florida State
+  UH has a history of bouncing back well from losses under Kelvin Sampson. The Cougars say their first loss against LSU came with valuable lessons learned.
+  https://sports.yahoo.com/mens-college-basketball/articles/good-lesson-loss-no-3-223015687.html
+- [12-20 07:30] [Uncrowned] RAF 16 live results, round-by-round updates for tonight's Khamzat Chimaev vs. Rashad Evans card
+  Follow RAF 16 live results and match-by-match updates for the Khamzat Chimaev vs. Rashad Evans and Bo Nickal vs. Yoel Romero wrestling card on Saturday night in Uniondale, New York.
+  https://sports.yahoo.com/wrestling/live/raf-16-live-results-round-by-round-updates-for-tonights-khamzat-chimaev-vs-rashad-evans-card-223000177.html
+- [12-20 07:25] [OneFootball] 🤕Terrible news for Barça: Joan García may have a broken nose
+  Joan García had to leave the pitch in the 60th minute after suffering a broken nose following an accidental collision with the knee of Pau Cubarsí, who was attempting to clear a ball contested by Os.…
+  https://sports.yahoo.com/soccer/articles/terrible-news-bar-joan-garc-222500603.html
+- [12-20 07:21] [BBC] India's Kumar extends record return for Asian darts
+  India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the fina…
+  https://sports.yahoo.com/general/articles/greaves-last-woman-standing-chisnall-165532298.html
+- [12-20 07:20] [On3] Boise State vs. Texas: Live updates, score for CFP first round
+  Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin. That’s where Boise State will take on Texas in a first-round matchup at DKR-Texas Memorial Stadium as the CFP gets underw…
+  https://sports.yahoo.com/college-football/articles/boise-state-vs-texas-live-195948865.html
+- [12-20 07:20] [SB Nation] Anthony Cacace vs Nick Ball: Live blog, round-by-round and results
+  Anthony Cacace faces Nick Ball in Belfast!
+  https://sports.yahoo.com/boxing/articles/anthony-cacace-vs-nick-ball-080000737.html
+- [12-20 07:20] [Bears Wire] Bears vs. Bills live updates: Start time, TV channel for Week 15 game
+  The Chicago Bears are visiting the Buffalo Bills in an NFL Week 15 game. Follow live updates.
+  https://sports.yahoo.com/nfl/articles/bears-vs-bills-live-updates-222018415.html
+- [12-20 07:20] [SB Nation] Eagles vs. Seahawks live chat
+  The Eagles are back at home in Week 15.
+  https://sports.yahoo.com/nfl/articles/eagles-vs-seahawks-live-chat-210400012.html
+- [12-20 07:19] [The Tennessean] Arion Carter donations to cancer research for Tennessee football after CFP
+  Tennessee's Arion Carter will donate to cancer research for every tackle he makes. Here's how much he will donate after the CFP.
+  https://sports.yahoo.com/college-football/articles/arion-carter-donations-cancer-research-221957025.html
+- [12-20 07:19] [Knox News | The Knoxville News-Sentinel] Arion Carter donations to cancer research for Tennessee football after CFP
+  Tennessee's Arion Carter will donate to cancer research for every tackle he makes. Here's how much he will donate after the CFP.
+  https://sports.yahoo.com/college-football/articles/arion-carter-donations-cancer-research-221957854.html
+- [12-20 07:19] [Vols Wire] Tennessee vs. Iowa final stats in CFP first round
+  Final stats for the Tennessee-Iowa CFP first-round game at Neyland Stadium.
+  https://sports.yahoo.com/college-football/articles/tennessee-vs-iowa-final-stats-221951670.html
+- [12-20 07:19] [Sooners Wire] Michael Fasusi reportedly decides to return to Oklahoma
+  Michael Fasusi reportedly plans to stay at Oklahoma rather than enter the transfer portal.
+  https://sports.yahoo.com/college-football/articles/michael-fasusi-reportedly-decides-return-221932079.html
 
 ## ESPN — Top
 (못 읽음: ParseError: no element found: line 1, column 0)
@@ -800,6 +775,27 @@
 (못 읽음: ParseError: no element found: line 1, column 0)
 
 ## Variety
+- [12-20 07:00] Here’s Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online
+  This weekend, promoters Top Rank Boxing travels to California for unification title bout between two prime fighters. In the welterweight championships main event, American Devin Haney takes on Austra…
+  https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/
+- [12-20 05:39] Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’
+  While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was because of Robert…
+  https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/
+- [12-20 04:00] Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’
+  From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberlake’s buzzy new Apple TV docuseries, “Timberlake,” has been making waves since…
+  https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/
+- [12-20 03:30] How ‘Dune 3’ Used a Pig’s Head to Make Robert Pattinson’s Gross, Shape-Shifting Sounds as Scytale
+  In “Dune: Part Three,” Robert Pattinson plays Scytale, a shape-shifting assassin who conspires to overthrow Emperor Paul Atreides (Timothée Chalamet). He’s able to physically alter his appearance to…
+  https://variety.com/2026/artisans/news/dune-3-robert-pattinson-scytale-shape-shifting-pig-head-1236975917/
+- [12-20 02:47] ‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’
+  “Avengers: Doomsday” has earned a “B” CinemaScore, tying with “The Marvels,” “Eternals” and “Ant-Man and the Wasp: Quantumania” as the lowest-scoring Marvel film — and marking the first time an “Aven…
+  https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/
+- [12-20 02:00] Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’
+  Not many people can understand the whirlwind success that 27-year-old “Obsession” filmmaker Curry Barker is experiencing right now. But Chris Rock does — he was around the same age when he shot to st…
+  https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/
+- [12-20 01:39] Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record With $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’
+  The Avengers have assembled once again, and the result was a record-breaking opening day. “Avengers: Doomsday,” Marvel and Disney’s long-awaited blockbuster, took the top spot on Friday with $180 mil…
+  https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/
 - [12-19 18:52] ‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’
   Season 4 of “Jujutsu Kaisen” got a new trailer at Jump Festa, where Toho also showed the first footage from Madhouse’s “Ultimate Exorcist Kiyoshi” and gave fans their first listen to the cast of supe…
   https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/
@@ -809,61 +805,43 @@
 - [12-19 17:50] ‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled
   The China premiere of “Dune: Part Three,” which director Denis Villeneuve had been set to attend in Beijing on Dec. 21–22, has been canceled, a day after advance screenings were pulled across the cou…
   https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/
-- [12-19 16:52] ‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy
-  China’s film regulator has halted all promotion for “Dune: Part Three,” according to an industry source, after weekend advance screenings were canceled amid online speculation linking the move to cos…
-  https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/
-- [12-19 12:00] Miike Takashi, Sato Sakichi’s Amnesia Crime-Comedy ‘The Chain of Roses’ Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE)
-  Japanese filmmaker Miike Takashi (“Audition,” “13 Assassins”) takes a substantial acting role in Sato Sakichi’s “The Chain of Roses,” and he appears in a new promo clip that Variety is debuting exclu…
-  https://variety.com/2026/film/news/miike-takashi-sato-sakichi-chain-of-roses-sales-clip-1236977982/
-- [12-19 10:51] Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show
-  Skydance has expanded its partnership with Xbox to develop a movie based on the massively popular sci-fi shooter “Halo” and a TV series based on the sprawling fantasy game franchise “Warcraft,” the t…
-  https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/
-- [12-19 09:42] ‘The Watch: America’s Nuclear Mission’ Review: A Bracing Documentary Looks Behind the Curtain of America’s Nuclear Deterrence
-  If you don’t approach nuclear weapons with primal fear and awe, you’re probably not living in the real world. Yet it’s also true nuclear weapons, after so many decades, can seem mythological — darkly…
-  https://variety.com/2026/film/reviews/the-watch-americas-nuclear-mission-review-1236979339/
-- [12-19 08:11] Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’
-  Samuel L. Jackson gave rise to the birth of the Avengers on the big screen when he made his Marvel debut as S.H.I.E.L.D. director Nick Fury in the credits scene of 2008’s “Iron Man,” where his charac…
-  https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/
-- [12-19 08:03] SAG-AFTRA’s Top Spokesperson to Step Aside in February
-  Pam Greenwalt, the head of communications and marketing at SAG-AFTRA, will step aside in February after 20 years as the union’s lead spokesperson. Greenwalt will take on a consulting role, with the t…
-  https://variety.com/2026/film/news/sag-aftra-pam-greenwalt-spokesperson-step-aside-1236979394/
-- [12-19 07:24] ‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin
-  “Beef” creator Lee Sung Jin says plans for Season 3 are underway. While Season 2 of the Netflix series heads into the Golden Globes with five nominations — the most of any TV show — expect news regar…
-  https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/
 
 ## Deadline
+- [12-20 06:08] Willie Geist Says Goodbye To Joe & Mika In Final ‘Morning Joe’ Segment: “Twenty Years Is Not A Job, It’s A Life”
+  Willie Geist said goodbye to Morning Joe yesterday in a segment that saw his MS NOW colleagues, including, of course, Joe Scarborough and Mika Brzezinski gathering for the send-off. “Everything good…
+  https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070/
+- [12-20 05:14] ‘Boston Blue’ Creator Explains Casting Change As Amaury Nolasco Takes Role
+  Boston Blue creator Brandon Sonnier is explaining the show’s recasting of the Arturo Muñoz character earlier this month, chalking the move up to five years in prison. In an exclusive interview with U…
+  https://deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052/
+- [12-20 04:00] ‘Avengers: Doomsday’ $533M Global Cume Already Ahead Of ‘Force Awakens’ Opening; ‘Dune 3’ At $92M+ WW – Box Office Update
+  SATURDAY AM: ‘B’ CinemaScore? 84% Rotten Tomatoes audience score? It doesn’t matter because Dr. Doom is laughing all the way to the bank and fans around the world are rushing to see what happens as M…
+  https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/
+- [12-20 03:22] Broadway Shows Closing After The Holidays: Last Chance To See These Six Productions
+  The holiday season offers Broadway last-chancers the opportunity to grab a seat for one of the six shows closing immediately after the New Year’s weekend. More shows will be closing later in the mont…
+  https://deadline.com/2026/12/broadway-shows-closing-after-holidays-1237254971/
+- [12-20 02:30] Young Mazino & Christopher Eccleston Topline Sci-Fi Thriller ‘Starfish’
+  EXCLUSIVE: Emmy nominee Young Mazino (Beef, The Last Of Us) and International Emmy winner Christopher Eccleston (The Leftovers, Doctor Who) will topline independent science-fiction thriller Starfish,…
+  https://deadline.com/2026/12/young-mazino-christopher-eccleston-sci-fi-movie-starfish-1237254282/
+- [12-20 01:20] ‘Avengers: Doomsday’ Besting ‘Brand New Day’ With New All-Time $370M+ U.S. Opening Record, Lands ‘B’ CinemaScore; ‘Dune 3’ $80M-$85M
+  SATURDAY AM: As expected, Disney/Marvel Studio’s Avengers: Doomsday posted the biggest opening day ever at the domestic box office with $180M, which is pointing to a new all-time opening record in No…
+  https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/
+- [12-20 01:09] ‘Dune 3’ China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere & Press Are Canceled
+  UPDATE: Dune: Part Three Beijing premiere is no longer happening, and as a result the pic’s director Denis Villeneuve is no longer traveling to China for what was scheduled to be a bulk of press acti…
+  https://deadline.com/2026/12/dune-3-china-ban-1237254423/
+- [12-20 00:59] Sandra Bullock Rules: ‘While You Were Sleeping’ Is A Christmas Movie
+  Ghosts of Die Hard debates past? The “is it a Christmas movie or is it not” debate has engulfed While You Were Sleeping, the 1995 PG-rated rom-com starring Sandra Bullock and Bill Pullman. In case yo…
+  https://deadline.com/2026/12/sandra-bullock-while-you-were-sleeping-christmas-movie-1237254957/
+- [12-20 00:03] Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86
+  Channing Wilroy, the Baltimore native who fell in with another son of the so-called Charm City, John Waters, became a part of Waters’ Dreamlanders acting ensemble and appeared in nine of the director…
+  https://deadline.com/2026/12/channing-wilroy-dead-1237254944/
 - [12-19 19:00] King Charles III Recalls Meeting The Spice Girls In New Netflix Film
   King Charles III will recall the time he spiced up his life and met the Spice Girls in a new Netflix feature doc. Presented by Idris Elba, The Trust will launch Boxing Day and see the monarch think b…
   https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/
-- [12-19 12:18] Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”
-  As Nikki Glaser prepares to host the Golden Globe Awards for the third year, she’s keeping her florist on standby. The comedian recently revealed that she began sending flowers to the celebrities she…
-  https://deadline.com/2026/12/nikki-glaser-sends-flowers-celebs-she-roasts-golden-globes-1237254915/
-- [12-19 11:15] ‘The Circle’ Season 8 Crowns Winner On Hulu
-  SPOILER ALERT: This post contains details on The Circle Season 8 finale, which streamed on Friday, December 18. Hulu’s first season of The Circle (Season 8 overall) has ended, and a winner has been c…
-  https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/
-- [12-19 11:07] Justin Timberlake Doc Director Notes Star “Didn’t Have Final Cut” But “Definitely” Wanted Parts Cut: “That Was Our Deal”
-  As Justin Timberlake elicits strong reactions to his docuseries, director Fisher Stevens admitted the musician and actor wasn’t thrilled with the final cut. The Timberlake director noted that the NSY…
-  https://deadline.com/2026/12/justin-timberlake-didnt-have-final-cut-doc-wanted-parts-cut-1237254880/
-- [12-19 10:55] Skydance Sets ‘Halo’ Feature & ‘Warcraft’ Series In Deal With Xbox; Kilter Films To Produce TV Show
-  Skydance and Xbox have struck a deal for screen adaptations of top game franchises Halo and Warcraft. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy and Athe…
-  https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/
-- [12-19 10:25] Gerardo Celasco & Natalia Castellanos Launch Mentorship Initiative Supporting Latinos In Entertainment
-  EXCLUSIVE: Actors Gerardo Celasco (M.I.A., The Waterfront) and Natalia Castellanos (Bosch, Bosch Legacy) have founded El Nido, a new mentorship initiative dedicated to supporting Latino professionals…
-  https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/
-- [12-19 09:10] Longtime SAG-AFTRA Comms Chief Pam Greenwalt Makes A Change For 2027; Exec Praised By Union CEO As “Creative Force”
-  After almost 20 years in the Hollywood labor trenches, SAG-AFTRA’s main messenger Pam Greenwalt is changing the message. Not the message of the 160,000-strong actors union, but her own. Come February…
-  https://deadline.com/2026/12/pam-greenwalt-exits-sag-aftra-1237254774/
-- [12-19 08:55] Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”
-  In playing one of the architects of modern AI, Andrew Garfield was reminded of the beauty of humanity. The 2x Oscar nominee recently denounced AI filmmaking, which he said “takes the joy out of what…
-  https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/
-- [12-19 07:41] ‘Hawaii Five-O’ Star Chi McBride’s Cause Of Death Revealed
-  The cause of death for Chi McBride has been determined. The actor who had featured roles in Boston Public, Pushing Daisies and, most prominently, the 2010 reboot of Hawaii Five-0, died of arterioscle…
-  https://deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744/
-- [12-19 07:40] Samuel L. Jackson Questions Nick Fury’s Absence From ‘Avengers’: “How The F*** Did I Miss That?”
-  Samuel L. Jackson is questioning Marvel for not including Nick Fury in the Avengers movies. With Avengers: Doomsday finally in theaters, the Frisco King star doesn’t understand why his character didn…
-  https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/
 
 ## NPR — Arts
+- [12-20 02:30] 'Wait Wait' for December 19, 2026: With Not My Job guest Freida Pinto
+  This week, Wait Wait is live in Chicago with host Peter Sagal, guest judge and scorekeeper Bill Kurtis, special guest Freida Pinto and panelists Shantira Jackson , Tom Papa, and Sureni Weerasekera
+  https://www.npr.org/2026/12/19/g-s1-160346/wait-wait-for-december-19-2026-with-not-my-job-guest-freida-pinto
 - [12-19 21:00] Raffi's song 'I Wonder If I'm Growing' celebrates 50 years with a new kids' book
   50 years ago, "I Wonder If I'm Growing" was a song on Raffi's first album. Now, it's also a picture book illustrated by lifelong fan Jon Klassen.
   https://www.npr.org/2026/12/19/nx-s1-5902248/picture-this-i-wonder-if-im-growing-raffi-jon-klassen
@@ -879,22 +857,13 @@
 - [12-19 07:22] Italian Americans celebrate the Feast of the Seven Fishes
   We take a closer look at a unique Italian American Christmas Eve tradition, the Feast of Seven Fishes.
   https://www.npr.org/2026/12/18/nx-s1-6038886/italian-americans-celebrate-the-feast-of-the-seven-fishes
-- [12-18 23:01] 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy
-  Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.
-  https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt
-- [12-18 22:13] Springsteen's label was about to drop him. Then came 'Born to Run'
-  Biographer Peter Ames Carlin describes the making of Born to Run as an "existential moment" for Springsteen. Carlin's book is Tonight in Jungleland. Originally broadcast Aug. 7, 2025.
-  https://www.npr.org/2026/12/18/nx-s1-6083903/springsteens-label-was-about-to-drop-him-then-came-born-to-run
-- [12-18 22:12] Remembering artist, writer and filmmaker Frank Miller
-  Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005.
-  https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller
 
 ## Weather (major storms, cold, heat — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-19 23:31] [IowaWeather.com] Iowa Weather- Near-Record Warmth Before Potential Winter Storm Threatens Christmas Travel
-- [12-19 23:29] [KQEN News Radio] WINTER STORM WARNING IN DOUGLAS COUNTY STARTING 10:00 A.M SUNDAY ABOVE 1,500 FEET
-- [12-19 23:19] [WJON] Holiday Travel Alert: Winter Storm Could Hit Upper Midwest Late Tuesday Into Wednesday
-- [12-19 22:41] [Sacramento Bee] Winter storm warning issued for Southern Trinity from Sunday to Tuesday
-- [12-19 22:00] [The Watchers - Watching the world evolve and transform] Mel Fisher spent 16 years hunting the Atocha, a galleon sunk by a 1622 hurricane off the Florida Keys, and his son drowned during the search. In 1985, another son radioed: “Put away the charts; we’ve found the main pile!”
-- [12-19 21:55] [ESPN] Dayjaun Anderson drills bucket vs. Tulsa Golden Hurricane
-- [12-19 21:23] [NY Carib News] Jamaica – Received $20 Million To Rebuild Hurricane-Damaged Water Infrastructure
-- [12-19 21:02] [MPR News] Mild December weekend ahead; light snow up north
+- [12-20 07:20] [The Watchers - Watching the world evolve and transform] A shorebird named Hope survived Hurricane Irma in 2017 after flying more than 50,000 tracked miles. Less than two weeks later, Hurricane Maria struck her winter home, and searchers never found her again
+- [12-20 07:08] [The Mercury News] Heavy snow, pounding winds and ‘treacherous’ road conditions expected in Lake Tahoe region
+- [12-20 07:07] [The Olympian] Wenatchee area and Waterville Plateau under a winter storm warning Sunday and Monday
+- [12-20 07:00] [NBC Palm Springs] Winter Storm Warning Brings Snow to Washington's Cascade Mountain Passes
+- [12-20 06:53] [Patch] Powerful Winter Storm Targets CA With Heavy Snow, 70 MPH Winds: Timeline
+- [12-20 06:29] [ABC10] Caltrans urges drivers to avoid Sierra as winter storm approaches
+- [12-20 06:26] [Athlon Sports] Tulsa vs. Utah State Preview: Both Teams Bring Win Streaks Into Matchup After Blowout Wins
+- [12-20 06:23] [The MoCo Show -] Weekend Update: Christmas Travel Could Be Impacted by Major Storm Across D.C., Maryland, Virginia, and East Coast

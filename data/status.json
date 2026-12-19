@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-19T14:43:38Z",
- "generated_kst": "2026-12-19 23:43",
+ "generated_utc": "2026-12-19T22:35:51Z",
+ "generated_kst": "2026-12-20 07:35",
  "groups": {
   "us": {
-   "items": 326,
+   "items": 316,
    "sources_ok": 32,
    "sources_failed": [
     "ESPN — Top",
@@ -14,7 +14,7 @@
    ]
   },
   "jp": {
-   "items": 185,
+   "items": 161,
    "sources_ok": 16,
    "sources_failed": []
   },
@@ -35,7 +35,7 @@
   }
  },
  "numbers": {
-  "hyOas": "HTTPError: HTTP Error 403: Forbidden",
+  "hyOas": "ok",
   "nfci": "ok",
   "us10y_fred": "HTTPError: HTTP Error 403: Forbidden",
   "auction10y": "ok",
