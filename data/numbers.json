@@ -1,7 +1,12 @@
 {
- "generated_utc": "2026-12-20T14:53:53Z",
- "generated_kst": "2026-12-20 23:53",
- "hyOas": null,
+ "generated_utc": "2026-12-20T22:53:25Z",
+ "generated_kst": "2026-12-21 07:53",
+ "hyOas": {
+  "date": "2026-12-17",
+  "value": 3.71,
+  "prev": 3.89,
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
  "nfci": null,
  "us10y_fred": null,
  "auction10y": {
