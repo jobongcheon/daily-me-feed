@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-20T22:53:25Z",
- "generated_kst": "2026-12-21 07:53",
+ "generated_utc": "2026-12-21T18:15:50Z",
+ "generated_kst": "2026-12-22 03:15",
  "groups": {
   "us": {
-   "items": 350,
+   "items": 310,
    "sources_ok": 32,
    "sources_failed": [
     "ESPN — Top",
@@ -14,12 +14,12 @@
    ]
   },
   "jp": {
-   "items": 195,
+   "items": 180,
    "sources_ok": 16,
    "sources_failed": []
   },
   "kr_market": {
-   "items": 121,
+   "items": 140,
    "sources_ok": 8,
    "sources_failed": []
   },
@@ -29,15 +29,17 @@
    "sources_failed": []
   },
   "shorts": {
-   "items": 90,
-   "sources_ok": 6,
-   "sources_failed": []
+   "items": 60,
+   "sources_ok": 5,
+   "sources_failed": [
+    "연합뉴스 — 최신"
+   ]
   }
  },
  "numbers": {
-  "hyOas": "ok",
-  "nfci": "HTTPError: HTTP Error 403: Forbidden",
-  "us10y_fred": "HTTPError: HTTP Error 403: Forbidden",
+  "hyOas": "HTTPError: HTTP Error 403: Forbidden",
+  "nfci": "ok",
+  "us10y_fred": "ok",
   "auction10y": "ok",
   "jmaQuakes": "ok"
  }
