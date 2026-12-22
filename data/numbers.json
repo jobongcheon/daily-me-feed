@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-22T16:14:14Z",
- "generated_kst": "2026-12-23 01:14",
+ "generated_utc": "2026-12-22T23:58:25Z",
+ "generated_kst": "2026-12-23 08:58",
  "hyOas": {
   "date": "2026-12-21",
   "value": 3.57,
@@ -14,9 +14,9 @@
   "source": "https://fred.stlouisfed.org/series/NFCI"
  },
  "us10y_fred": {
-  "date": "2026-12-18",
-  "value": 4.98,
-  "prev": 4.99,
+  "date": "2026-12-21",
+  "value": 5.02,
+  "prev": 4.98,
   "source": "https://fred.stlouisfed.org/series/DGS10"
  },
  "auction10y": null,

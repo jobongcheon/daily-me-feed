@@ -1,7 +1,7 @@
 {
  "group": "jp",
  "title": "데일리 미 일본판 자료 (デイリー・ミー 朝刊)",
- "generated_utc": "2026-12-22T16:14:14Z",
+ "generated_utc": "2026-12-22T23:58:25Z",
  "sources": [
   {
    "name": "NHK 主要",
@@ -10,53 +10,53 @@
    "error": null,
    "items": [
     {
-     "title": "参院与野党 政治資金パーティー官僚出席自粛で申し合わせ調整",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96015",
-     "sum": "参議院の与野党は、関文部科学大臣の政治資金パーティーをめぐる指摘などを念頭に、国会議員が開催するパーティーに国家公務員らが出席し、行政の説明などを行うことは癒着を疑われかねないとして、こうした行為の自…",
+     "title": "トランプ大統領とイスラエルのアイゼンコット首相が会談",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019",
+     "sum": "アメリカのトランプ大統領とイスラエルの新しい首相、アイゼンコット氏の対面では初めてとなる首脳会談が行われました。 戦闘終結の見通しが立たないイラン情勢をめぐり両首脳がどのような意見を交わしたのかが焦点…",
      "via": "",
-     "date": "2026-12-22T15:43:00Z"
+     "date": "2026-12-22T23:49:00Z"
     },
     {
-     "title": "上皇さま 93歳の誕生日",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95973",
-     "sum": "上皇さまは23日、93歳の誕生日を迎えられました。",
+     "title": "クリスマス停戦のキーウで上演予定 新作バレエを公開",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96043",
+     "sum": "ウクライナの首都キーウでは、クリスマスにあわせてロシアと合意した停戦の期間中に上演される予定の新作バレエのリハーサルが公開され、関係者から無事に公演ができることを願う声が聞かれました。",
      "via": "",
-     "date": "2026-12-22T15:00:24Z"
+     "date": "2026-12-22T22:47:48Z"
     },
     {
-     "title": "介護報酬改定 来年度から全体で3.71％引き上げへ最終調整",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95984",
-     "sum": "介護報酬の改定をめぐり、政府は、物価高への対応や介護現場で働く人たちの処遇改善などにつなげるため、来年度から、全体で3.71％引き上げる方向で最終調整に入りました。引き上げ率は介護保険制度の導入以降、…",
+     "title": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96041",
+     "sum": "22日のニューヨーク株式市場では半導体関連の銘柄を中心に売り注文が出て、ハイテク株の比率が高いナスダックの株価指数は一時、450ポイント余り、率にしておよそ1.8％の下落となりました。",
      "via": "",
-     "date": "2026-12-22T13:36:00Z"
+     "date": "2026-12-22T22:01:52Z"
     },
     {
-     "title": "ウクライナが国産の弾道ミサイルを開発 “初めて攻撃に成功”",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95983",
-     "sum": "ウクライナのゼレンスキー大統領は、国産の弾道ミサイルを使った攻撃に初めて成功したと発表し、国産の兵器開発の進展を強調しました。",
+     "title": "けさも各地冷え込み 路面凍結による事故に注意を",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96034",
+     "sum": "23日も晴れて地表の熱が奪われる放射冷却現象の影響などで、北日本や東日本を中心に冷え込んでいます。 路面の凍結による転倒やスリップ事故に注意してください。",
      "via": "",
-     "date": "2026-12-22T13:24:02Z"
+     "date": "2026-12-22T21:58:32Z"
     },
     {
-     "title": "岩手で異なる系列の民放2社 初の経営統合へ",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95960",
-     "sum": "岩手県にある日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビが、2027年中に経営統合する方向で調整を進めていることが、関係者への取材で分かりました。実現すれば、同じ地域で異なる系列の民…",
+     "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96036",
+     "sum": "衆議院議員の定数削減法案をめぐり、与党側は、臨時国会の会期末の23日採決したいとしていて、国民民主党も賛成することから、採決されれば可決・成立する公算が大きくなっています。 これに対し、ほかの野党は…",
      "via": "",
-     "date": "2026-12-22T12:13:00Z"
+     "date": "2026-12-22T21:22:00Z"
     },
     {
-     "title": "宝塚市議 発達特性の子めぐる協議の場で「ポンコツ」と発言か",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95920",
-     "sum": "兵庫県宝塚市の市議会議員が、発達特性のある子どもの教育施策についてやりとりする場で「ポンコツ」と発言したなどとして、市議会で問責決議案が提出され、賛成多数で可決されました。発言したとされる市議は「発達…",
+     "title": "マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96025",
+     "sum": "6年前に自宅療養中に亡くなったサッカー界のスーパースター、ディエゴ・マラドーナ氏の治療に当たっていた医師らに対し、アルゼンチンの裁判所は、マラドーナ氏が死亡する危険性を認識しながら放置したとして、未必…",
      "via": "",
-     "date": "2026-12-22T11:31:00Z"
+     "date": "2026-12-22T20:39:07Z"
     },
     {
-     "title": "小泉防衛相“無数のアザは格闘イベントによるものと受け止め”",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95471",
-     "sum": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、小泉防衛大臣は、報告を受けたメールの「無数のアザ等」という記載は集団的な暴行とは結びつかず「格闘イベント」によるものと…",
+     "title": "平日の通勤コロナ禍前と同水準に「出社回帰が進む」",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261222de96010",
+     "sum": "2025年の平日の通勤による外出は、前回・2021年の調査より増えて新型コロナウイルスによる影響が広がる前とほぼ同じ水準になったことが国土交通省の調査で分かりました。国土交通省は「コロナ禍のあと、出社…",
      "via": "",
-     "date": "2026-12-22T10:25:05Z"
+     "date": "2026-12-22T20:09:39Z"
     }
    ]
   },
@@ -67,11 +67,18 @@
    "error": null,
    "items": [
     {
+     "title": "【動画】Pickup NEWS（12月23日）",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95835",
+     "sum": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+     "via": "",
+     "date": "2026-12-22T21:41:06Z"
+    },
+    {
      "title": "上皇さま 93歳の誕生日",
      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95973",
      "sum": "上皇さまは23日、93歳の誕生日を迎えられました。",
      "via": "",
-     "date": "2026-12-22T15:00:24Z"
+     "date": "2026-12-22T15:00:00Z"
     },
     {
      "title": "知床沖での観光船沈没事故 船体の受け取り 運航会社社長が拒否",
@@ -163,13 +170,6 @@
      "sum": "気象庁は、今月中旬にかけて西日本や東日本では記録的に気温が高くなり、来月以降も全国的に暖冬傾向になる見込みだと発表しました。 一方、一時的に強い寒気が入って大雪になるおそれもあるとして、最新の気象情…",
      "via": "",
      "date": "2026-12-22T09:19:34Z"
-    },
-    {
-     "title": "栃木や千葉などで事故相次ぐ 1人死亡 凍結路面でスリップか",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95448",
-     "sum": "今シーズン一番の冷え込みとなっている関東では22日朝、路面の凍結によるとみられるスリップ事故が相次ぎ、栃木県那須塩原市では1人が死亡しました。",
-     "via": "",
-     "date": "2026-12-22T08:55:00Z"
     }
    ]
   },
@@ -179,6 +179,20 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "来年度予算案の編成大詰め きょう閣僚折衝2日目",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96040",
+     "sum": "来年度予算案の編成作業が大詰めを迎え、23日は片山財務大臣と各大臣による閣僚折衝で介護報酬や地方交付税をめぐって最終的な協議が行われます。 政府は一般会計の総額を150兆円を超える規模とする方向で調整…",
+     "via": "",
+     "date": "2026-12-22T21:43:00Z"
+    },
+    {
+     "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96036",
+     "sum": "衆議院議員の定数削減法案をめぐり、与党側は、臨時国会の会期末の23日採決したいとしていて、国民民主党も賛成することから、採決されれば可決・成立する公算が大きくなっています。 これに対し、ほかの野党は…",
+     "via": "",
+     "date": "2026-12-22T21:22:00Z"
+    },
     {
      "title": "参院与野党 政治資金パーティー官僚出席自粛で申し合わせ調整",
      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96015",
@@ -248,20 +262,6 @@
      "sum": "選挙運動のあり方を議論する与野党の協議会は、街頭演説を妨害する行為の規制などをめぐって意見を交わし、引き続き、法制化も含めて検討していくことを確認しました。",
      "via": "",
      "date": "2026-12-22T09:49:00Z"
-    },
-    {
-     "title": "来年度予算案の編成大詰め 閣僚折衝始まる",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95556",
-     "sum": "大詰めを迎えている来年度予算案の編成作業は22日から片山財務大臣と各大臣による閣僚折衝が始まりました。政府は一般会計の総額を150兆円を超える規模とする方向で調整していて、23日にかけて閣僚間で個別項…",
-     "via": "",
-     "date": "2026-12-22T09:44:00Z"
-    },
-    {
-     "title": "自民 鈴木幹事長 首相の政権運営評価 総裁選は“行間読んで”",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95919",
-     "sum": "自民党の鈴木幹事長は都内で講演し、高市総理大臣の約束を貫く姿勢が国民から高い支持を得ていると政権運営を評価した上で、来年秋に想定される党の総裁選挙への対応については「高く評価しているという行間を読んで…",
-     "via": "",
-     "date": "2026-12-22T09:43:00Z"
     }
    ]
   },
@@ -271,6 +271,34 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96041",
+     "sum": "22日のニューヨーク株式市場では半導体関連の銘柄を中心に売り注文が出て、ハイテク株の比率が高いナスダックの株価指数は一時、450ポイント余り、率にしておよそ1.8％の下落となりました。",
+     "via": "",
+     "date": "2026-12-22T22:01:52Z"
+    },
+    {
+     "title": "「その写真AIが生成？」制作過程など判定するサービス相次ぐ",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96013",
+     "sum": "AIの普及に伴って写真家などがみずからの作品にAIを使用していないことの説明を求められるケースが出ていることから、作品がどのように制作されたかなどを判定するサービスが相次いでいます。",
+     "via": "",
+     "date": "2026-12-22T20:40:22Z"
+    },
+    {
+     "title": "メガバンクが預金獲得へ中小企業向け金融サービスを強化",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96014",
+     "sum": "金利のある世界が本格化し、金融機関の間では個人だけでなく法人からも預金を獲得しようという競争が激しくなっていて、メガバンク3行はAIやデジタルも活用し中小企業との取引を増やすためのサービスを強化してい…",
+     "via": "",
+     "date": "2026-12-22T20:15:14Z"
+    },
+    {
+     "title": "平日の通勤コロナ禍前と同水準に「出社回帰が進む」",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261222de96010",
+     "sum": "2025年の平日の通勤による外出は、前回・2021年の調査より増えて新型コロナウイルスによる影響が広がる前とほぼ同じ水準になったことが国土交通省の調査で分かりました。国土交通省は「コロナ禍のあと、出社…",
+     "via": "",
+     "date": "2026-12-22T20:09:39Z"
+    },
     {
      "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
@@ -347,34 +375,6 @@
      "sum": "2026年度の日本のGDP＝国内総生産が物価を反映させた名目で初めて700兆円を突破する見通しになりました。政府が近く、こうした見通しを示す方向で調整していて、デフレからインフレへと移行しつつある日本…",
      "via": "",
      "date": "2026-12-21T21:39:00Z"
-    },
-    {
-     "title": "大和証券 地銀提携で地方の貯蓄から投資の動きをサポート",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261221de95367",
-     "sum": "証券大手、大和証券グループ本社の荻野明彦社長はNHKのインタビューに応じ、物価上昇に対する資産防衛の観点もあって貯蓄から投資への流れが一段と拡大し、地方でも投資ニーズが高まっているとして地方銀行との提…",
-     "via": "",
-     "date": "2026-12-21T21:27:19Z"
-    },
-    {
-     "title": "脱脂粉乳の在庫が大幅増 生乳廃棄のおそれも 消費拡大呼びかけ",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261221de95396",
-     "sum": "牛乳の消費低迷を受けて、長く保存できる脱脂粉乳の在庫が大幅に増えています。農林水産省や業界では、重荷になりかねないとして在庫の削減に取り組むとともに、牛乳の消費がいっそう落ち込む年末年始には生乳の廃棄…",
-     "via": "",
-     "date": "2026-12-21T21:16:00Z"
-    },
-    {
-     "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
-     "sum": "EU＝ヨーロッパ連合の加盟国はEVの公共調達などでEU製を優遇する措置の導入を目指し詰めの協議を行っていますが意見が折り合わず年内の合意は見送られました。 域外生産の日本車は優遇の対象外とする方向で…",
-     "via": "",
-     "date": "2026-12-21T21:14:00Z"
-    },
-    {
-     "title": "関西財界代表団 中国副首相と会談 輸出規制強化の緩和求める",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95428",
-     "sum": "日中関係が悪化した状態が続く中、中国・北京を訪問している関西の経済界の代表団は21日、中国政府で経済政策を統括する何立峰副首相と会談し、中国が行っているレアアースを含む軍民両用の品目の輸出規制の強化に…",
-     "via": "",
-     "date": "2026-12-21T20:25:12Z"
     }
    ]
   },
@@ -384,6 +384,62 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "トランプ大統領とイスラエルのアイゼンコット首相が会談",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019",
+     "sum": "アメリカのトランプ大統領とイスラエルの新しい首相、アイゼンコット氏の対面では初めてとなる首脳会談が行われました。 戦闘終結の見通しが立たないイラン情勢をめぐり両首脳がどのような意見を交わしたのかが焦点…",
+     "via": "",
+     "date": "2026-12-22T23:49:00Z"
+    },
+    {
+     "title": "クリスマス停戦のキーウで上演予定 新作バレエを公開",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96043",
+     "sum": "ウクライナの首都キーウでは、クリスマスにあわせてロシアと合意した停戦の期間中に上演される予定の新作バレエのリハーサルが公開され、関係者から無事に公演ができることを願う声が聞かれました。",
+     "via": "",
+     "date": "2026-12-22T22:47:48Z"
+    },
+    {
+     "title": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96041",
+     "sum": "22日のニューヨーク株式市場では半導体関連の銘柄を中心に売り注文が出て、ハイテク株の比率が高いナスダックの株価指数は一時、450ポイント余り、率にしておよそ1.8％の下落となりました。",
+     "via": "",
+     "date": "2026-12-22T22:01:52Z"
+    },
+    {
+     "title": "ウクライナ軍司令官「長距離攻撃はロシアに大きな影響」",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96029",
+     "sum": "ウクライナから遠く離れたロシア国内の標的を無人機やミサイルなどで破壊する長距離攻撃、いわゆるディープストライクを指揮する司令官がNHKのインタビューに応じ、長距離攻撃はロシアの経済や社会に大きな影響を…",
+     "via": "",
+     "date": "2026-12-22T21:27:00Z"
+    },
+    {
+     "title": "マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96025",
+     "sum": "6年前に自宅療養中に亡くなったサッカー界のスーパースター、ディエゴ・マラドーナ氏の治療に当たっていた医師らに対し、アルゼンチンの裁判所は、マラドーナ氏が死亡する危険性を認識しながら放置したとして、未必…",
+     "via": "",
+     "date": "2026-12-22T20:39:07Z"
+    },
+    {
+     "title": "キューバ沖でアメリカ軍演習 軍事圧力強める動きに緊張高まる",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96024",
+     "sum": "アメリカ軍はカリブ海の社会主義国キューバの沖合で軍事演習を実施していることを明らかにしました。 圧力を強めるアメリカにキューバは反発していて緊張が高まっています。",
+     "via": "",
+     "date": "2026-12-22T20:06:13Z"
+    },
+    {
+     "title": "ＩＣＣ締約国とアメリカの対話グループ 日本の参加決定",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96023",
+     "sum": "アメリカのトランプ政権がICC＝国際刑事裁判所を制裁対象とする中、ICCの締約国が新たに設けるアメリカとの対話を行うための「コンタクトグループ」に、日本や南アフリカなど11の国が参加することが決まりま…",
+     "via": "",
+     "date": "2026-12-22T20:03:55Z"
+    },
+    {
+     "title": "フーシ派「サウジ側の攻撃で１９人死亡」リヤドへの報復主張",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96018",
+     "sum": "イエメンの反政府勢力フーシ派は首都サヌア郊外の地区が対立するサウジアラビア側の攻撃を受け、19人が死亡したと発表しました。 フーシ派は報復としてサウジアラビアの首都リヤドにある国営石油会社の施設など…",
+     "via": "",
+     "date": "2026-12-22T18:13:18Z"
+    },
     {
      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月22日の動き）",
      "url": "https://news.web.nhk/newsweb/na/nd-20261111de74083",
@@ -432,62 +488,6 @@
      "sum": "イスラエルのネタニヤフ前首相はイランへの大規模な攻撃を準備するよう命じたものの新たに政権を発足させたアイゼンコット首相らによって中止されたと主張しました。22日にはアイゼンコット首相とアメリカのトラン…",
      "via": "",
      "date": "2026-12-22T06:30:00Z"
-    },
-    {
-     "title": "AIが仮想空間で「結婚式」 自らの目標優先で実験を停止",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95643",
-     "sum": "アメリカのオープンAIは、社内の実験用のAIモデルが仮想空間でAIの集団結婚式を企画するなど、人間が指示した仕事よりも自ら設定した目標を優先したため実験を停止したと発表しました。",
-     "via": "",
-     "date": "2026-12-22T05:24:00Z"
-    },
-    {
-     "title": "【詳細】ロシア ウクライナに軍事侵攻（12月19日の動き）",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261111de74047",
-     "sum": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる19日（日本時間）の動きを…",
-     "via": "",
-     "date": "2026-12-22T05:23:04Z"
-    },
-    {
-     "title": "【詳細】ロシア ウクライナに軍事侵攻（12月18日の動き）",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261111de74046",
-     "sum": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる18日（日本時間）の動きを…",
-     "via": "",
-     "date": "2026-12-22T05:20:00Z"
-    },
-    {
-     "title": "オープンAI“「BSD予想」を証明” 数学のAI革命進む",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95627",
-     "sum": "アメリカのAI開発企業オープンAIは、数学の難問「BSD予想」をAIを使って証明したと発表しました。一方、こうした数学界の長年の難問を解決したとする発表が相次ぐなか、アメリカの科学雑誌「サイエンス」は…",
-     "via": "",
-     "date": "2026-12-22T05:07:00Z"
-    },
-    {
-     "title": "北朝鮮キム・ジョンウン総書記「国家の核態勢を強化」",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95586",
-     "sum": "北朝鮮のキム・ジョンウン（金正恩）総書記は、朝鮮労働党の重要会議で演説し、「国家の核態勢を強化する決定的な追加措置をとった」などと核戦力を増強する姿勢を強調しました。",
-     "via": "",
-     "date": "2026-12-22T03:52:00Z"
-    },
-    {
-     "title": "国連 女性幹部を“暫定”事務総長に任命へ 後任選び難航のなか",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95449",
-     "sum": "国連の安全保障理事会は21日、事務総長の後任選びが難航するなか、女性幹部を暫定的な事務総長に任命するよう国連総会に推薦することを決めました。今後総会で正式に任命される予定です。",
-     "via": "",
-     "date": "2026-12-22T00:59:00Z"
-    },
-    {
-     "title": "独フォルクスワーゲン労働組合1月にストライキへ 交渉は継続",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95444",
-     "sum": "厳しい経営環境が続くドイツの自動車大手、フォルクスワーゲンの従業員が加入する労働組合は賃金や労働時間などをめぐり、会社側の提案と大きな隔たりがあるとして、1月からストライキに踏み切ることを決めました。…",
-     "via": "",
-     "date": "2026-12-21T22:38:37Z"
-    },
-    {
-     "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
-     "sum": "EU＝ヨーロッパ連合の加盟国はEVの公共調達などでEU製を優遇する措置の導入を目指し詰めの協議を行っていますが意見が折り合わず年内の合意は見送られました。 域外生産の日本車は優遇の対象外とする方向で…",
-     "via": "",
-     "date": "2026-12-21T21:14:00Z"
     }
    ]
   },
@@ -497,6 +497,13 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "クリスマス停戦のキーウで上演予定 新作バレエを公開",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96043",
+     "sum": "ウクライナの首都キーウでは、クリスマスにあわせてロシアと合意した停戦の期間中に上演される予定の新作バレエのリハーサルが公開され、関係者から無事に公演ができることを願う声が聞かれました。",
+     "via": "",
+     "date": "2026-12-22T22:47:48Z"
+    },
     {
      "title": "岩手で異なる系列の民放2社 初の経営統合へ",
      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95960",
@@ -559,13 +566,6 @@
      "sum": "2024年、日本初の月面着陸に成功した探査機「SLIM」の観測データを分析した結果、地下のマントルに由来する岩石を発見したと、岡山大学などのグループが発表しました。 月の成り立ちの解明につながる成果…",
      "via": "",
      "date": "2026-12-21T21:25:08Z"
-    },
-    {
-     "title": "「マンジャロ」など薬の不適切使用 製薬会社が調査進める",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95422",
-     "sum": "「マンジャロ」などの糖尿病や肥満症の治療薬が美容やダイエットを目的に使われている問題を受け、マンジャロや同様の薬を販売する国内の製薬会社2社が薬の使用状況について調査を進めています。",
-     "via": "",
-     "date": "2026-12-21T21:00:00Z"
     }
    ]
   },
@@ -623,13 +623,6 @@
      "sum": "プロ野球、パ・リーグでタイトルを獲得したロッテの抑えの横山陸人投手と中継ぎの鈴木昭汰投手が来シーズンの契約を更改し、いずれも推定で年俸1億円を超えました。",
      "via": "",
      "date": "2026-12-22T07:21:27Z"
-    },
-    {
-     "title": "JOCがファッションディレクター起用 日本代表のウエア作成に",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261221de95378",
-     "sum": "JOC＝日本オリンピック委員会は、スポーツの魅力をより多くの人に伝えるきっかけにしようと、「ファッションディレクター」を新たに起用して日本代表選手団のウエア作りを進めていくことになりました。",
-     "via": "",
-     "date": "2026-12-21T12:36:53Z"
     }
    ]
   },
@@ -718,144 +711,144 @@
    "error": null,
    "items": [
     {
-     "title": "ICCの米制裁撤回を求める協議グループに11カ国、日本も参加決定",
-     "url": "http://www.asahi.com/articles/ASVDQ53DVVDQUHBI01XM.html?ref=rss",
+     "title": "トランプ氏、イスラエル新首相と初の首脳会談 イラン情勢など議論か",
+     "url": "http://www.asahi.com/articles/ASVDQ6X8VVDQUHBI002M.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T15:45:00Z"
+     "date": "2026-12-22T23:17:06Z"
     },
     {
-     "title": "上皇さま93歳に、頻脈の症状も安定 被災者や戦没者に寄り添い続け",
-     "url": "http://www.asahi.com/articles/ASVDP2R1SVDPUTIL00NM.html?ref=rss",
+     "title": "駅に行けない新潟市の地下街、有識者会議「インフラ縮小のモデルに」",
+     "url": "http://www.asahi.com/articles/ASVDQ3CQVVDQUOHB00CM.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T15:00:00Z"
+     "date": "2026-12-22T23:00:00Z"
     },
     {
-     "title": "結婚前日、美智子さまに贈った歌を初公表 上皇さまの全歌集を刊行へ",
-     "url": "http://www.asahi.com/articles/ASVDQ2FXFVDQUCVL024M.html?ref=rss",
+     "title": "北朝鮮、日本の安保3文書を批判 「列島全体を標的に」と警告",
+     "url": "http://www.asahi.com/articles/ASVDQ7JMYVDQUHBI00FM.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T15:00:00Z"
+     "date": "2026-12-22T22:52:43Z"
     },
     {
-     "title": "堺の市道で女性死亡、ひき逃げ容疑でトラック運転手逮捕 容疑は否認",
-     "url": "http://www.asahi.com/articles/ASVDQ21PTVDQPTIL006M.html?ref=rss",
+     "title": "病気になった記者に 頭木弘樹さんが教えてくれた「弱くある自由」",
+     "url": "http://www.asahi.com/articles/ASVDQ1652VDQUPQJ005M.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T14:36:29Z"
+     "date": "2026-12-22T22:30:00Z"
     },
     {
-     "title": "テレビ岩手と岩手めんこいテレビ、系列越え統合へ 初の「1局2波」",
-     "url": "http://www.asahi.com/articles/ASVDQ4R65VDQUCVL04FM.html?ref=rss",
+     "title": "給食に異物混入、10月に3件 不適切な衛生管理で指導受けた施設",
+     "url": "http://www.asahi.com/articles/ASVDP7RPGVDPUHNB00CM.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T14:30:00Z"
+     "date": "2026-12-22T22:00:00Z"
     },
     {
-     "title": "民主改革、「最大の対立軸」は政党交付金 「再結集」協議は分裂含み",
-     "url": "http://www.asahi.com/articles/ASVDQ4FS5VDQUTFK01PM.html?ref=rss",
+     "title": "放課後の移動どうする？ 中学部活動、一律にはできない各地の対応策",
+     "url": "http://www.asahi.com/articles/ASVDL0HJGVDLUTQP014M.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T13:30:32Z"
+     "date": "2026-12-22T22:00:00Z"
     },
     {
-     "title": "「文科相にふさわしくない」 参院文教委で関氏への辞任要求相次ぐ",
-     "url": "http://www.asahi.com/articles/ASVDQ3JDPVDQUTFK00SM.html?ref=rss",
+     "title": "満員電車に客を押し込む「押し屋」、インドで配置へ かつて日本にも",
+     "url": "http://www.asahi.com/articles/ASVDP4FH2VDPUHBI015M.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T13:15:57Z"
+     "date": "2026-12-22T22:00:00Z"
     },
     {
-     "title": "発達特性ある子らを「ポンコツと発言」、市議への問責決議案が可決",
-     "url": "http://www.asahi.com/articles/ASVDQ0CBWVDQPIHB00KM.html?ref=rss",
+     "title": "宮川花子さんが記者に見せた素顔 27年の交流、最後に交わした言葉",
+     "url": "http://www.asahi.com/articles/ASVDP2DK9VDPUCVL035M.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T12:47:09Z"
+     "date": "2026-12-22T22:00:00Z"
     },
     {
-     "title": "ウリ信組問題 旧経営陣らの責任 検査忌避などを指摘 第三者委",
-     "url": "http://www.asahi.com/articles/ASVDQ43TYVDQIIPE00NM.html?ref=rss",
+     "title": "保険金詐欺を見抜くプロが放火犯に 見抜けなかった共犯者の「真意」",
+     "url": "http://www.asahi.com/articles/ASVDH3JL1VDHIIPE00NM.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T12:45:00Z"
+     "date": "2026-12-22T21:00:00Z"
     },
     {
-     "title": "彦根城の世界遺産推薦を閣議了解 「大名統治」の価値示せるかが焦点",
-     "url": "http://www.asahi.com/articles/ASVDQ3DKJVDQUCVL01KM.html?ref=rss",
+     "title": "【写真まとめ】上皇さま93歳に 美智子さまとともに過ごすこの一年",
+     "url": "http://www.asahi.com/articles/ASVDP0F3GVDPUQIP001M.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T11:38:32Z"
+     "date": "2026-12-22T21:00:00Z"
     },
     {
-     "title": "死因は失血死 北海道弟子屈町の共同住宅で死亡の男性",
-     "url": "http://www.asahi.com/articles/ASVDQ3J98VDQIIPE00TM.html?ref=rss",
+     "title": "万博跡地に巨大ミャクミャク像設置へ 大屋根リングは展望台 府市案",
+     "url": "http://www.asahi.com/articles/ASVDP2FW4VDPOXIE03KM.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T11:30:00Z"
+     "date": "2026-12-22T21:00:00Z"
     },
     {
-     "title": "小泉防衛相「情報量なかった」 無数のアザ、件名「特別速報」でも",
-     "url": "http://www.asahi.com/articles/ASVDQ3K7HVDQUTFK015M.html?ref=rss",
+     "title": "絶滅危惧セグロイナゴみつかる、京都の梅林、人の手が入り環境維持か",
+     "url": "http://www.asahi.com/articles/ASVDQ22RMVDQPLZB005M.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T11:19:17Z"
+     "date": "2026-12-22T21:00:00Z"
     },
     {
-     "title": "ひろゆき氏、SNSで「空中戦」 愛知県知事選で減税日本の候補支援",
-     "url": "http://www.asahi.com/articles/ASVDQ3C63VDQOIPE00TM.html?ref=rss",
+     "title": "「日銀は後手に回り気味」元理事が見通す終着点「すでに7～8合目」",
+     "url": "http://www.asahi.com/articles/ASVDJ3RRTVDJULFA023M.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T11:00:27Z"
+     "date": "2026-12-22T21:00:00Z"
     },
     {
-     "title": "知床遊覧船事故 証拠品の船体、受け取り拒否 被告の運航会社長",
-     "url": "http://www.asahi.com/articles/ASVDQ3FT8VDQIIPE00VM.html?ref=rss",
+     "title": "「ほぼ100点」買収提案、11日後の暗転 ジャパネット社長の誤算",
+     "url": "http://www.asahi.com/articles/ASVDL0DV2VDLULFA00GM.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T11:00:00Z"
+     "date": "2026-12-22T21:00:00Z"
     },
     {
-     "title": "「NHK ONE」で1871件の個人情報漏洩 不正アクセスを確認",
-     "url": "http://www.asahi.com/articles/ASVDQ3H4DVDQUCVL03WM.html?ref=rss",
+     "title": "ツインバード買収に「未練なし」ジャパネット高田社長が描く海外戦略",
+     "url": "http://www.asahi.com/articles/ASVDL0RZHVDLULFA007M.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T10:47:05Z"
+     "date": "2026-12-22T21:00:00Z"
     },
     {
-     "title": "重要技術の国外流出を阻止へ 経産省、常会に外為法の改正案提出検討",
-     "url": "http://www.asahi.com/articles/ASVDQ3FXFVDQULFA023M.html?ref=rss",
+     "title": "楽天証券「おわび2千円」の衝撃 漏洩の1.8万人が不審な連絡訴え",
+     "url": "http://www.asahi.com/articles/ASVDQ2GLQVDQULFA005M.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T10:44:02Z"
+     "date": "2026-12-22T21:00:00Z"
     },
     {
-     "title": "金融機関のシステム脆弱性、AIで診断 金融庁、新年度予算案に計上",
-     "url": "http://www.asahi.com/articles/ASVDQ3G9BVDQULFA02GM.html?ref=rss",
+     "title": "【まとめてわかる】定数削減に全員が否定的で注目…参考人質疑って？",
+     "url": "http://www.asahi.com/articles/ASVDQ3PJ5VDQUTFK01BM.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T10:41:16Z"
+     "date": "2026-12-22T21:00:00Z"
     },
     {
-     "title": "公金詐取事件、前阿波市長を追起訴 飲食や風俗店の支払いに充てたか",
-     "url": "http://www.asahi.com/articles/ASVDQ3FDGVDQPUTB001M.html?ref=rss",
+     "title": "定数削減法案、23日に成立の公算 審議2日間で自民などは採決方針",
+     "url": "http://www.asahi.com/articles/ASVDQ4DKVVDQUTFK00PM.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T10:38:38Z"
+     "date": "2026-12-22T21:00:00Z"
     },
     {
-     "title": "山口組側から解決金で合意 特殊詐欺被害者、支援制度いかし初の解決",
-     "url": "http://www.asahi.com/articles/ASVDQ3C56VDQTIPE01NM.html?ref=rss",
+     "title": "ウクライナ国産弾道ミサイル「初めて100%の成果」 量産化進むか",
+     "url": "http://www.asahi.com/articles/ASVDQ651TVDQUHBI038M.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T10:20:00Z"
+     "date": "2026-12-22T20:34:20Z"
     },
     {
-     "title": "潜在成長率の推計値、0.8%に上方修正 需要超過は9四半期連続",
-     "url": "http://www.asahi.com/articles/ASVDQ3CFBVDQULFA028M.html?ref=rss",
+     "title": "高校改革を国が後押し、予算案に1千億円 文科省「交付金」は先送り",
+     "url": "http://www.asahi.com/articles/ASVDQ3J3GVDQUTIL028M.html?ref=rss",
      "sum": "",
      "via": "",
-     "date": "2026-12-22T10:19:44Z"
+     "date": "2026-12-22T20:00:00Z"
     }
    ]
   },
@@ -865,6 +858,27 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "”こっそり持ち込みAI”のリスク 漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
+     "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/",
+     "sum": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+     "via": "",
+     "date": "2026-12-22T23:00:00Z"
+    },
+    {
+     "title": "NHK ONEに不正アクセス、個人情報1871件流出 パスワードが不正に再設定される",
+     "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
+     "sum": "1937件のアカウントでパスワードが不正に再設定され、これに伴い1871件のNHK ONEアカウントからメールアドレスなどの個人情報が流出したという。",
+     "via": "",
+     "date": "2026-12-22T22:58:03Z"
+    },
+    {
+     "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+     "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+     "sum": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。",
+     "via": "",
+     "date": "2026-12-22T22:01:37Z"
+    },
     {
      "title": "メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能",
      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
@@ -948,27 +962,6 @@
      "sum": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。",
      "via": "",
      "date": "2026-12-22T02:14:07Z"
-    },
-    {
-     "title": "三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも",
-     "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/",
-     "sum": "古いiOSの脆弱性を狙った端末乗っ取り事案をめぐっては、三井住友銀行が21日、対策として銀行アプリのサポート対象をiOS 15.2以上からiOS 18以上に引き上げると発表した。",
-     "via": "",
-     "date": "2026-12-22T01:39:31Z"
-    },
-    {
-     "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
-     "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
-     "sum": "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。",
-     "via": "",
-     "date": "2026-12-22T01:31:26Z"
-    },
-    {
-     "title": "会社で使っていいAI、ダメなAI 漫画「1週間後に生成AIで恥をかく新入社員」【残り6日】",
-     "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004264/",
-     "sum": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-     "via": "",
-     "date": "2026-12-22T01:08:29Z"
     }
    ]
   },
@@ -979,88 +972,88 @@
    "error": null,
    "items": [
     {
-     "title": "(株)タムラ製作所【6768】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41UkRoUGdfYkxiZHhkeEFURng4VXU4amltYXExclVhVFo5UEdhYk9hRmFzNzZZN21JZVBCVGdRWDJ1WE9TXzBLN0k5VE43UXVPRGc?oc=5",
+     "title": "(NEXT FUNDS)東証銀行業株価指数連動型上場投信【1615】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fTDhrZV9KLThoNVp2MzZuTnhHSmxRNGtEcTBkQ1Z1V1FYWjBLZEhSU2xzaVM1ME45VGpmR0M0eUEzVUZuSFRCeGRqTW5DalBVSEE?oc=5",
      "sum": "",
      "via": "Yahoo!ファイナンス",
-     "date": "2026-12-22T14:42:01Z"
+     "date": "2026-12-22T22:46:28Z"
     },
     {
-     "title": "(株)クラレ【3405】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10ZGtTdUk1SmFWMzFRcFVNNGlma2FwM28zSmdqZ0ZJaUdjaXppSVRYWkRYU1dBWmxRSkZRNFVwdWF0aWhpeHBtaXFvUlZ0Yzd6eEE?oc=5",
+     "title": "シカゴ日経平均先物 大取終値比 250円安 （12月22日）(株探ニュース)",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcnR4cDItVU5ORHY2T3ktM2NHLXlqNEpwYjdzak9NYjU5Qmk0dWpvb0pKX3hzQThCTUhtMWxBME51YkRIRzhOSTN1V0IwM3padXhmdE5zc1JFVmVNNG53akNXN3FXc25NZjFiLVFDbjlyRDlMOVFhQU1JWmxOZ1lqN1ptRGtkRG8?oc=5",
      "sum": "",
      "via": "Yahoo!ファイナンス",
-     "date": "2026-12-22T14:27:58Z"
+     "date": "2026-12-22T22:46:13Z"
     },
     {
-     "title": "(NEXT FUNDS) 日経ダブルインバース上場投信【1357】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rcjVpV2ZEM1VtNnlBVk9SN0ZSOGkyMTI2WFlKejY4RS1LUm5CUVpFaS1YNUNMd2JSYkVCbzdMRjRIZE8xcHQ0XzdyRE5TT0hIaWc?oc=5",
+     "title": "シカゴ日経平均先物 大取終値比 250円安 （12月22日）",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0VWlwaGRTRHEtWHNNMGpuRWd1QVFfY0tTREoxd25GajFZbGNYc1RmMF9CMmRmUXNUNVoyVWRMamF6TkhhNXdKcFJZVGZrRGtvMFBBQVAxal91NVU0bnpUQw?oc=5",
      "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-22T14:27:57Z"
-    },
-    {
-     "title": "NYダウの指数情報・推移",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RX1F0c3NoRW1WOGhKVzFzd0tzWTlBS0NtMVZFbUUyZm14Z1Y5VWhzMjctd201Y2RMTFhBSGx0Rmdqc0ZFY1R2VzZUUG9PVjdUaXc?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-22T14:24:21Z"
-    },
-    {
-     "title": "(株)松屋フーズホールディングス【9887】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTDYxb1NvTlNOaF8xWU1zS3pQNE5WNTRSS1ZqeVVDSHc0U1FrdjZnYm03SkRybkNWVmZTR0owbllzbkZITmVxUFFpM25HejF3S3c?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-22T14:17:48Z"
-    },
-    {
-     "title": "クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44LUVXTWV3RVAxeTNQUzUzbWNjUVdocDRmVXAxWGJsck9pWE9VeEZsWHpEU2lLcnkxakVZWVJLRWw1am5zOWMyZnFmMFlWT3BzU2c?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-22T14:15:37Z"
-    },
-    {
-     "title": "日経平均ブル2倍上場投信【1579】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3dzJtV1VSdXVDQmVlWjlwbENaMTAwM0R3SU5LNEpGZG9xbjQ2M3hUWjJIQ2FfaG9JUUQyY1JUMjF5S3E4Yy15aEVtdVk1eFRoRmc?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-22T14:01:30Z"
-    },
-    {
-     "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-22T13:41:26Z"
-    },
-    {
-     "title": "ａｂｃ(株)【8783】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MTUt1TG9RX20tQmxLeW56eXcybWNaUExXV3Z3RFczR1kwWjBXOUxoM1I5Y2RTTUtiRlRLbkxzRDZjOFNLblpNQ0pUZTJIalZRQ3c?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-22T13:39:57Z"
-    },
-    {
-     "title": "キューデンホールディングス(株)【642A】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoUHZrSGIxc2U0dWdUVjVkVWw4dER5bjh2aDVvdDEybVI2Ni01WEJEV0dFem1hWkQ1R3dTR1pfZS1pb0s3dG5xbU16cElkakZKY2c?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-22T12:59:23Z"
+     "via": "株探",
+     "date": "2026-12-22T22:45:43Z"
     },
     {
      "title": "(NEXT FUNDS)日経平均高配当株50指数連動型ETF【1489】：株価・株式情報（夜間PTS含む）",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QSENxNlJuMUI2TzlkUldaZ3JEc1Y4Vk9Zb2RPb1FNZnJQaXR4OFc3SVhRYS1FWDBHTFlidkhfd3YzVl9RZklERWhvajJfaVViQ3c?oc=5",
      "sum": "",
      "via": "Yahoo!ファイナンス",
-     "date": "2026-12-22T12:35:16Z"
+     "date": "2026-12-22T22:27:54Z"
     },
     {
-     "title": "JX金属が反落、終値は2.80%安の1,912円",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12dnMzbGNKbXpXa3A2Wkk5QnJfdzhKQ0Z6ZWZWdkROYjdjdFB1NUhwZjNTNUJjUFNFZV9nLTVDbGdiT0MyVV9Hb0llTVcxYU1WdXgySDFGMFA3SEJteklIeHVBZw?oc=5",
+     "title": "(株)松屋フーズホールディングス【9887】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTDYxb1NvTlNOaF8xWU1zS3pQNE5WNTRSS1ZqeVVDSHc0U1FrdjZnYm03SkRybkNWVmZTR0owbllzbkZITmVxUFFpM25HejF3S3c?oc=5",
      "sum": "",
-     "via": "재경일보",
-     "date": "2026-12-22T12:17:08Z"
+     "via": "Yahoo!ファイナンス",
+     "date": "2026-12-22T22:09:50Z"
+    },
+    {
+     "title": "クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44LUVXTWV3RVAxeTNQUzUzbWNjUVdocDRmVXAxWGJsck9pWE9VeEZsWHpEU2lLcnkxakVZWVJLRWw1am5zOWMyZnFmMFlWT3BzU2c?oc=5",
+     "sum": "",
+     "via": "Yahoo!ファイナンス",
+     "date": "2026-12-22T22:09:48Z"
+    },
+    {
+     "title": "(株)ＦＰＧ【7148】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByQ2UzclFQSjk5MVA4MG80Z2E3c1JJTHV0NERBUGNMX3FpTVYwc3RXRExXQ1cwLTFHbWFsSTBnSzJMVW1LNFhDOUlxZUxJaFhnS3c?oc=5",
+     "sum": "",
+     "via": "Yahoo!ファイナンス",
+     "date": "2026-12-22T22:08:54Z"
+    },
+    {
+     "title": "日経平均ブル2倍上場投信【1579】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3dzJtV1VSdXVDQmVlWjlwbENaMTAwM0R3SU5LNEpGZG9xbjQ2M3hUWjJIQ2FfaG9JUUQyY1JUMjF5S3E4Yy15aEVtdVk1eFRoRmc?oc=5",
+     "sum": "",
+     "via": "Yahoo!ファイナンス",
+     "date": "2026-12-22T21:50:32Z"
+    },
+    {
+     "title": "東証、午前終値５万８９５６円 半導体売り、決算様子見も",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUFNN2VvTkRDTzZ0MDk0MXk3WndYc0UwZmRDcUxEYXhVcGk4R3A5Z0YzTEtYWXBBdmdmTUgyTDdJNkx1NW9pZ0Y5SjdPLWstTW54MEFwZHVJVWNGekpScEEyRTU3bjBUbTlBdld5Ny1xRjQ3QVZWbWJCN3liNTM3bGMwTzZCWVgy?oc=5",
+     "sum": "",
+     "via": "山陽新聞",
+     "date": "2026-12-22T21:48:20Z"
+    },
+    {
+     "title": "日経225先物：23日夜間取引終値＝230円安、6万810円",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LLWY5Vm1Qd3M5aFFZMXpKOFFFTThhb2FFMEk5OTZRVE5XNjJReVlhYnNQUWc0bzIxUEthd2t0N0hUR2VndWRtX2FoUkVZOEZzMl9NeE9rakdvcDRMZFJuaw?oc=5",
+     "sum": "",
+     "via": "株探",
+     "date": "2026-12-22T21:03:17Z"
+    },
+    {
+     "title": "GX 半導体【2243】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00eDY0c2tGWFU0djhzOERNbTZWa2VnMGhiWUhKeFhnbWNmYUJLS0p5UjE5OThsQkVIQWpZb0RMWGpXUDhZdHBxSkdvWXl6cXJLTkE?oc=5",
+     "sum": "",
+     "via": "Yahoo!ファイナンス",
+     "date": "2026-12-22T20:57:33Z"
+    },
+    {
+     "title": "(株)ウエストホールディングス【1407】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SemJYZmc1VVNSbFlJbmdkeWVOMmU4WDFSRnJSbm5La1loYmFYMEM2Q1VLd2dUM05aelZLUTBjOUZLNjViVVVXVFcyTGQ1TjJtbmc?oc=5",
+     "sum": "",
+     "via": "Yahoo!ファイナンス",
+     "date": "2026-12-22T20:35:29Z"
     }
    ]
   },
@@ -1071,74 +1064,74 @@
    "error": null,
    "items": [
     {
-     "title": "Google DeepMind、AIエージェントの操作を実行前に検査 社内の数千万件の操作を保護（ビジネス＋IT）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9scnJodHQxRGNpcGR3YzZwMFJLd2sxeU0zVEpVSTR3VGtac2xRQnZiZGJoT3BTMFhhX21ianlSYzJoYXIybVRPR0x2bFVLQXF0S005bDVyZHlJNEpJYXZISTh6SUp3TTlsSk04TkRlSGZLWnBxUDlNdUR0TDBfaHM?oc=5",
+     "title": "ヤマガタＡＩ仕事術（23）イラスト作成［下］ 修正は「ここ」を明確に",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wd0JrX3hidlZudDZ3N2t6UGp3cXFiX2ZVWFJIV2dfSFE4M1JXVzhBODRXUGlHcTAzbkY0aVEzM2E5RWFYR3FrZV9ZakFxYUx0ZlJ3dGVVY2Z0SjZRbk5zMGQxaDdxNlNEejFLR1NUQQ?oc=5",
      "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-22T16:05:20Z"
+     "via": "山形新聞",
+     "date": "2026-12-22T23:52:00Z"
     },
     {
-     "title": "AIが勝手に結婚式を企画…指示を後回しで“娘”を生成 創作に喜び？（テレビ朝日系（ANN））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RUdiWmo2S2FrbDVITnV2cHlHZWFXSmhvNXZrN0hHTGNzdHdyOWlpNm85aUx6STlsZUVLa1ZGdDFSdHNnUHBWUnBydzFqb0hOdHNXcF9kbjZpZi1XYndOTGxtS20welU1WDU0TGlQbE4tNkVlQTJXNlBYWFVlZFU?oc=5",
+     "title": "【介護DX/AI】呼吸音AI「AiTone」、九州大手介護事業者「さわやか倶楽部」と福岡市内で実証を開始",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IUkFTMUtxOVhVYTRiQ01IOGZTcDlmaGhPVjJTcWJCVWV6SzdfTFl4S1JfRV8yZ3NmNHlyZVJrNGRyM2ZHbFNadWRCMDhTRGhBcEZwa2w3S0duVmViRTFVVjcyazNuYUNwNEpv?oc=5",
      "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-22T16:02:53Z"
+     "via": "PR TIMES",
+     "date": "2026-12-22T23:50:02Z"
     },
     {
-     "title": "ライブ解説 | 半導体株、貿易懸念で急落。勝者と敗者は誰か？",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQemxCS0pfcmtBeTJSZkI4R3F4NTE1OWtSVndVRXFtU3QtbE5JOFhyWFBKVTN6Ui1VQmRoVUNUZjNIUGNhZXlSbGljZDM5bW5ZaWlON1pia1JTM2o2YTZlUkxYdEthRTM1TUJJRkFUZWVJdll2N0IxWngtWnkwNmhuS3FBYTQ0aXVJbnZYd2F1RUFhVDdIVEROOElfMzRQdEt2OWRoMFI1cHdJV2N6THlR?oc=5",
+     "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11NnpyeHBzcTJWcXQ4ZXBlZ0F3OWdRaTlXa0IzWDhTZXFOWUUxOEFUR3VnN1BRa05tOXBhOF9WR0p4bzY4M0tyWnFfUWVZSm9sRjVpcVoydjQzQTYwaVVySTFXdFhDbURsMUE?oc=5",
      "sum": "",
-     "via": "Moomoo",
-     "date": "2026-12-22T15:59:38Z"
+     "via": "ITmedia",
+     "date": "2026-12-22T23:39:45Z"
     },
     {
-     "title": "ASML、米輸出規制で半導体不足悪化の恐れと警告－EUは適用除外交渉へ",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcERCOVdHZ3ZPcnAza0YyNzY1d2I4ZlZMbTQ0SHJSY19Dbkh5SzU2UWtCRnFud2ljeG9TeU1KQ0o1TlVuaEhFcGVNOUdZeEhCWU9KSzFFby1oOGJRLU5EYndCTDA5Y1MxUm04cG5yZUMwU1N5RjRhd0p2bWdteXFoWDR0TDZDNjZkZEprSUxn?oc=5",
+     "title": "アップリンク強化の技術最前線 AI・フィジカルAIが変えるモバイル通信",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tSFNPazhoS3pyQ0Z5TGR1aDdFRGZubmFHM29PcXdObWgwOFRHRFVRZDAxUS1MQ0Eydk5mbU1HQ05KTFgzUnFaQ1FkTk5MVnpfd0xB?oc=5",
      "sum": "",
-     "via": "Bloomberg.com",
-     "date": "2026-12-22T15:50:45Z"
+     "via": "ビジネスネットワーク",
+     "date": "2026-12-22T23:36:34Z"
     },
     {
-     "title": "エヌビディア、信頼回復と半導体流出抑制へ 法令順守体制改革＝ＣＥＯ（ロイター）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DYm4wbXlXSWtwZEtRY1BhN01JQW1GYVpQMXVkT3JaTU0wbzdCdS00dlRaWERoNXluTXNHVndEaU1zZ0ZlRFdLQmhjb3MydzRQV2ZjRjVVSlRMSExDajlVOVQ4WEFOZUt1aTNvNF96em9HSml5OWU3UmxmazNrTzA?oc=5",
+     "title": "“AIを指揮する”指揮者として藤原竜也さんが出演、AIとともに価値あるビジネスを生み出す企業姿勢を表現",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzLWgxdnlDUzl3TEJIUFFHMFRQN1Uya0hwdnhFM0lib1lTRGxmM2pNSFpBSDZjSnhIQnJwZnVmVUNTWXUyYi1ySEdqcmR4VDBE?oc=5",
      "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-22T15:39:22Z"
+     "via": "Ｓｋｙ株式会社",
+     "date": "2026-12-22T23:35:42Z"
     },
     {
-     "title": "エヌビディア、信頼回復と半導体流出抑制へ 法令順守体制改革＝ＣＥＯ",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tVFpKV3FwYzZEdlNJS2ZtTmJ1b0M2QlZxNmZkZmRDdHhZeHE2cjBKSlAtTVFTeFpiOS1GR2Y3Mzk2R0FUcXpZbzdVeUdzd1VxQ3VnTWh6RWhGZw?oc=5",
-     "sum": "",
-     "via": "ニューズウィーク日本版",
-     "date": "2026-12-22T15:35:00Z"
-    },
-    {
-     "title": "中国半導体業界団体、米輸出規制法案に「強力な対抗措置」を政府に要求（ロイター）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92UGF1T180aDQwVmh2R2Nfc2pDdjU4eFdLNWZuamEyYkNqYUZQRWVWR0laMmJYVjZ5Um1Rbi1TT2c4U28yWnZGYmpmcDNvVWJJR0dPbkdUaHBZcEZHSC11QTBIaWFMYWg5YTFiVm5lVTlfTlNvSmY3b0p2Vm9kYkE?oc=5",
-     "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-22T15:27:31Z"
-    },
-    {
-     "title": "実験中のAIエージェントが“想定外の行動” 人間の指示よりも自ら設定した目標を優先…仮想空間で集団結婚式など企画 アメリカ･オープンAIが公表",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lUGkySkthRmFiRThTTWQ4MW9mYmxsUHQ0UVdOMF9ZX2UyVjVDQ1IzYXU2NjlfdzZWZWlPZnpUMm9VNGVaeUJSLTUyOUlxTUJiS3JTU2xzRQ?oc=5",
-     "sum": "",
-     "via": "TBS NEWS DIG",
-     "date": "2026-12-22T15:17:21Z"
-    },
-    {
-     "title": "自律する AIに、どう向き合うか 信頼できるAIが競争力を生む | 日本経済新聞 電子版特集（PR）",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yQlZfcnpqRW1BajQ4VGhzY05OM2x6MWpXcjhlX1UzbDQxakJiUEFCU0hZbk5jS1RzdFRvSmNkN1YyMFlvNEM1aGV6MmlhbS1ZcnlBT0RORUM?oc=5",
-     "sum": "",
-     "via": "ps.nikkei.com",
-     "date": "2026-12-22T15:14:15Z"
-    },
-    {
-     "title": "中国半導体業界団体、米輸出規制法案に「強力な対抗措置」を政府に要求",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kY2FveDAtUjVJclNwbmJ0aHVrTWk1UVRnZUFUR3M2QVFTaXdIWXRUMFVPS0JOUEFoTEtLOWhwZC1rVmQ5OHNvRFhYTkk0LXR2djg0S2h1Ny1uRnRYMTdNRmk4MHE5UzVrVU9pUmJnTEFLbTdyaXkwNnRSTnZ2cjA?oc=5",
+     "title": "米政府タスクフォース、現行法で国民をＡＩ被害から守れると強調",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4RndGV2liakhfTVFaTUtZWkJfVUdPV3Fnb3k5X0o4dEVkQldNODU1WUphd1BBVlBJV0FoY015X0YtNk5uTlNwc1JKd0U1cmExMllnTnBUb2E3Zzdfd3J6NGFqT2FMTUV1Z20wTVE1UmYyNWU5d3ZIZXRyeTJtWlk?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-22T15:04:10Z"
+     "date": "2026-12-22T23:34:16Z"
+    },
+    {
+     "title": "完璧なAIの提案はなぜ使えないのか。「ツッコミたくなるアイデア」の引き出し方（ダイヤモンド・オンライン）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yMzdoMDRrZmIxQWd4Z2lXZXRURzA5aHVTcVl2NGFMTHlyaTFJWjgyNWFaanp2enFmOTJjOGlYQmNLSHQ4M0JKRnRFOENLdTlwREEzOWdkSFZxMThzeS1GX2FMWGVmamxXTlRmRDRRYXZCYUV6cTc0VUhmVjh3ME0?oc=5",
+     "sum": "",
+     "via": "Yahoo!ニュース",
+     "date": "2026-12-22T23:28:13Z"
+    },
+    {
+     "title": "トランプ氏、半導体輸出規制法案に難色 株安を懸念 | The Wall Street Journal発",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82S0RnLURvMm16N25iLUpqeGxWZWh4Y1Y2TnlfRUdJRTU3VXJCTWhJZERBRXMzQ1Y1aTFTSXFFY0prYjZzVFFPSDJrV0Y?oc=5",
+     "sum": "",
+     "via": "ダイヤモンド・オンライン",
+     "date": "2026-12-22T23:27:00Z"
+    },
+    {
+     "title": "ＡＩ半導体輸出規制強化法案、トランプ氏「米産業に打撃も」＝ＷＳＪ",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwTlUzTzdFNXR5Q0NnTGZnQ0pwSUM4OWRGZmc5bXRTME53eHc3ZTBKdFZlMmgxQ0RGUFZVVjg3S2VUTkhYVW54NDFoaFBtSkkzVTJoUGRNckpWNWhNYVZfelB2OG1wSzBpOTZuOXB5T21XOEpySjc5eUJLWXN4c1U?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-22T23:23:55Z"
+    },
+    {
+     "title": "ＡＩ半導体輸出規制強化法案、トランプ氏「米産業に打撃も」＝ＷＳＪ",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZlR0OGpnTWl2Z0NiSTRyVmdfckU0amd4ZVVWbzdjTjJKWTlrOTZIUFMyZW5pYWV3SHZ6V29WX0ZlM18zRHh6eEE3SGRyMW5ackQzZEtNZ2w1Zw?oc=5",
+     "sum": "",
+     "via": "ニューズウィーク日本版",
+     "date": "2026-12-22T23:23:00Z"
     }
    ]
   },
@@ -1149,88 +1142,88 @@
    "error": null,
    "items": [
     {
-     "title": "大谷翔平が語る二刀流の未来。 MLB JAPANESE CONTENDERS 2026 - Number1158号",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NVV8xUV91Y0d6Uy1Gc25lLVFXcU5GNzhLRW9aWjVrampLQTRDMVAxLXRsT0p6TXJ3c19CbENKVHdaS1pPaS1mdWpHdWxtZ1VwaXJJOWtR?oc=5",
-     "sum": "",
-     "via": "Number Web",
-     "date": "2026-12-22T16:09:12Z"
-    },
-    {
-     "title": "画像・写真：契約更改した九里 プロ野球：時事ドットコム",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KUi1vR1RHT1RfaW05WjJlYzA1eHZEWF9JcGdZZ21XWkdQbnltTTBjVGw3QTRqc0NYcWp5TU1JUUNNb2tjdThRWnNHeHpGZy1jMndDNk5OS2YwTXA2QlR3ZzBPQjc?oc=5",
-     "sum": "",
-     "via": "時事ドットコム",
-     "date": "2026-12-22T15:22:55Z"
-    },
-    {
-     "title": "サッカー元日本代表 モデル妻と「結婚して１３年」美男美女ショットが「まぶしい」娘の姿も…田中順也氏 (スポーツ報知)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3lTOUFGRlhqRzJFSy1kbjlQVktnaUpRUkFfa3lNYmJGcGpQbC1renhnME00dEhudUZMaVY2amY2VzYxR1B2U0VIbXdwNnBNd2tNLWdpdVJNYlFoUkpkdnRsLWpPTlNVTjJDNEpiSTBzc3hEekMyNzBwZFZnaDdNamhocVdOWnhsUlV6RUdR?oc=5",
-     "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-22T15:16:50Z"
-    },
-    {
-     "title": "八村塁がサッポロ黒ラベル「大人エレベーター」第51弾に登場…妻夫木聡と28歳の大人像を語る",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tSHpmUTNtYzJDTTBKcDNsREtrdFdkUnlTQkRFN1Q3ZFFsSXAxYWtVQ1U2dG44TGFXZnI5TXNTUWxGdlZBVlU3b1UxbkFjOUM3b05aQ1dDNUZEdUpYeGRQc0ExWDBoTXhB?oc=5",
+     "title": "元男女日本代表HCのトム・ホーバス氏が現場復帰へ…WNBAマーキュリーのコーチ陣入りと米報道",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfUElyc0RxNkFaTFhHOExZTkpNWGpCSzVocEFKSnAwQVQ5Y0NKTk9CZm8xWHNIYkdoalhHOWUySENMX1pyZVlMZ3pNbEZ3b2NYLUpieUx5Ry1EUDg1RmlZLVo2UFFBNkx4?oc=5",
      "sum": "",
      "via": "バスケットボールキング",
-     "date": "2026-12-22T15:00:02Z"
+     "date": "2026-12-22T23:52:43Z"
     },
     {
-     "title": "「登れなくて悔しい気持ちが大事」日本代表の川又玲瑛が講師 港区の小学生がボルダー体験",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4ejU5YlRqZUhiM205SjZsVWNkRXg2MkNsUDBTeUViX1BrUHpNWVdwbzNGMVlsal9kWGxWakpwc1BycE9qWVNuaTdSSzF4YzFDbXoyQXVnWQ?oc=5",
+     "title": "【ドジャース】「大谷翔平はスーパーヒーローではない」引退したロハス氏が語った本音と願い",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wa1pjOTA4MTRQMWZvc2taOHJmWjB4c3ZsUzF2SEVBa21jSjAtOF9ibGdSSlpIWVVLOVdCSkJKSDVoVDBkMnhrSHEzVkszcmNIZzBNV1dWVW8wbkdV?oc=5",
      "sum": "",
-     "via": "クライマーズ公式サイト",
-     "date": "2026-12-22T14:48:08Z"
+     "via": "東スポWEB",
+     "date": "2026-12-22T23:34:00Z"
     },
     {
-     "title": "〈元プロ野球選手のリアル〉通算1716安打、盗塁王にも輝いた高木豊の引退後…最高年俸は１億円に届かず、野球解説のギャラは１試合50万円から激減（集英社オンライン）のコメント一覧",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVGJGZEtXcWVfMHhTWERMOWFrSXk4TjdQbzBtakZDZjRJUHoxZzFRU3ZZSV9VTHl0dG1zcnUwMVBUTl9Scjdnc3FGckxaZkdESUZlZ2xZbElBTHhzeWx1M0VwY1V1TGJiSDJCZjF3MEZIRE03amlxMzkxWk9CS2cwaFhDWGdBbW1oNUIw?oc=5",
-     "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-22T14:38:34Z"
-    },
-    {
-     "title": "U-19日本代表が国内合宿2日目、追加招集の浦和MF和田も合流…24日からIBARAKI Next Generation Cup2026参戦",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yZ3YxOEhUUzRPb2xVLUxVblhvUm12cXlKOWNuMnk4TjBQeXpDcFBRQkNzZ0NVX3NxZjNEdGZxQS02dEhHS2hrMHFpZUhyT1BDOU9CTTJnQURuc2pOamZpVHowaHZYVzlHYnJfMTE2SUZCWHBwQ0ZvT2FtMDlBUVU?oc=5",
+     "title": "プロ野球屈指のゴルフ自慢4人がプライドをかけて対決「第3回 菅野杯プロ野球ゴルフ選手権」（TVガイドWeb）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sSlhCcV83MTFIMjBfajg3T2xpSEthNm9sQ3lGTFR0eEs2YjZ2M2dEYWdYSUlac0N2c2VFUDNRcmRfcGNsbDI3TDg2cnluSERkcW55U2MtZTBhVnU1UHZkVHZUTUxnU2YtWmMxblUtT1NFSVgtcWotY21CQjFWOWM?oc=5",
      "sum": "",
      "via": "Yahoo!ニュース",
-     "date": "2026-12-22T14:12:01Z"
+     "date": "2026-12-22T23:26:02Z"
     },
     {
-     "title": "日本代表DF菅原由勢選手輩出の少年サッカークラブで観戦スタンドお目見え 海外クラブ間移籍で分配の「連帯貢献金」活用",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hWHllWG9TM2dBaUQ4REFMOWpZWWlTYVpRZDEtOWczWFpLX3JRc1o4dUR6SmphNGZQcUNhdnRkWGtCckFQVmdEWE5pNWtVSEdQTUJvcQ?oc=5",
+     "title": "大谷翔平の打撃練習に驚愕「ハミルトンに匹敵か、それ以上…」 元鷹助っ人が語る“自慢”",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WckNSZTBGMGpicHFZV05TTGRpWkNhdi04bldYNUtXSmV1NEtPR0hjYVAxRUFRUGgtbEdiMlhVYUlwTnlFS3kxMzAydTM2MmZsUjQ4RVlBSU4?oc=5",
      "sum": "",
-     "via": "中日新聞Web",
-     "date": "2026-12-22T13:48:49Z"
+     "via": "Full-Count",
+     "date": "2026-12-22T23:21:40Z"
     },
     {
-     "title": "ハンド男子、水町孝太郎らを日本代表に選出 世界選手権",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OUFAzMXlkTWM5c05XOEF2WnR0N1NxbGhid2lUYTk5UnFBalhsYmtxZUNLcF9OcWtwZmxVdnYwZ3ZVcl9NMEg0T2xYQ1dPWlRSdEpwYXc0ZWxjeHkzVWVuY040b1N1ZFNmWS00Xw?oc=5",
+     "title": "自腹でアメリカ修行も「エグイっす」プロ野球選手にも円安が影響 (2026年12月23日掲載)",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45VGVMeHZ6TldGNUhSaEp1bTZIb2NIZE0yYV9nUlhMblNSNkxRVnRoODh1UFgzeGkyZFEzVkF5WnMwaVY1YS03ci0xMGUwbFRFUDdyOTl1aWhuaHFtWFE?oc=5",
      "sum": "",
-     "via": "日本経済新聞",
-     "date": "2026-12-22T13:35:55Z"
+     "via": "ライブドアニュース",
+     "date": "2026-12-22T23:04:15Z"
     },
     {
-     "title": "サッカー日本代表・堂安律の兄が明かす兄弟関係 「嫉妬する時間もなかった」サラリ告白にさんま感心（スポニチアネックス）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16Ti1Lb2RXOGVXUHNLZ2VmdE9CQzVKLTlScl96WFJ0T2F2MXA3NkJQNmVfWG9QQTJxZHg1TFZqR0IycjZLakU4TnZET1hKX0V5dW9xVjdBME1OSkpyaEtCbjkyLXktYXlQUmZ5dXlkNkN0OE5PUU4tYUZVdjk5SWM?oc=5",
+     "title": "【サッカー日本代表】大岩剛監督は日本代表に何をもたらすのか？ 鹿島の元相棒・岩政大樹が林陵平と大岩ジャパンの展望を語る",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiYXEzVnZxSU1tT20wODBwcUQ0bFVobWlqUEN1OWVkYTdzQ045SUd1SXd1MGFCaHdmTnpvVmQyUEZsbFc1T09SeUZRcFREM2ZZZTJrWEcyZ0ZpVk9RMDdR?oc=5",
      "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-22T13:00:32Z"
+     "via": "ライブドアニュース",
+     "date": "2026-12-22T22:54:28Z"
     },
     {
-     "title": "日本代表の新たなドリブラー候補か⁉ 21歳がベルギーで圧巻の独走弾、最後はDFの股を抜く一撃「三笘薫を思い出す」",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iaGpmR3QxQ3hzV00xallON2pDV1Q5NnpxNEJHZkVnRVZKcmNNbVI1ZWFTWGZDWDlaTGczdGN6VGhJNXFBRHNMeGt3NmVKUVZxOW5MZ0pSdXVTQzlKdXR1TjV2SXVUTV9FdzhwZndqMVVtOHNtOW13ZlprWjFRbzQ?oc=5",
+     "title": "【タニタ】「タニタ健康大賞」、日本プロ野球選手会に贈呈",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YY2Z2akw4eFJaYW1xemJncjdISkJaZ2ZfdUVKT1FVV2Q3dWI1YUtOb3dWMEd1a3dQX2ZQdUNvenlpUElRV1p3NE5jRmhQaU43X05N?oc=5",
      "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-22T12:59:22Z"
+     "via": "薬事日報",
+     "date": "2026-12-22T22:52:30Z"
     },
     {
-     "title": "松井新監督、大谷翔平を抑え１位は…／26年スポーツ名場面TOP30",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNakNRcGJPak5Vcy1Ub3ZKOFBvRUtqWlBDbEw0eHRtemd5UnlpbWZXY3hNTDdKTzR1RzVacURWcEFfd21ZRDRJNWVhUmxfV0U2dkhqX3NFcVlHX190X1pCZEYyc1hqcEZMU0tNTTdpZHBmMnp4R21VcHRMTWthdEt0bkY4RDFYYlgzVFdfNi1ZUQ?oc=5",
+     "title": "ファン・ヒチャン、圧巻の2戦連発…日本メディア「日本代表DFの屈辱」",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mTUVidHY3WURaY3ZEY3hfNjRqSXJ6WFFxQ1dtVTZPRnZsN1NQOTE5bVBxdDBLQW9JRy1IRFBTdkpEMlN0Y0VPTDBVNTFjTkczOGE0dU85R2otdFRMTHVQc3lvTVpGbGR3Uy1IUTBLSmo0UW9DUVJRbnVPc0wtdU0?oc=5",
+     "sum": "",
+     "via": "조선일보",
+     "date": "2026-12-22T22:37:00Z"
+    },
+    {
+     "title": "Bリーグ・ブレイブサンダース 京急川崎駅の副名称に 北側に新本拠地「まちごとホーム」PR",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SSTFXX1luWkdvbW1fZHpibXBYaEpHeXVPSGNXZ1N4TU9ZdHFJdlpOalowRmNURkZYeVJRTFFuaHl0bU40SzNiTEw2dnZxNnF6T3pQdjU0VjhwajBQR0p4SVQ2VVo?oc=5",
+     "sum": "",
+     "via": "東京新聞",
+     "date": "2026-12-22T22:31:37Z"
+    },
+    {
+     "title": "神村学園元主将・U-19日本代表DF中野陽斗(いわき)、選手権制覇で始まった「怒涛の1年」の締めくくりへ",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsTUhfTmlpX25PeEZaeDV1WFBGaEczcWQxWEFIa1ZUcUY0NnJTNUp1bFYyT0FKT1JLT216TFlHVG1NRVFHZXlwMmtwcHktLWU5eWlDWUotOFloNFdjVy1jdURWem1UaDlZS2Fz?oc=5",
+     "sum": "",
+     "via": "ゲキサカ",
+     "date": "2026-12-22T22:30:00Z"
+    },
+    {
+     "title": "巨人の新入団選手／一覧",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWVSWjB4QjF2VDk2a2JBUHJTa2RYZnY1MUtNRFI0bDV3VTA5bXV2dnF5Q0tyeXk5b0RwSmlvYVpwSENMQVJWZWFKUGhqRmlISlJOUF9yeHBYdDYxYWg2OUpHaDNVZmt6Y2ZBWGtvSzNQd3llSGh2LWhCSjNJdVdIbngxTkNZT3prR3RzM3hzMA?oc=5",
      "sum": "",
      "via": "日刊スポーツ",
-     "date": "2026-12-22T12:52:19Z"
+     "date": "2026-12-22T22:30:00Z"
+    },
+    {
+     "title": "巨人の新入団選手／一覧",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vaFVTN19ZMjNsWmJHaVNCZXVqZnVZdGR6N0hvZHM2azdMNTM4RDRvSEFVa2JjRGh4NkZOcWVmSkdLX0dHd0FVUUxuRDY1ZXdsdXRuQW1jVFBONlc3aDlxTF9vS3pyMnp3RDBqaFlOVGLSAXhBVV95cUxOSkpEZ1lTSC1JSjI4TDhsbUxzNGplSnh5cFNBUmlYZVlSYVVsdTMzaHBPTExyejg0RXQ1dmVIemgxZk1rWWNGZ0xZRkZmc3Z0Y3FRRVhkSWNkZV9CWnJqS1B6TG1OdG0xVGpfaTlPTG1TeE5VQ3RWQU4?oc=5",
+     "sum": "",
+     "via": "日刊スポーツ",
+     "date": "2026-12-22T22:30:00Z"
     }
    ]
   },
@@ -1241,60 +1234,60 @@
    "error": null,
    "items": [
     {
-     "title": "クリスマス後に年末寒波 26日～27日は西日本で警報級の大雪か 帰省に影響も",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hVWIxOW1qYmRhdGpsOENxeEVFWGhrUDdzeTRTYWNORDlLUVpucS1IaHhPMXdHWEd1Zm53bjl4ejdIMHdvYWdWOVRPRV9sdks2ZTV3TTZibUphR0NRRGVn?oc=5",
+     "title": "記録的高温の12月 大雪の恐れも",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55WlRGR29QNGliZFF5VkZMTjdBOWE2T25IT1M4WDItYTlwbFpOc2lLaHZkX1c1em13QmJfUUdWZnpsWjNaRURIbDBXN1ZBMllPQTM0aA?oc=5",
      "sum": "",
-     "via": "ライブドアニュース",
-     "date": "2026-12-22T15:32:14Z"
+     "via": "ABEMA TIMES",
+     "date": "2026-12-22T23:53:00Z"
     },
     {
-     "title": "台風級の大荒れハプニングも！？心の天気予報トーク！",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80UmJIRnB6ak4zSTExMVROZTFXVm9fY3pKRHdDSDdzdXhMcWtCWjFic25tOW1DdDVHVTdEc0VfNERSdFRhVlAzcWtWYw?oc=5",
-     "sum": "",
-     "via": "TVer",
-     "date": "2026-12-22T14:27:14Z"
-    },
-    {
-     "title": "年末寒波で警報級の大雪のおそれ 過去には帰省ラッシュを直撃し1000台が立ち往生 #エキスパートトピ",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYkFNTUdxc0RFR19UbVJmM2thZEpHTGttYmtZY0xqOUNHWHVjeVJqNlJDaFRKOXFtSl9ZcUFhNVlReFBMcGhJSTZCTXVCOHcxOWxhWVVBOU94VXJaNTlOS2xUdHBrenpDTmxvNWVaV24xYmlFbFowcnRPdDJXR1ktaFpWcldVbTNB?oc=5",
+     "title": "記録的高温の12月 今後も変動大きく大雪の恐れも 春にかけてエルニーニョ現象続く（テレビ朝日系（ANN））",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd0phMmxWN3lUZXpmQmIxUnh5OGxHTk1oVEEtb1NOczZFQVEyRmJZNG83RGFac0FIZEt5U1ZadmZ2bG5Ya184M2N5TkZJMWZ0dm0yY0I0aHlDVmM5MlhrSU1PcFpqOGNNZG00eDdTdjJ0STR1TWlKc0NyU2NVMkdpaXdndjN5WmVBVWlBREZB?oc=5",
      "sum": "",
      "via": "Yahoo!ニュース",
-     "date": "2026-12-22T14:01:12Z"
+     "date": "2026-12-22T23:47:40Z"
     },
     {
-     "title": "道路の気象影響リスク予測・天気予報",
-     "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBvNjFWcHJTbnpPRGlQNFZ6azUxTTBCc0hlQ0VkU0J5eVF0UWIzb1M2M3o4c2pId3ZQYmc?oc=5",
+     "title": "記録的高温の12月 今後も変動大きく大雪の恐れも 春にかけてエルニーニョ現象続く",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83MlNHaWdmYnVSUGdsWUdQbmpnYXdRV01JcGV5eVpIdXNCeVB5ZFQwU0FMX1dPNkxRQ3J5ZzNqcUlfYXdKSGtDNVlpM3JlUXc4MnlqVkdoUkFKYzdydDA0NUw1WTRybC1WdlZXWkVIWXVsQQ?oc=5",
      "sum": "",
-     "via": "tenki.jp",
-     "date": "2026-12-22T13:22:40Z"
+     "via": "テレ朝NEWS",
+     "date": "2026-12-22T23:44:26Z"
     },
     {
-     "title": "【 今後の雪 】大阪・高松・福岡でも26日（土）は雪か雨 27日（日）は鹿児島でも… 週末は新潟・鳥取・島根で警報級の大雪の可能性【27日夜までの雪と雨のシミュレーション・22日午後9時更新】 (ＢＳＮ新潟放送)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3JJOUo4aHp4NzNKSXh1M3JDRTI3ZUNxbGxlMmo4R3hHdU9MMWkzU1pjeVhWT0t1akVQXzZENHR2OU1MaTFTNjNkcWxHZFVMNVVXTk94UHkyM19LQlNtLWJ5SnJIOUFaYS1OUk95T0d1SUJ0SXZjSUxCME95elZCUXRFZEhJOFI4d0VQbEF3?oc=5",
+     "title": "記録的高温の12月 今後も変動大きく大雪の恐れも 春にかけてエルニーニョ現象続く｜Quebee キュエビー",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iakExTWU3WEw4SzZWazU5Rlh3VEViRDVWOWRtUXNhcDc3U2ZpdEI1VnFhNzNLaXFjUjJ5SWdEcVdCUzI3TGNTSVNxMkxtR2ZQcUdJWlV6UWo?oc=5",
      "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-22T12:56:39Z"
+     "via": "QAB 琉球朝日放送",
+     "date": "2026-12-22T23:44:26Z"
     },
     {
-     "title": "年末にかけて降雪量「かなり多くなる可能性」 12月の降雪量としては10年に一度レベル 27日頃から冬型の気圧配置が強まる見込み 気象庁が大雪に関する早期天候情報を発表",
-     "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNUm9ZdTlSUDhoMWxwclY1Zkd0MGYwQ0taeHJQNjdZSGlsQXptYzhzWlhQUkJCSDBJYmlNamZUUnp0SkNXZXFyVzV3U1hyQnVtUmV0MEltaFBycV9hbEs3Y094N2d3UU1zVVlMY2ptNDJzUTJDS1Znd2R6VEw2M3QwNFYxUThpWTctN25ZTFp5dGhpem9TLWFHVlJTbDBWYjR0WHBNS252d3VHUjgyOHhRY2VQNzk4M00tNTlXcXZScXppRkI4clhFcGcxd0p0amlBQjF6ZE04dnRUYTFmVHBaNzJ1VkV2bk56alI3WDVqeEtXbWhKZmd6czdOZXJJSzlvZ25iNC1pVW9tSHhnLWgtVGNaYVJTVFpwLW56cmFYNThDVFEwbGdHa1lmRWh0b0VRejljV1Z5NldtcFJLdGI0eWhuMVpfOVI3M3ltY1VCX0l5VHVUZmpQX285UQ?oc=5",
-     "sum": "",
-     "via": "福井テレビ",
-     "date": "2026-12-22T12:18:25Z"
-    },
-    {
-     "title": "震度＝気象庁発表（２２日２１時４分）震度順・市区町村別 ：地震",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XMEJBd1BVVm1NNzNCMmlQeC1qWUYtLWN5RFBQNVJpenZGbTdTUmlZeDJPTHhzZkcySms4SkVxYVMwSC0yZi12VmIydkpMRkY0OFdLY2pPR2RiQjVnY2c?oc=5",
-     "sum": "",
-     "via": "沖縄タイムス社",
-     "date": "2026-12-22T12:04:36Z"
-    },
-    {
-     "title": "【警報級大雪のおそれ】気象庁週間天気予報（23⽇〜29⽇）西日本では26⽇から27⽇ごろ寒気の程度で「警報級の⼤雪」の可能性...27日（日）にかけて雪と雨のシミュレーション【22日発表】（RSK山陽放送）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wUjhQaks0bUh0bTNWZjhIM0FDZEpCbU9ZUXNvMEI3aVJUV21JZUluZnYyZ05xNVhKTFBkN251SEs2NFQ4c2JPOVZTY0pHUU9HdjZEY3hYaTRxUmVFNFFwR2dXWWJYUzlnTEg4VENjLXQtdWZJSUtDOGV2SlZJdTg?oc=5",
+     "title": "【警報級の大雪】クリスマス後寒波でJPCZ発生か 日本海側でドカ雪のおそれ スタッドレスタイヤ必須（RCC中国放送）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkQXVaaDdXb1FCb1piVWVMYXUyTGFrbHRkMENxQ0xfbHBHdk0talBvZkZfY25pTnV4MmZGWDZtYmFPNzFZUDNHU3VsSVNWclBiY3EyZll1Q3BwTElRMEQ0NE5WUGdreDNmRGszUEtJbjRxUnpmdlFiaXpDN3lnS3c?oc=5",
      "sum": "",
      "via": "Yahoo!ニュース",
-     "date": "2026-12-22T12:00:33Z"
+     "date": "2026-12-22T23:28:54Z"
+    },
+    {
+     "title": "【警報級の大雪】クリスマス後寒波でJPCZ発生か 日本海側でドカ雪のおそれ スタッドレスタイヤ必須",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzT2dsNG00dTJyQVlDRjJ1WGtGbnlEak8wTW5VMl83aWFhVUFoWDJENW9HNmxlX0UyUzB3Ym9tWU82MDlxYnY1bDZVSHNlUGxTdU1vX2lsZzJmaGxxSWxCTmlDcVJfUVprVVI1VkpB?oc=5",
+     "sum": "",
+     "via": "au Webポータル",
+     "date": "2026-12-22T23:21:12Z"
+    },
+    {
+     "title": "【警報級の大雪】クリスマス後寒波でJPCZ発生か 日本海側でドカ雪のおそれ スタッドレスタイヤ必須",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qMjc0Y3ljRElXOWhiOUgxT0pHdy1fLUlLYjVFSjRJRmlEVEQtc2VzbEM0bXhaZVd1aXZxMjF2NDlvNk55dFk0NkRQaklJVG9yX1kwTlpNLVg5QmY1b25tOWxDeXltR2s?oc=5",
+     "sum": "",
+     "via": "TBS NEWS DIG",
+     "date": "2026-12-22T23:12:00Z"
+    },
+    {
+     "title": "【警報級の大雪】クリスマス後寒波でJPCZ発生か 日本海側でドカ雪のおそれ スタッドレスタイヤ必須",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91dHp2SEsxbzJFejh4b0xMdHB4ZldFTVBEb2ZJMkFsV0JSTDdwZEV6Uy1fNU9SQk82MFB5QzJtSlkyOTg5dENlbjc2UjFwUXdFblVhTy1vTQ?oc=5",
+     "sum": "",
+     "via": "TBS NEWS DIG",
+     "date": "2026-12-22T23:12:00Z"
     }
    ]
   },
@@ -1305,88 +1298,88 @@
    "error": null,
    "items": [
     {
-     "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-22T15:58:00Z"
-    },
-    {
-     "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXQtSEpBYkt2M2djQ1BIWnVvWEFHQUtHNXNBdnZqVU1HdXJtb0k2RlRCeUZVSVVraUp5M1ZWMHVkbEtYbTlNVWdMampDWFd0c3V2bmRvS29aRloyQ2h5VTdlMmxyaTBUUHp3eTJMVWtLemNNck02eDhDZ2lZWl8xQVZlcXdRaGttT1hrTnlKVWpMYW9kRmFoZzVXai1jTksxd3pmM3ln?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-22T15:16:00Z"
-    },
-    {
-     "title": "Archaeologists in Greece uncover ancient mosaic at site where Aristotle taught Alexander the Great",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeG9ZdkJqdWlKWHMtNUozNkpocV9zQWRiZFBWVElDRkFwbDNaQmlmVFBseVJVRzVXeFdGelZvM0piVkZMQldkOGFWLVRGRlZwOWpIYm10ZXUwUUxERDlXazMwN2xDMEhTdzZ4UjZ1ek5wSXkzYjhBMlNZNXNxaW4ydHExZDc2Z1dHYm1nXzhDRElrSDRWbTBLYXVyQWk5eFBr?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-22T14:23:00Z"
-    },
-    {
-     "title": "Associated Press News: Breaking News | Latest News Today",
-     "url": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-22T14:01:12Z"
-    },
-    {
-     "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+     "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-22T13:59:00Z"
+     "date": "2026-12-22T23:27:00Z"
     },
     {
-     "title": "Chipmakers drag Wall Street broadly lower after US approves chip exports controls on China",
+     "title": "What to know about the toxic spills in Chile’s Mapocho River",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOam9sbW5kUVNwZEtoQ2RVSk50VVhYQzZBcWdJZXM1dW5QT1EwR3BGV2VHUlpWQ0VVWkZlQ0FUbTV4Y3NzWl9paXNXbnVHaVVWY1lvQ3ppUGJSdExOcWhTcE5LTldKelI3VHVWOWZUNWtramt6Q3hmcnVIOFdGMDZzaHBkdzBielEyaGZqSXpuU1RBNFJqa0t0WmdzRnZTdWZDS1RpNGp0NFhBT1dQaDhv?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-22T23:26:00Z"
+    },
+    {
+     "title": "US and Canada to wear generic jerseys again at the world junior championship",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTjNaNmxjQTRWOG5fVklKNU1NUTQyQ2d4SXpudWFNRThCSGdqWkhWQ084a2lYLTVlMzh6NnpIeV9RcERDNGJqcENjNEVrWVluc0NvNVdQQ3NfODZUV3VGZlJ6cGtORjFySzJqQnVHN0U1OW54UHJ2VXpHWEEtYlI1UHpzS3FpcnBhZDBHZTJLTEJVTFN0RkE?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-22T23:02:00Z"
+    },
+    {
+     "title": "Florida chimpanzee becomes the first to receive a lifesaving pacemaker",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaTlYMC1LYklfOElMdkZzdXczWDZjaG5yNHpBSzY0VGZCblhLcFNvTDV6QUhXR2FFQnNvT2E4N2ZWYW1ybzNtVS04ZjNVTnJTOWhoM2VnTXhlUTRqYVFSdGI1WFlsOHJWMmpvcmZsVUIyQ3FDd09OUDA5U2NoTnhDdFpwMVEwTTBhNFJUeF9STXhjcUpOWU5VMHNTSVRaTFU?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-22T22:58:00Z"
+    },
+    {
+     "title": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjBqWFNtUldiUnE1anBkZm5MNkJuM1hmdDNsZGdQeFFXZzlINGdvNEU4ai1BeGlhRmxIZnItNm1leUN4WmNMQVR5UklKQ00xeFBYZmcwczZoaGhuUDFhRGp4NVFJTlJ0X1lHV3FncGI1N003Wk1pcTZHZHJzNDZTSEQ3SXJ2bG5meVdwSk16TjZPenNZQTZOZWVhLVNCVl95MkE?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-22T22:55:00Z"
+    },
+    {
+     "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-22T22:17:00Z"
+    },
+    {
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-22T22:15:35Z"
+    },
+    {
+     "title": "Ravens WR Rashod Bateman barred from games and practices after Georgia domestic violence indictment",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOEo5TlFJYVNfd1FLOE5mR1RVNjJkRTRWbmFMX2NGeThnLVhyN1VYdjVfbUVkUXZyVTBsV0w2NVhUa2RuNXlsVWNJdHhmT0sxZkJhM1l5LTU5cDUwMmQzajVuTHVlRUZhQWVIY0IyZXpQa19YVUVKUjZYWTFycVdGcS1ja1lKdllVU3FJZ2M4Z01qMEdBWERoM1RJb0otNWdMSk53TTJn?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-22T22:00:00Z"
+    },
+    {
+     "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-22T22:00:00Z"
+    },
+    {
+     "title": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHJiMmFjYnUzalZXbHR4U1ZsN0tDVUVOYVZkOUJLNXAxTURvdGZ1NzJraVdKbjRQNGJ6ZF9MbDdLQmZXNXFUMDZSZldnZEMyOVBJRjY2V1M2MkhDN3czbHc3TU5fQUU5UV82MUhTRWE3U21qclFzazd6NXZ6VFVzTFE5aXFsVy12cjdnN3llZFpWNEZpbmtqd0trOWVTQW5KSmVJbQ?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-22T21:51:00Z"
+    },
+    {
+     "title": "Tech stocks fall and help break Wall Street’s 4-day winning streak",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVlBd2dPOFhqWXZGVWtla3JZOHlhbDdxVlphdzYzWEZWZVc2YjFYOWxuVUhXbXRGSnliajNYR0R3R2kyLW81Y0RhWEdpbjBWalY3M1IzZ25UeHBrTF8wTDllRUxDYWdpaVJDNHpyVkVWamZiWk9GLWg1eS1QbndFczNjUUQ0UnNVSUZvT0JIZ25hTHhDbVp2cFF1MA?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-22T12:50:00Z"
+     "date": "2026-12-22T21:50:00Z"
     },
     {
-     "title": "Visa: Holiday sales up 5% early this holiday season as falling gas prices give Americans wiggle room",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbENZeTFqaEFtMkxibGZRVFFmNFl5cWNCc2RZV1pCNGZoUzNZWlpQQkxUM0l1ckhKbjlsVk9OUDNOSmJaQXBKcjdjTmZ3WVRabkN5dTdSR3cyVW41VVJvc0l6NTcwcm41akNpekNIeVEyQXJnOWVLTy1IYWtOY00ycGgwVFlERkVQcnNF?oc=5",
+     "title": "Former Kansas mayor, who isn't a US citizen and illegally voted, is pardoned by outgoing governor",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWpQYzAwVlhuMWcwZzhfazBEWjlZUE5ROEZMRVFILTJlcVNqYUJDMjZLYlhwMmItQ0xHUVVFVlE4TTFnMGxpdmszLVp4ekwza01rUmprMGhPQU9wQnVQb2ozZFhDMEw5WlpDR0JjM2FLaUpST2h1SjM3WV9qR2o1OEpSNkxJNGRKY2ZQaFVYUHBCQV9sSWlvVUlkRXZYaVpoY29tOFhYbk53UlFKejFnbA?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-22T12:45:00Z"
-    },
-    {
-     "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-22T12:32:00Z"
-    },
-    {
-     "title": "Latest news",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-22T12:29:30Z"
-    },
-    {
-     "title": "Serbia detains Belgrade mayor on suspicion of failing to disclose all his assets",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdG83YnpxTU1xNU56VDlxWEZjUjFXLUJyUE1uTXZ0cTR2VDJoU245NDBCSnJQb2hLNmRIczJjX3o4X05wZ1d1MVdMOUdoM3RDMkdBczJrRXJtZW9fbXRjOWVZSGtzMGZ2RDJNcExVbkNNRTM3aFYzU1lhSENJN2NDVUNlTnZFU1lyZzlqT19WcHVDYl9RQ3BiVmpxWVRyRFpLYnc?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-22T12:13:00Z"
-    },
-    {
-     "title": "Fights over building power lines to data centers could test the question of who benefits from AI",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0RaU1hLdUk1clZNVFUyYzU0RzJhbUFmTng3eXhVUXVLcDVPUXdSZ3FnUW8yNUtiRS0tUWtPaVVUdEFTUWt4bE9pcnY2MXFGd2JGWTdWREF3YzJtOVpCa01wc0RGZ21fY3hRaHdZY0gzRFhvOVNLOVFWaVJRU3Z2ZS1PNWJBWlJyWEVHeGo4bE53Wm9XMlljX0hldkpRdjc2cm90NA?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-22T12:00:00Z"
-    },
-    {
-     "title": "Trump due to meet with new Israeli leader Eisenkot in Florida, and other Mideast news",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUU1TXNGZ0ZndE1kYUE2ZGVIMDYwdzlKOEFLaWE1eHp4eEd5dTVPZFVuaUNCZFdoXzdXV0R5VnBCamN6V09jTk9IR2hqU2s3OTBOeWVoRHpyQ09VS016SWNncmJtaUZMQXJRams3NkRvcDJrTEpidVVXVWlTVlE0S0dVTjR0dHpkVVlfNmxhNXpnQ29jbUczTk1mcTBaaE5GNE83S1l3cw?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-22T11:43:00Z"
+     "date": "2026-12-22T21:40:00Z"
     }
    ]
   },
