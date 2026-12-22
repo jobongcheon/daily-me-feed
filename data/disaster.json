@@ -1,7 +1,7 @@
 {
  "group": "disaster",
  "title": "재난 시나리오 플레이북 자료 (최근 10일)",
- "generated_utc": "2026-12-22T01:54:05Z",
+ "generated_utc": "2026-12-22T16:14:14Z",
  "sources": [
   {
    "name": "南海トラフ (Google ニュース)",
@@ -10,11 +10,95 @@
    "error": null,
    "items": [
     {
-     "title": "「南海トラフ地震の分析はまずは静岡から」 細野豪志防災大臣が静岡県内での防災政策の推進について発言（静岡朝日テレビ）",
+     "title": "南海トラフ沿いで100年から150年間隔で繰り返されてきた巨大地震 昭和南海地震から80年 北海道で震度5強 備えを新たに",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UcmNfTHdWNjIybjlpVDJOTlMtcWxMWUtySGtzQnNRUHdGcVVyLUpYYWluTEtxbUNpYTFYbmZ2T1Z2YWhtdjlWSVlFTmVzZ1FEMHRVQ2ZTU0RYdi04TmFn?oc=5",
+     "sum": "",
+     "via": "TBS NEWS DIG",
+     "date": "2026-12-22T10:19:00Z"
+    },
+    {
+     "title": "南海トラフ地震など大規模災害に備え、ひつぎや納体袋を確保へ 高知県がＪＡメモリアルこうちと協定",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YejJMamR1WFoyR1FuaGNEVFB2SHFXcTRtUHlRZWwtMGFjTWZVQWlxUWV5SExGYm5FZHRJQVhFVFRVbC1xaFFDZEl3Y0w0dGlnQlpQYnVTYl9PeE4yUy1Z?oc=5",
+     "sum": "",
+     "via": "高知新聞",
+     "date": "2026-12-22T08:48:00Z"
+    },
+    {
+     "title": "「今でも震えるぐらいの怖さ」 暗闇の地震と線路を流れてきた津波 95歳が語る昭和南海地震の記憶（福本晋悟） - エキスパート",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmxmbV9OdVhYM3QtMEU4OGRhNl85b2xyR0VmbFVSY0FTWGdFSTBQS3hRalN0a3l6X3pwU3RRcjlVNW13OW52dDVyUE95Z2lOZ2ZBWGxwRHBYN0EzNTZNTHJJNWZRc2s2bmczOXMyNFBaU0N0NTM1ZldyNDlLSkhqb3lDYWcwbE5P?oc=5",
+     "sum": "",
+     "via": "Yahoo!ニュース",
+     "date": "2026-12-22T08:01:28Z"
+    },
+    {
+     "title": "南海トラフ地震へ 昭和南海地震の教訓をつなぐ",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaRUZ3LTl3UFBSSWthOVhjcHM4Q1E1bVBuakpOcFlMQllwVzJRNmVVc08zS1hjMUdsMTdCUnZWMkhxa2o5b05YSDE4SENMa1dzcjRoeHhOaDNHaU4td0FR?oc=5",
+     "sum": "",
+     "via": "NHKニュース",
+     "date": "2026-12-22T06:16:15Z"
+    },
+    {
+     "title": "昭和南海地震80年 次の巨大地震への教訓は",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RcEtVcGtWRG1LZll3ek45eDhyXzhld0xqRk8xbGlrNUFLTEdQX3JtTFF1V2VPenI4ZE9ndklWRUZEQnVpTEh2RGdxRk9xQU1WV0l2dUJVMjdJeUNXZ2xN?oc=5",
+     "sum": "",
+     "via": "NHKニュース",
+     "date": "2026-12-22T05:39:57Z"
+    },
+    {
+     "title": "４ｍ超の津波で死者・行方不明者１４００人超、昭和南海地震から８０年…南海トラフ地震に備え",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KVFVEWWwxNkwwcWFaVVdsUG96ZEh4UXVaVjNhSU9lbUo3eDRWMV9IeWFuQUNPbTlRbkh1YUtILVBxZld4NnB2T1ZWY1dDWlpyRHhvTnVMZ0ZxRjVVNnM4VUJ2NlhmZw?oc=5",
+     "sum": "",
+     "via": "読売新聞",
+     "date": "2026-12-22T05:00:00Z"
+    },
+    {
+     "title": "４Ｍ超の津波で死者・行方不明者１４００人超、昭和南海地震から８０年…南海トラフ地震に備え",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2QWRfMDE1VzVMWm9FRG1qaktpZVladG1zem5IU2xiRmp4X3BKZ1d3SnMyY2I5bEM4RWxnM0VhVVlIMFFCRVpFMXJXYWhSSXVKMy12ZkV3aUtmUlVDSDc5NC1wcDFPd2tZSlhkcEZn?oc=5",
+     "sum": "",
+     "via": "au Webポータル",
+     "date": "2026-12-22T05:00:00Z"
+    },
+    {
+     "title": "４ｍ超の津波で死者・行方不明者１４００人超、昭和南海地震から８０年…南海トラフ地震に備え (2026年12月22日掲載)",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81TXR0Qnhkb29QSl94UDZvclI0OEF4N21QZWRSZnFOaHU2U3A4QlNJWkhsR3kyQ3JlbzlhN2NBdTJoc3h6ZEdrUWh6M2dEcWJqd3dJRDFTdGVQbFZlUHc?oc=5",
+     "sum": "",
+     "via": "ライブドアニュース",
+     "date": "2026-12-22T05:00:00Z"
+    },
+    {
+     "title": "南海トラフ巨大地震などに備え 高知県と葬儀会社が協定締結",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12bklEMnNVc3pxUDZFc3V3T1lYbTRJcUlBMGhNQWxySm41djJhY2VBbjhIQUFpRzhlOXVPRUhxdGZVdnBRNUdhVVFfNDZubEk5SExsSVM4YTNXTGFBWnlR?oc=5",
+     "sum": "",
+     "via": "NHKニュース",
+     "date": "2026-12-22T04:46:02Z"
+    },
+    {
+     "title": "昭和南海地震から８０年、教訓伝える資料を南海トラフ地震の備えに生かせ…現地調査原本や翻刻版を気象台ホームページで公開 (読売新聞オンライン)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTdUNmZiRExMdEJYby1rTVlrR1cwYkFEVUNoWkhocGlXQ3JjLWozU2J1bzBYQlk2Z0VTQUpiV09QOUdmQkpmWlBodHhWYnVBZEpGdXdNSldNRk94RFZfbnptaDREd21DSU1TMHRQdGI0bFhSaFdqVkRhN3U4cE5fTFR6bW1BVzA1dGRkMU5B?oc=5",
+     "sum": "",
+     "via": "Yahoo!ニュース",
+     "date": "2026-12-22T02:32:04Z"
+    },
+    {
+     "title": "細野豪志防災大臣「南海トラフ地震の分析はまずは静岡から」静岡県内での防災政策の推進について発言（静岡朝日テレビ）",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mak5oT1RiaFVZNnNzRUUyc1R2NjNobGJNNFNDWElvUmJBQ3hYVFlMZ3NqREk5T2tuTHU1ZnVDaEJ5bk5sVmhRa29oaTY4dHJ3RVdSX244NFZNWnhON2VuRXpJTktuZW1HaGw0YWl2LW9oVkxBSE9GbUFyYmNJZlk?oc=5",
      "sum": "",
      "via": "Yahoo!ニュース",
      "date": "2026-12-22T01:44:48Z"
+    },
+    {
+     "title": "細野豪志防災大臣「南海トラフ地震の分析はまずは静岡から」静岡県内での防災政策の推進について発言 (静岡朝日テレビ)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGk4Rjl6ejVocGx2TWt2Wng1WHhGVDRPWUtmM0RkT19FSlBMNWFsc2MyR3RQdlBOUndsbFlzQTFLY19jOWV6aElxRnoteEVhWjVvTnVnY0ktdy1hQUl5bkc3S3RCcndfOVh1MHRTZWgteDJOWjc3UC1tQWlhMUh6SThmSmlZMmhVNXRHNHVR?oc=5",
+     "sum": "",
+     "via": "Yahoo!ニュース",
+     "date": "2026-12-22T01:44:48Z"
+    },
+    {
+     "title": "【独自】地震対策に２９０３億円 ２７年度予算案、首都直下、南海トラフに備え―国交省",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51LXF3OWpwZEdEQmJleEVhOUgxNFF0SGJ4V0xZaWJPeERzQXQ5dWhFbmRtSEM1UFJvX1YwTThxNm5sQU1sd1RVdzF1dWdsQXMtbjR0QnQzVVYzQU9Ib1FnTG5DUQ?oc=5",
+     "sum": "",
+     "via": "時事ドットコム",
+     "date": "2026-12-22T00:41:00Z"
     },
     {
      "title": "【独自】地震対策に２９０３億円＝２７年度予算案、首都直下、南海トラフに備え―国交省",
@@ -24,95 +108,11 @@
      "date": "2026-12-22T00:41:00Z"
     },
     {
-     "title": "【独自】地震対策に２９０３億円＝２７年度予算案、首都直下、南海トラフに備え―国交省",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NZ1NDdXM0UEtOMW12cnNmWEE2Sk5nOWxFNTFiTmIzbWtXMTF5RWowX1pXSkRDU0JtQk5KeXpSWXBCYjVFRXl1RUttU1ZVV1cySVFnX3JwSHN1eHlZS0p3?oc=5",
-     "sum": "",
-     "via": "Excite エキサイト",
-     "date": "2026-12-22T00:41:00Z"
-    },
-    {
      "title": "昭和南海地震80年 地震火災から地域を守った父",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hX3JIZWkyb1U1SmFnaGMxbm9CZ3IycU1BWVFzempIby1VYWhzMXoweC04MHhUUnl2UlB1b3ctai1kbDBvOUJpSXBWNzc4U01pMF90aXAtcFZJZlhEc1Fr?oc=5",
      "sum": "",
      "via": "NHKニュース",
      "date": "2026-12-22T00:14:48Z"
-    },
-    {
-     "title": "昭和南海地震から８０年、教訓伝える資料を南海トラフ地震の備えに生かせ…現地調査原本や翻刻版を気象台ホームページで公開",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40SHNzNUxpVF9OQm5KNnhxQURqUGdsZUdKc1BHQ2tfc01Wbl9aN2FSOVhmVnREZTBHMWNKZllwUTFYaHBMTDNGeThMWmVpTnF5SHZEMHpzTFFDMDg2aFdiVUxYaTZ3YUZrdVIwaWtPZ0p6UQ?oc=5",
-     "sum": "",
-     "via": "読売新聞",
-     "date": "2026-12-21T20:45:00Z"
-    },
-    {
-     "title": "東京都で最大震度1の地震 東京都・小笠原村",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GWXBCamVsSWt6MTUtSUp5Ymo3aHE1NG1OdlBweHZNaXdYSFNsRks2NFlhZFFHWTNpNUdPTW1tU1NVT1JOQmRRTE5BWXZmc1pTbENoRW1IX0VRSTFaYV96WVFHb1RMX3JxT3RsNEtB?oc=5",
-     "sum": "",
-     "via": "au Webポータル",
-     "date": "2026-12-21T19:01:00Z"
-    },
-    {
-     "title": "青森県で最大震度1の地震 青森県・八戸市",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43QlVONUZ0a0QyNnhnTDVoNUpka1R6bnh3bDFwOFZpbVlkOXZUa3M3N0JZNUdLQWJ1OVQ4TUdmb2x3VVdUZ193dXpWbDFRLWp6c0QtX1VXRFllUWFjWjNra09qWHpKZC02YTNMMEdR?oc=5",
-     "sum": "",
-     "via": "au Webポータル",
-     "date": "2026-12-21T18:07:00Z"
-    },
-    {
-     "title": "南海トラフ沿いで100年から150年間隔で繰り返されてきた巨大地震 昭和南海地震から80年 北海道で震度5強 備えを新たに",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UcmNfTHdWNjIybjlpVDJOTlMtcWxMWUtySGtzQnNRUHdGcVVyLUpYYWluTEtxbUNpYTFYbmZ2T1Z2YWhtdjlWSVlFTmVzZ1FEMHRVQ2ZTU0RYdi04TmFn?oc=5",
-     "sum": "",
-     "via": "TBS NEWS DIG",
-     "date": "2026-12-21T16:09:00Z"
-    },
-    {
-     "title": "昭和南海地震80年 南海トラフ 次の巨大地震へのエネルギー蓄積",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MVEYzck5KcFp1U0ZMV2Z6RTZJQ3AtYkNHUTduZk03NXZteHlRdTh5aUF0UGZWemZEc2UwVk53ZHZhd19NdnR0MWl2dE4xMHB6QlZFZ1VlVDd0YXNwQnRR?oc=5",
-     "sum": "",
-     "via": "NHKニュース",
-     "date": "2026-12-21T12:10:17Z"
-    },
-    {
-     "title": "「12.21」を忘れない…昭和南海地震から80年 高知市で追悼の集い【高知】（高知さんさんテレビ）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZcFJhZlJHVlQ1bGlWX01PTnpqb1NLOUN4SE9TRFRsLWpXaThmMmU1YVR1Z19VU29nWjJqN1poQ3IyakZKdl9JcWlmVV9vQmRmVGRoQnVzeG9WX3FnTm5pdWJyejNxRFQ5LVNXZWlyWXhmREZfR3hKdGJmTDlQNXM?oc=5",
-     "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-21T10:41:01Z"
-    },
-    {
-     "title": "「中村はもう壊滅した」92歳男性が語る昭和南海地震の記憶 発生から80年、次の地震にどう備える",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhaEJuN1FHdmhKY3VMcUlnOTN0d2xzTV84dWhaemRtZGJVNmZlVjBobUJfb2FCUG5neTl4OGhMUmpMODZuY3FZMm0wN2FBRDlUWEl3ZlpVcVhaMmc?oc=5",
-     "sum": "",
-     "via": "高知さんさんテレビ",
-     "date": "2026-12-21T10:39:00Z"
-    },
-    {
-     "title": "高知、昭和南海地震８０年で追悼 住民が備え呼びかけ",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMcnZXUmtlRXdnZU9udTJCNExyUElpbnVHTWhjaU4zZl9oN194UFVTY19fa3A1RFJqNDl3UUZZSXRTOG5MdFJQVlFBTnQtT1FNeVp5bnladnRlQ01u?oc=5",
-     "sum": "",
-     "via": "山陽新聞",
-     "date": "2026-12-21T10:39:00Z"
-    },
-    {
-     "title": "「12.21」を忘れない…昭和南海地震から80年 高知市で追悼の集い【高知】（高知さんさんテレビ）",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqUkttbXhUbjY2VmFqYUVlX01UY2kzN3VGOUZsWElqbXZrY3g5SF94UG1mUUtCMWp2ZEVzNXlkTTA0UHRVRWxsd0RvMGxKVm45by1nNk1jandqRjAzS3Z4dmtuRjZFNkx3RmgtOVVsYXpwOG9sZ0JYSnVMMU8?oc=5",
-     "sum": "",
-     "via": "ｄメニューニュース",
-     "date": "2026-12-21T10:38:00Z"
-    },
-    {
-     "title": "南海トラフ地震想定 岩国で2027年1月に訓練 陸自中部方面隊",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9meFJIOW52UFpQNXhhQjZWZjVzQjJSLW9ORnRGcVBRN2gtZEtUM21Hdi1ZLUpkUURDT09DQmc1YmdMNlVRaHhON2NsWGNrUURGd3JrY09WS3BUdw?oc=5",
-     "sum": "",
-     "via": "中国新聞デジタル",
-     "date": "2026-12-21T10:16:22Z"
-    },
-    {
-     "title": "南海トラフ地震想定 岩国で2027年1月に訓練 陸自中部方面隊",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMTFNOblQ1TS1MekRVX3RTUlJnMnFsc0pHTk9WOTBrRWIzc3RLR0EyUjJSeC14VjlTbFk0dWpoVDlmdjNENlpPcXpkTQ?oc=5",
-     "sum": "",
-     "via": "47NEWS",
-     "date": "2026-12-21T10:16:22Z"
     }
    ]
   },
@@ -130,11 +130,32 @@
      "date": "2026-12-21T17:02:58Z"
     },
     {
+     "title": "「慣れることが一番怖い」後発地震注意情報から2日…青森県民が津波や地震への備え確認",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJalVfNzh2blhYUzZLcGsySi1rTnVCVzBGR1hQeVBmU2h5X3VSbmlNcERjaFNpTDN6UzRKeU5jeGxIMkRCOG1aak5acU14TDJnYnEyRFZkVDBDUkFlb0RYVXEtQjNMN29ETkx0dF9GNllaUzRCVS1EanpiU3h0WE0?oc=5",
+     "sum": "",
+     "via": "日テレNEWS NNN",
+     "date": "2026-12-21T11:03:01Z"
+    },
+    {
      "title": "「今も震えるぐらい怖い」昭和南海地震から80年 暗闇の中、線路を襲った津波…95歳が語る当時の記憶 南海トラフ地震は「いつ来てもおかしくない時期」気象庁長官が警鐘（MBSニュース）",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LMDR4NG1YMTFIN0pzWWctUk82eVQ2eE5LbjFVQm9NNmEwVXRrWkpENi1EWXcwbkdleVlfblQyc3BDa3lpLWVUNVhsWDFUM0pNWlRMYWh3a2FwM3BoQ3B2Y0lRemticUtJbl9SN3dLS2hsTWt2ZDBOT2RNd3R0dkk?oc=5",
      "sum": "",
      "via": "Yahoo!ニュース",
      "date": "2026-12-21T10:00:32Z"
+    },
+    {
+     "title": "「今も震えるぐらい怖い」昭和南海地震から80年 暗闇の中、線路を襲った津波…95歳が語る当時の記憶 南海トラフ地震は「いつ来てもおかしくない時期」気象庁長官が警鐘 | MBSニュース | 関西の最新ニュースを分かりやすく。",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9INmpITzhqaWt2Q2tLYnFuSmoxdmlzWFgyY0wwSXJVZk9GN1Z4WEQ1RmZpbWpyTzcybDFvWkJRdXlzSGF5dmdBUWw1N0lQODlHOEZtQWx0UGY2QQ?oc=5",
+     "sum": "",
+     "via": "TBS NEWS DIG",
+     "date": "2026-12-21T10:00:00Z"
+    },
+    {
+     "title": "震度速報＝気象庁発表（２１日１５時５５分） ：地震（震度３以上）",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45LXBOQW5nQnZrNjMwR1BuMmEwSHhaaVlJNjJpWWlSR1hsSEc0OUJoM05tZkpkVmRJNTNraV9LVEVEWTM1RjhYMXRLMmZmWlVzM0ZJQzgtdXZMbkttY1E?oc=5",
+     "sum": "",
+     "via": "沖縄タイムス社",
+     "date": "2026-12-21T06:55:51Z"
     },
     {
      "title": "「北海道・三陸沖後発地震注意情報」発表中 青森県内28市町村も対象（ABA青森朝日放送）",
@@ -158,25 +179,18 @@
      "date": "2026-12-20T05:09:03Z"
     },
     {
+     "title": "最大震度5強で臨時会合 地震調査委「備えは万全に」",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWbkx2UnRsVnlfbFRrUS1mX1FwRzZJeEZseEZuYndUREg1bXRYNEQyY29yNEQ1dkRrZ3pDM0haWGFnWXRXMlEtVkN3RG45dDRIYW5tRw?oc=5",
+     "sum": "",
+     "via": "ABEMA TIMES",
+     "date": "2026-12-20T00:01:00Z"
+    },
+    {
      "title": "地震続発の可能性、注意を 北海道震度5強で調査委（共同通信）",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Rdy1ad29xb25VSk1ENWFVNFRiMVpMbndtdF9fT1FuUnNwZWxnZFhKNkRFYkJBd3dSZHJOaGFsTmZ2Skk4RUo0QXY2UmdSWnFiT3Itb0hyQU4xWWpjN2NUY1o1aEJWdzJGVHBmbml2WlMxTXI3YVQxWEpZWGtnQ28?oc=5",
      "sum": "",
      "via": "Yahoo!ニュース",
      "date": "2026-12-19T22:43:00Z"
-    },
-    {
-     "title": "最大震度5強で臨時会合 地震調査委「備えは万全に」（テレビ朝日系（ANN））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qdTJXWTA4T3pOcGsyNG1DLVVOZjN3U19ReGFiXzFyQUV6cDhVWmRDak5FSUQtV3R3ZGRrZGJ2RmFnRjBfVnpXdWt0WUdHRFBVcEpJdnM3eS1TcWNOc0NsUk03b3hxbU5UNFN0eFVqM3VrZWRDLUhjampOSUhJTGc?oc=5",
-     "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-19T21:31:34Z"
-    },
-    {
-     "title": "最大震度5強で臨時会合 地震調査委「備えは万全に」 – Quebee キュエビー",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80aU01Y2lGQnpFeHItU0Z5RVZ0bC0xd0xpaURaRld3QVhIMTdQeENSMVF3bWJGeFBNb284MWNUTzBqT2xVQ0NrRVhfcUVQMlZ3VlRPX0lGMGU?oc=5",
-     "sum": "",
-     "via": "QAB 琉球朝日放送",
-     "date": "2026-12-19T21:31:34Z"
     },
     {
      "title": "最大震度5強で臨時会合 地震調査委「備えは万全に」",
@@ -186,25 +200,11 @@
      "date": "2026-12-19T21:31:34Z"
     },
     {
-     "title": "北海道 震度5強で臨時会合 地震調査委“プレート内部で発生”",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4SXRsX2Fqbk0xYmJNc1ZhU1ZyMnJIWGFyX2IwZm41MDNsenM5QXJlcUtJU29wdy0wUHJHSExlejV1VXkwV0JfOURYSkE3dw?oc=5",
+     "title": "最大震度5強で臨時会合 地震調査委「備えは万全に」（テレビ朝日系（ANN））",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qdTJXWTA4T3pOcGsyNG1DLVVOZjN3U19ReGFiXzFyQUV6cDhVWmRDak5FSUQtV3R3ZGRrZGJ2RmFnRjBfVnpXdWt0WUdHRFBVcEpJdnM3eS1TcWNOc0NsUk03b3hxbU5UNFN0eFVqM3VrZWRDLUhjampOSUhJTGc?oc=5",
      "sum": "",
-     "via": "FNNプライムオンライン",
-     "date": "2026-12-19T21:21:00Z"
-    },
-    {
-     "title": "後発地震情報を発表 北海道 震度５強 気象庁３回目、７道県対象｜朝刊・夕刊ニュース｜下野新聞デジタル",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByQ2h1bDlEZVVfZEhtRkRRczNxMi1OeXBYNGQ4NzJLTkkycE9jay02MDFhTlMyWjBaMl8xQk9IMXpLdmVKZUhqaENSdVBRNnNxZzUxQWwzeE1tVU0?oc=5",
-     "sum": "",
-     "via": "下野新聞社",
-     "date": "2026-12-19T20:00:00Z"
-    },
-    {
-     "title": "7道県 後発地震情報 気象庁「特別な備えを」",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12NE5jMTVRblNXWFZJUERDdFh0cmdNejRmMTZsR1dVNWF5OENNa2xFN3hvcV94RW0zaDZqa1ZhTVdWWXhnQm54TG9pT3VWRzFRZEdxY3JqT2JveEF4Q0E?oc=5",
-     "sum": "",
-     "via": "沖縄タイムス社",
-     "date": "2026-12-19T18:57:00Z"
+     "via": "Yahoo!ニュース",
+     "date": "2026-12-19T21:31:34Z"
     }
    ]
   },
@@ -214,6 +214,27 @@
    "direct": false,
    "error": null,
    "items": [
+    {
+     "title": "インタビュー／Whiskey&Co取締役 Water Dragon蒸留所所長 山浦真稔氏",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1md01uTHJsT3ZCR2hKaHVSY3BHNDJOSzBqZDEzR1NEbFFqdUlMWmtUUE55dmhjbkhCS0JtekNweW1KMFJnTnFNLVFSdTRKdkNteVhoajl1U2k?oc=5",
+     "sum": "",
+     "via": "日刊工業新聞",
+     "date": "2026-12-22T03:00:00Z"
+    },
+    {
+     "title": "｢頭の中で東京を燃やしながら歩いた｣…一色登希彦が明かす《いかに日本を沈没させるか》考え尽くした日々の写真一覧",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11d2ZFOUZnSjdIcUNabEZFeV8tLThCY25LMEZwYTl0MGpZSFdjeGJ5SUhmZ1JvNGEyOGMxMWpzWkRrNU1xMm5ENnByOFNsVWwwQ2ZMYU40S3czSi04bXc?oc=5",
+     "sum": "",
+     "via": "東洋経済オンライン",
+     "date": "2026-12-22T03:00:00Z"
+    },
+    {
+     "title": "｢頭の中で東京を燃やしながら歩いた｣…一色登希彦が明かす《いかに日本を沈没させるか》考え尽くした日々の写真一覧",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GNHd4VnZpZFBUVm1CbDhreXUxRXN6ejk1VTlxX0JUUnRCNVluTFY4VHVaNWt2eWE5RHdIVkRTT29ZSkpQZFlob1FzU0xIaHlyc0UtY3VzV3Zvc2NHVFZV?oc=5",
+     "sum": "",
+     "via": "東洋経済オンライン",
+     "date": "2026-12-22T03:00:00Z"
+    },
     {
      "title": "スキャンから自律生成、ドローン×XR、空間シミュレーションまで――現実空間を取り込み動かすUnity最前線「Unity Industry Meetup Tokyo #2」レポート",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wLWNmZzVNSVJDVDE2WGpkSWFJTEFYYzEtVFBBeWZvd2ZueVFtcHY0RkVDbGdCR1Mxc2VOS29mRFEwUUd1cWplZVNQMThMbVhzS0lEZENFTUhEUm53VHV5WnZCbUZFYWpkNkZN?oc=5",
@@ -250,39 +271,18 @@
      "date": "2026-12-21T10:57:01Z"
     },
     {
+     "title": "天然記念物「七ツ釜」など溶岩台地の景観をつくった割れ目火口を発見",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EN25icXBjS0lrRzhISFAwRmNDUm5UM2V2LS1wMDAyOEdCaTJpRkc2SVN0MnNpeVh4QjNBeU82N296Sk1waVZvWUI4a01vbTJTRnRRaktnNjFobzZHS09TXzBwNEs3QUE?oc=5",
+     "sum": "",
+     "via": "Infoseek",
+     "date": "2026-12-21T05:00:00Z"
+    },
+    {
      "title": "母手作りの“手描き友禅”の着物が職人技！七五三のクオリティが高すぎる⇨「日本一の衣装」「代々受け継いでほしい」と絶賛の声",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbm9DRHRCNTMwTkN4OVBqOU5KVFJFbWlYQzRvV2Y3eVlEM0gtbXZza2lVaXZWZk9mZmc0NHR0X1g5NUx0M1AzUFRwT2E0VDAybW9ObW1yTGhvVUZkTnhMU1ZKamdtbzJvNVNyLUxfbVAtQnNMRTZzQXlmYWJVZndGWGFwVm5xWHd5cVgySFZCM0NNUkFKUDJOR2JGOEEwX3ZnbDhZS3VB0gGmAUFVX3lxTE1ub0NEdEI1MzBOQ3g5UGo5TkpUUkVtaVhDNG9XZjd5WUQzSC1tdnNraVVpdlZmT2ZmZzQ0dHRfWDk1THQzUDNQVHBPYTRUMDJtb05tbXJMaG9VRmROeExTVkpqZ21vMm81U3ItTF9tUC1Cc0xFNnNBeWZhYlVmd0ZYYXBWbnFYd3lxWDJIVkIzQ01SQUpQMk5HYkY4QTBfdmdsOFlLdUE?oc=5",
      "sum": "",
      "via": "ｄメニューニュース",
      "date": "2026-12-21T02:47:00Z"
-    },
-    {
-     "title": "富士山の大規模噴火を想定した火山灰の除去訓練を実施しました",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFdjVaTG1UVGdDcE9RNGlncDJ5S3ZHX2ZLWUtfMkRhNDBfQTlIVWNnUkgzY0FnVDhiWDZRZGpnTjdTUzEtaEpZZWs0bTdacGtVZVVEcnZVRW1QZw?oc=5",
-     "sum": "",
-     "via": "竹中工務店",
-     "date": "2026-12-21T00:06:35Z"
-    },
-    {
-     "title": "山梨県といえば富士山……だけじゃない！「青木ヶ原樹海」と「シカ肉」で体感した、“まだ知らない山梨”の魅力（ウォーカープラス）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VaHNySmJydUo2SzBFMVBwQXNjbFBLNWV6cjBRdTRTV01YNUl3QVhwSW13QXBUZHB4QVoxQ05hQjZXaDRXQWluMDd1T21HU2VrM1J4blBZX2Nxa2JXUVZRVUZ6Qm5PYUhyNGxzTTFuSjRtaEF0bUkzVGJNZXhaZWs?oc=5",
-     "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-20T11:00:00Z"
-    },
-    {
-     "title": "噴火したら、街はどうなる？火山噴火による「溶岩流」を3Dで可視化",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sNDlhb0Ntc0Z2Yzh4V2FuZW40RmpUenV1QjVyOXpHdS1oa2p1QjhwSE9xQTd1Z01BTExwUFNmS20wNE4tdm1SUDNfTWNHWmhIQ0ZJMV9MbE9pWlJKQWNkTkFuQ3Y?oc=5",
-     "sum": "",
-     "via": "TABI LABO",
-     "date": "2026-12-20T10:00:00Z"
-    },
-    {
-     "title": "東京・八王子市に大雪注意報 寒さ一段と厳しく 路面凍結による転倒など注意（2026年12月20日）",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5RSDB5b2tEY3dRa3ZBWkV5QzZUZHA2czlaZlhXTU5jTEVOMl9KZ2E1ZmdYbmlwdktGdFVV?oc=5",
-     "sum": "",
-     "via": "Howl.link",
-     "date": "2026-12-20T09:00:07Z"
     }
    ]
   },
@@ -371,6 +371,27 @@
    "error": null,
    "items": [
     {
+     "title": "일본·인도네시아·미국에서 동시에 지진... 불의 고리 대지진 예고일까",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOE9rbnJYVVZpRnV3QW91WnZKTE93Y3RkbFVlNEdfNnJVODNwandaNzZMVVI0VzFkVTRqci1HcU8xS3U5VXNJblNzVXJDZDY2MHVORHBGWmJBb2VhcTR4Y1l2aURxTHRUdEZ0T01nZE13QkdxcWQ1b0s4akRnN0s4c2p2c2taT0d2WVRBZlg4TlNmRjh3ejFIQ1BoSk12eWgt?oc=5",
+     "sum": "",
+     "via": "조선일보",
+     "date": "2026-12-22T08:51:00Z"
+    },
+    {
+     "title": "일본선 잇단 지진 공포 … 휴대용 난로 판매 '5배'",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5VdFdESWFqYzFQczZ6TXUzeDdpQVY3cWJqdi0xUS1tak1mX3dISGlkRXlZTXFnOEd4T2wtenlwTW5iNzgyekE?oc=5",
+     "sum": "",
+     "via": "매일경제",
+     "date": "2026-12-22T08:20:21Z"
+    },
+    {
+     "title": "日홋카이도 규모 7.4 강진에 추가 지진 우려…난로 판매 급증",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tdUZURlFxTTZGWWtSWlp0cVpZQUhxZW1IVjBzNU9DY1lJSjVFQlN2S2xwUDNnTXVjSlpzbkdIemVJa0xDWmdwdUlMYUZCZGFTQU9QZzVn?oc=5",
+     "sum": "",
+     "via": "중앙일보",
+     "date": "2026-12-21T16:08:31Z"
+    },
+    {
      "title": "홋카이도 동쪽 규모 7.4 지진…일본, 거대지진 주의 당부",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FRDNxZzVwc01JazZtN2w3ZHJLb3RuV3FBRW9BTVpDVGFYV3BSNlgyQ0JiaXh5czczaHJlRkhEODVDUk90OGRzdmJQaw?oc=5",
      "sum": "",
@@ -432,27 +453,6 @@
      "sum": "",
      "via": "조선일보",
      "date": "2026-12-20T06:25:04Z"
-    },
-    {
-     "title": "일본, 다음 주에 슈퍼 지진과 쓰나미 위험 경고",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSi1WTUdaQmh1QmtSNVVNM1I5el9SVmJrQ1MwUnp4cE80ZFZ4YmFXVzJYYVIwYjZsbDB4dWtQNkFlQi1ZTmhRN01NX0dkRGpFRW15cXdWZVpMcHY4QmVVd0xoODJGZGJBbmtQUXluaU5teE11djV2OEwza2l6WHNHOXhVWTFOSVpaX2Y3ZmNPWU0zUlc3N0FLSXdjQnZNSVExRy1aTjN5S2xDcTBIMEZ3YlUtajFoeWM?oc=5",
-     "sum": "",
-     "via": "Laodong.vn",
-     "date": "2026-12-20T03:21:14Z"
-    },
-    {
-     "title": "일본, 규모 7.4 지진 발생 후 초대형 지진 위험 경고.",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNUhuR0FzcWdwM1BJMThjR19oeEtjQk83MFB6SV9mMTJXajhvS3N2a1cwZFBIZTNPSTJqaGtGVURKeXZOa2tEOWhYWTB0Z01JTm85WG5wU0s0TEt5TkZ6VXZZbXVkdmFIaklSUHdiS0E1WEc2ZHhGMnRxZ0E2SkI3Nl85cjFKYXEzSkNwX2VEaU5hT1Nz?oc=5",
-     "sum": "",
-     "via": "Vietnam.vn",
-     "date": "2026-12-20T03:05:19Z"
-    },
-    {
-     "title": "일본 홋카이도 지진 규모 7.4로 수정…미 서부 해안 쓰나미 위험 없어",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QdHJxWF81LV8tY01uQ1dTOExMUE1qM2FyckQxU0Vjc3pLNlBnMkkxVWpMRzAyM19WX0dMeldGRWQ3UlZ2SWZ0NGVtZXpUOEN6bWRBRTRvNDJOMzJ3S0lWR29zcGE?oc=5",
-     "sum": "",
-     "via": "라디오코리아",
-     "date": "2026-12-19T17:03:17Z"
     }
    ]
   },
@@ -462,6 +462,27 @@
    "direct": false,
    "error": null,
    "items": [
+    {
+     "title": "\"美, 中에 강경기조 선회 가능성…북미대화 가능성 크지 않아\"(종합)",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRVZmM1QzME5yOVQ5NUJVRDdCb0p0VjJ6bHhreS1WdE0xR1Q4OVVfdG5KbDdKajczLUwyVVU3Rzd5ZHZNVU0wa3RzNXF3bjB3VmxsZGJENFM5SzTSAWBBVV95cUxPZ2VlTEhaQ1V6MkNDb21kUDNsNkozZGZXRm1YREpjMkxhS2M5R0o3eUE1bzVncmZ5aW0tTGFDS1hpdDdOV1dPZERrNjBnckZEeEV0UHlJaS10UW5lbWlzU20?oc=5",
+     "sum": "",
+     "via": "연합뉴스",
+     "date": "2026-12-22T08:09:19Z"
+    },
+    {
+     "title": "\"美, 中에 강경기조 선회 가능성…조건부 북미대화 있을수도\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBObnlDNm1feHpySExGR1BUTEM0MUZseG9Lb2N5dV9IaThmSkI4ZHI3MGdIOUdPQjMwdWlnOUMzUUV2VUxGc2pLMy1ZUk9ueHVsODM2OG5ucDR2dGdrOUpEa9IBYEFVX3lxTFBObnlDNm1feHpySExGR1BUTEM0MUZseG9Lb2N5dV9IaThmSkI4ZHI3MGdIOUdPQjMwdWlnOUMzUUV2VUxGc2pLMy1ZUk9ueHVsODM2OG5ucDR2dGdrOUpEaw?oc=5",
+     "sum": "",
+     "via": "연합뉴스",
+     "date": "2026-12-22T07:02:48Z"
+    },
+    {
+     "title": "김정은 옆 두 사람, 누구길래…북한의 노림수는",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kSHFNOXJxMGo4SFBVZTQ3WnFlZ0pLRno3YXUwNktYSVZIdUhjWnJIeXlQd2t1djZxcEVCa1dSZ3dLQjVBVDlBS0xVTzAtRU1ubVE?oc=5",
+     "sum": "",
+     "via": "JTBC",
+     "date": "2026-12-21T06:23:21Z"
+    },
     {
      "title": "日 방위력 강화에 발끈한 김정은…北, ‘핵 도발’ 명분 쌓기 나서나",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90WE1ZTThZVW8wTThaS3g2Z2hMNmtaa1V3YWFiek13OEVieFAwT3ZaVWFCaTV4b2ZPc2RLNGU1WTVSUmp5THV3MzZLbkcyaV9TTlpLUGxVbTF5UmdlN0IzN0JYaDZwaEs1eW5j0gFvQVVfeXFMTkw1b1JhaHFoXzZfbU1PdWJZMzRWTG1yWEZIMGFaZHZhVnNPakhnVDk5ZDVTQzVNcEE4MUlNekF0eXdWWHFCQ0Qwc3hDWDFNR1BOWXJUa0hUbmxVaFNONE9UeVg4czZOcFNoM2RhZGdz?oc=5",
@@ -505,32 +526,11 @@
      "date": "2026-12-19T18:25:21Z"
     },
     {
-     "title": "김정은, ‘미사일 2.5배’ 숙제 검사하고 “완벽”",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsVGxZWktFQzF0TkEwQXZmcHhzaFRRN3Nad01acHF5RG5rR3dYclB4ckkxcUZWVmllSWVRR0VOdTljWWJudHJZUUpDNXJLU2pYZ0NjbXVSd0lQOTUwekHSAWNBVV95cUxPMEJnN1NLT1NVVFB3MHE0dzFfSGNYREVUdXlrVmhwZFNRSkZXOGNRS0hCbnhNUTE1V0tFYjhmNF8tWXhCZlhtd0xfUnVaUjRUR1hCUFVHY2plaUlCUWFJczczOTQ?oc=5",
+     "title": "北 \"일본의 핵잠 추진은 전쟁도박·바다괴물\" 맹비난",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xdHhGU1NoaHhkVi1DQ19KUWRrRFJRMmhjajNUV3Nwam9BY2RpUlpMbXRpOXZYcHlmMnc4UDFnV1RHYVdHYlY1QmU5T0pTaGUzRXBOREpueUZSdS0x?oc=5",
      "sum": "",
-     "via": "채널A",
-     "date": "2026-12-17T10:51:00Z"
-    },
-    {
-     "title": "북한, 엿새 만에 서해로 근거리 탄도미사일 쐈다…올해 21번째, 한미 정상회담 앞두고",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05c3EzelI2QmcwVUthU3pxUFpjQ1l5dXJrSUtBZXpmclp1LVd0RGUzMXNQVFRfY1BETk11dnN0ZkRydGNqclJxcHMzeTJ4YS1OOFI4M3V3?oc=5",
-     "sum": "",
-     "via": "위키트리",
-     "date": "2026-12-17T08:34:00Z"
-    },
-    {
-     "title": "北, 탄도미사일 발사에 '침묵'…이달 3차례 모두",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LTC1QanNZNVZ3NFE5MjlDNEJCa2h5QzZvcHNSTTRNYWFxTFFCNk1Zck9TeW1LYmhndVhnQjRVVXUtbHR3RTNib1hjUG5PWmg1QTYwS2d3WE1kbDDSAWBBVV95cUxNenZJVmlGT2Z0MGZoQ1pieXZqS01TRHE0c3paelNHU1pMVi0zYzkyUHJDY3ZlMklUcHY2R21feEN2MVBabzZSZmtvVlJyVlY5c2RQUDNydEY0blBMY2w0Rmo?oc=5",
-     "sum": "",
-     "via": "연합뉴스",
-     "date": "2026-12-17T04:33:53Z"
-    },
-    {
-     "title": "北 미사일 쏜날 김정은 군수공장 방문…'불새-4' 추정 무기도 공개(종합2보)",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ac0ZBcWZmdUdfem5BTjBQNXdIWGFFQVZCQ3hnZE5BZ1NfYzR1MnNpZHhqOVBrbmxyMGFyOFdpSkNSMU9qdFFUM1Y5ekUwdzNBMnhDaUt2YnAzOEnSAWBBVV95cUxPT2ctWjc4WGZ4OHB6dWZaUThWYUZ6UHRObXRTWUxpdi1vVXR0QnVaV2NydUx0M1VYNUFxVm9NZl9zX2w4bjZSMWN1NDRBQWxPUkpmVXdFV2ZxTmZQOXlyWV8?oc=5",
-     "sum": "",
-     "via": "연합뉴스",
-     "date": "2026-12-17T02:32:52Z"
+     "via": "뉴스핌",
+     "date": "2026-12-18T07:30:00Z"
     }
    ]
   },
@@ -540,6 +540,27 @@
    "direct": false,
    "error": null,
    "items": [
+    {
+     "title": "Quemoy Island",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0WUxVWDN2ZloyOGtnZnZpXy12TVNDQ21td1BBcTdZZXhNU0JCWkFRdUM4a3JRbEpOY202M0twYVB1ZEc0Vzh5ajBSSlY3a3BONEdxODZ3QzB5dw?oc=5",
+     "sum": "",
+     "via": "Britannica",
+     "date": "2026-12-22T09:56:33Z"
+    },
+    {
+     "title": "Parties advocating Taiwan independence should be banned after reunification: Sun Yafu",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa0psUXFlek1PZEpVTmVkOUF0XzFMSlVGRjhzajJoV09kaVNLM3l6UnRyaTVGMnpDOU51VklxVmdlUm9fN2tRUmhsd19IaWJTdlFPTENTcFJxdUhRWXdwWnpmQlhVc3lLOUJfcjZ2Wlg4SUtBOUJjTzhwSUgwUjVnT2MzZV9ySEltLVRTQnpYc0VaNE1fMnh5djF1RmR5eXI4UVVxOEVvN2ZqTU56RDQ4ZGU3bnowRlhtYk1lYmNWRVdUdw?oc=5",
+     "sum": "",
+     "via": "联合早报",
+     "date": "2026-12-22T07:36:33Z"
+    },
+    {
+     "title": "Chinese carrier’s record deployment shows improving capabilities, analyst says",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWVFKNEVZaEdHdENySzJITHRuOUJlWGwzXzBnNTRGMDRta21OV1laVHprZ0lMZ3hROUdaRjdPWWsybzVxaVRFZkZVU215RFppa3NQMmZKVzNobHRHSDNOME9WWmxHcks3SGhGT1NmYWZfamdjRWpSd25VZ1JzeXV0SHFJVTlhWWxPbGFaRWtQSHc2Ui1JQnAwLTF3RlM4aXlkdURNVnhLOUwzVG8?oc=5",
+     "sum": "",
+     "via": "Stars and Stripes",
+     "date": "2026-12-22T04:39:11Z"
+    },
     {
      "title": "Okinawa at the centre of China-Taiwan tensions: Why Japan is expanding its military presence",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQkJPN0pQV0NsZkVOa2k0a3Y5ei04M3dTcHJyRHQ5LUY2WjE2b3g0SkxXVUU3U2tnU2hlaWxIaF9zb2RzQkpvYS1lVWN3Wnd0V1lyUTlqTGNjYndQdWVsSXVVdElMS1hhZl8tNERpemQ1M2NJZlFKMlJLVlJzOXg4S0pKNDNCNnAyYl96Vlg4NTZ0SVZuNm9xTl8xZnU2SWlORnBhQUw2X0N3ZTljWEo4U3lfU2VSVHMxRDZ6ZWo3Vi1UTm44cll5NVRWSFp3ZXVteVIxMUxpUjNMZE1yOW42MtIB5gFBVV95cUxQZ1NOck9ubm9xQjR2c1dodlVnUHBwejU3TXhhc1F2UW0yZ3RVOXVqN0RiQnVDQ29JdkF1dGtmbVQ5LUJfYzRNRzc1RmhuWURMOEN6VnJEU3BXYmdhVUpJMDFGanJibmpZVjNVTGlraEtFYUlRNVYzamUxQ3Z0MkFPUTROLWFEbmpMd2drSUJGVzZYY25BdXZpdWlmNmp6ZEpvUW1tdWJZZ1pQR3pWVlFEZ2J2NnRzX3pDOHZVUENqQTc3OF9lUlR1QlRMSndYSkFBT2JFVUh5ZXlucURUYnE2X0pnamtJQQ?oc=5",
@@ -583,13 +604,6 @@
      "date": "2026-12-21T04:00:04Z"
     },
     {
-     "title": "Building A New Northeast Asian Security Architecture – OpEd",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa2ZuQkxVWWRrenlTOUtZVVZtUFpyM0FLdE5rRnFPSHlkcFRVODBIbjVCWEFmaUtxV083UjNmaFJLRFZtdnFickdGdE9UUDg0dFhmREdvQl9WWFZ5M09ic0k0aFVxNVdTWnFIWmxMTzNMbDNtOVE2Y1I4dlgtZlRuZVJianR2Y3RnQTJZZEh3aERQQ1lUQnVzcUtLSjBfZw?oc=5",
-     "sum": "",
-     "via": "Eurasia Review",
-     "date": "2026-12-21T00:09:57Z"
-    },
-    {
      "title": "Taiwan Strait stability vital to India’s interests: Taiwan envoy",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53Zl81OVJKb2R6cjE4NURCQjRfWlV1dGI5RWJ6ZjZBYjZJME9ueWpYV1ZnSGo4bU1HeE9xYUszYUJRRko2Zm9KLUtQVXNRLV9oMHhMX1RlSllxYlh4UmN6cTlCUEU0cnVoT2plU0MzNzJlVzBxT2UxWjVR?oc=5",
      "sum": "",
@@ -609,20 +623,6 @@
      "sum": "",
      "via": "China Daily Global Edition",
      "date": "2026-12-20T15:36:50Z"
-    },
-    {
-     "title": "Taiwan rejects Trump’s remarks on ‘made in China’ AI chips",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYm5OSTJLQUJjMGFEM3owQzRkbEwyR2F1TlhZcWU2Q19qZEZuSDI1SjVNMGwyVVljTEtTM3A4blFQREE2RjBQT0l2RDNWNmRtcGRHczJyLUxKRzVKOHhmaV9VODNScTFNVjdNYmd5YXU3ZndKTlV0QjN0NUdLSXJENWUzejJJZTM4YlptV3k1LXNnSjVwaGw1U01Ob1Q4RGFP?oc=5",
-     "sum": "",
-     "via": "The Straits Times",
-     "date": "2026-12-19T08:13:00Z"
-    },
-    {
-     "title": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSjQ1STdyLUlldU5qNWVpTXZ3dTZLc1hfMS11STNuaEI2RzZ1cDRyRkN6VFRyZE1mbGtkQld0ZjhrQmExY3NhcHBkTHROWllHY0YwVWlZeU0wTE5MQmRKZFJRTkFScTI1bU1vUWhwWEZ2LXdXZUxiVGZpY3JaZkNxZDFhVWYxOUQ0dEJjUGZocWNhUHVjZ2VXNTNxeldnOUJTMHJmZmNQcDIxc2NCc3dpVWw5eUFKSHpJOUpFR2VQX1VPN3lDem0yYTA0U2F2Vzh6ZmxNb3duN1RZelY1Snc?oc=5",
-     "sum": "",
-     "via": "South China Morning Post",
-     "date": "2026-12-19T00:00:11Z"
     }
    ]
   },
@@ -633,60 +633,60 @@
    "error": null,
    "items": [
     {
-     "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPalBHV2FaRWxiZjVReHJ1Ml9lODhwRmJSZHhRUmRVNlpCSkFnelNXMHZHZ09RbzFQY1FXN2lVaVRhZjNaY25pc3hfLUdsN1ZTalNSN3U4RWNRMWVIRVppdEthWm5KVlprMHBzTW53akM5RjJCZWNwZkhGdXJ0MC1RMzVsTEc0bndOTW1YbUk2eFNVM3VpUVNWRk5EQUw0RERSbVE?oc=5",
-     "sum": "",
-     "via": "POLITICO.eu",
-     "date": "2026-12-21T21:00:00Z"
-    },
-    {
-     "title": "Putin could be forced into ceasefire talks next spring: ex-US envoy",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSkd2VHlQS3dEOUw5YmNWS3hCWHVwWlc4STMtVWFMNlBuRGEzSTZ1YndKUktONkxVdlI3WHBVdXhORnl5SER1VmFYb3FCdlgxV1o5LXZUcENmOURaNi1JOTBDekdsaFByWVVvdGdudE9RUUloR3MtSU53eVFibDVpV08tNU1uU3phTkVLTXZZZmIxM3NXcl9QMkxWRzNodVo4RlMyZmdBQjJoZw?oc=5",
+     "title": "Trump’s Ukraine peace gamble could leave Poland paying the price [ANALYSIS]",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaUQ1R0VoYWlTTU00RU1aT2d5dzE3b2NFQmNvSU5XVVJuVklnOC1wTms0STFZTDNKS1NfbXBTVnJTTmZpcXZQTWJ3bnpxWTRveEVndDJZWkR2ZE8wb3VKQ2dyejFtaHRSUHJjQlgzYlA1V2hVQ3cyaE1pT0N0WTllZldMWmlDR1paOENycFdRQTNwOFU?oc=5",
      "sum": "",
      "via": "TVP World",
-     "date": "2026-12-21T20:50:00Z"
+     "date": "2026-12-22T13:47:00Z"
     },
     {
-     "title": "Pope welcomes Christmas ceasefires in Ukraine, release of Cuban prisoners",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQlVYSW16RkJIcGlmRHF0d3RNelM0VU9EcGhqcEFrUkdPa1pDbGhhNU9hYV85bkZDRW5zSEJLellCTFc0UW9lUmpLYjZLYXQtWGVHR0FaczlnU092Q0JsUkpqX0p4dG94NEJFUXNvanlVelRISXJPVWFlUThNWHhQNTZpWWFaLW5hVDlPdjRhc2NNSGluNTlzMF9OSmJ6QQ?oc=5",
+     "title": "First Europe's understanding with Russia, then maybe a guarantee for Ukraine, Kushner says",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcTUwYm1MTVhyV21Lb2NHWFhPdzJlZXpGelFINm13UUpMUW1FczBJdG01M1phMEZFcG9vUW5TanV5a2k0Q1VKSFIwUDVIdW85QjNnOGJzSkowdmRSamtfX3RrOTlSUnlpSFlTRm13Rjctb08xdWp1VGN6ak9vbHFDRnNnQkE0YVlWd3ZnbDRuSmotTVR5QWd3NGxBSjJxM3FqSjVJRHVrNjJLd3pGdFNkUGFwVVBlVnBmTnpvZldkZnlsMTl6b1E?oc=5",
      "sum": "",
-     "via": "OSV News",
-     "date": "2026-12-21T18:38:00Z"
+     "via": "Euromaidan Press",
+     "date": "2026-12-22T13:44:03Z"
     },
     {
-     "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5",
+     "title": "Zelensky warns Putin is prepping new missile strikes on Ukraine as Christmas ceasefire looms",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVZNS1QtNlhfTnp1M2hwTUIzOXl0U0ZGSHlfS3ZpQ1V0N0xhZHh3N0FoWTRpemVxYmEwVjJ2REdKcXZKN2x4SkZDendaSFpDTHktUXIzRHJ0aVpvSDVUZFNSVk03amJRcXV4ZFdDbTdaekJfX1BWUHdra1F1UWlWZ3B5N1FHVGFrNVVZd2FvUFhQV2U2UFVVLUx3OGtPMjJQV2FJUUptQjlEaHox?oc=5",
      "sum": "",
-     "via": "WSJ",
-     "date": "2026-12-21T16:34:49Z"
+     "via": "The Independent",
+     "date": "2026-12-22T12:45:00Z"
     },
     {
-     "title": "Trump’s peace plan echoes Putin’s ideas, raising alarms across Europe — WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFJLRjZJS3AyR1lab0xQTVdEeVNsd3I1WUNfd2h1azN6VFNwOG9mRjB5SzJvbEVrakFpWmtnX0ZxS3MzR1hEdzh4TXNfd3FBeGE1UDJWcmNTX0pSckFmdUpCY0kyUTNCa2VLRElJV2U0djZLUHRheDFhdmVQbldoNmRwMFd6X1QxVVE2bExESWhreGt6TGFxamFGaTVFWHJUd2JsQ2tRTWJxc2lRSXRYM0Z2c01tWWpwNDl4RXZtY2dMZ0HSAb8BQVVfeXFMT2x6c09lSnZURHBXY2Zfb0VCTzRZSUxTdVJXTlhmRHJ0cGF2UFBveU9HVktDSVVTeHJNdHB4ejdjQ0RfRzFDd051MFUwendNMFdyMFo0bWV0MjBDTWQ2czdTX2luMnB5SC03UDIwMWVQcnlOOE9ldlh4V0xwMUdxTTBaY3dpSF9xbHc5QUlzS3pLdUhBVWVqdUxuWDRYWV9CZW9YNXhYajE5SFlXVV9RQnRFbGRieTRGcnhac093Vm8?oc=5",
+     "title": "Heavy losses and economic strain could push Russia toward peace by spring 2027 — Merz",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdDhpMW1RcVI3Skk5V3d5TC1pbE1LQUlabkE5b3dpUnB2V1FiVDd6TkV1QnpGdEpXSlhGY1pRWUZlb0pSd2R4OUN1T29LZ211ZENnSHcyemR0Z09KQzZTWnJUUDA0UjM5MlBzemlXa01yWDdWUFpoTG5pZWNjcG1xZVMtMm1lTkhqMXdRbmExU09NTHJQSzJsWkk3WjBfR0ZPenpR0gGfAUFVX3lxTFBBZXZURTc1UzdHcTc2RnRKZ0c2bGM3Z1NEbnNqYXYtVnFUeDhFemRKckpUeTdxTHNXMVdKZ09PdURNNHN5VE9sRTZnTXNxcGQ3VE9BRE96SUMyWU1CUThHbVFqWWlRb0J0WFdUdjd6dzBXZzhCWVNqQ0drX2ZOTklJMy1KMzJJbFEtSjB0MWxiOXhoT0pfUEVibUZjWUphZw?oc=5",
      "sum": "",
      "via": "The New Voice of Ukraine",
-     "date": "2026-12-21T15:10:00Z"
+     "date": "2026-12-22T10:05:00Z"
     },
     {
-     "title": "Russia says unaware of Ukrainian request to extend holiday ceasefires",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHlBOG9ybExnVThmLXNLVFBxS3pWQmJTUW1JV2xKMVplSEJlUDJSSUF4RUFSdHlUVGtNNm5TNHhGck1OLUlCUGYwWkNnRTdmTEZsb2Q3dEdfbUNoc3BTWjFIWHZpMmxERVIwdGdlaFlTQk83U2NmQTdaWlUwbWtWRFhLZUd4azNVLTl2TWVJYUJtZjhZLW9fdFc0UlZ3Q01ZaEttN2tvUUk1UllCdGpfNC1WVzB2ZFJqTWxWei1n?oc=5",
+     "title": "Germany's Merz sees chance for peace in Ukraine in spring",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzdwWGU2QnljejI0SWRIRHdQNUVTY21ZYUpjTkcwQjZNNVhGRDVkSEFIRUVEODhHNk9OWlJRUnRpTmFqMEl6eEE0bHFxYmVSMGxQLWhrOHdnYkFZQ2NHaFRJM0xjbDhwOVFNM1A1MHZGVml2cFYwc2wzc3ZvODdQOXUxR3AxSFdETDlQclJB?oc=5",
      "sum": "",
-     "via": "Anadolu Ajansı",
-     "date": "2026-12-21T13:20:54Z"
+     "via": "The Kyiv Independent",
+     "date": "2026-12-22T08:52:47Z"
     },
     {
-     "title": "Russia holds firm on demands in Ukraine peace talks, GRU chief says",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcUl2MGNtVVZtOUE3U3p5Q25JWGF2cUN0TmRDeWxXOTZ2ZVpFa3poVmxpeGpDMDVVZklVMlkxSVRUdHo4Zy1tVlcwQ3dtWHBRWC1xZ3JoTHZIOWs2MmJnTE9QT21xMmFha0ZOR0pJUW5UVXE2ZEQyYzk3VTRzejd6ZXNGSFo1R1VFY2NCeWNlLXNrNHY3bEMzS3o2dmZjYkZ4bXUyaHREWnpvVGFNMUpBWXNJSVFGX2c1?oc=5",
+     "title": "Kremlin seeks to sideline Europe from Ukraine peace talks — ISW",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRVJwMnBNUWFVeUxfUmd3aFpYYjU5MFdlRW9VcVRnLVRja2d5WjBfOUNmUENjeFRweEx3dnJuWHBsMXpVeW1YM1VweVVHM1MzTnU5NEg0ZHFoV3F5WndmME1JdmRXQkk2TFl6NERFUHNONjZjcWVzc3lCbVlwWm5KU3BUYTU4WmFKSm9yejNyQkxZeTQzUlBsc1h1cjRTWlZWLUxETUd6UmRwb3V1a0HSAaoBQVVfeXFMTXd1YVhTb0dtX0RYTGt3MzlQanU5c2lMLWp2M3FGTS1pM1V4bkhtZlVIa1BjUTNmc2VZSG51SGlrUEhUS0t0Z1JldDVRQkFVd2JoZ285U3pZdktPMTNSRlZhRll0QWZCNE5CaFB5WnVKcXdRNTc1QjZ4QVFUelpNZFktQ1NuOGhqSnIzTVZhSjUyM1pGd2tSYVF5NEZlT3BxVHVPRGdrSC1ESGc?oc=5",
      "sum": "",
-     "via": "Around Prague",
-     "date": "2026-12-21T10:26:20Z"
+     "via": "The New Voice of Ukraine",
+     "date": "2026-12-22T07:34:00Z"
     },
     {
-     "title": "Russia, Ukraine agree to major POW swap, but peace talks end without breakthrough",
-     "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQSFN5cG84cm1PakxTa2p2S3pDNUVpS1NpUXlHRW5yZ3pfSDk1eGJwWm5JUGdNeGJfSFh4TnhkQ0ZwOE8tRnFCc2RiTERzV3lGbUNsQWJfS1dWN3hZZzZ3Y1hXeEd0VFB6ZlVFMXNiYWNsUGZtUG1UaEF4bjRmX3RTQjNxSXpYT1NJZWtqWlJvSkdxTHU3WTd0WVduZl9GZFIzaXh5Vy1JckhIcm1DRFA0WnkzZVRoemlPdEY4ZE9xaDZvUnJRemxpaFFOdWF4TjZ3aFFmOFZFcGh6MG0xNGIyNmx4MlRyMDlTVXNpN2JxdjJaLVo1djBBdWlBT1FmaVgyR2pFY0ZEbzc2d0k2dmdjRVI1eGtDcVZyMnFyZTFHb2Zqa0lGMll0b2JTLUJZcHVpdnJZdzJFdklQVE5MTXhLNnVfeGYtVGdZb3NJdUtwRVdiVXV3UElHcUhlSlJYanlObl9SX1NlbnhkUQ?oc=5",
+     "title": "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSUQ0QVNLN244emVtcFJZOWlYTjFBbzhwNkMtajZSLXhmejF0ZzRaalJDZEQyUnZaQVBhLW50cnhpZm54Um9DczRMd3NBNzJfUGV2NzZ3X3lSeVhnMl9kQTg0bUJIckZUMTBueWVRVWQ1dzFzOXRKUjR2N2dFVmtUc1gyeGxSb3NEaGdKWERoX09ERjQ2WXZjNUZpRkZka2s0dGhNTnA2UDRlSldOeWZFQTJWWjJGZU1FcWJ2eEd1Y19VR2xiRTFicUlIdEtPSmJva01YN2d5c0k?oc=5",
      "sum": "",
-     "via": "The National News Desk",
-     "date": "2026-12-21T10:22:34Z"
+     "via": "The Guardian",
+     "date": "2026-12-22T05:24:00Z"
+    },
+    {
+     "title": "Macron Proposes Ukraine Holiday Ceasefire Through Jan. 8 at Sea",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLUFGTjFKdXhyZlBKT3o2Si02VElWYUdLYlZOdzNyTzZOVWMyR1lIcFlnN0RKVlpIai03Z3hTdWJiT1FKVGdCZlhzQmZpSGw5UW9sSE5WZDZBMnY4d2xnLWtua3NlT2hBMjg4aHpyWjFtaHpyRDNHV3AwMUNKNmMxZ0xRZmlIZ3BhV3FWa3FtSElQaEFUTXVfTGc1Rk5TODNneVpOZTVvNXptSlUtM0dRWmNoc0NRMHNaZkxPNjhfS1RHdw?oc=5",
+     "sum": "",
+     "via": "ClashReport",
+     "date": "2026-12-22T04:33:00Z"
     }
    ]
   },
@@ -697,53 +697,67 @@
    "error": null,
    "items": [
     {
-     "title": "전남광주시, 밀·보리·귀리 농작물재해보험가입 24일까지 연장",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2N0tTNDZyZVR6UVNUalhrejdXYnpuZ0kzUm5haHRUdFExQjhnOVJtUHRhNXhqbUJMT2RfRkhCZ1BON25tOF8ta1NLSnJZZWZ4djRBY3NBRmlZWFpVUENPSGNJcE9ITXFRQkZwVGk1RQ?oc=5",
+     "title": "정부, 지방 이전·재난안전 투자 확대…건설·안전 관련주 노려라",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tWHBSVXdIMVlvRE9SVWFrYzNvaVZuZEF1Z0dpSXdYZTdkWnFoVUhTM0FlSVFra1ViaXBYclZiUTFJN184RkxEQ1EzbldkVm5XeVZPUXJZVzFkWUkwaF85cm9hdnBOemlyeVUwb2JUeUpPRGPSAXdBVV95cUxNdzVacDZ0Qm1NRzAxbWxJekptRXhpUHZiTXA4QkJhZm85b2tUUEFMVUpuNlgtSHpWYVNFcGNiYUZZS1ZfZjRRVXY0WjJIUkRsdXM0NjRaanNmc2JmR0ljWVg4ODFrQzZRX3QzWC03T1JKaHEwc1hmSQ?oc=5",
      "sum": "",
-     "via": "전남일보|진일보",
-     "date": "2026-12-22T00:46:39Z"
+     "via": "핀포인트뉴스",
+     "date": "2026-12-22T09:47:40Z"
     },
     {
-     "title": "올해만 재난 대응에 13억…유니클로, 희망브리지에 겨울철 재난대응 성금 5억 기탁",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55aHZtbnVzdU45NEw5SThYaFUtUnUzOU93eFJlQklOVXFrNTN1VUdDNGFQbzN6Y0RGNWZBbjZhS1A1ZHJkX2gya0xHa2UtSEVvT3haNS1zWDVXUlhBaTNBU1VEQVJab03SAWtBVV95cUxOcl9ZRERTaWJ4Zzc2MGtBSklyVndJUFpwMVo1Mjg2dGRtU0JyeVpYTVZrb0Y0RjlvcW5fQjhOdktDbUtPSF9LNmhxVWVXUnVScVJ2TkktanpHUEd6Skg1U1NOOUliSHFRS2Q1Zw?oc=5",
+     "title": "울진군, 풍수해·지진재해보험료 지원 확대",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTUY1V1FkMUc5aHN3Zmt0bEpNd0Z6a1ZfQ3BnSHk2Qkl5ak5qZExkV1F2bU1Yd2dYWml2TFZoMWF1S1lnRG8wcnpZUlI5U2U1ZmxjU2ZMbU5BOFkzOUhiZ0wwb0xPWGdGS0E?oc=5",
      "sum": "",
-     "via": "환경방송",
-     "date": "2026-12-21T14:10:18Z"
+     "via": "www.hidomin.com",
+     "date": "2026-12-22T09:12:01Z"
     },
     {
-     "title": "KCC, 포항시와 지진 피해 지역 환경 개선 맞손…",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQ0s5Rm5UbFE0WWYtNnh6SWY0NENSVTBhWEI5Zy10MnQxaC1jVFpIQi1sV2lwQkx0V1NHTkY4NEtPT3Uxa2tSSGs2M05oTmM1WXVWVTZUamVRNzZMRm1OVVNLeDJpeFFjZHhz?oc=5",
+     "title": "울진군, 풍수해·지진재해보험료 추가 지원…주택 소유자 자부담 13.5%로 낮춰",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aRVFCMW5RbWh2ejJhdnU3X2kyQ1NDcGYxVXpSUHptUnJndlRnYmoyZlhPUTVfUWo2Nm9TWUpNWWtpTFJkeWotVQ?oc=5",
      "sum": "",
-     "via": "한국건설신문",
-     "date": "2026-12-21T07:32:13Z"
+     "via": "브레이크뉴스",
+     "date": "2026-12-22T08:07:48Z"
     },
     {
-     "title": "한국수자원공사, 지천댐 건설 추진…충청권 물 부족·홍수 피해 동시 대응",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pUHNUeHB5WWVPZ1FQV3pXdWVWS3ZoWkxmdFFaLXRSOVBpMjhwc0N6T1JVMVVlbnBtTHdxeTdJdXJGZGk0bzNZdmVJMjZiUXBORmF5M2hqdlZSQVNtVXJSaXR3a2hyRVVjNG1MSklIYw?oc=5",
+     "title": "유니클로, 수해 복구 이어 겨울철 재난 대응에 5억원 기탁",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GT2tDZnBFSFRQcmxrWldqZ090NHZjZzdTeDdJa0dOa2lCRzdCdDlfOTRzTXBvbHpsRGVFM2tYaVA5Q29vczFZRWhLZU5NaUNtQ05sY2JfdnF0d0IxVlYycmtvWlM?oc=5",
      "sum": "",
-     "via": "이코노미사이언스",
-     "date": "2026-12-21T07:03:36Z"
+     "via": "www.ppss.kr",
+     "date": "2026-12-22T08:06:29Z"
     },
     {
-     "title": "유니클로, 재난 구호에 5억원 기탁…올해 누적 기부 13억원",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PakFyeHBUcFJFSVV5WVNRTC1TYVQ3OFA2SVhJbXo3eGVlUGo5QkktckZqcUtCVk5RaW43OUN2MXhKY2RJS0ZoNWdaUGxhUzBXaDZaZWxvRXV6MFpuWmdmeUZ4RVFsUXhMMFREV2wyakRJZTNnSGfSAWZBVV95cUxNNGcxbk5KY1dBallOTVVGNXBlb0NTYXo4RkNNU1FRTmR5aC1aSVgxYXFMbW9PY1liRnpPVmJQeGc0TEhWdDBVNmc5dWt0Tlg0T2ZTandPQmYzQk9jY0JvS1I2V1RNY0E?oc=5",
+     "title": "울진군 풍수해·지진보험 군비 1억 7천만 원 확보…자부담 낮춰",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SMlZQV1hIaUt3emRvX21DQ0J6YlJrdnIwSVIyX2ZEWlF1TXEtWFRrTFZ1dVZIZGFza09LaW43VjdjVmF6dVFyYS1qUFpYU3dBcDRNSThjdWtoc0p4Xy05SjZ2QkR4S2xuam1DazlR?oc=5",
      "sum": "",
-     "via": "동아일보",
-     "date": "2026-12-21T07:02:00Z"
+     "via": "국제뉴스",
+     "date": "2026-12-22T07:30:00Z"
     },
     {
-     "title": "울진군, 재난·안전사고 피해 군민에 보험금 5억8200만원 지급",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZLUV6NXJCVUdhQTRXb3J5T2VEQTY3cWQ5RlBPQ0U3YVI0NHJ2MldiYU9aWWZjRVUyZ1pzbkd2NTBBMHlFUnBSeGxGYw?oc=5",
+     "title": "울진군 풍수해·지진재해보험료 지원으로 군민 자부담 낮추고 재산 보호 최선",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mME5kdXNORVZoZ2NjWEVqdE8wX1pDeExyb0NnZ29tTU5DdWdtbktVTnVsc2FzZ1FqOUhKQXIwQWVKU2Z5X21iMGZiRC1pc0lGSGNNX0l4WFRjaDJ3WEJnaUtYQmJBZGh5?oc=5",
      "sum": "",
-     "via": "아이뉴스24",
-     "date": "2026-12-21T06:53:15Z"
+     "via": "더쎈뉴스",
+     "date": "2026-12-22T06:51:23Z"
     },
     {
-     "title": "유니클로, 한파·대설·산불 대비 성금 5억 원 기탁…올해 재난 지원에 13억 원",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84S0RJaFl4Qm52WG00TmpMRUlZSnlCTHJuVkRXb2ljTUNtQ2YycW1ZNGRUMi1DaVV4d0ZQNE15V3FqcDdPcjhKdVkyWGJSa2swZTZpOVludFEtaW9jVmpWSjA5ZGxuQQ?oc=5",
+     "title": "울진군 풍수해·지진재해보험료 지원으로 군민 자부담 낮추고 재산 보호 최선",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jRGVDNTNUS0x6SlRUaUN1SUszb0FEMVFaSlJtWlVsVWxKNjZaQTZjZEhYUXJMeWtmOGlQUlZNdnlsd1NwRlY4dXFrTDFnUkRFT1pmNWlfM05Ud0hHLVZNOHNSTlVQZw?oc=5",
      "sum": "",
-     "via": "열린뉴스통신",
-     "date": "2026-12-21T05:19:46Z"
+     "via": "데일리대구경북뉴스",
+     "date": "2026-12-22T06:38:30Z"
+    },
+    {
+     "title": "울진군, 풍수해·지진재해보험료 지원 확대",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GdVJad3pEX19kV1pIRkwybWR2amVQSGQ0R2FhWHZHS0J5VzFITHhnZHBzWGdRMjlLYUNvSEU1MUNlSm9CWERDNGF6VXhjcEZra0FzUWxtWW9YZ1lyTjlaQ1hCZXBsVzJhbU4w?oc=5",
+     "sum": "",
+     "via": "울진투데이",
+     "date": "2026-12-22T06:30:30Z"
+    },
+    {
+     "title": "[이슈브리핑] 공동주택·집합건물 보험 실무, 무엇을 확인해야 할까?",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83OWlRYkF4WHN0dzhZejU1SnpjNUFXeWs3b3ZmeTVZY1JTNWpRYURQcGo1c2lvWGRoLWxmcTZDYjRIYldleVRWeFl1eXZnTkNTdS1MWWdzdS1RcHhmdDNmbVljVG5NN3VV0gFsQVVfeXFMUDNGNUEzNVJwXzJ0NlRwS3ZnQWhZNTFrWUx2Q2wxcWJ3WEFjcEhSYjk3aENBS0ZDVENnUWJuVzB6VnpxUW50dGZMQ3lybEN1cjZPc3BXVm9kOWl1dzFaNUR4RTFsWFFtV3BMTVhy?oc=5",
+     "sum": "",
+     "via": "아파트관리신문",
+     "date": "2026-12-22T02:24:08Z"
     },
     {
      "title": "기후재난 피해... 경기도 공공보험 안전망 가동",
@@ -751,20 +765,6 @@
      "sum": "",
      "via": "중도일보",
      "date": "2026-12-20T23:34:34Z"
-    },
-    {
-     "title": "기후 재난·공급망 위기 대응...식량안보 특별법 제정 서둘러야",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNEJ6ZXVMVUtVVVh2dENjMmxIUEU3YUNPNUtzcEgyaWVKWEE4dkJTVGhkRVhQQi0zdFJsWjJidmFTbHZzXzYzQlRjWUU3YTJObXJsdVBpVDJRVUJMemZpYnJhSmdIam5yZkxNMA?oc=5",
-     "sum": "",
-     "via": "농수축산신문",
-     "date": "2026-12-20T22:00:00Z"
-    },
-    {
-     "title": "영덕군, 마을회관 9곳 화재보험 가입 지원…조례 제정",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcVNMX0VwS3JqU3Bob2NJYlBsVFdtSEM5eXFNUk5mZzhBbF9heVdOcERSdTVJa0F3S2VQUm0wQklmSWVITTR1N0ZIcEkxOEpQT3ZqWGxpRTFma2RPVFMzRVRFNTY0aHpfSU1ia0RB?oc=5",
-     "sum": "",
-     "via": "국제뉴스",
-     "date": "2026-12-20T07:45:01Z"
     }
    ]
   },
@@ -774,6 +774,34 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "M 4.8 - 9 km NW of Point MacKenzie, Alaska",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji",
+     "sum": "PAGER - GREEN ShakeMap - IV DYFI? - V Time 2026-12-02 05:09:15 UTC 2026-12-02 05:09:15 UTC at epicenter Location 61.414°N 150.122°W Depth 38.10 km (23.67 mi)",
+     "via": "",
+     "date": "2026-12-22T14:28:34Z"
+    },
+    {
+     "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+     "sum": "PAGER - YELLOW ShakeMap - VIII DYFI? - VII Time 2026-12-19 21:36:22 UTC 2026-12-19 21:36:22 UTC at epicenter Location 38.910°N 43.726°E Depth 10.00 km (6.21 mi)",
+     "via": "",
+     "date": "2026-12-22T06:13:27Z"
+    },
+    {
+     "title": "M 5.2 - 8 km NNW of Minto, Alaska",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+     "sum": "PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-12-11 05:00:44 UTC 2026-12-11 05:00:44 UTC at epicenter Location 65.228°N 149.400°W Depth 5.00 km (3.11 mi)",
+     "via": "",
+     "date": "2026-12-22T05:10:56Z"
+    },
+    {
+     "title": "M 7.4 - 274 km ESE of Attu Station, Alaska",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+     "sum": "PAGER - GREEN ShakeMap - VII DYFI? - VII Time 2026-11-30 03:07:41 UTC 2026-11-30 03:07:41 UTC at epicenter Location 51.868°N 176.888°E Depth 10.00 km (6.21 mi)",
+     "via": "",
+     "date": "2026-12-22T03:17:48Z"
+    },
     {
      "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657",
@@ -808,27 +836,6 @@
      "sum": "ShakeMap - IV DYFI? - IV Time 2026-12-03 20:05:50 UTC 2026-12-03 20:05:50 UTC at epicenter Location 33.850°N 118.477°W Depth 12.70 km (7.89 mi)",
      "via": "",
      "date": "2026-12-21T17:47:26Z"
-    },
-    {
-     "title": "M 7.4 - 274 km ESE of Attu Station, Alaska",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
-     "sum": "PAGER - GREEN ShakeMap - VII DYFI? - VII Time 2026-11-30 03:07:41 UTC 2026-11-30 03:07:41 UTC at epicenter Location 51.868°N 176.888°E Depth 10.00 km (6.21 mi)",
-     "via": "",
-     "date": "2026-12-21T13:59:11Z"
-    },
-    {
-     "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
-     "sum": "PAGER - YELLOW ShakeMap - VIII DYFI? - IV Time 2026-12-19 21:36:22 UTC 2026-12-19 21:36:22 UTC at epicenter Location 38.910°N 43.726°E Depth 10.00 km (6.21 mi)",
-     "via": "",
-     "date": "2026-12-21T13:31:02Z"
-    },
-    {
-     "title": "M 5.2 - 8 km NNW of Minto, Alaska",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
-     "sum": "PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-12-11 05:00:44 UTC 2026-12-11 05:00:44 UTC at epicenter Location 65.228°N 149.400°W Depth 5.00 km (3.11 mi)",
-     "via": "",
-     "date": "2026-12-21T05:10:52Z"
     },
     {
      "title": "M 5.2 - 33 km WSW of Nanwalek, Alaska",
@@ -871,13 +878,6 @@
      "sum": "PAGER - GREEN ShakeMap - III DYFI? - IV Time 2026-11-24 16:37:31 UTC 2026-11-24 16:37:31 UTC at epicenter Location 61.320°N 150.154°W Depth 44.60 km (27.71 mi)",
      "via": "",
      "date": "2026-12-17T17:02:39Z"
-    },
-    {
-     "title": "M 6.4 - Mauritius - Reunion region",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h",
-     "sum": "PAGER - GREEN ShakeMap - I Time 2026-11-24 11:06:13 UTC 2026-11-24 11:06:13 UTC at epicenter Location 17.738°S 65.690°E Depth 10.00 km (6.21 mi)",
-     "via": "",
-     "date": "2026-12-16T21:15:47Z"
     }
    ]
   },

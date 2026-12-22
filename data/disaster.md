@@ -1,50 +1,50 @@
 # 재난 시나리오 플레이북 자료 (최근 10일)
-모은 때: 2026-12-22 10:54 (한국 시간) · 최근 264시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-23 01:14 (한국 시간) · 최근 264시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 일본 기상청 지진 목록 요약은 numbers.json 의 jmaQuakes 에 있다.
 
 ## 南海トラフ (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-22 10:44] [Yahoo!ニュース] 「南海トラフ地震の分析はまずは静岡から」 細野豪志防災大臣が静岡県内での防災政策の推進について発言（静岡朝日テレビ）
+- [12-22 19:19] [TBS NEWS DIG] 南海トラフ沿いで100年から150年間隔で繰り返されてきた巨大地震 昭和南海地震から80年 北海道で震度5強 備えを新たに
+- [12-22 17:48] [高知新聞] 南海トラフ地震など大規模災害に備え、ひつぎや納体袋を確保へ 高知県がＪＡメモリアルこうちと協定
+- [12-22 17:01] [Yahoo!ニュース] 「今でも震えるぐらいの怖さ」 暗闇の地震と線路を流れてきた津波 95歳が語る昭和南海地震の記憶（福本晋悟） - エキスパート
+- [12-22 15:16] [NHKニュース] 南海トラフ地震へ 昭和南海地震の教訓をつなぐ
+- [12-22 14:39] [NHKニュース] 昭和南海地震80年 次の巨大地震への教訓は
+- [12-22 14:00] [読売新聞] ４ｍ超の津波で死者・行方不明者１４００人超、昭和南海地震から８０年…南海トラフ地震に備え
+- [12-22 14:00] [au Webポータル] ４Ｍ超の津波で死者・行方不明者１４００人超、昭和南海地震から８０年…南海トラフ地震に備え
+- [12-22 14:00] [ライブドアニュース] ４ｍ超の津波で死者・行方不明者１４００人超、昭和南海地震から８０年…南海トラフ地震に備え (2026年12月22日掲載)
+- [12-22 13:46] [NHKニュース] 南海トラフ巨大地震などに備え 高知県と葬儀会社が協定締結
+- [12-22 11:32] [Yahoo!ニュース] 昭和南海地震から８０年、教訓伝える資料を南海トラフ地震の備えに生かせ…現地調査原本や翻刻版を気象台ホームページで公開 (読売新聞オンライン)
+- [12-22 10:44] [Yahoo!ニュース] 細野豪志防災大臣「南海トラフ地震の分析はまずは静岡から」静岡県内での防災政策の推進について発言（静岡朝日テレビ）
+- [12-22 10:44] [Yahoo!ニュース] 細野豪志防災大臣「南海トラフ地震の分析はまずは静岡から」静岡県内での防災政策の推進について発言 (静岡朝日テレビ)
+- [12-22 09:41] [時事ドットコム] 【独自】地震対策に２９０３億円 ２７年度予算案、首都直下、南海トラフに備え―国交省
 - [12-22 09:41] [時事通信ニュース] 【独自】地震対策に２９０３億円＝２７年度予算案、首都直下、南海トラフに備え―国交省
-- [12-22 09:41] [Excite エキサイト] 【独自】地震対策に２９０３億円＝２７年度予算案、首都直下、南海トラフに備え―国交省
 - [12-22 09:14] [NHKニュース] 昭和南海地震80年 地震火災から地域を守った父
-- [12-22 05:45] [読売新聞] 昭和南海地震から８０年、教訓伝える資料を南海トラフ地震の備えに生かせ…現地調査原本や翻刻版を気象台ホームページで公開
-- [12-22 04:01] [au Webポータル] 東京都で最大震度1の地震 東京都・小笠原村
-- [12-22 03:07] [au Webポータル] 青森県で最大震度1の地震 青森県・八戸市
-- [12-22 01:09] [TBS NEWS DIG] 南海トラフ沿いで100年から150年間隔で繰り返されてきた巨大地震 昭和南海地震から80年 北海道で震度5強 備えを新たに
-- [12-21 21:10] [NHKニュース] 昭和南海地震80年 南海トラフ 次の巨大地震へのエネルギー蓄積
-- [12-21 19:41] [Yahoo!ニュース] 「12.21」を忘れない…昭和南海地震から80年 高知市で追悼の集い【高知】（高知さんさんテレビ）
-- [12-21 19:39] [高知さんさんテレビ] 「中村はもう壊滅した」92歳男性が語る昭和南海地震の記憶 発生から80年、次の地震にどう備える
-- [12-21 19:39] [山陽新聞] 高知、昭和南海地震８０年で追悼 住民が備え呼びかけ
-- [12-21 19:38] [ｄメニューニュース] 「12.21」を忘れない…昭和南海地震から80年 高知市で追悼の集い【高知】（高知さんさんテレビ）
-- [12-21 19:16] [中国新聞デジタル] 南海トラフ地震想定 岩国で2027年1月に訓練 陸自中部方面隊
-- [12-21 19:16] [47NEWS] 南海トラフ地震想定 岩国で2027年1月に訓練 陸自中部方面隊
 
 ## 地震調査委員会・気象庁 発表 (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-22 02:02] [毎日新聞] 地震：寒さ想定し避難準備を 後発地震注意情報 気象庁、7道県に
+- [12-21 20:03] [日テレNEWS NNN] 「慣れることが一番怖い」後発地震注意情報から2日…青森県民が津波や地震への備え確認
 - [12-21 19:00] [Yahoo!ニュース] 「今も震えるぐらい怖い」昭和南海地震から80年 暗闇の中、線路を襲った津波…95歳が語る当時の記憶 南海トラフ地震は「いつ来てもおかしくない時期」気象庁長官が警鐘（MBSニュース）
+- [12-21 19:00] [TBS NEWS DIG] 「今も震えるぐらい怖い」昭和南海地震から80年 暗闇の中、線路を襲った津波…95歳が語る当時の記憶 南海トラフ地震は「いつ来てもおかしくない時期」気象庁長官が警鐘 | MBSニュース | 関西の最新ニュースを分かりやすく。
+- [12-21 15:55] [沖縄タイムス社] 震度速報＝気象庁発表（２１日１５時５５分） ：地震（震度３以上）
 - [12-21 12:51] [Yahoo!ニュース] 「北海道・三陸沖後発地震注意情報」発表中 青森県内28市町村も対象（ABA青森朝日放送）
 - [12-21 08:09] [Yahoo!ニュース] Ｍ７．４の地震後「Ｍ８」の影…巨大な後発地震の可能性に日本列島緊迫（ハンギョレ新聞）
 - [12-20 14:09] [Yahoo!ニュース] 「北海道・三陸沖後発地震注意情報」発表中 対象地域の今後一週間の天気や寒さは（日本気象協会tenki.jp）
+- [12-20 09:01] [ABEMA TIMES] 最大震度5強で臨時会合 地震調査委「備えは万全に」
 - [12-20 07:43] [Yahoo!ニュース] 地震続発の可能性、注意を 北海道震度5強で調査委（共同通信）
-- [12-20 06:31] [Yahoo!ニュース] 最大震度5強で臨時会合 地震調査委「備えは万全に」（テレビ朝日系（ANN））
-- [12-20 06:31] [QAB 琉球朝日放送] 最大震度5強で臨時会合 地震調査委「備えは万全に」 – Quebee キュエビー
 - [12-20 06:31] [テレ朝NEWS] 最大震度5強で臨時会合 地震調査委「備えは万全に」
-- [12-20 06:21] [FNNプライムオンライン] 北海道 震度5強で臨時会合 地震調査委“プレート内部で発生”
-- [12-20 05:00] [下野新聞社] 後発地震情報を発表 北海道 震度５強 気象庁３回目、７道県対象｜朝刊・夕刊ニュース｜下野新聞デジタル
-- [12-20 03:57] [沖縄タイムス社] 7道県 後発地震情報 気象庁「特別な備えを」
+- [12-20 06:31] [Yahoo!ニュース] 最大震度5強で臨時会合 地震調査委「備えは万全に」（テレビ朝日系（ANN））
 
 ## 首都直下・富士山・千島海溝 (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-22 12:00] [日刊工業新聞] インタビュー／Whiskey&Co取締役 Water Dragon蒸留所所長 山浦真稔氏
+- [12-22 12:00] [東洋経済オンライン] ｢頭の中で東京を燃やしながら歩いた｣…一色登希彦が明かす《いかに日本を沈没させるか》考え尽くした日々の写真一覧
+- [12-22 12:00] [東洋経済オンライン] ｢頭の中で東京を燃やしながら歩いた｣…一色登希彦が明かす《いかに日本を沈没させるか》考え尽くした日々の写真一覧
 - [12-21 22:45] [CGWORLD.jp] スキャンから自律生成、ドローン×XR、空間シミュレーションまで――現実空間を取り込み動かすUnity最前線「Unity Industry Meetup Tokyo #2」レポート
 - [12-21 21:10] [Yahoo!ニュース] 「トイレのトラブル3300円～」の広告を見て依頼したのに高額請求が！支払いを拒否することはできる？ (＠ＤＩＭＥ)
 - [12-21 19:58] [Excite エキサイト] AIで台風・天気を予測 気象庁「AI気象モデル」実用化へ
 - [12-21 19:57] [Yahoo!ニュース] AIで台風・天気を予測 気象庁「AI気象モデル」実用化へ（日テレNEWS NNN）
 - [12-21 19:57] [Yahoo!ニュース] AIで台風・天気を予測 気象庁「AI気象モデル」実用化へ (日テレNEWS NNN)
+- [12-21 14:00] [Infoseek] 天然記念物「七ツ釜」など溶岩台地の景観をつくった割れ目火口を発見
 - [12-21 11:47] [ｄメニューニュース] 母手作りの“手描き友禅”の着物が職人技！七五三のクオリティが高すぎる⇨「日本一の衣装」「代々受け継いでほしい」と絶賛の声
-- [12-21 09:06] [竹中工務店] 富士山の大規模噴火を想定した火山灰の除去訓練を実施しました
-- [12-20 20:00] [Yahoo!ニュース] 山梨県といえば富士山……だけじゃない！「青木ヶ原樹海」と「シカ肉」で体感した、“まだ知らない山梨”の魅力（ウォーカープラス）
-- [12-20 19:00] [TABI LABO] 噴火したら、街はどうなる？火山噴火による「溶岩流」を3Dで可視化
-- [12-20 18:00] [Howl.link] 東京・八王子市に大雪注意報 寒さ一段と厳しく 路面凍結による転倒など注意（2026年12月20日）
 
 ## 백두산 화산 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-19 10:42] [JTBC] ‘백두산 폭발’로 강남 초토화?…실제로 어떤 일이 벌어질까
@@ -59,6 +59,9 @@
 - [12-13 08:56] [뉴스1] 北, 백두산지구의 풍부한 생태관광자원 소개
 
 ## 난카이·일본 대지진 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-22 17:51] [조선일보] 일본·인도네시아·미국에서 동시에 지진... 불의 고리 대지진 예고일까
+- [12-22 17:20] [매일경제] 일본선 잇단 지진 공포 … 휴대용 난로 판매 '5배'
+- [12-22 01:08] [중앙일보] 日홋카이도 규모 7.4 강진에 추가 지진 우려…난로 판매 급증
 - [12-21 21:33] [재경일보] 홋카이도 동쪽 규모 7.4 지진…일본, 거대지진 주의 당부
 - [12-21 15:22] [위키트리] “80년 전보다 강력할 수도”… 일본, 대재앙 위기론에 초긴장 상태
 - [12-21 15:13] [전남일보|진일보] 일본 홋카이도 7.4 지진에 긴장…한 마트 휴대용 난로 판매 5배
@@ -68,59 +71,68 @@
 - [12-20 17:00] [공감신문] 일본 홋카이도 앞바다 규모 7.4 강진…‘일주일간 후발 지진 주의’
 - [12-20 16:04] [제주의소리] 제주도의회 20명 규모 일본 출장 ‘지진으로 연기’
 - [12-20 15:25] [조선일보] ‘불의 고리’서 잇따라 지진... 대재앙의 전조인가
-- [12-20 12:21] [Laodong.vn] 일본, 다음 주에 슈퍼 지진과 쓰나미 위험 경고
-- [12-20 12:05] [Vietnam.vn] 일본, 규모 7.4 지진 발생 후 초대형 지진 위험 경고.
-- [12-20 02:03] [라디오코리아] 일본 홋카이도 지진 규모 7.4로 수정…미 서부 해안 쓰나미 위험 없어
 
 ## 북한·한반도 안보 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-22 17:09] [연합뉴스] "美, 中에 강경기조 선회 가능성…북미대화 가능성 크지 않아"(종합)
+- [12-22 16:02] [연합뉴스] "美, 中에 강경기조 선회 가능성…조건부 북미대화 있을수도"
+- [12-21 15:23] [JTBC] 김정은 옆 두 사람, 누구길래…북한의 노림수는
 - [12-21 12:03] [자유일보] 日 방위력 강화에 발끈한 김정은…北, ‘핵 도발’ 명분 쌓기 나서나
 - [12-21 06:00] [Radio Free Asia] 북한이 일본 방위력 강화에 격렬히 반응하는 이유 – RFA 자유아시아방송
 - [12-21 04:20] [한국일보] 전작권의 조기 전환과 대만해협 위기[기고]
 - [12-20 14:57] [전남일보|진일보] 유엔 북한인권결의안 22년 연속 채택…북한 “정치적 도발행위”
 - [12-20 08:01] [경향신문] 귀여운 다람쥐가 무장한 채 비밀 무기고 습격…미사일·총격전 가득한 북한 어린이 만화[반도앨리스]
 - [12-20 03:25] [글로벌이코노믹] 러시아, 북한 KN-30 탄도미사일 하르키우 공습 정황
-- [12-17 19:51] [채널A] 김정은, ‘미사일 2.5배’ 숙제 검사하고 “완벽”
-- [12-17 17:34] [위키트리] 북한, 엿새 만에 서해로 근거리 탄도미사일 쐈다…올해 21번째, 한미 정상회담 앞두고
-- [12-17 13:33] [연합뉴스] 北, 탄도미사일 발사에 '침묵'…이달 3차례 모두
-- [12-17 11:32] [연합뉴스] 北 미사일 쏜날 김정은 군수공장 방문…'불새-4' 추정 무기도 공개(종합2보)
+- [12-18 16:30] [뉴스핌] 北 "일본의 핵잠 추진은 전쟁도박·바다괴물" 맹비난
 
 ## 미중 관세·디커플링·대만 (Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-22 18:56] [Britannica] Quemoy Island
+- [12-22 16:36] [联合早报] Parties advocating Taiwan independence should be banned after reunification: Sun Yafu
+- [12-22 13:39] [Stars and Stripes] Chinese carrier’s record deployment shows improving capabilities, analyst says
 - [12-21 22:48] [Livemint] Okinawa at the centre of China-Taiwan tensions: Why Japan is expanding its military presence
 - [12-21 21:26] [The Straits Times] Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy
 - [12-21 20:25] [Idaho State Journal] Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy
 - [12-21 20:06] [The Tribune-Democrat] Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy
 - [12-21 15:38] [Agenzia Nova] SCMP: China sees US arms standoff in Taiwan as test of Washington's goodwill
 - [12-21 13:00] [South China Morning Post] Exclusive | Beijing sees stalled US$14b Taiwan arms sale as a test of Washington’s sincerity
-- [12-21 09:09] [Eurasia Review] Building A New Northeast Asian Security Architecture – OpEd
 - [12-21 01:00] [Taipei Times] Taiwan Strait stability vital to India’s interests: Taiwan envoy
 - [12-21 01:00] [Taipei Times] INTERVIEW: EU lawmaker calls for peace in Taiwan Strait
 - [12-21 00:36] [China Daily Global Edition] Trump's remarks seen as warning to Taiwan separatists
-- [12-19 17:13] [The Straits Times] Taiwan rejects Trump’s remarks on ‘made in China’ AI chips
-- [12-19 09:00] [South China Morning Post] 2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational
 
 ## 우크라이나 전쟁·종전 협상 (Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-22 06:00] [POLITICO.eu] US tells Europe: Make a security deal with Putin or we won’t protect Ukraine
-- [12-22 05:50] [TVP World] Putin could be forced into ceasefire talks next spring: ex-US envoy
-- [12-22 03:38] [OSV News] Pope welcomes Christmas ceasefires in Ukraine, release of Cuban prisoners
-- [12-22 01:34] [WSJ] Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked
-- [12-22 00:10] [The New Voice of Ukraine] Trump’s peace plan echoes Putin’s ideas, raising alarms across Europe — WSJ
-- [12-21 22:20] [Anadolu Ajansı] Russia says unaware of Ukrainian request to extend holiday ceasefires
-- [12-21 19:26] [Around Prague] Russia holds firm on demands in Ukraine peace talks, GRU chief says
-- [12-21 19:22] [The National News Desk] Russia, Ukraine agree to major POW swap, but peace talks end without breakthrough
+- [12-22 22:47] [TVP World] Trump’s Ukraine peace gamble could leave Poland paying the price [ANALYSIS]
+- [12-22 22:44] [Euromaidan Press] First Europe's understanding with Russia, then maybe a guarantee for Ukraine, Kushner says
+- [12-22 21:45] [The Independent] Zelensky warns Putin is prepping new missile strikes on Ukraine as Christmas ceasefire looms
+- [12-22 19:05] [The New Voice of Ukraine] Heavy losses and economic strain could push Russia toward peace by spring 2027 — Merz
+- [12-22 17:52] [The Kyiv Independent] Germany's Merz sees chance for peace in Ukraine in spring
+- [12-22 16:34] [The New Voice of Ukraine] Kremlin seeks to sideline Europe from Ukraine peace talks — ISW
+- [12-22 14:24] [The Guardian] Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas
+- [12-22 13:33] [ClashReport] Macron Proposes Ukraine Holiday Ceasefire Through Jan. 8 at Sea
 
 ## 재난 관련 산업·시장 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-22 09:46] [전남일보|진일보] 전남광주시, 밀·보리·귀리 농작물재해보험가입 24일까지 연장
-- [12-21 23:10] [환경방송] 올해만 재난 대응에 13억…유니클로, 희망브리지에 겨울철 재난대응 성금 5억 기탁
-- [12-21 16:32] [한국건설신문] KCC, 포항시와 지진 피해 지역 환경 개선 맞손…
-- [12-21 16:03] [이코노미사이언스] 한국수자원공사, 지천댐 건설 추진…충청권 물 부족·홍수 피해 동시 대응
-- [12-21 16:02] [동아일보] 유니클로, 재난 구호에 5억원 기탁…올해 누적 기부 13억원
-- [12-21 15:53] [아이뉴스24] 울진군, 재난·안전사고 피해 군민에 보험금 5억8200만원 지급
-- [12-21 14:19] [열린뉴스통신] 유니클로, 한파·대설·산불 대비 성금 5억 원 기탁…올해 재난 지원에 13억 원
+- [12-22 18:47] [핀포인트뉴스] 정부, 지방 이전·재난안전 투자 확대…건설·안전 관련주 노려라
+- [12-22 18:12] [www.hidomin.com] 울진군, 풍수해·지진재해보험료 지원 확대
+- [12-22 17:07] [브레이크뉴스] 울진군, 풍수해·지진재해보험료 추가 지원…주택 소유자 자부담 13.5%로 낮춰
+- [12-22 17:06] [www.ppss.kr] 유니클로, 수해 복구 이어 겨울철 재난 대응에 5억원 기탁
+- [12-22 16:30] [국제뉴스] 울진군 풍수해·지진보험 군비 1억 7천만 원 확보…자부담 낮춰
+- [12-22 15:51] [더쎈뉴스] 울진군 풍수해·지진재해보험료 지원으로 군민 자부담 낮추고 재산 보호 최선
+- [12-22 15:38] [데일리대구경북뉴스] 울진군 풍수해·지진재해보험료 지원으로 군민 자부담 낮추고 재산 보호 최선
+- [12-22 15:30] [울진투데이] 울진군, 풍수해·지진재해보험료 지원 확대
+- [12-22 11:24] [아파트관리신문] [이슈브리핑] 공동주택·집합건물 보험 실무, 무엇을 확인해야 할까?
 - [12-21 08:34] [중도일보] 기후재난 피해... 경기도 공공보험 안전망 가동
-- [12-21 07:00] [농수축산신문] 기후 재난·공급망 위기 대응...식량안보 특별법 제정 서둘러야
-- [12-20 16:45] [국제뉴스] 영덕군, 마을회관 9곳 화재보험 가입 지원…조례 제정
 
 ## USGS — significant earthquakes (30 days)
+- [12-22 23:28] M 4.8 - 9 km NW of Point MacKenzie, Alaska
+  PAGER - GREEN ShakeMap - IV DYFI? - V Time 2026-12-02 05:09:15 UTC 2026-12-02 05:09:15 UTC at epicenter Location 61.414°N 150.122°W Depth 38.10 km (23.67 mi)
+  https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji
+- [12-22 15:13] M 5.8 - 34 km ESE of Erciş, Turkey
+  PAGER - YELLOW ShakeMap - VIII DYFI? - VII Time 2026-12-19 21:36:22 UTC 2026-12-19 21:36:22 UTC at epicenter Location 38.910°N 43.726°E Depth 10.00 km (6.21 mi)
+  https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn
+- [12-22 14:10] M 5.2 - 8 km NNW of Minto, Alaska
+  PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-12-11 05:00:44 UTC 2026-12-11 05:00:44 UTC at epicenter Location 65.228°N 149.400°W Depth 5.00 km (3.11 mi)
+  https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv
+- [12-22 12:17] M 7.4 - 274 km ESE of Attu Station, Alaska
+  PAGER - GREEN ShakeMap - VII DYFI? - VII Time 2026-11-30 03:07:41 UTC 2026-11-30 03:07:41 UTC at epicenter Location 51.868°N 176.888°E Depth 10.00 km (6.21 mi)
+  https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5
 - [12-22 09:28] M 4.4 - 18 km SE of Silver Springs, Nevada
   PAGER - GREEN ShakeMap - VI DYFI? - V Time 2026-11-30 18:01:30 UTC 2026-11-30 18:01:30 UTC at epicenter Location 39.296°N 119.070°W Depth 6.00 km (3.73 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657
@@ -136,15 +148,6 @@
 - [12-22 02:47] M 4.0 - 7 km WSW of Manhattan Beach, CA
   ShakeMap - IV DYFI? - IV Time 2026-12-03 20:05:50 UTC 2026-12-03 20:05:50 UTC at epicenter Location 33.850°N 118.477°W Depth 12.70 km (7.89 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824
-- [12-21 22:59] M 7.4 - 274 km ESE of Attu Station, Alaska
-  PAGER - GREEN ShakeMap - VII DYFI? - VII Time 2026-11-30 03:07:41 UTC 2026-11-30 03:07:41 UTC at epicenter Location 51.868°N 176.888°E Depth 10.00 km (6.21 mi)
-  https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5
-- [12-21 22:31] M 5.8 - 34 km ESE of Erciş, Turkey
-  PAGER - YELLOW ShakeMap - VIII DYFI? - IV Time 2026-12-19 21:36:22 UTC 2026-12-19 21:36:22 UTC at epicenter Location 38.910°N 43.726°E Depth 10.00 km (6.21 mi)
-  https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn
-- [12-21 14:10] M 5.2 - 8 km NNW of Minto, Alaska
-  PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-12-11 05:00:44 UTC 2026-12-11 05:00:44 UTC at epicenter Location 65.228°N 149.400°W Depth 5.00 km (3.11 mi)
-  https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv
 - [12-21 12:07] M 5.2 - 33 km WSW of Nanwalek, Alaska
   ShakeMap - IV DYFI? - V Time 2026-12-02 02:57:25 UTC 2026-12-02 02:57:25 UTC at epicenter Location 59.243°N 152.470°W Depth 69.70 km (43.31 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh
@@ -163,9 +166,6 @@
 - [12-18 02:02] M 4.2 - 10 km WSW of Point MacKenzie, Alaska
   PAGER - GREEN ShakeMap - III DYFI? - IV Time 2026-11-24 16:37:31 UTC 2026-11-24 16:37:31 UTC at epicenter Location 61.320°N 150.154°W Depth 44.60 km (27.71 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xhgksb
-- [12-17 06:15] M 6.4 - Mauritius - Reunion region
-  PAGER - GREEN ShakeMap - I Time 2026-11-24 11:06:13 UTC 2026-11-24 11:06:13 UTC at epicenter Location 17.738°S 65.690°E Depth 10.00 km (6.21 mi)
-  https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h
 
 ## NHK 科学・医療(災害 含む)
 (새 글 없음)
