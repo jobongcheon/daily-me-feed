@@ -1,7 +1,7 @@
 {
  "group": "kr_market",
  "title": "경제 위기와 기회 판독기 자료 (한국 시장·세계 큰 뉴스)",
- "generated_utc": "2026-12-24T15:57:44Z",
+ "generated_utc": "2026-12-24T23:48:40Z",
  "sources": [
   {
    "name": "코스피 마감 시황·외국인 수급 (구글 뉴스 경유)",
@@ -13,7 +13,7 @@
      "title": "코스피 5,246.43 이틀째 상승 마감…기관 1조5,420억 매수로 외국인 4,100억 매도 방어",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BT1ZCX19vNU1scGVRdFUwUDNoSTk4SFliVm9qWW12azNZeHV2aElEcUtCSkw2bVY3Mm1odjZCeUhUTmFPVzYwZEIwajVSZTVOaFU4dmFaVWpVYU9JU2pqSmlJX01NUmp1YV8wMmVBTHlyUQ?oc=5",
      "sum": "",
-     "via": "www.newscenterkorea.com",
+     "via": "https://www.newscenterkorea.com/",
      "date": "2026-12-24T14:09:14Z"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
      "title": "“5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SUkZiOE42Zi1tTllSWjl5TWhFbDQtaUxURjQyMGlLdTl5b2prbmRDMG5FeU1WakxsVy1CV1ppenVKSGc3ZWdZakc0cDV2X0ZKVkF1dlBydEdVNFJ3N2t4MUNR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Jcm5XVXNyU3dYcTVVQzMyeFV3enhmT3Y2SmhfaFpnOFdfMkNpeUhpUWF2a1gwMmxEOEVVd2xlLUtlUHJIRVNpclhLcENuX3JWQmd4YktlRklTSEQxdnZyempCajg?oc=5",
      "sum": "",
      "via": "디지털데일리",
      "date": "2026-12-24T08:42:50Z"
@@ -94,18 +94,18 @@
      "date": "2026-12-24T07:27:31Z"
     },
     {
-     "title": "코스피, '산타랠리' 기대 불구 0.4% 상승 마감",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XZDZITEJaeGdicnhiQmJvWnBKV1hyb1JkaXBTN3VqbGJHTDVEemFCZkRFXzJ0MDRfbGhvSm9IYlp0a25pcEppd0Y5RnFHNTl4ZXBuVXFzTDNBNER2NFBEc0hNX0lob2h2TlR6a9IBcEFVX3lxTFB1SF9VZGR4SkxSUXJ5VFR4eTB6Q0Yyb3FGa3kzSVBrRUcxY3RLTlphSVZ5SzRGTWw5dWs0ODhXNWpoU0tzRTQ3QVBDaHNNS05sSlpEdVpHUFhlQmRuMUROM2VpY0JOXzgyUnNQQVJrbmU?oc=5",
-     "sum": "",
-     "via": "글로벌경제신문",
-     "date": "2026-12-24T07:27:23Z"
-    },
-    {
      "title": "코스피, 기관 1.5조 샀는데 0.4%↑ '찔끔'…외인 매도 발목[시황종합]",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wc19mcFJMNG00bDE0a2V6Zy1waGdKcUgwckpySFREd3lqeEtyZWNfbExDdXBwUW1vZk80VDVDdU9DdHZabGZ4NUswdHBNelZXeW5LZFRpNUJCZ1U?oc=5",
      "sum": "",
      "via": "뉴스1",
      "date": "2026-12-24T07:24:07Z"
+    },
+    {
+     "title": "코스피, 기관 1.5조 순매수 속 5240선 마감…코스닥은 하락",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2OTl2ek9RN2g0NG1Mc2Z3RkhiX1dKZ1FoS016VndrUi16VjZIajRvcFZiV1VvLVRGWWdFT0haam9JbWV1SUt6NzFQLWVBSHYtV21YbW52RmNYOXJtVjhWZ0Jpd1ljanBzM0dQWjlDcXJqWDTSAXdBVV95cUxORklWYlFEZVBDaTdJN0ZZYWcyLWlqcTZZUXlGRms5UlZTb0xBU3I2MEVOb083NndCME96TmFrdkp3djlkTUhxMFBKeGUwSWc1d1hLTFFwNC1GUlJVSGFuODUtTnVLMjU0bWowQnVON1V0bnI0aDFRTQ?oc=5",
+     "sum": "",
+     "via": "핀포인트뉴스",
+     "date": "2026-12-24T07:03:48Z"
     },
     {
      "title": "기관 순매수 코스피↑, 코스닥은↓",
@@ -136,18 +136,18 @@
      "date": "2026-12-24T06:59:07Z"
     },
     {
+     "title": "산타랠리 불씨? 코스피, 0.4% 올라 5,240선...기관 1.5조 순매수",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtM1JwWW8wenpPWGI3eU45MEgtTG03YklDN2dmdEVpcFM5LTY5TEtLaUtseVNGM196eFBvcFdkbUVfS21UdTRmdTVJanlELTEyRUNTd3A2SEMxV3gtaGMyZ01YN2ZSSVBjWUNRQ2x3?oc=5",
+     "sum": "",
+     "via": "서울이코노미뉴스",
+     "date": "2026-12-24T06:57:00Z"
+    },
+    {
      "title": "[마감시황] 크리스마스이브에도 외국인 '팔자'…코스피 강보합 마감",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vU3FxcEVhOGZMYWV2UHNrcTgzd0l5c1B5Yl9yYlZjaklWNDJPelhNMjRWVGhwYkEwcHZJbTRBT21DQVVPUmwyZWMzRG5xcFRRaWk4STZZM29KUQ?oc=5",
      "sum": "",
      "via": "아주경제",
      "date": "2026-12-24T06:55:06Z"
-    },
-    {
-     "title": "기관 1.5조 매수에도 뒷심 부족…코스피 0.44%↑·코스닥 약세",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mRUExa1ZiRkpjV2RrblNQSGxDYU5qNmlHY3hITXNVVHNPa25zRWlPQk1WaXJqNl95cFFnTUhxVmJ5MGZFWV9RX0ZETzg3eXZsUWZGaGZZQjNQUdIBVEFVX3lxTE1FZ3gtYXBYYmRNYkFIaVFxMDZ4SFVYZjB1elZBQ1JwS1VBXzBGZGhIcnl4SENaVG0wRWZLaFU1Mmg5QVF3NXpRd2RsZ1M5WlluTEJlMA?oc=5",
-     "sum": "",
-     "via": "더팩트",
-     "date": "2026-12-24T06:54:31Z"
     }
    ]
   },
@@ -157,6 +157,41 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 \"낙제점\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224134200008",
+     "sum": "(서울=연합뉴스) 김태종 기자 = 국내 주요 증권사들이 2027년이 다가오면서 내년 코스피 범위를 4,300∼9,000을 전망했다. 증권사별로 ...",
+     "via": "",
+     "date": "2026-12-24T22:00:03Z"
+    },
+    {
+     "title": "산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음",
+     "url": "https://www.yna.co.kr/view/AKR20261225007600009",
+     "sum": "(서울=연합뉴스) 정주호 기자 = 성탄절 연휴를 앞둔 이번 주 뉴욕증시 주요 지수가 동반 상승했지만 반도체주는 미국의 대(對)중국 수출통제 강화...",
+     "via": "",
+     "date": "2026-12-24T21:25:19Z"
+    },
+    {
+     "title": "[코스피·코스닥 전 거래일(24일) 주요공시]",
+     "url": "https://www.yna.co.kr/view/AKR20261224165200008",
+     "sum": "▲ 육일씨엔에쓰[191410] \"종속회사 컴버스테크 주식 28억원에 추가취득\"",
+     "via": "",
+     "date": "2026-12-24T21:05:00Z"
+    },
+    {
+     "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261225004151072",
+     "sum": "(뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 미국 뉴욕증시는 '산타 랠리' 기대감 속에 일제히 상승 마감했다.",
+     "via": "",
+     "date": "2026-12-24T19:29:27Z"
+    },
+    {
+     "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감",
+     "url": "https://www.yna.co.kr/view/AKR20261225004100072",
+     "sum": "(뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 미국 뉴욕증시는 '산타 랠리' 기대감 속에 일제히 상승 마감했다.",
+     "via": "",
+     "date": "2026-12-24T18:20:24Z"
+    },
     {
      "title": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발",
      "url": "https://www.yna.co.kr/view/AKR20261224176000009",
@@ -331,41 +366,6 @@
      "sum": "(서울=연합뉴스) 이지헌 기자 = 미·중 무역휴전 6개월 연장 소식에 투자자들이 안도하면서 24일 오전 코스피가 강세다.",
      "via": "",
      "date": "2026-12-24T02:24:42Z"
-    },
-    {
-     "title": "코스피, 미중휴전 연장에 상승 출발…장중 상승 탄력 둔화(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261224032751008",
-     "sum": "(서울=연합뉴스) 이지헌 기자 = 미·중 무역휴전 6개월 연장 소식에 투자자들이 안도하면서 24일 개장 초 코스피가 강세다.",
-     "via": "",
-     "date": "2026-12-24T00:50:55Z"
-    },
-    {
-     "title": "[특징주] AI 솔루션 기업 제논, 코스닥 입성 첫날 장 초반 160% 상승",
-     "url": "https://www.yna.co.kr/view/AKR20261224038600008",
-     "sum": "(서울=연합뉴스) 김유아 기자 = 기업용 생성형 인공지능(AI) 솔루션 업체 제논[0158J0]이 코스닥 입성 첫날인 24일 장 초반 2배 넘게...",
-     "via": "",
-     "date": "2026-12-24T00:25:41Z"
-    },
-    {
-     "title": "코스피, 개장초 1% 상승 출발…코스닥도 강세",
-     "url": "https://www.yna.co.kr/view/AKR20261224032700008",
-     "sum": "(서울=연합뉴스) 이지헌 기자 = 코스피가 24일 강세로 출발했다.",
-     "via": "",
-     "date": "2026-12-24T00:05:36Z"
-    },
-    {
-     "title": "[코스닥] 6.03p(0.81%) 오른 746.56(개장)",
-     "url": "https://www.yna.co.kr/view/AKR20261224031300008",
-     "sum": "(",
-     "via": "",
-     "date": "2026-12-24T00:01:44Z"
-    },
-    {
-     "title": "[코스피] 69.88p(1.34%) 오른 5,293.32(개장)",
-     "url": "https://www.yna.co.kr/view/AKR20261224031400008",
-     "sum": "(",
-     "via": "",
-     "date": "2026-12-24T00:01:25Z"
     }
    ]
   },
@@ -375,6 +375,62 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
+     "url": "https://www.yna.co.kr/view/AKR20261224157700002",
+     "sum": "(서울=연합뉴스) 강수련 기자 = 산업 전반에서 해킹과 개인정보 유출 사고가 잇따르면서 기업들의 사이버 위험 대응 방식이 달라지고 있다.",
+     "via": "",
+     "date": "2026-12-24T23:05:45Z"
+    },
+    {
+     "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
+     "url": "https://www.yna.co.kr/view/AKR20261224174600002",
+     "sum": "(서울=연합뉴스) 채새롬 이도흔 기자 = KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융 확대와 인공지능(AI) 시대에 대비...",
+     "via": "",
+     "date": "2026-12-24T23:00:01Z"
+    },
+    {
+     "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
+     "url": "https://www.yna.co.kr/view/AKR20261224158800008",
+     "sum": "(서울=연합뉴스) 김유아 기자 = 올 하반기 내림세였던 리튬 관련주가 내년 반등을 모색할 것이란 전망이 하나둘 나온다.",
+     "via": "",
+     "date": "2026-12-24T22:05:00Z"
+    },
+    {
+     "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
+     "url": "https://www.yna.co.kr/view/AKR20261224132900030",
+     "sum": "(서울=연합뉴스) 조민정 기자 = 가족이나 연인을 챙기던 크리스마스 선물 공식이 바뀌고 있다.",
+     "via": "",
+     "date": "2026-12-24T22:00:03Z"
+    },
+    {
+     "title": "'버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다",
+     "url": "https://www.yna.co.kr/view/AKR20261224149600030",
+     "sum": "(서울=연합뉴스) 김수연 기자 = 연초 품절 대란을 빚은 두바이쫀득쿠키(두쫀쿠)부터 연말 머랭롤까지 올 한 해에는 소비자들의 입맛을 사로잡은 디...",
+     "via": "",
+     "date": "2026-12-24T21:20:00Z"
+    },
+    {
+     "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
+     "url": "https://www.yna.co.kr/view/AKR20261223142600055",
+     "sum": "[※ 편집자 주 = 1991년 첫 삽을 뜬 새만금 개발사업이 정권 교체와 예산 삭감, 대기업 투자 무산 등 35년간의 부침을 딛고 새 전환점을 ...",
+     "via": "",
+     "date": "2026-12-24T21:01:01Z"
+    },
+    {
+     "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
+     "url": "https://www.yna.co.kr/view/AKR20261224133300003",
+     "sum": "(서울=연합뉴스) 임기창 기자 = 서울 강남3구(서초·강남·송파구)발 아파트값 약세가 지속되는 가운데 매매수급 지표도 서울 평균으로는 수요와 공...",
+     "via": "",
+     "date": "2026-12-24T21:01:01Z"
+    },
+    {
+     "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
+     "url": "https://www.yna.co.kr/view/AKR20261225006100072",
+     "sum": "(뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 국제유가는 이란에 대한 즉각적인 군사 행동 가능성을 배제한 도널드 트럼프 미국 대통령의 발...",
+     "via": "",
+     "date": "2026-12-24T20:32:07Z"
+    },
     {
      "title": "[인사] 우리금융그룹",
      "url": "https://www.yna.co.kr/view/AKR20261224172000002",
@@ -458,62 +514,6 @@
      "sum": "(서울=연합뉴스) 임기창 기자 = 현대건설이 분양가상한제 적용 최고 분양가로 관심을 끈 서울 서초구 '디에이치 반포124'(반포주공1단지 1·2...",
      "via": "",
      "date": "2026-12-24T08:17:02Z"
-    },
-    {
-     "title": "[인사] KB캐피탈",
-     "url": "https://www.yna.co.kr/view/AKR20261224151700002",
-     "sum": "◇ 승진",
-     "via": "",
-     "date": "2026-12-24T08:16:13Z"
-    },
-    {
-     "title": "KB금융, 최고포용금융책임자 지정…정보보호 조직도 강화",
-     "url": "https://www.yna.co.kr/view/AKR20261224150100002",
-     "sum": "(서울=연합뉴스) 채새롬 기자 = KB금융그룹이 포용·생산적금융 확대와 정보보호 역량 강화에 초점을 맞춰 조직을 개편했다.",
-     "via": "",
-     "date": "2026-12-24T08:16:04Z"
-    },
-    {
-     "title": "[게시판] 한경협 최고경영자과정 총동문회장에 백명식 금성피엠 회장",
-     "url": "https://www.yna.co.kr/view/AKR20261224136200003",
-     "sum": "▲ 한국경제인협회 최고경영자과정 총동문회는 지난 21일 서울 여의도에서 정기총회를 열고 백명식 금성피엠 회장을 신임 총동문회장으로 추대했다고 2...",
-     "via": "",
-     "date": "2026-12-24T08:13:37Z"
-    },
-    {
-     "title": "한은, 1월 최대 7.4조원 규모 통화안정증권 발행",
-     "url": "https://www.yna.co.kr/view/AKR20261224148600002",
-     "sum": "(서울=연합뉴스) 이도흔 기자 = 다음 달 최대 7조4천억원 규모의 통화안정증권(통안증권)을 발행할 계획이라고 24일 밝혔다.",
-     "via": "",
-     "date": "2026-12-24T08:13:37Z"
-    },
-    {
-     "title": "육일씨엔에쓰 \"종속회사 컴버스테크 주식 28억원에 추가취득\"",
-     "url": "https://www.yna.co.kr/view/AKR20261224148900008",
-     "sum": "(서울=연합뉴스) 코스닥 상장사 육일씨엔에쓰[191410]는 에듀테크 사업 주요 종속회사 컴버스테크의 주식 27만8천776주를 약 28억원에 추...",
-     "via": "",
-     "date": "2026-12-24T08:05:30Z"
-    },
-    {
-     "title": "국고채 금리 대체로 하락…\"미래기금 수급 기대\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261224142451008",
-     "sum": "(서울=연합뉴스) 김태종 기자 = 24일 국고채 금리가 대체로 하락했다.",
-     "via": "",
-     "date": "2026-12-24T08:00:35Z"
-    },
-    {
-     "title": "[인사] 공정거래위원회",
-     "url": "https://www.yna.co.kr/view/AKR20261224144800002",
-     "sum": "◇ 과장급 전보",
-     "via": "",
-     "date": "2026-12-24T07:49:11Z"
-    },
-    {
-     "title": "금양그린파워 \"강동그린에너지 주식 156억원에 추가취득\"",
-     "url": "https://www.yna.co.kr/view/AKR20261224144100008",
-     "sum": "(서울=연합뉴스) 코스닥 상장사 금양그린파워[282720]는 수소연료전지 관련 사업 업체 강동그린에너지의 주식 311만8천865주를 약 156억...",
-     "via": "",
-     "date": "2026-12-24T07:45:43Z"
     }
    ]
   },
@@ -523,6 +523,34 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "트럼프 \"수출통제법 서명\"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]",
+     "url": "https://www.hankyung.com/article/202612251783i",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-24T22:41:21Z"
+    },
+    {
+     "title": "\"'현대' 붙으면 다 오른다\"…한 달 새 79% 뛴 대반전 종목 [분석+]",
+     "url": "https://www.hankyung.com/article/2026122411036",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-24T22:36:37Z"
+    },
+    {
+     "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑]",
+     "url": "https://www.hankyung.com/article/2026122517667",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-24T22:22:53Z"
+    },
+    {
+     "title": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
+     "url": "https://www.hankyung.com/article/202612251685i",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-24T18:20:59Z"
+    },
     {
      "title": "'빅쇼트' 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운]",
      "url": "https://www.hankyung.com/article/202612251664i",
@@ -599,34 +627,6 @@
      "sum": "",
      "via": "",
      "date": "2026-12-24T07:33:35Z"
-    },
-    {
-     "title": "반도체주가 채워준 곳간으로 삼전닉스 샀다...'연말 큰손' 기관 뭘 샀나보니",
-     "url": "https://www.hankyung.com/article/202612241091i",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-24T07:31:20Z"
-    },
-    {
-     "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일)",
-     "url": "https://www.hankyung.com/article/202612241059i",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-24T07:13:43Z"
-    },
-    {
-     "title": "타이거리서치 \"금융권 자산 토큰화…결제·운용 인프라가 관건\"",
-     "url": "https://www.hankyung.com/article/2026122409986",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-24T07:13:28Z"
-    },
-    {
-     "title": "끝없는 보안주 열풍…코스닥 새내기 엔키화이트햇 시총 1조 돌파",
-     "url": "https://www.hankyung.com/article/202612241082i",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-24T07:12:55Z"
     }
    ]
   },
@@ -828,11 +828,39 @@
    "error": null,
    "items": [
     {
+     "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+     "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+     "sum": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+     "via": "",
+     "date": "2026-12-24T23:09:22Z"
+    },
+    {
      "title": "Business is booming in the year-round Christmas town",
      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
      "sum": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
      "via": "",
-     "date": "2026-12-24T14:45:10Z"
+     "date": "2026-12-24T22:35:24Z"
+    },
+    {
+     "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+     "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+     "sum": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+     "via": "",
+     "date": "2026-12-24T16:44:04Z"
+    },
+    {
+     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+     "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+     "sum": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+     "via": "",
+     "date": "2026-12-24T16:34:28Z"
+    },
+    {
+     "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+     "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+     "sum": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+     "via": "",
+     "date": "2026-12-24T16:11:59Z"
     },
     {
      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
@@ -903,34 +931,6 @@
      "sum": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
      "via": "",
      "date": "2026-12-23T21:55:01Z"
-    },
-    {
-     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-     "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-     "sum": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-     "via": "",
-     "date": "2026-12-23T21:37:12Z"
-    },
-    {
-     "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-     "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-     "sum": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-     "via": "",
-     "date": "2026-12-23T21:02:02Z"
-    },
-    {
-     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-     "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-     "sum": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
-     "via": "",
-     "date": "2026-12-23T17:10:38Z"
-    },
-    {
-     "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-     "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-     "sum": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-     "via": "",
-     "date": "2026-12-23T16:40:33Z"
     }
    ]
   },
@@ -941,109 +941,109 @@
    "error": null,
    "items": [
     {
-     "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+     "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T15:31:32Z"
+     "date": "2026-12-24T23:26:12Z"
     },
     {
-     "title": "Greece needs to cut debt and boost competitiveness to regain A rating, says Stournaras",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1kzMkxOQkswZEJ3QmNlNmpyVlljZjVYRU5MaDhSUVlqU3pZRGhOc1k1cnE3ZVQ0LUlvQW9yUWY2SXRKSzY0RFdxQ3VTNENVVnFmVDdWTS1MazJrS0h4Zkp0NDZ1cmc2ZVQtQ3ZnMkhfdWtsTTdXenpMNWtES3RxbGZEYzFDbGEtUDJuSURsUG51RWU5V0wwXzNXWHBfZF9zS24yeHdZcVh6NDBheWliSU9YaUFESnVLRmlaYlhYTi1sZGM5QTQxbg?oc=5",
+     "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T15:02:40Z"
+     "date": "2026-12-24T23:03:13Z"
     },
     {
-     "title": "Dollar eyes best year since 2022, yuan rises on trade truce",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T14:41:43Z"
+     "date": "2026-12-24T21:50:57Z"
     },
     {
-     "title": "SNAPSHOT Wall St opens higher as US-China trade truce brings Christmas cheer",
+     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T14:38:12Z"
+     "date": "2026-12-24T21:39:47Z"
     },
     {
-     "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+     "title": "Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3lwc0xtZm05S0hVZXVWQ1BacHROdklSYVpQdU1vVmlmMFlPUmF2UjlrWnpLZmNtU2I3Z1BKdlVSckJRa3B0c0NlcG8tcXBPc0RIYV9QRkdiWnJmY09Wbm04ajVnU3FIaDA4ZkZsM1pMcjRaOFBXLW1XV1NWUVVBVmNRZFB0OHZ2RHU2M1JSN0F2U1ZfZEZpcGlLaHRJWWNiLXI3a1RsQmQ1c0k3UjQzSzE4aDdEZGtpWVVxSUZlaFRNRGdOS1dCUGd3?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T14:18:03Z"
+     "date": "2026-12-24T21:14:25Z"
     },
     {
-     "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+     "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-24T20:52:38Z"
+    },
+    {
+     "title": "No precious metals market report on Friday, Dec 25",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T13:48:32Z"
+     "date": "2026-12-24T20:36:58Z"
     },
     {
-     "title": "Uzbek president fires state oil and gas company head as fuel runs short",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMFZGUXNRX0xYbjRhT3ZhY2xsejlrdG1oZ2drNXVUX045djN3QjNjZ3ljY1NLRG13YldpWjd1NXY2YmVzenp0MHJEOEstdHdRWHRzOEdmdV8zbUVKVDl1dVVPWHA2U3RPVDZWNWtZWGo0Rjd3YXktME4ybWlLWGxhZFZkOXdrZUItczdfVWwzdVIxTnhMcndRYjRlclFpbWpNNDlUSVRHRm44Q0pkeU15V0FINkRqemc?oc=5",
+     "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T13:42:20Z"
+     "date": "2026-12-24T20:01:53Z"
     },
     {
-     "title": "European shares scale five-week peak in Christmas Eve rally",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXdIS3BPSHJ3dzlfMWNyUmE0eS0tcmVqTHlSczY2UUdpUVowNzY4ZUtZandqejVjOUJPVGhtTUgtNklFTGd6Y1BKT2dQVENCbDVGRHBrcWlUMVVHRDR3aEVUUnQwaENKemtoMjNSNF9rNjAxSWwyV2JhbzdsakhtdnhXV1kxMER1UDlNMUdIMVZvLXRTRk9tenVoOEx0YVViM1J3Q3dmWFNzYjhJ?oc=5",
+     "title": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2E2eE9CUGJ1aDdqV3VMeFc3WU9TaFlnRU9SZ1IzRThlT3MtZ3ZmbmRPcDhfNy1kTHh6WGRlUi1uWGxqRFB3bDhQS2lPMTRGX29ubHFDaXlmbjlVV2EzM2huM2VnOVNQSE03ZF9tMjdxdTl5Z20xbXNFNEp2MkRoanhRX3N0Y1JpWFhfdG02YzFMaEpzM0M0YWI0amhBLVplVnhmY2pQRWR0dVdLbXlaaG5ZMFZKUnZuSVI3bEViVTRPSnA0SzNtQXFDVENxdw?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T13:34:16Z"
+     "date": "2026-12-24T19:59:27Z"
     },
     {
-     "title": "FTSE 100 ends two-week losing streak on financials boost",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVdlRk44clVfZWY5ejhEUDUwSDdoT1JybG1ISkNxS1FqamFQRDgyNktmS1RQOG9MNmM5Nmh5WUJrQ01LRWxfcjdDdnk2SHdqVDMwSlluRjg1bzJ0N0xoa1Y5alhxUHNOMEdocFFoQXp2M3VrOERoOHBnZW9DbTRualVCUE5sbEZ2c2pvTWVMM3NBTVpmd1dDdEVCUU5hWWJqS2RfTg?oc=5",
+     "title": "US state attorneys general urge regulators to reject Dave's bank charter bid",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZHV4WGFqS2toeFZaZmFHUnYtVjU4TDYxemxVWTV6c2N2amNrV2ViUTN5RTltbnVJOTd5MWF2UGxYUC01YzN4Ml9RcDFmTDRERVB6REJrVTN4TFhtbktDbEIyZWtFcXV4ZC1xVVpLcWlkZFVUcURtV1dRdnpSb1ZjV1puaFM0Um9jMEJBRFlVMzM0ODd0Vm42N3VRVFZuT2wtcG1ZczlBTzdLcHU0MFdtRVZ2bG8wZHFIakE1ZmJWYjFNNUY2WUNJ?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T13:26:21Z"
+     "date": "2026-12-24T19:57:34Z"
     },
     {
-     "title": "Stocks get Christmas lift from US-China trade truce, dollar firm",
+     "title": "Death toll from landslide in southern Peru climbs to 64",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONi1XY090WFE4a3hsNlVCU2t3b0wzaGFKNGZRYWZsVWd1bk5sZWRxVXNudWQ1RE1LZEJuTjNJbEUwQVZfYTB5NzdMMENOZlpRc3M0NFp2emRjVTJiUHJoa2RKd3gzVHFiNDQ5YV9tYnVpYkV3dm9ldlhSamVjLUpmRFdNSWk0LTBmSDk4WUdpUGdKaDR5NE9vb0gzS3lydTM1SFFv?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-24T19:48:19Z"
+    },
+    {
+     "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T13:19:26Z"
+     "date": "2026-12-24T19:41:31Z"
     },
     {
-     "title": "Fire destroys several hundred homes in Cape Town settlement",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FMajJrcndGNTZTX0dEWVowWTlaNGEtcWxEWEROZGY0amFoaHJ0MGZHOFBZM25OdjNscG1JVVdHMWdaaF81czRkdnZOajRVNXJleWpzTlRVSDFTTXlSREFiT0RDcDdxdVpIV2Z0TGI0Sml2YVVmNW13UjFETFQxWnRIVFlZNHc0X0k2Y3BQOGIxeDRLUXdsb25DRkYtX3ZWdnhzTlppSjJKNVcxV0x1S05Kdw?oc=5",
+     "title": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T13:09:43Z"
+     "date": "2026-12-24T19:36:17Z"
     },
     {
-     "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3ZXVPMVFaczF5ZXJIMDNoMnR5cUg1Y1FiWC1vTExhS0xldzFWZHBlNm8tbWlEazRydHM0Tkw0aTI2aWdiMlBKeDd4Uy1yY0lYalVhZG1GSmhrLTI2Z1Nia2RVaVp1NFhsSEg1LXNYSTljRGRoVGh4U0xOS3lGMFItMXBmV2J5Q2JPeWpuSS1CaGpFSEk2bXZNQWtzZ25ld2ZqclNRWTdnX292dmFGX0dnN1BUU2NlaVVJV2xNTHB5YTNRaUxiWUFfdUh4cXZubHdIZ2pESA?oc=5",
+     "title": "Bayer's $7.25 billion Roundup settlement faces appeals from US cancer patients",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObm5pYy1ydTFMR013UDh4YlVCcmI0eXpJZEpQbGtYZHhpOUdlbDJGRHZtdDVTTU9wNjZKdnJSc2E4cGJnUFZkc2tjMjFsWWlBbkRya3NOdUExQlctNWJHZ0FGdURJcHRYOElyM19TVkNKWXZ4Tjl2aXRTamVjSEVIQ3NSbk4wMmhMcTNyZWdyb0JRTXZ6OFd5Ykp1VURPa0kwMkRxUFdXQ1JyTzIxdlhUX09TRGdSS3ZFZWJsZ2RVd2Q?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T13:01:11Z"
+     "date": "2026-12-24T19:33:16Z"
     },
     {
-     "title": "US, China agree to extend trade truce for six months despite chip tensions",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+     "title": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0l4YmxFWlE1QUxSMWp1UUtYaGpoVWlrb0M5RTFLUi12M05vbVRmV3FQU0lQTG5WVWMwTG5IaUNNck5SMmVHNWVWYXI3dkZTM2MySm81VnFReFpuTXJyRVBLV2FCWUN4TkR1ZE90U1duUXdUWFVoeXlrM3h0TTgzbVNsRHJkbDhGWFR3emxnMVI3WDNxa1N0dGVLV21EbHFMc0xoal9CSE1lZS05Z05tSC1TZU1nek9NenpiZmozYkM?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-24T12:51:26Z"
-    },
-    {
-     "title": "Six killed after lightning strikes soccer game in South Africa",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTJ1Z1BxWVB5Yi1yLWtpMGkzb3RYVzBiY2xMdFJScEZFLTNwc3l4MnNiXzlJSHRiX1JudmRvZE1NTU1CLS1vOTVPMk9UQzluSEpUYnBqYlJSamFmQmF4N3RKSUxIUllIc2dLaDRNQUJMRXo5Y1YyU0VyZFlXMnJYUW5laVRTVmlrQnVkRE9MN0N5WUdIWVIwcm9zRldLNjQ4bVA1ODAxZjlWcnlTLXE5T1ZlWnVXSHM?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-24T12:35:07Z"
-    },
-    {
-     "title": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco offer",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-24T12:21:15Z"
+     "date": "2026-12-24T19:27:35Z"
     }
    ]
   }

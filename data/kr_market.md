@@ -1,10 +1,10 @@
 # 경제 위기와 기회 판독기 자료 (한국 시장·세계 큰 뉴스)
-모은 때: 2026-12-25 00:57 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-25 08:48 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 외국인 순매수 금액·코스피 종가는 마감 시황 기사 제목·요약에 있는 숫자만 쓴다. 신용융자 잔고는 '○일 기준'이 분명한 것만.
 
 ## 코스피 마감 시황·외국인 수급 (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-24 23:09] [www.newscenterkorea.com] 코스피 5,246.43 이틀째 상승 마감…기관 1조5,420억 매수로 외국인 4,100억 매도 방어
+- [12-24 23:09] [https://www.newscenterkorea.com/] 코스피 5,246.43 이틀째 상승 마감…기관 1조5,420억 매수로 외국인 4,100억 매도 방어
 - [12-24 20:01] [머니터링] 기관 매수에 코스피 소폭 상승, 외국인 83조 순매도 쏠림 심화
 - [12-24 17:42] [디지털데일리] “5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감
 - [12-24 17:04] [한양경제] [마감시황] 코스피, 기관 매수에 0.44% 상승...코스닥은 0.45% 하락
@@ -16,16 +16,31 @@
 - [12-24 16:28] [머니투데이] 기관 2.5조 매수에도 5300 앞에서 멈춘 코스피…28일 배당 막차
 - [12-24 16:28] [서울경제TV] 코스피, 기관 1.5조 순매수에 5246 마감…코스닥 하락 전환
 - [12-24 16:27] [전자신문] 코스피, 성탄 연휴 앞두고 0.4% 상승 마감…기관 1.6조원 순매수
-- [12-24 16:27] [글로벌경제신문] 코스피, '산타랠리' 기대 불구 0.4% 상승 마감
 - [12-24 16:24] [뉴스1] 코스피, 기관 1.5조 샀는데 0.4%↑ '찔끔'…외인 매도 발목[시황종합]
+- [12-24 16:03] [핀포인트뉴스] 코스피, 기관 1.5조 순매수 속 5240선 마감…코스닥은 하락
 - [12-24 16:03] [KB Think] 기관 순매수 코스피↑, 코스닥은↓
 - [12-24 16:01] [스마트투데이] 코스피, 기관 1.5조 샀는데..강보합 마감
 - [12-24 15:59] [https://www.ppss.kr/] 코스피, 기관 1조5000억원대 순매수에 5246.43 마감…이틀 연속 상승
 - [12-24 15:59] [디시인사이드] 외국인·개인 매도 속 코스피, 크리스마스이브 상승 마감
+- [12-24 15:57] [서울이코노미뉴스] 산타랠리 불씨? 코스피, 0.4% 올라 5,240선...기관 1.5조 순매수
 - [12-24 15:55] [아주경제] [마감시황] 크리스마스이브에도 외국인 '팔자'…코스피 강보합 마감
-- [12-24 15:54] [더팩트] 기관 1.5조 매수에도 뒷심 부족…코스피 0.44%↑·코스닥 약세
 
 ## 연합뉴스 — 마켓+
+- [12-25 07:00] 최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 "낙제점"
+  (서울=연합뉴스) 김태종 기자 = 국내 주요 증권사들이 2027년이 다가오면서 내년 코스피 범위를 4,300∼9,000을 전망했다. 증권사별로 ...
+  https://www.yna.co.kr/view/AKR20261224134200008
+- [12-25 06:25] 산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음
+  (서울=연합뉴스) 정주호 기자 = 성탄절 연휴를 앞둔 이번 주 뉴욕증시 주요 지수가 동반 상승했지만 반도체주는 미국의 대(對)중국 수출통제 강화...
+  https://www.yna.co.kr/view/AKR20261225007600009
+- [12-25 06:05] [코스피·코스닥 전 거래일(24일) 주요공시]
+  ▲ 육일씨엔에쓰[191410] "종속회사 컴버스테크 주식 28억원에 추가취득"
+  https://www.yna.co.kr/view/AKR20261224165200008
+- [12-25 04:29] 뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)
+  (뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 미국 뉴욕증시는 '산타 랠리' 기대감 속에 일제히 상승 마감했다.
+  https://www.yna.co.kr/view/AKR20261225004151072
+- [12-25 03:20] 뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감
+  (뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 미국 뉴욕증시는 '산타 랠리' 기대감 속에 일제히 상승 마감했다.
+  https://www.yna.co.kr/view/AKR20261225004100072
 - [12-24 23:44] 뉴욕증시, 미-중 무역휴전 연장에 상승 출발
   ·
   https://www.yna.co.kr/view/AKR20261224176000009
@@ -101,23 +116,32 @@
 - [12-24 11:24] 코스피, 성탄연휴 앞두고 1%안팎 강세…코스닥는 약세 전환
   (서울=연합뉴스) 이지헌 기자 = 미·중 무역휴전 6개월 연장 소식에 투자자들이 안도하면서 24일 오전 코스피가 강세다.
   https://www.yna.co.kr/view/AKR20261224074000008
-- [12-24 09:50] 코스피, 미중휴전 연장에 상승 출발…장중 상승 탄력 둔화(종합)
-  (서울=연합뉴스) 이지헌 기자 = 미·중 무역휴전 6개월 연장 소식에 투자자들이 안도하면서 24일 개장 초 코스피가 강세다.
-  https://www.yna.co.kr/view/AKR20261224032751008
-- [12-24 09:25] [특징주] AI 솔루션 기업 제논, 코스닥 입성 첫날 장 초반 160% 상승
-  (서울=연합뉴스) 김유아 기자 = 기업용 생성형 인공지능(AI) 솔루션 업체 제논[0158J0]이 코스닥 입성 첫날인 24일 장 초반 2배 넘게...
-  https://www.yna.co.kr/view/AKR20261224038600008
-- [12-24 09:05] 코스피, 개장초 1% 상승 출발…코스닥도 강세
-  (서울=연합뉴스) 이지헌 기자 = 코스피가 24일 강세로 출발했다.
-  https://www.yna.co.kr/view/AKR20261224032700008
-- [12-24 09:01] [코스닥] 6.03p(0.81%) 오른 746.56(개장)
-  (
-  https://www.yna.co.kr/view/AKR20261224031300008
-- [12-24 09:01] [코스피] 69.88p(1.34%) 오른 5,293.32(개장)
-  (
-  https://www.yna.co.kr/view/AKR20261224031400008
 
 ## 연합뉴스 — 경제
+- [12-25 08:05] 잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월
+  (서울=연합뉴스) 강수련 기자 = 산업 전반에서 해킹과 개인정보 유출 사고가 잇따르면서 기업들의 사이버 위험 대응 방식이 달라지고 있다.
+  https://www.yna.co.kr/view/AKR20261224157700002
+- [12-25 08:00] 4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화
+  (서울=연합뉴스) 채새롬 이도흔 기자 = KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융 확대와 인공지능(AI) 시대에 대비...
+  https://www.yna.co.kr/view/AKR20261224174600002
+- [12-25 07:05] 리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대
+  (서울=연합뉴스) 김유아 기자 = 올 하반기 내림세였던 리튬 관련주가 내년 반등을 모색할 것이란 전망이 하나둘 나온다.
+  https://www.yna.co.kr/view/AKR20261224158800008
+- [12-25 07:00] "올해도 수고했어"…지인 선물 줄이고 '나'에게 지갑 여는 연말
+  (서울=연합뉴스) 조민정 기자 = 가족이나 연인을 챙기던 크리스마스 선물 공식이 바뀌고 있다.
+  https://www.yna.co.kr/view/AKR20261224132900030
+- [12-25 06:20] '버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다
+  (서울=연합뉴스) 김수연 기자 = 연초 품절 대란을 빚은 두바이쫀득쿠키(두쫀쿠)부터 연말 머랭롤까지 올 한 해에는 소비자들의 입맛을 사로잡은 디...
+  https://www.yna.co.kr/view/AKR20261224149600030
+- [12-25 06:01] [새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'
+  [※ 편집자 주 = 1991년 첫 삽을 뜬 새만금 개발사업이 정권 교체와 예산 삭감, 대기업 투자 무산 등 35년간의 부침을 딛고 새 전환점을 ...
+  https://www.yna.co.kr/view/AKR20261223142600055
+- [12-25 06:01] 서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접
+  (서울=연합뉴스) 임기창 기자 = 서울 강남3구(서초·강남·송파구)발 아파트값 약세가 지속되는 가운데 매매수급 지표도 서울 평균으로는 수요와 공...
+  https://www.yna.co.kr/view/AKR20261224133300003
+- [12-25 05:32] 국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓
+  (뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 국제유가는 이란에 대한 즉각적인 군사 행동 가능성을 배제한 도널드 트럼프 미국 대통령의 발...
+  https://www.yna.co.kr/view/AKR20261225006100072
 - [12-24 21:03] [인사] 우리금융그룹
   [우리금융지주]
   https://www.yna.co.kr/view/AKR20261224172000002
@@ -154,32 +178,16 @@
 - [12-24 17:17] 현대건설, 디에이치 반포124 갤러리 개관…내년 1월 분양
   (서울=연합뉴스) 임기창 기자 = 현대건설이 분양가상한제 적용 최고 분양가로 관심을 끈 서울 서초구 '디에이치 반포124'(반포주공1단지 1·2...
   https://www.yna.co.kr/view/AKR20261224150300003
-- [12-24 17:16] [인사] KB캐피탈
-  ◇ 승진
-  https://www.yna.co.kr/view/AKR20261224151700002
-- [12-24 17:16] KB금융, 최고포용금융책임자 지정…정보보호 조직도 강화
-  (서울=연합뉴스) 채새롬 기자 = KB금융그룹이 포용·생산적금융 확대와 정보보호 역량 강화에 초점을 맞춰 조직을 개편했다.
-  https://www.yna.co.kr/view/AKR20261224150100002
-- [12-24 17:13] [게시판] 한경협 최고경영자과정 총동문회장에 백명식 금성피엠 회장
-  ▲ 한국경제인협회 최고경영자과정 총동문회는 지난 21일 서울 여의도에서 정기총회를 열고 백명식 금성피엠 회장을 신임 총동문회장으로 추대했다고 2...
-  https://www.yna.co.kr/view/AKR20261224136200003
-- [12-24 17:13] 한은, 1월 최대 7.4조원 규모 통화안정증권 발행
-  (서울=연합뉴스) 이도흔 기자 = 다음 달 최대 7조4천억원 규모의 통화안정증권(통안증권)을 발행할 계획이라고 24일 밝혔다.
-  https://www.yna.co.kr/view/AKR20261224148600002
-- [12-24 17:05] 육일씨엔에쓰 "종속회사 컴버스테크 주식 28억원에 추가취득"
-  (서울=연합뉴스) 코스닥 상장사 육일씨엔에쓰[191410]는 에듀테크 사업 주요 종속회사 컴버스테크의 주식 27만8천776주를 약 28억원에 추...
-  https://www.yna.co.kr/view/AKR20261224148900008
-- [12-24 17:00] 국고채 금리 대체로 하락…"미래기금 수급 기대"(종합)
-  (서울=연합뉴스) 김태종 기자 = 24일 국고채 금리가 대체로 하락했다.
-  https://www.yna.co.kr/view/AKR20261224142451008
-- [12-24 16:49] [인사] 공정거래위원회
-  ◇ 과장급 전보
-  https://www.yna.co.kr/view/AKR20261224144800002
-- [12-24 16:45] 금양그린파워 "강동그린에너지 주식 156억원에 추가취득"
-  (서울=연합뉴스) 코스닥 상장사 금양그린파워[282720]는 수소연료전지 관련 사업 업체 강동그린에너지의 주식 311만8천865주를 약 156억...
-  https://www.yna.co.kr/view/AKR20261224144100008
 
 ## 한국경제 — 증권
+- [12-25 07:41] 트럼프 "수출통제법 서명"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]
+  https://www.hankyung.com/article/202612251783i
+- [12-25 07:36] "'현대' 붙으면 다 오른다"…한 달 새 79% 뛴 대반전 종목 [분석+]
+  https://www.hankyung.com/article/2026122411036
+- [12-25 07:22] '산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑]
+  https://www.hankyung.com/article/2026122517667
+- [12-25 03:20] 산타랠리 기대감…트럼프 "수출 규제 법안 서명" 발언에 반도체株 발목[월가 업&다운]
+  https://www.hankyung.com/article/202612251685i
 - [12-25 00:09] '빅쇼트' 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운]
   https://www.hankyung.com/article/202612251664i
 - [12-25 00:01] AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운]
@@ -202,14 +210,6 @@
   https://www.hankyung.com/article/202612241125i
 - [12-24 16:33] '낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께
   https://www.hankyung.com/article/202612240605i
-- [12-24 16:31] 반도체주가 채워준 곳간으로 삼전닉스 샀다...'연말 큰손' 기관 뭘 샀나보니
-  https://www.hankyung.com/article/202612241091i
-- [12-24 16:13] 오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일)
-  https://www.hankyung.com/article/202612241059i
-- [12-24 16:13] 타이거리서치 "금융권 자산 토큰화…결제·운용 인프라가 관건"
-  https://www.hankyung.com/article/2026122409986
-- [12-24 16:12] 끝없는 보안주 열풍…코스닥 새내기 엔키화이트햇 시총 1조 돌파
-  https://www.hankyung.com/article/202612241082i
 
 ## 매일경제 — 증권
 - [12-25 07:59] 국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰
@@ -271,9 +271,21 @@
 - [12-16 19:34] [한국경제TV] ＂개미들 움직이나 했더니＂…열흘 만에 다시 90조 밑으로
 
 ## 세계 시장 큰 뉴스 — CNBC
-- [12-24 23:45] Business is booming in the year-round Christmas town
+- [12-25 08:09] UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says
+  The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.
+  https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html
+- [12-25 07:35] Business is booming in the year-round Christmas town
   Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.
   https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html
+- [12-25 01:44] Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback
+  Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
+  https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html
+- [12-25 01:34] Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann
+  FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.
+  https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html
+- [12-25 01:11] Jim Cramer says these 5 stocks would make great Christmas gifts for your kids
+  CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.
+  https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html
 - [12-24 23:18] 12 anonymous executives predict the events that will shake up sports and media in 2027
   12 anonymous media and sports executives each make one bold industry prediction for the new year.
   https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html
@@ -304,32 +316,20 @@
 - [12-24 06:55] SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits
   SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.
   https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html
-- [12-24 06:37] Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’
-  After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.
-  https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html
-- [12-24 06:02] Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand
-  Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.
-  https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html
-- [12-24 02:10] ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia
-  ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.
-  https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html
-- [12-24 01:40] UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power
-  A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.
-  https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html
 
 ## 세계 시장 큰 뉴스 — Reuters (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-25 00:31] [Reuters] Meta ordered to halt sales of smart glasses in the Netherlands
-- [12-25 00:02] [Reuters] Greece needs to cut debt and boost competitiveness to regain A rating, says Stournaras
-- [12-24 23:41] [Reuters] Dollar eyes best year since 2022, yuan rises on trade truce
-- [12-24 23:38] [Reuters] SNAPSHOT Wall St opens higher as US-China trade truce brings Christmas cheer
-- [12-24 23:18] [Reuters] Bombing at funeral in northwest Pakistan kills at least 19, police say
-- [12-24 22:48] [Reuters] Gold heads for third straight weekly loss on Fed rate hike concerns
-- [12-24 22:42] [Reuters] Uzbek president fires state oil and gas company head as fuel runs short
-- [12-24 22:34] [Reuters] European shares scale five-week peak in Christmas Eve rally
-- [12-24 22:26] [Reuters] FTSE 100 ends two-week losing streak on financials boost
-- [12-24 22:19] [Reuters] Stocks get Christmas lift from US-China trade truce, dollar firm
-- [12-24 22:09] [Reuters] Fire destroys several hundred homes in Cape Town settlement
-- [12-24 22:01] [Reuters] WHO says Chinese authorities reported no epidemiological links between MERS cases
-- [12-24 21:51] [Reuters] US, China agree to extend trade truce for six months despite chip tensions
-- [12-24 21:35] [Reuters] Six killed after lightning strikes soccer game in South Africa
-- [12-24 21:21] [Reuters] Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco offer
+- [12-25 08:26] [Reuters] Floods kill 115 in Congo's capital this week, health ministry report shows
+- [12-25 08:03] [Reuters] Libyan authorities reopen Tripoli International Airport after 12 years of closure
+- [12-25 06:50] [Reuters] Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures
+- [12-25 06:39] [Reuters] Wall Street ends higher on Christmas Eve on trade optimism, megacap gains
+- [12-25 06:14] [Reuters] Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say
+- [12-25 05:52] [Reuters] EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say
+- [12-25 05:36] [Reuters] No precious metals market report on Friday, Dec 25
+- [12-25 05:01] [Reuters] Oil steady as Iran fears ease; crude set for 40% annual gain
+- [12-25 04:59] [Reuters] Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving
+- [12-25 04:57] [Reuters] US state attorneys general urge regulators to reject Dave's bank charter bid
+- [12-25 04:48] [Reuters] Death toll from landslide in southern Peru climbs to 64
+- [12-25 04:41] [Reuters] Wall Street higher, dollar dips as Trump to sign chip crackdown
+- [12-25 04:36] [Reuters] EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say
+- [12-25 04:33] [Reuters] Bayer's $7.25 billion Roundup settlement faces appeals from US cancer patients
+- [12-25 04:27] [Reuters] US Senators press EPA to reallocate biofuel volumes lost to refinery waivers

@@ -1,11 +1,12 @@
 {
- "generated_utc": "2026-12-24T15:57:44Z",
- "generated_kst": "2026-12-25 00:57",
+ "generated_utc": "2026-12-24T23:48:40Z",
+ "generated_kst": "2026-12-25 08:48",
  "groups": {
   "us": {
-   "items": 318,
-   "sources_ok": 32,
+   "items": 301,
+   "sources_ok": 31,
    "sources_failed": [
+    "NASA",
     "ESPN — Top",
     "ESPN — NFL",
     "ESPN — NBA",
@@ -14,7 +15,7 @@
    ]
   },
   "jp": {
-   "items": 195,
+   "items": 192,
    "sources_ok": 16,
    "sources_failed": []
   },
@@ -24,7 +25,7 @@
    "sources_failed": []
   },
   "disaster": {
-   "items": 111,
+   "items": 110,
    "sources_ok": 11,
    "sources_failed": []
   },
