@@ -1,5 +1,5 @@
 # 경제 위기와 기회 판독기 자료 (한국 시장·세계 큰 뉴스)
-모은 때: 2026-12-26 01:00 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-26 08:35 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 외국인 순매수 금액·코스피 종가는 마감 시황 기사 제목·요약에 있는 숫자만 쓴다. 신용융자 잔고는 '○일 기준'이 분명한 것만.
 
@@ -12,6 +12,7 @@
 - [12-24 17:57] [위클리오늘] [위클리오늘] 코스피 0.44% 오른 5246.43 마감···기관 1조5424억 순매수
 - [12-24 17:42] [디지털데일리] “5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감
 - [12-24 17:30] [자본시장뉴스] [마감시황] 코스피 이틀째 상승…현대차그룹·로봇주 강세
+- [12-24 17:10] [파이낸스투데이] 코스피, 5,300선 문턱서 뒷걸음… 미·중 무역휴전 연장에도 0.44%↑
 - [12-24 17:04] [한양경제] [마감시황] 코스피, 기관 매수에 0.44% 상승...코스닥은 0.45% 하락
 - [12-24 16:59] [https://www.theconnectmoney.com/] 기관 1.5조원 순매수에 코스피 이틀 연속 상승…5246.43 마감
 - [12-24 16:50] [서울파이낸스] 기관이 떠 받친 코스피, 5240선 마감···외국인 하루만에 순매도 전환
@@ -22,10 +23,15 @@
 - [12-24 16:28] [머니투데이] 기관 2.5조 매수에도 5300 앞에서 멈춘 코스피…28일 배당 막차
 - [12-24 16:28] [서울경제TV] 코스피, 기관 1.5조 순매수에 5246 마감…코스닥 하락 전환
 - [12-24 16:27] [전자신문] 코스피, 성탄 연휴 앞두고 0.4% 상승 마감…기관 1.6조원 순매수
-- [12-24 16:24] [블루밍비트] 코스피, 0.44% 상승 마감…기관 1.5조 순매수
-- [12-24 16:24] [뉴스1] 코스피, 기관 1.5조 샀는데 0.4%↑ '찔끔'…외인 매도 발목[시황종합]
+- [12-24 16:25] [더리포트] 코스피, 기관 1.5조 ‘사자’에 이틀째 상승···5246선 마감
 
 ## 연합뉴스 — 마켓+
+- [12-26 07:05] 코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까
+  (서울=연합뉴스) 이지헌 기자 = 이달 들어 외국인이 국내 주식을 연일 내다 팔면서 코스피 시장에서 외국인 보유 비중이 8개월 만에 가장 낮은 ...
+  https://www.yna.co.kr/view/AKR20261225019100008
+- [12-26 07:00] 순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가
+  (서울=연합뉴스) 이지헌 기자 = 인공지능(AI) 관련주 투자심리 위축으로 외국인의 주식 '팔자'가 지속되는 속에 반도체 이외 업종으로 순환매가...
+  https://www.yna.co.kr/view/AKR20261225017700008
 - [12-25 15:44] [외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)
   (
   https://www.yna.co.kr/view/AKR20261225043000002
@@ -74,50 +80,44 @@
 - [12-24 16:40] 국고채 금리 대체로 하락…3년물 연 3.456%
   (서울=연합뉴스) 24일 국고채 금리가 대체로 하락했다.
   https://www.yna.co.kr/view/AKR20261224142400008
-- [12-24 16:30] [표] 코스피 지수선물·옵션 시세표(24일)-3
-  ◇주가지수옵션 (C:콜옵션,P:풋옵션) (단위:포인트,계약)
-  https://www.yna.co.kr/view/AKR20261224139500008
-- [12-24 16:30] [표] 코스피 지수선물·옵션 시세표(24일)-2
-  ◇개별주식선물(기초자산 기준 시총 상위 100개) (단위:원,계약)
-  https://www.yna.co.kr/view/AKR20261224139600008
-- [12-24 16:30] [표] 코스피 지수선물·옵션 시세표(24일)-1
-  ◇주가지수선물 (단위:포인트,계약)
-  https://www.yna.co.kr/view/AKR20261224139400008
-- [12-24 16:16] [특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)
-  (서울=연합뉴스) 황철환 조현영 기자 = 도널드 트럼프 미국 대통령이 대중 반도체 수출통제 강화법안 서명을 유보한 가운데 삼성전자[005930]...
-  https://www.yna.co.kr/view/AKR20261224035951008
-- [12-24 16:14] 산타랠리 불씨? 코스피 이틀 연속 올랐지만 0.4% '찔끔' 상승(종합)
-  (서울=연합뉴스) 이지헌 기자 = 미·중 무역휴전 6개월 연장 소식에 투자자들이 안도하면서 24일 코스피가 소폭 상승 마감했다.
-  https://www.yna.co.kr/view/AKR20261224123251008
-- [12-24 15:51] [특징주] 방산주, 장중 강세보이다 상승분 반납 마감(종합)
-  (서울=연합뉴스) 조현영 기자 = 연일 상승하던 주요 방산주가 24일에도 장 중 강세를 보였으나 일부 주식은 그간의 상승분을 반납하며 하락 마감...
-  https://www.yna.co.kr/view/AKR20261224041651008
-- [12-24 15:51] 원/달러 환율, 연휴 앞두고 1,330원대 중반 하락
-  (서울=연합뉴스) 채새롬 기자 = 24일 원/달러 환율이 크리스마스 연휴를 앞두고 1,330원대 중반으로 하락했다.
-  https://www.yna.co.kr/view/AKR20261224128000002
-- [12-24 15:47] [표] 코스닥 외국인 순매수도 상위종목(24일)
-  (단위:만원, 주)
-  https://www.yna.co.kr/view/AKR20261224125800008
-- [12-24 15:47] [표] 코스닥 기관 순매수도 상위종목(24일)
-  (단위:만원, 주)
-  https://www.yna.co.kr/view/AKR20261224125900008
-- [12-24 15:46] [표] 거래소 외국인 순매수도 상위종목(24일)
-  (단위:억원, 만주)
-  https://www.yna.co.kr/view/AKR20261224125600008
-- [12-24 15:46] [외환] 원/달러 환율 3.5원 내린 1,335.4원(15:30 기준가)
-  (
-  https://www.yna.co.kr/view/AKR20261224121500002
-- [12-24 15:38] [특징주] AI솔루션 기업 제논, 코스닥 입성 첫날 185% 상승(종합)
-  (서울=연합뉴스) 김유아 기자 = 기업용 생성형 인공지능(AI) 솔루션 업체 제논[0158J0]이 코스닥 입성 첫날인 24일 '따블'(공모가 2...
-  https://www.yna.co.kr/view/AKR20261224038651008
-- [12-24 15:35] 코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락
-  (서울=연합뉴스) 이지헌 기자 = 미·중 무역휴전 6개월 연장 소식에 투자자들이 안도하면서 24일 코스피가 소폭 상승세로 마감했다.
-  https://www.yna.co.kr/view/AKR20261224123200008
-- [12-24 15:33] [코스닥] 3.30p(0.45%) 내린 737.23(장종료)
-  (
-  https://www.yna.co.kr/view/AKR20261224122000008
 
 ## 연합뉴스 — 경제
+- [12-26 08:13] 의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원
+  (의령=연합뉴스) 박영민 기자 = 경남 의령군은 오는 28일부터 내년 1월 8일까지 농촌유학 가정을 위한 임대주택 '동천재' 입주 가구를 모집한...
+  https://www.yna.co.kr/view/AKR20261224115800052
+- [12-26 08:05] 주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입
+  (서울=연합뉴스) 김민지 기자 = 전국 주유소 기름값이 32주 연속 하락했다. 서울 휘발유 평균 가격은 1천850원대에 진입했다.
+  https://www.yna.co.kr/view/AKR20261225041800003
+- [12-26 08:00] 기보·부산시, 중소기업 자금 지원 '버드 프로그램' 도입
+  (부산=연합뉴스) 오수희 기자 = 기술보증기금과 부산시가 지역 중소기업의 기술개발과 사업화를 뒷받침하기 위해 동남권 처음으로 지방자치단체형 '버...
+  https://www.yna.co.kr/view/AKR20261224028200051
+- [12-26 07:19] 호떡·핫도그·고구마 가격 일제히 상승…겨울 간식 줄줄이 들썩
+  (서울=연합뉴스) 정수연 기자 = 호떡, 핫도그, 고구마 등 겨울철 인기 간식 가격이 1년 전이나 연초보다 크게 오른 것으로 나타났다.
+  https://www.yna.co.kr/view/AKR20261224109200030
+- [12-26 07:10] 올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비
+  (서울=연합뉴스) 정회인 기자 = 올해 국내 기업의 신용도는 상향이 하향을 웃돌았으나 업종과 기업별로 신용도의 희비가 엇갈렸다.
+  https://www.yna.co.kr/view/AKR20261225032800008
+- [12-26 07:05] [분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급
+  (서울=연합뉴스) 오예진 기자 = 올해 마지막 주에는 전국 10개 단지에서 총 3천432가구가 공급된다.
+  https://www.yna.co.kr/view/AKR20261224137000003
+- [12-26 07:01] 대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑
+  (서울=연합뉴스) 장하나 기자 = 통합 대한항공 출범으로 항공업계 지형이 달라지면서 소비자의 체감도 점차 가시화되고 있다.
+  https://www.yna.co.kr/view/AKR20261224171500003
+- [12-26 07:00] 순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가
+  (서울=연합뉴스) 이지헌 기자 = 인공지능(AI) 관련주 투자심리 위축으로 외국인의 주식 '팔자'가 지속되는 속에 반도체 이외 업종으로 순환매가...
+  https://www.yna.co.kr/view/AKR20261225017700008
+- [12-26 07:00] [신상잇슈] 해태제과 '저당 한입 연양갱'·메가커피 '라 크레페 인페르노'
+  ▲ 해태제과는 저당 브랜드 '로슈'의 두 번째 신제품 '로슈 저당 한입 연양갱'을 출시했다. 팥맛·흑임자맛 두 가지로, 한 개(17ｇ)에 당 0...
+  https://www.yna.co.kr/view/AKR20261224078200030
+- [12-26 07:00] [금주핫템] 탑텐 '에어테크 볼륨파카'·레고 '테크닉 페라리 F80 자동차'
+  ▲ 신성통상의 제조·유통 일괄형(SPA) 브랜드 탑텐은 자체 개발한 기능성 충전재를 적용한 '에어테크 볼륨 파카'를 앞세워 한겨울 방한 의류 수...
+  https://www.yna.co.kr/view/AKR20261224048700030
+- [12-26 07:00] 음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장
+  (서울=연합뉴스) 한주홍 기자 = 우아한형제들이 운영하는 배달의민족(배민)이 음식 배달을 넘어 장보기와 화장품, 패션 등으로 배송 품목을 넓히며...
+  https://www.yna.co.kr/view/AKR20261225023400030
+- [12-26 06:00] 연 30% 성장하는 신약개발AI 시장…"바이오·AI시대, 韓에 기회"
+  (서울=연합뉴스) 김승욱 기자 = 글로벌 신약 개발 인공지능(AI) 시장이 연평균 30% 급성장하고 있어 국내 제약·바이오 산업을 더 발전시키려...
+  https://www.yna.co.kr/view/AKR20261224147700017
 - [12-25 17:01] 與, '세종 이전 반발' 한은 노사에 "무엇 지키기 위해 죽창 드나"
   (서울=연합뉴스) 오규진 기자 = 더불어민주당은 25일 한국은행 노사가 본점의 세종 이전을 두고 반발하는 것과 관련, "누구를 향해, 무엇을 지...
   https://www.yna.co.kr/view/AKR20261225047800001
@@ -140,45 +140,11 @@
 - [12-25 09:00] HUG, 부정행위 방지경영시스템 인증…공기업 최초
   (부산=연합뉴스) 오수희 기자 = 주택도시보증공사(HUG)는 공기업 최초로 국제표준화기구(ISO)의 '부정행위 방지경영시스템(ISO 37003)...
   https://www.yna.co.kr/view/AKR20261223125300051
-- [12-25 09:00] [경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'
-  ▲ 우리금융미래재단은 오는 31일까지 서울 서초구 예술의전당 음악당 지하 1층 심포니홀에서 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간...
-  https://www.yna.co.kr/view/AKR20261224171300002
-- [12-25 08:59] 올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞
-  (서울=연합뉴스) 정주호 기자 = 미국 달러화가 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 2022년 이후 최대 연간 상승률 기...
-  https://www.yna.co.kr/view/AKR20261225016900009
-- [12-25 08:05] 잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월
-  (서울=연합뉴스) 강수련 기자 = 산업 전반에서 해킹과 개인정보 유출 사고가 잇따르면서 기업들의 사이버 위험 대응 방식이 달라지고 있다.
-  https://www.yna.co.kr/view/AKR20261224157700002
-- [12-25 08:00] 4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화
-  (서울=연합뉴스) 채새롬 이도흔 기자 = KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융 확대와 인공지능(AI) 시대에 대비...
-  https://www.yna.co.kr/view/AKR20261224174600002
-- [12-25 07:05] 리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대
-  (서울=연합뉴스) 김유아 기자 = 올 하반기 내림세였던 리튬 관련주가 내년 반등을 모색할 것이란 전망이 하나둘 나온다.
-  https://www.yna.co.kr/view/AKR20261224158800008
-- [12-25 07:00] "올해도 수고했어"…지인 선물 줄이고 '나'에게 지갑 여는 연말
-  (서울=연합뉴스) 조민정 기자 = 가족이나 연인을 챙기던 크리스마스 선물 공식이 바뀌고 있다.
-  https://www.yna.co.kr/view/AKR20261224132900030
-- [12-25 06:20] '버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다
-  (서울=연합뉴스) 김수연 기자 = 연초 품절 대란을 빚은 두바이쫀득쿠키(두쫀쿠)부터 연말 머랭롤까지 올 한 해에는 소비자들의 입맛을 사로잡은 디...
-  https://www.yna.co.kr/view/AKR20261224149600030
-- [12-25 06:01] [새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'
-  [※ 편집자 주 = 1991년 첫 삽을 뜬 새만금 개발사업이 정권 교체와 예산 삭감, 대기업 투자 무산 등 35년간의 부침을 딛고 새 전환점을 ...
-  https://www.yna.co.kr/view/AKR20261223142600055
-- [12-25 06:01] 서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접
-  (서울=연합뉴스) 임기창 기자 = 서울 강남3구(서초·강남·송파구)발 아파트값 약세가 지속되는 가운데 매매수급 지표도 서울 평균으로는 수요와 공...
-  https://www.yna.co.kr/view/AKR20261224133300003
-- [12-25 05:32] 국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓
-  (뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 국제유가는 이란에 대한 즉각적인 군사 행동 가능성을 배제한 도널드 트럼프 미국 대통령의 발...
-  https://www.yna.co.kr/view/AKR20261225006100072
-- [12-24 21:03] [인사] 우리금융그룹
-  [우리금융지주]
-  https://www.yna.co.kr/view/AKR20261224172000002
-- [12-24 20:44] 국가자격시험 AI부정 검증대상 8천901명 추려…"의심단계 아냐"
-  (서울=연합뉴스) 옥성구 기자 = 정부가 국가자격시험에서 인공지능(AI)을 활용한 부정행위가 있었는지 전수조사하는 가운데 본격적인 검증 대상 8...
-  https://www.yna.co.kr/view/AKR20261224170600530
 
 ## 한국경제 — 증권
-- [12-25 18:08] "세종 이전"에도, 한은법 개정 어찌할꼬
+- [12-26 07:00] 2027 글로벌 증시 전망…AI 랠리 다음은?〔뱅가드 분석〕
+  https://www.hankyung.com/article/202612241204i
+- [12-25 18:08] 세종 이전 공식화에도 한은법 개정 난항
   https://www.hankyung.com/article/2026122523571
 - [12-25 18:01] 605만원 낼 세금이 275만원으로…D-3 '마지막 기회'
   https://www.hankyung.com/article/2026122523431
@@ -206,10 +172,14 @@
   https://www.hankyung.com/article/202612240815i
 - [12-25 13:37] '개미들, 이번에도 실수하면 안 됩니다'…뼈 때리는 조언 [2027 증시를 묻다]
   https://www.hankyung.com/article/2026121133756
-- [12-25 11:28] "주식계좌도 안전지대 아니다"…개인정보 유출에 불안감 확산
-  https://www.hankyung.com/article/202612238529i
 
 ## 매일경제 — 증권
+- [12-26 16:02] “산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데
+  코스닥 산타랠리 평균 수익률 2.5% 올해는 수급·반도체 투자 관건연말 증시에서 코스닥이 코스피보다 강한 흐름을 보일 것이라는 전망이 나왔다. 과거 20년간 연말·연초 산타랠리 기..
+  https://www.mk.co.kr/news/stock/12243092
+- [12-26 15:35] “어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%
+  코스닥, 올해 들어 20% 하락 대책 내놔도 코스피와 격차 커져 승강제 시행 반년 이상 늦춰 혁신기업 자금조달 위축 우려 연기금 순매수 1년새 76%↓ 부실기업 신속 퇴출도 제동정..
+  https://www.mk.co.kr/news/stock/12243088
 - [12-26 02:46] 내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]
   올해 한국주식시장은 개인투자자들의 대규모 시장 참여에도 불구하고 차익실현에 나선 외국인(약 260조원) 순매도로 큰 폭의 하락을 보였다. 이중 삼성전자와 SK하이닉스의 매도 금액 ..
   https://www.mk.co.kr/news/stock/12243051
@@ -249,24 +219,18 @@
 - [12-25 02:35] 美 규제 완화 … 훈풍 올라탄 삼성에피스
   미국 의회가 바이오시밀러(바이오의약품 복제약)의 개발과 판매 규제를 완화하는 법안을 통과시키면서 삼성에피스홀딩스 주가가 지난 일주일 새 16% 올랐다. 덕분에 삼성에피스홀딩스는 시..
   https://www.mk.co.kr/news/stock/12242488
-- [12-25 01:09] 코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락
-  코스피가 24일 전 거래일보다 0.44% 상승하며 이틀 연속 오름세를 이어갔다. 장 초반 5300선에 근접했으나 상승폭을 줄여 5240대에서 마감했다. 기관은 유가증권시장에서 1조..
-  https://www.mk.co.kr/news/stock/12242371
-- [12-24 23:51] “해킹 막고 아이들에 온정”…토스증권, 아동양육시설에 대회 상금 전액 기부
-  금융보안 분야에서 뛰어난 실력을 인정받은 토스증권 직원들이 대회 상금 전액을 보호가 필요한 아이들을 위해 내놨다. 해킹방어 대회에서 거둔 값진 성과를 지역사회와 나누자는 취지에서다..
-  https://www.mk.co.kr/news/stock/12242258
 
 ## 신용거래융자 잔고 (구글 뉴스 경유, 최근 10일) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-26 08:00] [연합뉴스] [머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수
+- [12-26 07:26] [청년일보] AI주 흔들리자 외국인 '팔자'…증시선 업종 순환매 속 '빚투' 증가
+- [12-26 07:00] [연합뉴스] 순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가
+- [12-26 05:20] [재경일보] 신용거래융자 25조원대로 감소…빚투 위험은 여전
 - [12-23 18:00] [이투데이] 예탁금 5조 빠졌는데 빚투는 13일째 증가…산타랠리 기대 속 수급 경고등
 - [12-23 06:10] [데일리25] 코스피 급락에 개미들 1조원 사들였다…다시 늘어난 '빚투' 25조원 넘어
 - [12-22 18:06] [파이낸셜뉴스] 다시 늘어난 코스닥 빚투… 로봇주 사고 보안주 팔았다
 - [12-22 16:15] [매일경제] “이번엔 바닥이겠지, 돈 좀 빌릴게요”…연말 반등에 베팅한 빚투 개미들
 - [12-22 05:26] [CCBS뉴스] 빚투 10조 가까이 줄었다…반대매매 위험 완화 속 개인 매수 여력도 위축
 - [12-21 14:27] [매일일보] 외인 11일째 12조 던질 때 개인은 11일째 ‘빚투’
-- [12-21 07:01] [데일리안] 삼전·닉스 '빚투' 빗장 풀린다…신용융자 잔고도 반등
-- [12-20 14:30] [블로터] 다시 고개 든 '빚투'…신용잔고 11거래일 연속 늘어 26조 육박
-- [12-20 09:00] [PRESS9] 신용공여 이자수익 3조 돌파…빚투 문턱 조정 나선 증권사
-- [12-18 17:00] [아시아투데이] ‘검은 금요일’에도 빚투 늘었다…증권사 신용융자 다시 꿈틀
 
 ## 세계 시장 큰 뉴스 — CNBC
 - [12-25 21:00] AI is accelerating cyberattacks. The playbook looks familiar
@@ -299,32 +263,20 @@
 - [12-24 22:15] From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap
   Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.
   https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html
-- [12-24 15:41] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
-  South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.
-  https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html
-- [12-24 15:07] The controversial Rosebank oil field in Britain highlights a global energy tension
-  Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.
-  https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html
-- [12-24 15:00] AI is accelerating cyberattacks — experts warn of even more damage in 2027
-  AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.
-  https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html
-- [12-24 09:27] Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation
-  A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.
-  https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html
 
 ## 세계 시장 큰 뉴스 — Reuters (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-25 23:31] [Reuters] Why is Sheikh Hasina's planned return to Bangladesh contentious?
-- [12-25 23:29] [Reuters] EQT-backed AI services firm Straive files for IPO in India
-- [12-25 23:14] [Reuters] Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks
-- [12-25 23:13] [Reuters] Pope Leo issues Christmas 'wake-up' call over AI and global wars
-- [12-25 22:56] [Reuters] Sudan repels RSF cross-border attack from Ethiopia, military says
-- [12-25 22:56] [Reuters] Finland says object it shot down was likely to have been a Russian cruise missile
-- [12-25 22:51] [Reuters] Crowd crush kills 19 in Nigeria after false report of Christmas food handout
-- [12-25 22:15] [Reuters] Vessel struck at Yemen's Ras Isa port, military sources say
-- [12-25 22:13] [Reuters] South African sprinter Munyai dies aged 28
-- [12-25 21:46] [Reuters] UAE markets subdued as US interest rate expectations weigh
-- [12-25 21:30] [Reuters] Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation
-- [12-25 20:37] [Reuters] King Charles leads royal family to Christmas church service without flu-hit Camilla
-- [12-25 20:16] [Reuters] Russia and Ukraine swap accusations over Christmas ceasefire
-- [12-25 20:09] [Reuters] Uzbek president promises banking privatisations and IPOs in 2027
-- [12-25 20:06] [Reuters] China's central bank vows to maintain financial market stability
+- [12-26 06:40] [Reuters] Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation
+- [12-26 06:23] [Reuters] Crowd crush kills 19 in Nigeria after false report of Christmas food handout
+- [12-26 06:20] [Reuters] Sudan's military and rival RSF battle near Ethiopian border
+- [12-26 06:18] [Reuters] Pope Leo issues Christmas 'wake-up' call over AI and global wars
+- [12-26 05:49] [Reuters] Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree
+- [12-26 05:32] [Reuters] Iran-backed Iraq militia says it attacked US base in Kuwait
+- [12-26 05:18] [Reuters] Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say
+- [12-26 04:11] [Reuters] EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia
+- [12-26 04:10] [Reuters] ceu.to
+- [12-26 02:31] [Reuters] 600037.ss - | Stock Price & Latest News
+- [12-26 02:28] [Reuters] 6074JPY.JPx
+- [12-26 02:15] [Reuters] US military says no major long-range attacks reported during Ukraine ceasefire
+- [12-26 01:35] [Reuters] Hackers stole payment data in cyber incident at Italy's Nexi, company blog says
+- [12-26 01:24] [Reuters] At least five workers killed in coal mine explosion in India's Meghalaya, local media reported
+- [12-26 00:55] [Reuters] Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks

@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-25T16:00:15Z",
- "generated_kst": "2026-12-26 01:00",
+ "generated_utc": "2026-12-25T23:35:32Z",
+ "generated_kst": "2026-12-26 08:35",
  "groups": {
   "us": {
-   "items": 289,
+   "items": 266,
    "sources_ok": 32,
    "sources_failed": [
     "ESPN — Top",
@@ -14,21 +14,19 @@
    ]
   },
   "jp": {
-   "items": 194,
+   "items": 190,
    "sources_ok": 16,
    "sources_failed": []
   },
   "kr_market": {
-   "items": 139,
+   "items": 123,
    "sources_ok": 8,
    "sources_failed": []
   },
   "disaster": {
-   "items": 95,
-   "sources_ok": 10,
-   "sources_failed": [
-    "미중 관세·디커플링·대만 (Google News)"
-   ]
+   "items": 106,
+   "sources_ok": 11,
+   "sources_failed": []
   },
   "shorts": {
    "items": 90,
