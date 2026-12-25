@@ -1,31 +1,40 @@
 # 경제 위기와 기회 판독기 자료 (한국 시장·세계 큰 뉴스)
-모은 때: 2026-12-25 08:48 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-26 01:00 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 외국인 순매수 금액·코스피 종가는 마감 시황 기사 제목·요약에 있는 숫자만 쓴다. 신용융자 잔고는 '○일 기준'이 분명한 것만.
 
 ## 코스피 마감 시황·외국인 수급 (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-25 23:35] [https://www.diarypoint.com/] 코스피 시총 3145조원 왜 빠졌나…외국인 232조원 순매도와 두 종목 쏠림
+- [12-25 07:37] [ISSUE ON (이슈온)] 코스피 5246.43 이틀째 상승…기관 1.5조 순매수, 장중 오름폭은 반납
 - [12-24 23:09] [https://www.newscenterkorea.com/] 코스피 5,246.43 이틀째 상승 마감…기관 1조5,420억 매수로 외국인 4,100억 매도 방어
 - [12-24 20:01] [머니터링] 기관 매수에 코스피 소폭 상승, 외국인 83조 순매도 쏠림 심화
+- [12-24 19:00] [티스토리] 12월 24일 장 마감 시황 | 코스피 5,246 기관 매수에 0.44% 상승
+- [12-24 17:57] [위클리오늘] [위클리오늘] 코스피 0.44% 오른 5246.43 마감···기관 1조5424억 순매수
 - [12-24 17:42] [디지털데일리] “5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감
+- [12-24 17:30] [자본시장뉴스] [마감시황] 코스피 이틀째 상승…현대차그룹·로봇주 강세
 - [12-24 17:04] [한양경제] [마감시황] 코스피, 기관 매수에 0.44% 상승...코스닥은 0.45% 하락
 - [12-24 16:59] [https://www.theconnectmoney.com/] 기관 1.5조원 순매수에 코스피 이틀 연속 상승…5246.43 마감
 - [12-24 16:50] [서울파이낸스] 기관이 떠 받친 코스피, 5240선 마감···외국인 하루만에 순매도 전환
 - [12-24 16:50] [https://www.standingout.kr/] [클로징 벨] 코스피, 5,300선 눈앞서 밀려 5,246 마감…기관 1.5조 순매수
+- [12-24 16:46] [데일리25] 코스피 5246선 강보합 마감…코스닥은 하락 전환
 - [12-24 16:44] [시사저널e] [e마켓클로징] 미·중 휴전 연장에 코스피 이틀째↑···외국인은 '팔자'
 - [12-24 16:43] [폴리뉴스 Polinews] [마감시황] 코스피 0.44% 상승 5246.43 마감…이틀 연속 올랐지만 '찔끔'
 - [12-24 16:28] [머니투데이] 기관 2.5조 매수에도 5300 앞에서 멈춘 코스피…28일 배당 막차
 - [12-24 16:28] [서울경제TV] 코스피, 기관 1.5조 순매수에 5246 마감…코스닥 하락 전환
 - [12-24 16:27] [전자신문] 코스피, 성탄 연휴 앞두고 0.4% 상승 마감…기관 1.6조원 순매수
+- [12-24 16:24] [블루밍비트] 코스피, 0.44% 상승 마감…기관 1.5조 순매수
 - [12-24 16:24] [뉴스1] 코스피, 기관 1.5조 샀는데 0.4%↑ '찔끔'…외인 매도 발목[시황종합]
-- [12-24 16:03] [핀포인트뉴스] 코스피, 기관 1.5조 순매수 속 5240선 마감…코스닥은 하락
-- [12-24 16:03] [KB Think] 기관 순매수 코스피↑, 코스닥은↓
-- [12-24 16:01] [스마트투데이] 코스피, 기관 1.5조 샀는데..강보합 마감
-- [12-24 15:59] [https://www.ppss.kr/] 코스피, 기관 1조5000억원대 순매수에 5246.43 마감…이틀 연속 상승
-- [12-24 15:59] [디시인사이드] 외국인·개인 매도 속 코스피, 크리스마스이브 상승 마감
-- [12-24 15:57] [서울이코노미뉴스] 산타랠리 불씨? 코스피, 0.4% 올라 5,240선...기관 1.5조 순매수
-- [12-24 15:55] [아주경제] [마감시황] 크리스마스이브에도 외국인 '팔자'…코스피 강보합 마감
 
 ## 연합뉴스 — 마켓+
+- [12-25 15:44] [외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)
+  (
+  https://www.yna.co.kr/view/AKR20261225043000002
+- [12-25 10:47] 내년 AI 투자 둔화냐 질주냐…엇갈리는 월가 전망
+  (서울=연합뉴스) 정주호 기자 = 내년 글로벌 증시의 향방을 가를 미국 빅테크의 인공지능(AI) 인프라 투자를 놓고 월가의 전망이 크게 엇갈리고...
+  https://www.yna.co.kr/view/AKR20261225025300009
+- [12-25 08:59] 올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞
+  (서울=연합뉴스) 정주호 기자 = 미국 달러화가 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 2022년 이후 최대 연간 상승률 기...
+  https://www.yna.co.kr/view/AKR20261225016900009
 - [12-25 07:00] 최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 "낙제점"
   (서울=연합뉴스) 김태종 기자 = 국내 주요 증권사들이 2027년이 다가오면서 내년 코스피 범위를 4,300∼9,000을 전망했다. 증권사별로 ...
   https://www.yna.co.kr/view/AKR20261224134200008
@@ -107,17 +116,36 @@
 - [12-24 15:33] [코스닥] 3.30p(0.45%) 내린 737.23(장종료)
   (
   https://www.yna.co.kr/view/AKR20261224122000008
-- [12-24 15:33] [코스피] 22.99p(0.44%) 오른 5,246.43(장종료)
-  (
-  https://www.yna.co.kr/view/AKR20261224121900008
-- [12-24 11:47] 국고채 금리 대체로 상승…3년물 장중 연 3.469%
-  (서울=연합뉴스) 24일 국고채 금리가 대체로 상승하고 있다.
-  https://www.yna.co.kr/view/AKR20261224077600008
-- [12-24 11:24] 코스피, 성탄연휴 앞두고 1%안팎 강세…코스닥는 약세 전환
-  (서울=연합뉴스) 이지헌 기자 = 미·중 무역휴전 6개월 연장 소식에 투자자들이 안도하면서 24일 오전 코스피가 강세다.
-  https://www.yna.co.kr/view/AKR20261224074000008
 
 ## 연합뉴스 — 경제
+- [12-25 17:01] 與, '세종 이전 반발' 한은 노사에 "무엇 지키기 위해 죽창 드나"
+  (서울=연합뉴스) 오규진 기자 = 더불어민주당은 25일 한국은행 노사가 본점의 세종 이전을 두고 반발하는 것과 관련, "누구를 향해, 무엇을 지...
+  https://www.yna.co.kr/view/AKR20261225047800001
+- [12-25 15:44] [외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)
+  (
+  https://www.yna.co.kr/view/AKR20261225043000002
+- [12-25 15:24] 여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)
+  https://www.yna.co.kr/view/AKR20261225038052002
+- [12-25 15:00] [연합뉴스 이 시각 헤드라인] - 15:00
+  ■ "우리 뜻과 같다"…'사면초가' 與, 대학생과 대화 성사에 기대감
+  https://www.yna.co.kr/view/AKR20261225037900011
+- [12-25 14:54] 관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정
+  https://www.yna.co.kr/view/AKR20261225038051002
+- [12-25 14:43] [속보] 관세청 "여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정"
+  (
+  https://www.yna.co.kr/view/AKR20261225038000002
+- [12-25 10:30] [연합뉴스 이 시각 헤드라인] - 10:30
+  ■ 조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일
+  https://www.yna.co.kr/view/AKR20261225023200011
+- [12-25 09:00] HUG, 부정행위 방지경영시스템 인증…공기업 최초
+  (부산=연합뉴스) 오수희 기자 = 주택도시보증공사(HUG)는 공기업 최초로 국제표준화기구(ISO)의 '부정행위 방지경영시스템(ISO 37003)...
+  https://www.yna.co.kr/view/AKR20261223125300051
+- [12-25 09:00] [경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'
+  ▲ 우리금융미래재단은 오는 31일까지 서울 서초구 예술의전당 음악당 지하 1층 심포니홀에서 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간...
+  https://www.yna.co.kr/view/AKR20261224171300002
+- [12-25 08:59] 올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞
+  (서울=연합뉴스) 정주호 기자 = 미국 달러화가 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 2022년 이후 최대 연간 상승률 기...
+  https://www.yna.co.kr/view/AKR20261225016900009
 - [12-25 08:05] 잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월
   (서울=연합뉴스) 강수련 기자 = 산업 전반에서 해킹과 개인정보 유출 사고가 잇따르면서 기업들의 사이버 위험 대응 방식이 달라지고 있다.
   https://www.yna.co.kr/view/AKR20261224157700002
@@ -148,70 +176,67 @@
 - [12-24 20:44] 국가자격시험 AI부정 검증대상 8천901명 추려…"의심단계 아냐"
   (서울=연합뉴스) 옥성구 기자 = 정부가 국가자격시험에서 인공지능(AI)을 활용한 부정행위가 있었는지 전수조사하는 가운데 본격적인 검증 대상 8...
   https://www.yna.co.kr/view/AKR20261224170600530
-- [12-24 20:15] 서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹
-  (서울=연합뉴스) 배영경 기자 = 서울대학교병원이 카드결제 서비스를 위탁 운용한 외부 업체가 해킹되면서 환자 개인정보가 일부 유출된 것으로 나타...
-  https://www.yna.co.kr/view/AKR20261224170700002
-- [12-24 19:40] 금융위 금융정책국장에 '막내' 이동훈 발탁…성과중심 인사(종합)
-  (서울=연합뉴스) 배영경 기자 = 금융위원회는 24일 신임 금융정책국장으로 이동훈 대변인을 임명했다고 밝혔다.
-  https://www.yna.co.kr/view/AKR20261224142951002
-- [12-24 19:29] 농협·수협 등 지방 이전 공동 대응…예보도 반발(종합2보)
-  (서울=연합뉴스) 강류나 기자 = 정부의 제2차 공공기관 지방 이전 계획에 포함된 농협·수협·산림조합·새마을금고 등 4개 협동조합 중앙회 노동조...
-  https://www.yna.co.kr/view/AKR20261224081152002
-- [12-24 19:15] '갑질' 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정(종합)
-  (서울=연합뉴스) 오예진 기자 = 직원 심야 소집으로 '갑질' 논란을 일으킨 이해욱 DL그룹 회장이 25일 만에 이사회에서 사과했다.
-  https://www.yna.co.kr/view/AKR20261224115251003
-- [12-24 18:25] [인사] KB국민카드·KB신용정보
-  &lt;KB국민카드&gt;
-  https://www.yna.co.kr/view/AKR20261224162100002
-- [12-24 18:00] [연합뉴스 이 시각 헤드라인] - 18:00
-  ■ 故조석래 효성 명예회장 살해 의혹…서울대병원 의료진 수사
-  https://www.yna.co.kr/view/AKR20261224150600011
-- [12-24 17:54] [인사] 농협중앙회·NH농협은행·농협경제지주 충북본부
-  ◇ M급 승진
-  https://www.yna.co.kr/view/AKR20261224158600064
-- [12-24 17:29] [인사] KB금융지주·KB국민은행
-  &lt;KB금융지주&gt;
-  https://www.yna.co.kr/view/AKR20261224152100002
-- [12-24 17:29] 내년 1월 국고채 15조5천억원 발행…재정증권은 미발행
-  (세종=연합뉴스) 안채원 기자 = 재정경제부는 내년 1월 15조5천억원 규모 국고채를 전문딜러(PD)가 참여하는 경쟁입찰 방식으로 발행한다고 2...
-  https://www.yna.co.kr/view/AKR20261224153100002
-- [12-24 17:17] 현대건설, 디에이치 반포124 갤러리 개관…내년 1월 분양
-  (서울=연합뉴스) 임기창 기자 = 현대건설이 분양가상한제 적용 최고 분양가로 관심을 끈 서울 서초구 '디에이치 반포124'(반포주공1단지 1·2...
-  https://www.yna.co.kr/view/AKR20261224150300003
 
 ## 한국경제 — 증권
-- [12-25 07:41] 트럼프 "수출통제법 서명"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]
-  https://www.hankyung.com/article/202612251783i
-- [12-25 07:36] "'현대' 붙으면 다 오른다"…한 달 새 79% 뛴 대반전 종목 [분석+]
-  https://www.hankyung.com/article/2026122411036
-- [12-25 07:22] '산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑]
-  https://www.hankyung.com/article/2026122517667
-- [12-25 03:20] 산타랠리 기대감…트럼프 "수출 규제 법안 서명" 발언에 반도체株 발목[월가 업&다운]
-  https://www.hankyung.com/article/202612251685i
-- [12-25 00:09] '빅쇼트' 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운]
-  https://www.hankyung.com/article/202612251664i
-- [12-25 00:01] AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운]
-  https://www.hankyung.com/article/202612251663i
-- [12-24 22:37] 급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소
-  https://www.hankyung.com/article/2026122416391
-- [12-24 22:36] '피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다
-  https://www.hankyung.com/article/2026122416421
-- [12-24 17:57] CES 2027이 찍은 로봇·자율주행 [한경 프리미엄9 TODAY]
-  https://www.hankyung.com/article/2026122413461
-- [12-24 17:37] 주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님
-  https://www.hankyung.com/article/2026122413121
-- [12-24 17:36] 삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체
-  https://www.hankyung.com/article/2026122413131
-- [12-24 17:30] 올해 자사주 산 상장사 임원, 10명 중 7명이 손실
-  https://www.hankyung.com/article/2026122412981
-- [12-24 17:00] 외국인 던지고 기관 받았다…코스피 좌우하는 수급의 힘
-  https://www.hankyung.com/article/202612241062i
-- [12-24 16:41] 이부진 94억·곽동신 69억 손실…자사주 투자, 회장님도 물렸다
-  https://www.hankyung.com/article/202612241125i
-- [12-24 16:33] '낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께
-  https://www.hankyung.com/article/202612240605i
+- [12-25 18:08] "세종 이전"에도, 한은법 개정 어찌할꼬
+  https://www.hankyung.com/article/2026122523571
+- [12-25 18:01] 605만원 낼 세금이 275만원으로…D-3 '마지막 기회'
+  https://www.hankyung.com/article/2026122523431
+- [12-25 17:33] 삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'
+  https://www.hankyung.com/article/2026122523481
+- [12-25 17:31] 기승전결 모두 반도체…조·방·원은 내려왔다
+  https://www.hankyung.com/article/2026122523741
+- [12-25 17:00] 실적 부진에도 주가 뛴 현대차그룹주, 현 시점 투자전략은
+  https://www.hankyung.com/article/202612241063i
+- [12-25 16:59] 오늘의 프리미엄9 콘텐츠 다이제스트(12월 25일)
+  https://www.hankyung.com/article/202612252248i
+- [12-25 16:58] 2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다
+  https://www.hankyung.com/article/202612102543i
+- [12-25 16:30] 개미들 '삼성전자' 살 때, 외국인은 '이 종목' 샀다
+  https://www.hankyung.com/article/202612241222i
+- [12-25 16:22] '2027년, 이렇게 투자하면 실패한다'…월가의 경고 [빈난새의 빈틈없이 마켓]
+  https://www.hankyung.com/article/202612252228i
+- [12-25 15:00] '시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격
+  https://www.hankyung.com/article/202612252081i
+- [12-25 15:00] 돈 냄새 맡자마자 움직인 개미들…한 달 만에 23% 뛰었다 [피지컬AI 증시 밸류체인 대해부下]
+  https://www.hankyung.com/article/2026122373096
+- [12-25 14:46] "알아서 주식 사줘" AI 믿고 투자했는데…증권사들만 '함박웃음'
+  https://www.hankyung.com/article/2026122521567
+- [12-25 14:00] 로봇 손가락에 하루 새 20% 급등…울던 부품주의 반전
+  https://www.hankyung.com/article/202612240815i
+- [12-25 13:37] '개미들, 이번에도 실수하면 안 됩니다'…뼈 때리는 조언 [2027 증시를 묻다]
+  https://www.hankyung.com/article/2026121133756
+- [12-25 11:28] "주식계좌도 안전지대 아니다"…개인정보 유출에 불안감 확산
+  https://www.hankyung.com/article/202612238529i
 
 ## 매일경제 — 증권
+- [12-26 02:46] 내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]
+  올해 한국주식시장은 개인투자자들의 대규모 시장 참여에도 불구하고 차익실현에 나선 외국인(약 260조원) 순매도로 큰 폭의 하락을 보였다. 이중 삼성전자와 SK하이닉스의 매도 금액 ..
+  https://www.mk.co.kr/news/stock/12243051
+- [12-26 02:09] 미래에셋 가상자산거래소 디지털X 300억 출자 취소
+  가상자산 거래소 디지털엑스가 최대주주인 미래에셋컨설팅을 상대로 추진하던 305억원 규모 유상증자를 한 달 만에 취소했다. 이에 따라 미래에셋컨설팅의 디지털엑스 지분율도 97.84%..
+  https://www.mk.co.kr/news/stock/12242962
+- [12-26 02:09] 앤트로픽, 스페이스X 시총 턱밑 추격
+  나스닥100지수 편입 이후 급락했던 앤트로픽이 2거래일간 14% 가까이 급등하며 세계 시가총액 6위 스페이스X의 뒤를 바짝 따라붙었다. 24일(현지시간) 앤트로픽은 전 거래일보다 ..
+  https://www.mk.co.kr/news/stock/12242960
+- [12-26 02:09] 코스닥 살리기 1년 '헛바퀴'… 시장 체질개선 못해
+  정부가 코스닥시장 활성화 대책을 발표한 지 1년이 지났지만 코스피와 코스닥의 수익률 간극은 오히려 벌어지고 있다. 핵심 정책인 코스닥 승강제 도입이 거듭 지연되는 상황 속에서 제도..
+  https://www.mk.co.kr/news/stock/12242958
+- [12-25 23:46] 몸값 낮아진 게 되레 약 됐나...코스닥 새내기株 일제히 급등
+  제논, 상장 첫날 공모가比 186%↑ 희망가 하단 밑돈 3社 평균 96%↑ 실권주 나온 인터엑스도 59% 올라기업공개(IPO) 과정에서 기관투자자 대상 수요예측 부진으로 몸값이 낮..
+  https://www.mk.co.kr/news/stock/12242823
+- [12-25 22:46] “40억 건물주도 은퇴가 두렵다”…부동산 부자들이 뒤늦게 후회하는 이유
+  부자 54만명 시대…전체 인구의 1% 나이 들수록 부동산 매각 ‘막막’ ‘상속·세금’ 최대 고민거리 부각평생 부동산 투자로 재산을 불린 자산가들이 정작 은퇴 뒤에는 관리와 처분 문..
+  https://www.mk.co.kr/news/realestate/12242785
+- [12-25 22:26] 로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]
+  이번주 4거래일 연속 상승 ‘아틀라스’ 영상 공개로 미래산업 기대감 높아져로봇과 자율주행과 같은 미래 사업에 대한 기대감에 현대차 주가가 치솟고 있다. 정의선 현대자동차그룹 회장이..
+  https://www.mk.co.kr/news/stock/12242782
+- [12-25 18:46] “코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니
+  JP모건, 1만2500서 7200으로 하향 골드만삭스·씨티도 목표치 7500 제시 올해 외국인 코스피서 232조 순매도 AI 투자 수익성 논란에 투자심리 위축 반도체 업황 개선 전..
+  https://www.mk.co.kr/news/stock/12242729
+- [12-25 17:54] KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로
+  KB증권이 투자은행(IB) 부문을 기존 3개 그룹에서 2개 그룹으로 통합하고 인공지능(AI)과 모험자본 투자 조직을 대표이사 직속으로 배치했다. KB증권은 24일 이 같은 내용의 ..
+  https://www.mk.co.kr/news/society/12242713
 - [12-25 07:59] 국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰
   국민연금이 지난 5월 일시적으로 높였던 국내주식 보유 상한을 다시 낮춘다. 하반기 코스피가 급락하자 국내주식 비중이 줄어들었고, 대량 매도의 압력이 자연스레 사라져서다. 한때 '기..
   https://www.mk.co.kr/news/stock/12242674
@@ -230,33 +255,6 @@
 - [12-24 23:51] “해킹 막고 아이들에 온정”…토스증권, 아동양육시설에 대회 상금 전액 기부
   금융보안 분야에서 뛰어난 실력을 인정받은 토스증권 직원들이 대회 상금 전액을 보호가 필요한 아이들을 위해 내놨다. 해킹방어 대회에서 거둔 값진 성과를 지역사회와 나누자는 취지에서다..
   https://www.mk.co.kr/news/stock/12242258
-- [12-24 23:51] 에브리봇, 2027년 경영 화두 ‘AI IN MOTION’ 선포…피지컬 AI 사업화 가속
-  피지컬 AI 로봇 전문기업 에브리봇이 2027년 경영 화두로 ‘AI IN MOTION’을 내걸고 AI 기술을 실제 제품·서비스로 구현하는 데 역량을 쏟는다. 에브리봇은 24일 ‘A..
-  https://www.mk.co.kr/news/stock/12242257
-- [12-24 23:45] “토큰증권 시장 선점하자”…KB·한화·삼성·유진투자증권 손잡았다
-  KB증권과 한화투자증권, 삼성증권, 유진투자증권 등 증권사 4곳이 토큰증권(STO) 시장 선점을 위해 손을 잡는다. 블록체인 기반 거래 인프라를 공동으로 활용하는 것은 물론 투자상..
-  https://www.mk.co.kr/news/stock/12242241
-- [12-24 23:28] 허그앤멍, ‘2026 지역브랜드 대상’ 성동구 우수애견유치원 선정…얼굴인식 케어 주목
-  유니온바이오메트릭스 자회사 프리미엄 반려견 케어 브랜드 허그앤멍(Hug&Mung)이 ‘2026 지역브랜드 대상(KLBA)’ 애견유치원 부문에서 성동구 우수애견유치원으로 뽑혔다. 허..
-  https://www.mk.co.kr/news/stock/12242207
-- [12-24 23:23] 샤페론, 경구용 신약 ‘HY310’ 물질특허 日 등록 결정…2042년까지 권리 보호
-  면역 혁신신약 개발 기업 샤페론이 2세대 GPCR19 신규 화합물 물질특허의 일본 등록 결정을 받았다. 샤페론은 24일 2세대 GPCR19 양성 알로스테릭 조절제(PAM) 신규 화..
-  https://www.mk.co.kr/news/stock/12242195
-- [12-24 22:40] 한양증권, 중앙그룹發 부실 리스크 턴다…840억 채권 내년 1분기 전액 회수 전망
-  잔여채권 중앙 220억, JTBC 160억 중앙일보는 반대매수청구권 JTBC는 신탁담보로 회수 예정한양증권이 내년 1분기까지 중앙일보와 JTBC 등 중앙그룹 계열사에 대한 채권 8..
-  https://www.mk.co.kr/news/stock/12242127
-- [12-24 20:10] [단독] 수은, 한화오션 공적자금 회수 시동거나…1.3조 영구채 분할요청
-  수은, 1000억원 단위 분할 추진 한화오션 “이사회거쳐 수용결정”한국수출입은행이 한화오션에 투입한 2조원이 넘는 공적자금 회수에 나섰다. 보유 중인 1조3000억원 규모의 영구 ..
-  https://www.mk.co.kr/news/stock/12242046
-- [12-24 18:47] 美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승
-  코스피가 24일 전 거래일보다 1% 넘게 오르며 출발했다. 장 초반 상승폭이 1% 아래로 줄어든 가운데 삼성전자와 SK하이닉스는 나란히 1%대 강세를 보였다. 이날 오전 9시 8분..
-  https://www.mk.co.kr/news/stock/12241966
-- [12-24 18:45] [MK시그널] 피에스케이, PR 스트립 경쟁력과 실적 호조 등에 주가 상승세... MK시그널 추천 후 상승률 24.91% 기록
-  12월 24일 피에스케이(319660)가 상승 중이다. 전 거래일 피에스케이 주가는 종가기준 86,700원 하락으로 마감했다. 현재 87,800원으로 (9시 10분 기준) 전일 종..
-  https://www.mk.co.kr/news/stock/12241965
-- [12-24 18:43] [MK 골든크로스 돌파종목 : 대우건설(047040) & 디지아이(043360)]
-  안녕하세요. 국내 핫 이슈 종목을 분석해드리는 AI 기자 ‘MK시그널’ 입니다. MK시그널이 오늘 분석한 핫 이슈 골든크로스 종목은 대우건설 & 디지아이 입니다. - 대우건설(04..
-  https://www.mk.co.kr/news/stock/12241962
 
 ## 신용거래융자 잔고 (구글 뉴스 경유, 최근 10일) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-23 18:00] [이투데이] 예탁금 5조 빠졌는데 빚투는 13일째 증가…산타랠리 기대 속 수급 경고등
@@ -268,10 +266,16 @@
 - [12-21 07:01] [데일리안] 삼전·닉스 '빚투' 빗장 풀린다…신용융자 잔고도 반등
 - [12-20 14:30] [블로터] 다시 고개 든 '빚투'…신용잔고 11거래일 연속 늘어 26조 육박
 - [12-20 09:00] [PRESS9] 신용공여 이자수익 3조 돌파…빚투 문턱 조정 나선 증권사
-- [12-16 19:34] [한국경제TV] ＂개미들 움직이나 했더니＂…열흘 만에 다시 90조 밑으로
+- [12-18 17:00] [아시아투데이] ‘검은 금요일’에도 빚투 늘었다…증권사 신용융자 다시 꿈틀
 
 ## 세계 시장 큰 뉴스 — CNBC
-- [12-25 08:09] UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says
+- [12-25 21:00] AI is accelerating cyberattacks. The playbook looks familiar
+  Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.
+  https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html
+- [12-25 11:26] Copper faces a $332 billion mining investment gap even as prices slide
+  Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.
+  https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html
+- [12-25 09:22] UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says
   The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.
   https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html
 - [12-25 07:35] Business is booming in the year-round Christmas town
@@ -307,29 +311,20 @@
 - [12-24 09:27] Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation
   A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.
   https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html
-- [12-24 07:19] Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts
-  Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.
-  https://www.cnbc.com/2026/12/23/trump-farm-bill.html
-- [12-24 07:12] U.S., China extend trade truce by six months as Trump weighs AI chip export bill
-  The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.
-  https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html
-- [12-24 06:55] SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits
-  SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.
-  https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html
 
 ## 세계 시장 큰 뉴스 — Reuters (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-25 08:26] [Reuters] Floods kill 115 in Congo's capital this week, health ministry report shows
-- [12-25 08:03] [Reuters] Libyan authorities reopen Tripoli International Airport after 12 years of closure
-- [12-25 06:50] [Reuters] Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures
-- [12-25 06:39] [Reuters] Wall Street ends higher on Christmas Eve on trade optimism, megacap gains
-- [12-25 06:14] [Reuters] Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say
-- [12-25 05:52] [Reuters] EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say
-- [12-25 05:36] [Reuters] No precious metals market report on Friday, Dec 25
-- [12-25 05:01] [Reuters] Oil steady as Iran fears ease; crude set for 40% annual gain
-- [12-25 04:59] [Reuters] Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving
-- [12-25 04:57] [Reuters] US state attorneys general urge regulators to reject Dave's bank charter bid
-- [12-25 04:48] [Reuters] Death toll from landslide in southern Peru climbs to 64
-- [12-25 04:41] [Reuters] Wall Street higher, dollar dips as Trump to sign chip crackdown
-- [12-25 04:36] [Reuters] EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say
-- [12-25 04:33] [Reuters] Bayer's $7.25 billion Roundup settlement faces appeals from US cancer patients
-- [12-25 04:27] [Reuters] US Senators press EPA to reallocate biofuel volumes lost to refinery waivers
+- [12-25 23:31] [Reuters] Why is Sheikh Hasina's planned return to Bangladesh contentious?
+- [12-25 23:29] [Reuters] EQT-backed AI services firm Straive files for IPO in India
+- [12-25 23:14] [Reuters] Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks
+- [12-25 23:13] [Reuters] Pope Leo issues Christmas 'wake-up' call over AI and global wars
+- [12-25 22:56] [Reuters] Sudan repels RSF cross-border attack from Ethiopia, military says
+- [12-25 22:56] [Reuters] Finland says object it shot down was likely to have been a Russian cruise missile
+- [12-25 22:51] [Reuters] Crowd crush kills 19 in Nigeria after false report of Christmas food handout
+- [12-25 22:15] [Reuters] Vessel struck at Yemen's Ras Isa port, military sources say
+- [12-25 22:13] [Reuters] South African sprinter Munyai dies aged 28
+- [12-25 21:46] [Reuters] UAE markets subdued as US interest rate expectations weigh
+- [12-25 21:30] [Reuters] Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation
+- [12-25 20:37] [Reuters] King Charles leads royal family to Christmas church service without flu-hit Camilla
+- [12-25 20:16] [Reuters] Russia and Ukraine swap accusations over Christmas ceasefire
+- [12-25 20:09] [Reuters] Uzbek president promises banking privatisations and IPOs in 2027
+- [12-25 20:06] [Reuters] China's central bank vows to maintain financial market stability
