@@ -1,79 +1,82 @@
 # 데일리 미 일본판 자료 (デイリー・ミー 朝刊)
-모은 때: 2026-12-26 08:35 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-27 00:20 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 面: 総合(政治・社会) → 経済 → 国際 → テクノロジー・AI → 科学・健康 → スポーツ → 文化・くらし
 
 ## NHK 主要
-- [12-26 07:24] 【動画】この週末の天気は 気象予報士が解説
-  強い冬型の気圧配置と寒気の影響で、これから27日にかけて北日本から西日本の日本海側を中心に、広い範囲で大雪になる見込みです。日本海側では積雪が急増するおそれがあるほか、ふだんあまり雪が積もらない太平洋…
-  https://news.web.nhk/newsweb/na/nd-20261226de97940
-- [12-26 06:31] あすにかけて日本海側中心に大雪のおそれ 交通への影響警戒を
-  強い冬型の気圧配置と寒気の影響で、これから27日にかけて北日本から西日本の日本海側を中心に、広い範囲で大雪になる見込みです。日本海側では積雪が急増するおそれがあるほか、ふだんあまり雪が積もらない太平洋…
+- [12-26 23:48] 大雪 専門家「厚さ数センチの圧雪路面でスタックのおそれ」
+  積雪による立往生のメカニズムに詳しい専門家は、車などで踏み固められた圧雪路面は厚さわずか数センチでもくぼみがあれば車がスタックするおそれがあると指摘しています。その上で、今後、大雪が見込まれる地域では…
+  https://news.web.nhk/newsweb/na/nd-20261226de98299
+- [12-26 23:40] レスリング全日本選手権 清岡もえが女子53キロ級で3連覇
+  レスリングでロサンゼルスオリンピックの代表選考にもつながる全日本選手権は大会3日目、女子53キロ級はアジア大会で金メダルを獲得した清岡もえ選手がこの階級3連覇を果たしました。
+  https://news.web.nhk/newsweb/na/nd-20261226de98281
+- [12-26 23:28] 日本海側で大雪 あすにかけ積雪増える見込み 交通影響に警戒
+  冬型の気圧配置とこの冬一番の強い寒気が流れ込んでいる影響で、26日午後11時ころは新潟県から近畿にかけての日本海側などで雪が強く降っています。27日にかけて東日本と西日本の日本海側を中心に大雪となり太…
   https://news.web.nhk/newsweb/na/nd-20261226de97921
-- [12-26 05:08] きょうから年末年始の帰省ラッシュ 混雑の見通しは
-  年末年始をふるさとや行楽地で過ごす人たちの帰省ラッシュが、26日から始まる見通しです。交通各社は、混雑が予想される日にちや時間帯を避けるよう呼びかけています。
-  https://news.web.nhk/newsweb/na/nd-20261225de97894
-- [12-26 05:07] 来年度予算案決定 成長実現できるか実効性が焦点に
-  政府は25日、一般会計の総額が過去最大の151兆円余りとなる来年度予算案を決定しました。過去最高を見込む税収などに支えられ、新たな国債発行額は39兆円余りに抑えましたが、今後は安定した経済成長を実現で…
-  https://news.web.nhk/newsweb/na/nd-20261225de97903
-- [12-26 05:02] 防衛省 陸自事件受け 可能なものから再発防止対策を講じる方針
-  陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件を受けて、防衛省が特別防衛監察の最初の報告を公表し、小泉防衛大臣は組織の報告体制の見直しなどを指示しました。防衛省は、特別防衛監…
-  https://news.web.nhk/newsweb/na/nd-20261225de97912
-- [12-25 22:54] 小泉防衛相 “隊員死亡事案は直接報告を指示”【会見詳細】
-  陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件を受けて、小泉防衛大臣は、防衛省と自衛隊の双方の報告の姿勢に検証の余地があるなどとした防衛省の特別防衛監察の最初の報告の内容の一…
-  https://news.web.nhk/newsweb/na/nd-20261225de97397
-- [12-25 20:18] マイナポータル不正アクセス 約30万人分 情報漏えいか
-  古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、およそ9000人分のマイナンバーを含む、およそ30万人分の個人情報が漏えいした可能性があ…
-  https://news.web.nhk/newsweb/na/nd-20261225de97443
+- [12-26 23:22] 【交通影響】空の便204便欠航 北海道の鉄道 運休や大幅な遅れ
+  雪の影響で空の便の欠航が相次いでいるほか、中央道が一部区間で通行止めとなっています。また、大雪の影響でJR北海道の列車の運行に運休や大幅な遅れが出ています。
+  https://news.web.nhk/newsweb/na/nd-20261226de98176
+- [12-26 22:40] 【動画】大雪の見通し 注意点は 気象予報士が解説（26日21時）
+  ↑↑↑【今後の注意点などについて気象予報士の解説動画】↑↑↑ 冬型の気圧配置と、この冬一番の強い寒気が流れ込んでいる影響で、北海道から中国地方の日本海側を中心に大雪となっています。 27日にかけて日…
+  https://news.web.nhk/newsweb/na/nd-20261226de98285
+- [12-26 22:04] フィギュア全日本選手権 中井亜美が初優勝 女子シングル
+  フィギュアスケートの全日本選手権は大会2日目の26日、女子シングル後半のフリーが行われ、ことしのオリンピックで銅メダルを獲得した中井亜美選手がミスなくまとめ、2位に15点近い差をつけて初優勝を果たしま…
+  https://news.web.nhk/newsweb/na/nd-20261226de98272
+- [12-26 21:06] 新潟 湯沢町 側溝で男児死亡 横浜の3歳の園児と確認
+  26日午後、新潟県湯沢町の道路脇の側溝で男の子が意識不明の状態で倒れているのが見つかり、病院に運ばれましたが、その後、死亡が確認されました。警察によりますと、男の子は横浜市から幼稚園のキャンプで訪れて…
+  https://news.web.nhk/newsweb/na/nd-20261226de98240
 
 ## NHK 社会
-- [12-26 06:46] 【動画】Pickup NEWS（12月26日）
+- [12-26 23:59] スーパーで売られていた「ホテイウオ」水族館で人気者に 富山
+  富山県のスーパーで生きた状態で売られていた「ホテイウオ」という魚が、SNSの投稿をきっかけに注目されたことで、近くの水族館に引き取られることになり、その愛らしい姿が人気を集めています。
+  https://news.web.nhk/newsweb/na/nd-20261226de98310
+- [12-26 23:48] 大雪 専門家「厚さ数センチの圧雪路面でスタックのおそれ」
+  積雪による立往生のメカニズムに詳しい専門家は、車などで踏み固められた圧雪路面は厚さわずか数センチでもくぼみがあれば車がスタックするおそれがあると指摘しています。その上で、今後、大雪が見込まれる地域では…
+  https://news.web.nhk/newsweb/na/nd-20261226de98299
+- [12-26 21:06] 新潟 湯沢町 側溝で男児死亡 横浜の3歳の園児と確認
+  26日午後、新潟県湯沢町の道路脇の側溝で男の子が意識不明の状態で倒れているのが見つかり、病院に運ばれましたが、その後、死亡が確認されました。警察によりますと、男の子は横浜市から幼稚園のキャンプで訪れて…
+  https://news.web.nhk/newsweb/na/nd-20261226de98240
+- [12-26 20:52] 【動画】Pickup NEWS（12月26日）
   これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）
   https://news.web.nhk/newsweb/na/nd-20261225de97603
-- [12-26 05:08] きょうから年末年始の帰省ラッシュ 混雑の見通しは
-  年末年始をふるさとや行楽地で過ごす人たちの帰省ラッシュが、26日から始まる見通しです。交通各社は、混雑が予想される日にちや時間帯を避けるよう呼びかけています。
+- [12-26 20:41] 旅行会社に予約システム提供の会社 個人情報約235万件漏えいか
+  旅行会社向けに予約などのシステムを提供する「USAEL」は、不正アクセスを受けて旅行を予約した人などの個人情報およそ235万件が漏えいしたおそれがあると発表しました。
+  https://news.web.nhk/newsweb/na/nd-20261226de98257
+- [12-26 18:10] 能登半島地震 被災した介護施設の死亡率 地震直後2倍に
+  能登半島地震からまもなく3年となります。「災害関連死」では、介護施設で体調が悪化した事例が多く確認されていますが、専門家が被災した介護施設を調査したところ発災後に亡くなった人の割合が発災前と比べておよ…
+  https://news.web.nhk/newsweb/na/nd-20261226de98038
+- [12-26 17:58] シベリア抑留最後の引き揚げから70年 体験者や遺族がイベント
+  70年前の12月26日、旧ソ連などに抑留され、酷寒の地で強制労働を強いられたシベリア抑留の最後の引き揚げ船が帰還しました。 都内では、抑留体験者や遺族が参加してシベリア抑留の実態解明など今も残る課題に…
+  https://news.web.nhk/newsweb/na/nd-20261226de98196
+- [12-26 17:30] 「ドン・キホーテ」の商品 ポイント不正入手し詐取か 9人逮捕
+  ディスカウントストア大手「ドン・キホーテ」などで使えるポイントを不正に手に入れてあわせておよそ300万円分の商品をだまし取ったなどとして中国籍の男女9人が逮捕されました。 警視庁は、ポイントを店側の…
+  https://news.web.nhk/newsweb/na/nd-20261226de98130
+- [12-26 16:37] 帰省ラッシュ始まる 航空各社 国内線下りはきょうが混雑ピーク
+  年末年始をふるさとや行楽地で過ごす人たちの帰省ラッシュが26日から始まり、交通各社は、混雑が予想される日にちや時間帯を避けるよう呼びかけています。
   https://news.web.nhk/newsweb/na/nd-20261225de97894
+- [12-26 16:20] 富士山と米レーニア山 両国立公園が初の姉妹提携へ
+  日本とアメリカの2つの山、富士山とレーニア山がある国立公園どうしについて、両政府が姉妹公園として提携を結ぶ方向で調整していることがわかりました。 日本と海外の国立公園が提携を結ぶのは初めてで、自然の…
+  https://news.web.nhk/newsweb/na/nd-20261226de98026
+- [12-26 16:17] 幕別町で除雪車にはねられ83歳女性死亡 雪かき中か
+  26日早く、北海道の幕別町の町道で雪かきをしていたとみられる83歳の女性が大型の除雪車にはねられて死亡しました。
+  https://news.web.nhk/newsweb/na/nd-20261226de98062
+- [12-26 15:29] 脱線事故の京成電鉄押上線 3日ぶり 全線運転再開
+  京成電鉄押上線は、脱線事故の影響で運転を取りやめていましたが、復旧作業が終わり、26日午後3時ごろ、3日ぶりに全線で運転を再開しました。
+  https://news.web.nhk/newsweb/na/nd-20261226de98011
+- [12-26 12:10] 名古屋 同じ依頼人翌日にも取り引き指定３日連続で強盗計画か
+  名古屋市中心部の路上で腕時計買い取り販売会社の社員などが2日続けて襲われた連続強盗事件で、被害にあった2社は事前にSNSで買い取りの依頼を受けて呼び出されていましたが、同じ名前の人物が別の会社にも事件…
+  https://news.web.nhk/newsweb/na/nd-20261226de98042
 - [12-26 05:02] 防衛省 陸自事件受け 可能なものから再発防止対策を講じる方針
   陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件を受けて、防衛省が特別防衛監察の最初の報告を公表し、小泉防衛大臣は組織の報告体制の見直しなどを指示しました。防衛省は、特別防衛監…
   https://news.web.nhk/newsweb/na/nd-20261225de97912
 - [12-25 23:25] 港区の認可外施設で8月に乳児死亡 国が定めた調査を区が行わず
   東京 港区は区内の認可外保育施設でことし8月、乳児が死亡する事案があったと発表しました。警察による原因の捜査が行われている一方、この事案をきっかけに本来、認可外の施設に対して実施すべき国が定めた立ち入…
   https://news.web.nhk/newsweb/na/nd-20261225de97895
-- [12-25 23:08] 同一人物名義の運転免許証など提示 関連を捜査 名古屋
-  名古屋市中心部で時計の買い取り販売会社の男性が現金およそ1億2000万円を奪われた事件で、会社のSNSに買い取りを依頼した人物の名前が、前日に近くで起きた強盗事件で別の買い取り会社に示された依頼人の名…
-  https://news.web.nhk/newsweb/na/nd-20261225de97889
-- [12-25 23:06] 兵庫 姫路 学生向け就活イベントでサクラ 委託先が手配か
-  学生向けに兵庫県姫路市が開いた就職活動イベントの参加者の4割にあたる170人余りが、サクラとして動員されていたことが分かりました。委託先の会社が報酬を支払っていたということで、市は、会社に損害賠償を求…
-  https://news.web.nhk/newsweb/na/nd-20261225de97886
-- [12-25 22:54] 小泉防衛相 “隊員死亡事案は直接報告を指示”【会見詳細】
-  陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件を受けて、小泉防衛大臣は、防衛省と自衛隊の双方の報告の姿勢に検証の余地があるなどとした防衛省の特別防衛監察の最初の報告の内容の一…
-  https://news.web.nhk/newsweb/na/nd-20261225de97397
-- [12-25 22:52] 百条委員会 原口議員 金銭授受否定も“記憶にない”繰り返す
-  福岡県議会の海外活動で行われた公費の不正な支出や、正副議長ポストをめぐる金銭授受の問題を調べている「百条委員会」で、自民党県議団で強い影響力があったとされる原口剣生議員の証人尋問が行われました。原口議…
-  https://news.web.nhk/newsweb/na/nd-20261225de97893
-- [12-25 22:48] 刑事司法に関心を 若者に仕事の魅力伝えるセミナー
-  若い世代に司法の分野の仕事に関心を持ってもらおうと、弁護士や裁判官などが魅力を伝えるセミナーが都内で開かれました。
-  https://news.web.nhk/newsweb/na/nd-20261225de97890
-- [12-25 22:43] 公取委元幹部が在職中に求職活動や再就職あっせん 違反を認定
-  公正取引委員会の元事務総長などが、在職中に退職に向けた求職活動や職員の再就職のあっせんをしていたことがわかりました。天下りなどを監視する内閣府の第三者機関は、国家公務員法に違反するとして、公正取引委員…
-  https://news.web.nhk/newsweb/na/nd-20261225de97748
-- [12-25 22:20] こども性暴力防止法が施行 「日本版DBS」は稼働延期
-  子どもを性被害から守るための「こども性暴力防止法」が25日施行され、学校や保育所などに対し、被害を防ぐ取り組みが義務づけられます。一方、職員の性犯罪歴を確認する「日本版DBS」は、専用システムに問題が…
-  https://news.web.nhk/newsweb/na/nd-20261225de97243
-- [12-25 21:07] ノーベル賞受賞のそ※合さん 授賞式から帰国後初の記念講演
-  ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが25日、都内で、スウェーデンでの授賞式から帰国後初めてとなる記念講演に臨み、みずからの研究を振り返りながら実験…
-  https://news.web.nhk/newsweb/na/nd-20261225de97874
-- [12-25 20:41] 福島県立医科大学の元教授を収賄の罪で在宅起訴
-  福島県立医科大学の52歳の元教授が、都内の医療機器販売会社が取り扱う人工股関節を手術で使用する見返りに会社側から現金およそ1400万円を受け取ったとして、25日に収賄の罪で在宅起訴されました。
-  https://news.web.nhk/newsweb/na/nd-20261225de97604
-- [12-25 20:37] 麻生コンクリート工業の不正 親会社麻生セメントが中間報告書
-  麻生コンクリート工業が不正な生コンクリートを製造・出荷していた問題で、親会社の麻生セメントは、サイロに残ったセメントを処理するため、「種類の異なるセメントを混ぜても強度に問題はない」という現場の判断の…
-  https://news.web.nhk/newsweb/na/nd-20261225de97862
-- [12-25 20:31] 訓練で部下の頭蹴りけがさせた消防士長を懲戒免職 東京消防庁
-  東京消防庁は、訓練中に部下に暴行を加えけがをさせるなどしたとして30歳の職員を懲戒免職にするなど、あわせて4人を懲戒処分にしました。
-  https://news.web.nhk/newsweb/na/nd-20261225de97840
 
 ## NHK 政治
+- [12-26 10:59] 協会けんぽ 来年度の全国平均保険料率9.9％で据え置きへ
+  中小企業の従業員などが加入する「協会けんぽ」は、昨年度の決算が黒字となった一方、保険給付費の増加が見込まれる状況を踏まえ、来年度の全国平均の保険料率について、今年度と同じ9.9％に据え置くことを決めま…
+  https://news.web.nhk/newsweb/na/nd-20261226de98022
 - [12-26 05:33] 来年度予算案 与党“年度内成立目指す”野党“内容精査を”
   政府が25日、決定した来年度予算案について、与党側は、来年の通常国会で年度内の成立を目指す方針です。これに対し野党側は、規模が大きく内容を精査する必要があるなどとして、国会審議でただすことにしています…
   https://news.web.nhk/newsweb/na/nd-20261225de97911
@@ -107,11 +110,11 @@
 - [12-25 22:28] 高市首相 関文科相“政策実現に期待し任命 説明に努めている”
   政治資金パーティーをめぐる指摘が相次いでいる関文部科学大臣について、高市総理大臣は、政策実現に期待して任命したものだとした上で、真摯に説明に努めているという認識を示しました。
   https://news.web.nhk/newsweb/na/nd-20261225de97489
-- [12-25 22:19] 2027年度予算案 閣議決定 151兆円超 過去最大 物価高に政治は
-  弁当に国産牛肉。 25日に発表された東京23区の消費者物価指数は上昇しました。 物価高が続く状況に政治はどう対応するのか。 政府は来年度の予算案を閣議決定。 151兆円を超え、過去最大となりま…
-  https://news.web.nhk/newsweb/na/nd-20261225de97878
 
 ## NHK 経済
+- [12-26 20:41] 旅行会社に予約システム提供の会社 個人情報約235万件漏えいか
+  旅行会社向けに予約などのシステムを提供する「USAEL」は、不正アクセスを受けて旅行を予約した人などの個人情報およそ235万件が漏えいしたおそれがあると発表しました。
+  https://news.web.nhk/newsweb/na/nd-20261226de98257
 - [12-26 05:33] 来年度予算案 与党“年度内成立目指す”野党“内容精査を”
   政府が25日、決定した来年度予算案について、与党側は、来年の通常国会で年度内の成立を目指す方針です。これに対し野党側は、規模が大きく内容を精査する必要があるなどとして、国会審議でただすことにしています…
   https://news.web.nhk/newsweb/na/nd-20261225de97911
@@ -154,11 +157,17 @@
 - [12-25 19:06] 総務相 岩手の系列異なる民放2社統合“社会的役割を一層期待”
   岩手県にある日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビが、来年4月に持ち株会社を設立し経営統合することを決めたことなどについて、藤井総務大臣は25日の閣議のあとの会見で、「ローカル…
   https://news.web.nhk/newsweb/na/nd-20261225de97442
-- [12-25 18:45] コメ値下がりの1年 年明けから1600円余下落
-  全国のスーパーで12月20日までの1週間に販売されたコメの平均価格は、5キロあたり2727円でした。ことしのコメの販売価格は、過剰な在庫を背景に、去年の高値から一転して値下がりが続き、年明けからは16…
-  https://news.web.nhk/newsweb/na/nd-20261225de97523
 
 ## NHK 国際
+- [12-26 18:19] クリスマス停戦終了 キーウに再び弾道ミサイル攻撃 1人死亡
+  クリスマスにあわせたロシアとウクライナの一時的な停戦の期間が日本時間の26日朝終了し、1時間後にはウクライナの首都キーウが攻撃されて1人が死亡しました。
+  https://news.web.nhk/newsweb/na/nd-20261226de98037
+- [12-26 16:29] インド洋大津波22年 最大の被災地で祈り
+  日本人を含む22万人以上が犠牲になった2004年のインド洋大津波から26日で22年となり、最大の被災地となったインドネシアのアチェ州では祈りがささげられました。
+  https://news.web.nhk/newsweb/na/nd-20261226de98140
+- [12-26 16:20] 富士山と米レーニア山 両国立公園が初の姉妹提携へ
+  日本とアメリカの2つの山、富士山とレーニア山がある国立公園どうしについて、両政府が姉妹公園として提携を結ぶ方向で調整していることがわかりました。 日本と海外の国立公園が提携を結ぶのは初めてで、自然の…
+  https://news.web.nhk/newsweb/na/nd-20261226de98026
 - [12-26 06:36] フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”
   北欧フィンランドのストゥブ大統領は今週、フィンランドの領空に侵入し軍が撃墜した飛行物体がロシアの巡航ミサイルだった可能性が非常に高いと明らかにし、これを受けてNATO＝北大西洋条約機構は警戒する姿勢を…
   https://news.web.nhk/newsweb/na/nd-20261226de97945
@@ -186,24 +195,6 @@
 - [12-25 19:43] 北京 冬でも楽しみたい 中国伝統の「夏の音」
   中国 北京では、夏場に鳴くキリギリスの一種「グオグオ」を冬まで大切に育てて、鳴く音を楽しむ文化があります。 近年は、都市化とともに少しずつ姿を消しつつある伝統ですが、いまも守り続ける人たちも。 古…
   https://news.web.nhk/newsweb/na/nd-20261218de93957
-- [12-25 18:13] 【動画】トルコの郷土料理「ベイラン」 冬に大人気 その味は？
-  冬になると氷点下の冷え込みになることもあるトルコ南部のガジアンテプ 羊の肉とお米、とうがらしなどのスパイスを入れて強い火力で煮込むのが、郷土料理の「ベイラン」です 地元の人たちに大人気の「ベイラン…
-  https://news.web.nhk/newsweb/na/nd-20261214de91184
-- [12-25 16:28] 茂木外相 1月初旬に東南アジア3か国訪問を発表
-  茂木外務大臣は年明けからインドネシアやカンボジアなど東南アジア3か国を歴訪すると発表しました。12月に決定した新たな安全保障関連の3文書の内容などを説明し、具体的な協力を進めていく契機にしたいとしてい…
-  https://news.web.nhk/newsweb/na/nd-20261225de97573
-- [12-25 14:26] 【随時更新】ロシア ウクライナに軍事侵攻（12月25日の動き）
-  ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる25日（日本時間）の動きを…
-  https://news.web.nhk/newsweb/na/nd-20261111de74086
-- [12-25 12:45] イラク首相が来月訪日 9年ぶりの首脳会談へ
-  イラクのザイディ首相が来月日本を訪れ、高市総理大臣と首脳会談を行うことになりました。
-  https://news.web.nhk/newsweb/na/nd-20261225de97438
-- [12-25 11:28] “キリスト生誕地”でクリスマスのミサ ガザ地区の平和願う
-  イエス・キリストの生誕の地とされるパレスチナのベツレヘムでクリスマスのミサが行われ、集まった人からはイスラエル軍の攻撃が続くガザ地区の平和を願う声が聞かれました。
-  https://news.web.nhk/newsweb/na/nd-20261225de97313
-- [12-25 10:42] 米国防総省が新サイバー戦略 対中抑止や民間企業活用を重視
-  アメリカ国防総省は、新しいサイバー戦略を公表し、民間企業の能力を活用しながらアメリカ本土の防衛と中国の抑止に力を入れていくとしていて、IT企業などとの連携をさらに強めていく方針です。
-  https://news.web.nhk/newsweb/na/nd-20261225de97266
 
 ## NHK 科学・医療
 - [12-25 22:55] 高市首相 政府システムの次世代暗号技術移行で工程表を指示
@@ -238,6 +229,24 @@
   https://news.web.nhk/newsweb/na/nd-20261225de97260
 
 ## NHK スポーツ
+- [12-26 23:40] レスリング全日本選手権 清岡もえが女子53キロ級で3連覇
+  レスリングでロサンゼルスオリンピックの代表選考にもつながる全日本選手権は大会3日目、女子53キロ級はアジア大会で金メダルを獲得した清岡もえ選手がこの階級3連覇を果たしました。
+  https://news.web.nhk/newsweb/na/nd-20261226de98281
+- [12-26 22:04] フィギュア全日本選手権 中井亜美が初優勝 女子シングル
+  フィギュアスケートの全日本選手権は大会2日目の26日、女子シングル後半のフリーが行われ、ことしのオリンピックで銅メダルを獲得した中井亜美選手がミスなくまとめ、2位に15点近い差をつけて初優勝を果たしま…
+  https://news.web.nhk/newsweb/na/nd-20261226de98272
+- [12-26 19:00] 競馬 武豊騎手 JRA G1全制覇に挑むも3着 ホープフルステークス
+  競馬のG1レース「ホープフルステークス」は、5番人気のスタースポットが優勝し、武豊騎手が騎乗したオンユアマークスは3着でした。 武騎手は、JRA＝日本中央競馬会が実施する平地のすべてのG1レース制覇に…
+  https://news.web.nhk/newsweb/na/nd-20261226de98234
+- [12-26 18:53] サッカー セレッソ大阪 新監督に渡邉晋氏と発表
+  サッカーJ1、セレッソ大阪の新しい監督にベガルタ仙台などで指揮を執った経験がある渡邉晋氏が就任することになりました。
+  https://news.web.nhk/newsweb/na/nd-20261226de98064
+- [12-26 18:20] ラグビー リーグワン第3節 埼玉が開幕3連勝
+  ラグビー、リーグワンの1部にあたるディビジョン1は第3節の2試合が行われ、埼玉パナソニックワイルドナイツがトヨタヴェルブリッツに勝って開幕3連勝としました。
+  https://news.web.nhk/newsweb/na/nd-20261226de98201
+- [12-26 18:18] バドミントン全日本 2連覇目指す山口 初戦突破 新ルールで実施
+  バドミントンの日本一を決める全日本総合選手権は26日から本戦が始まり、女子シングルスでは、2連覇を目指す山口茜選手が初戦を突破しました。
+  https://news.web.nhk/newsweb/na/nd-20261226de98172
 - [12-26 00:50] 高市首相 大の里と面会“けが乗り越えファンの心つかんだ”
   高市総理大臣は、ことしの大相撲秋場所と九州場所で連続優勝を果たした横綱・大の里と面会し、けがを乗り越えた上での優勝は、多くの相撲ファンの心をつかんだと健闘をたたえました。
   https://news.web.nhk/newsweb/na/nd-20261225de97917
@@ -253,16 +262,13 @@
 - [12-25 20:59] 宮城県高野連 「殺」「死」など含む野球用語を使用せず指導へ
   野球用語の見直しを検討している宮城県高校野球連盟は25日、評議員会を開き、「殺す」や「死ぬ」といったことばを含んだ用語を使用せずに指導するという原案を承認しました。宮城県内の高校野球では今後、この原案…
   https://news.web.nhk/newsweb/na/nd-20261225de97861
-- [12-25 16:44] 日本ゴルフ協会 プロアマ選手約1万2400人個人情報流出
-  日本ゴルフ協会は、ホームページのサーバーが不正アクセスを受け、プロとアマチュア選手あわせておよそ1万2400人の個人情報が流出したと発表しました。 一部の選手については、賞金などを振り込むための口座…
-  https://news.web.nhk/newsweb/na/nd-20261225de97570
-- [12-25 12:32] “好きなスポーツ選手”大谷翔平選手が3回連続トップ
-  好きなスポーツ選手についての調査結果が発表され、大リーグ・ドジャースの大谷翔平選手が2022年の調査から3回連続で1位となりました。
-  https://news.web.nhk/newsweb/na/nd-20261225de97402
 
 ## NHK 文化・エンタメ
-- [12-26 05:08] きょうから年末年始の帰省ラッシュ 混雑の見通しは
-  年末年始をふるさとや行楽地で過ごす人たちの帰省ラッシュが、26日から始まる見通しです。交通各社は、混雑が予想される日にちや時間帯を避けるよう呼びかけています。
+- [12-26 23:59] スーパーで売られていた「ホテイウオ」水族館で人気者に 富山
+  富山県のスーパーで生きた状態で売られていた「ホテイウオ」という魚が、SNSの投稿をきっかけに注目されたことで、近くの水族館に引き取られることになり、その愛らしい姿が人気を集めています。
+  https://news.web.nhk/newsweb/na/nd-20261226de98310
+- [12-26 16:37] 帰省ラッシュ始まる 航空各社 国内線下りはきょうが混雑ピーク
+  年末年始をふるさとや行楽地で過ごす人たちの帰省ラッシュが26日から始まり、交通各社は、混雑が予想される日にちや時間帯を避けるよう呼びかけています。
   https://news.web.nhk/newsweb/na/nd-20261225de97894
 - [12-25 23:42] イケア 外部委託先へ不正アクセス 個人情報288万人分漏えいか
   家具や生活雑貨を扱うイケア・ジャパンは商品レビューの管理を委託している会社が不正アクセスを受け、会員の名前やメールアドレスなどおよそ288万人分の個人情報が漏えいした可能性があると発表しました。 会…
@@ -288,191 +294,149 @@
 - [12-25 19:21] 【専門家QA】後発地震注意情報 呼びかけ期間終了後の行動は？
   「北海道・三陸沖後発地震注意情報」の呼びかけ期間は25日午後10時までです。 呼びかけ期間が終わったあと、どのような行動が必要か。 北海道大学大学院の高橋浩晃教授に聞きました。
   https://news.web.nhk/newsweb/na/nd-20261225de97637
-- [12-25 17:21] 1月使用分の電気料金 大手10社すべてで値下がり
-  1月に使用する分の電気料金は、政府による補助の影響で、大手10社すべてで前の月より値下がりします。
-  https://news.web.nhk/newsweb/na/nd-20261225de97648
 
 ## 朝日新聞 ヘッドライン
-- [12-26 08:30] 宮崎県知事選27日投開票 経済成長や所得増で論戦 元現新3人争う
-  http://www.asahi.com/articles/ASVDT46FCVDTTIPE02DM.html?ref=rss
-- [12-26 08:00] 「世界の宝物」在来種の危機 大雨に飲まれた畑、越前そばの未来は
-  http://www.asahi.com/articles/ASVDN1HMCVDNPTIL005M.html?ref=rss
-- [12-26 07:36] フィンランドが飛行物体を迎撃、「ロシアのミサイルの可能性高い」
-  http://www.asahi.com/articles/ASVDT7GRSVDTUHBI001M.html?ref=rss
-- [12-26 07:00] 独身と思ったら既婚 個人間の精子提供に潜むリスク、弁護士に聞く
-  http://www.asahi.com/articles/ASVDS3HRTVDSUTFL020M.html?ref=rss
-- [12-26 07:00] 戸惑った日本語「よろしくお願いします」 外国出身力士の語学上達法
-  http://www.asahi.com/articles/ASVDR55DDVDRUTQP01HM.html?ref=rss
-- [12-26 07:00] 在日米軍駐留経費1.5倍に増額へ 米は3倍要求、決着の舞台裏は
-  http://www.asahi.com/articles/ASVDT24MGVDTUTFK01HM.html?ref=rss
-- [12-26 06:01] 「核実験をやられたら大変困る」 村山訪中後、的中した外務省の不安
-  http://www.asahi.com/articles/ASVDJ36V9VDJUTFK001M.html?ref=rss
-- [12-26 06:01] 治安重視の若者は高市内閣の支持率高い傾向 「不安」の最多は物価高
-  http://www.asahi.com/articles/ASVDS32F7VDSUTFK003M.html?ref=rss
-- [12-26 06:00] 久しぶりに帰省したら親の様子がおかしい… 注意したい5つの異変
-  http://www.asahi.com/articles/ASVDH2S8PVDHUTFL01XM.html?ref=rss
-- [12-26 06:00] 平泳ぎ世界記録の大橋信選手などに「感動大阪大賞」 府が26人選出
-  http://www.asahi.com/articles/ASVDT33CYVDTOXIE03TM.html?ref=rss
-- [12-26 06:00] 「積極財政」全開 税収頼みの151兆円予算、乏しかった健全化機運
-  http://www.asahi.com/articles/ASVDT4VQ6VDTULFA01DM.html?ref=rss
-- [12-26 06:00] 「素朴な友好感情に影」 村山首相訪中へ人権・台湾めぐる日中の攻防
-  http://www.asahi.com/articles/ASVDJ33ZGVDJUTFK007M.html?ref=rss
-- [12-26 00:31] 自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で
-  http://www.asahi.com/articles/ASVDS0HKDVDSUTIL015M.html?ref=rss
-- [12-26 00:25] 人工関節使う見返りに現金か 県立医大元教授、収賄罪で起訴
-  http://www.asahi.com/articles/ASVDS0G9CVDSUTIL01QM.html?ref=rss
-- [12-25 23:00] カリウム剤を過剰投与、70代女性患者が死亡 兵庫・姫路の県立病院
-  http://www.asahi.com/articles/ASVDT4G6QVDTPIHB001M.html?ref=rss
-- [12-25 23:00] 「女性はパトカー乗務の適性ない」と発言、元署長を訓戒 本人は否定
-  http://www.asahi.com/articles/ASVDT4H3XVDTPIHB00ZM.html?ref=rss
-- [12-25 23:00] 福島県警本部長「重く受け止め」 自殺した巡査長へのパワハラ問題
-  http://www.asahi.com/articles/ASVDT4FSMVDTUGTB00LM.html?ref=rss
-- [12-25 22:57] 三浦佳生、SPトップ 「いったんケーキを」自然体で苦手大阪克服へ
-  http://www.asahi.com/articles/ASVDT4HS2VDTUTQP02LM.html?ref=rss
-- [12-25 22:41] 時系列で追う私的「訓練」事件 防衛省・自衛隊の報告や説明の変化は
-  http://www.asahi.com/articles/ASVDK1SPKVDKUQIP05LM.html?ref=rss
-- [12-25 21:52] ラッコやアザラシに「クリスマスケーキ」をプレゼント 大阪・海遊館
-  http://www.asahi.com/articles/ASVDT44F9VDTPTIL01FM.html?ref=rss
+- [12-27 00:10] ウクライナ、クリスマス停戦が終了 直後に首都キーウにミサイル攻撃
+  http://www.asahi.com/articles/ASVDV35BLVDVUHBI014M.html?ref=rss
+- [12-26 21:45] ふたのある側溝で発見の3歳児が死亡 新潟で雪遊び中に行方不明
+  http://www.asahi.com/articles/ASVDV3GTCVDVUTIL00LM.html?ref=rss
+- [12-26 21:00] 自民県連が萱野氏と面会、国民民主は自主投票に 愛知県知事選
+  http://www.asahi.com/articles/ASVDV32L2VDVOIPE00GM.html?ref=rss
+- [12-26 20:46] 帰省ラッシュに影響も 空の欠航相次ぐ 北日本から西日本で大雪予報
+  http://www.asahi.com/articles/ASVDV1HWDVDVPTIL006M.html?ref=rss
+- [12-26 19:41] しょまりん「どうだった？」で積み重ねる経験値 収穫と反省の全日本
+  http://www.asahi.com/articles/ASVDV34HPVDVUTQP005M.html?ref=rss
+- [12-26 19:11] 蔵からダイナマイト？機動隊が調査、周囲の住民ら避難 山形・米沢市
+  http://www.asahi.com/articles/ASVDV3629VDVUGTB006M.html?ref=rss
+- [12-26 18:30] 世界最大級の「ねぼとけさん」、1年の汚れすっきり 福岡で御身拭い
+  http://www.asahi.com/articles/ASVDV2S22VDVTIPE001M.html?ref=rss
+- [12-26 18:02] ドンキでポイント買い、会員ランクが気になった 被害を止めた違和感
+  http://www.asahi.com/articles/ASVDV0F84VDVUTIL018M.html?ref=rss
+- [12-26 18:01] ドンキのポイント不正入手→酒など買ったか 「買い子」複数人を逮捕
+  http://www.asahi.com/articles/ASVDV0CNFVDVUTIL00SM.html?ref=rss
+- [12-26 17:55] 崎陽軒シウマイ弁当、ついに1200円超え 16年間で6割値上がり
+  http://www.asahi.com/articles/ASVDV2HNYVDVULOB018M.html?ref=rss
+- [12-26 17:45] 能登半島地震の広域避難者の会が初発足 「ちょっこし、来てみんけ」
+  http://www.asahi.com/articles/ASVDV2JSZVDVPTIL008M.html?ref=rss
+- [12-26 17:00] 村山氏の盧溝橋訪問、外務省の腐心 2年後に書き直した日中友好の書
+  http://www.asahi.com/articles/ASVDK0D26VDKUTFK002M.html?ref=rss
+- [12-26 17:00] 「中国の国力は対等以上」米国民の5割 自国への失望を反映？米調査
+  http://www.asahi.com/articles/ASVDT1CGVVDTUHBI005M.html?ref=rss
+- [12-26 16:09] 桜花学園に敗れた岐阜女子 下級生主体、突きつけられた「心」の差
+  http://www.asahi.com/articles/ASVDV21HTVDVPTQP008M.html?ref=rss
+- [12-26 16:00] 毛沢東生誕133年を中国当局が警戒 突然の連行や横断幕の撤去も
+  http://www.asahi.com/articles/ASVDV1TF0VDVUHBI005M.html?ref=rss
+- [12-26 15:55] 世田谷一家殺害事件から26年 「諦めない」解決願う、現場隣で集会
+  http://www.asahi.com/articles/ASVDV22RKVDVUTIL003M.html?ref=rss
+- [12-26 15:48] 高市首相への疑心も 地元自民が候補擁立また先送り 奈良県知事選
+  http://www.asahi.com/articles/ASVDT0V0XVDTOXIE02GM.html?ref=rss
+- [12-26 15:17] 脱線事故の京成線が全線で再開 復旧工事終え、27日から通常運行へ
+  http://www.asahi.com/articles/ASVDV0FFVVDVOXIE001M.html?ref=rss
+- [12-26 12:00] 【そもそも解説】子ども食堂とは？ 寄付だけで成り立つの？
+  http://www.asahi.com/articles/ASVDT30WYVDTULFA03FM.html?ref=rss
+- [12-26 11:00] 1杯6千円も体験代？ シンガポールに根付いたカクテル文化
+  http://www.asahi.com/articles/ASVDR1F7LVDRUHBI00KM.html?ref=rss
 
 ## ITmedia NEWS
-- [12-25 18:00] “期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証
-  米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触決済（タッチ決済）で不正利用できてしま…
-  https://www.itmedia.co.jp/news/article/2612/25/2000004421/
-- [12-25 16:24] 千葉・松戸市が総合案内用の「AI市長」実証へ 市役所庁舎移転に向け案内円滑化
-  千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の外国語に対応した対話形式で来庁者の質問に答える実証実験を行う。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004411/
-- [12-25 15:35] 「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も
-  デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復旧を目指す。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004415/
-- [12-25 14:07] 刑事手続きデジタル化の新システム 弁護士の利用開始を延期 最高裁が追加でサイバー対策
-  最高裁は24日、刑事手続きのデジタル化に向けて開発中の新システムの一部の機能について、利用開始時期を当初予定の令和9年3月から延期すると明らかにした。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004410/
-- [12-25 13:30] なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」
-  約441万件の個人情報が漏えいした、楽天証券への不正アクセス。なぜ本番用データをステージング環境に使ってしまったのか。攻撃者は、外から見えないはずの環境をどう見つけたのか。アイティメディアの動画メディア「TechLIVE」の人気セキュリティ番組『攻撃者の目』で、日本ハッカー協会代表理事の杉浦隆幸氏が語った。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004391/
-- [12-25 13:15] チューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象
-  漏えいしたのは、証券番号、氏名、生年月日、電話番号、住所、メールアドレス、顧客番号、募集人コード、募集人登録番号。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004408/
-- [12-25 12:49] セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」
-  漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004406/
-- [12-25 11:56] 「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可
-  iOS 26未満、iOS 18未満ではさらに制限が加わるため、アップデートを呼び掛けている。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004403/
-- [12-25 10:55] 老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表
-  「設備の老朽化と、今後も安定的にサービスを提供し続けることが困難なため」
-  https://www.itmedia.co.jp/news/article/2612/25/2000004401/
-- [12-25 10:38] Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者
-  Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004400/
-- [12-25 10:29] 「GMOイエラエ」上場承認 「ネットのセキュリティもGMO」の中核、連結から外し「独立性尊重」
-  GMOグループ各社への不正アクセスによるサービス停止や情報漏えいなどが相次ぐ中、荒波の上場となりそうだ。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004398/
-- [12-25 10:04] AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報
-  OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004393/
-- [12-25 09:35] オランダ裁判所、MetaのAIグラスの販売を禁止 プライバシー侵害とGDPR違反で
-  オランダのアムステルダム地方裁判所は、プライバシー侵害やGDPR違反を理由に、米MetaのAIグラスの販売禁止と法的根拠のないデータ処理停止を命じる仮処分を下した。通常の眼鏡と見分けにくい設計やLEDの視認性の低さが盗撮を容易にすると判断した。同社は控訴する方針だ。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004397/
-- [12-25 09:13] 不正取引被害の「お名前.com」FX用VPS終了 ユーザー領域内に不正プログラム、データ返却不能
-  不正アクセスにより利用者のFX口座で不正取引による損害が発生し、同社への補償申請は2943口座・約29億9800万円に上っていた。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004396/
-- [12-25 08:46] “ギガ売買”できる「メルカリモバイル」終了 わずか2年4カ月と短命に終わる
-  余ったデータ容量（ギガ）を、ユーザー同士でメルカリを通じて1GB単位で売買できる機能を武器に2025年3月に始めたが、わずか2年4カ月での終了となる。
-  https://www.itmedia.co.jp/news/article/2612/25/2000004395/
+- [12-26 16:22] 手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり
+  炎天下の草取りを減らしたい。そんな思いから仲間と自作した水田除草ロボット「ミズニゴール」が農林水産大臣賞を受賞した。市販ラジコンでの試作から、モーターの故障を経て自動走行型に至るまでを発案者に聞いた。
+  https://www.itmedia.co.jp/news/article/2612/24/2000004337/
+- [12-26 09:30] AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】
+  とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。
+  https://www.itmedia.co.jp/news/article/2612/26/2000004313/
 
 ## 東証・円相場 (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-26 07:38] [Yahoo!ファイナンス] クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）
-- [12-26 06:25] [Yahoo!ファイナンス] 任天堂(株)【7974】：株価・株式情報（夜間PTS含む）
-- [12-26 06:03] [ライブドアニュース] 日経225先物：26日夜間取引終値＝10円安、6万240円
-- [12-26 06:03] [ライブドアニュース] 日経225先物：26日夜間取引終値＝10円安、6万240円 (2026年12月26日掲載)
-- [12-26 05:59] [Yahoo!ファイナンス] NYダウの指数情報・推移
-- [12-26 05:42] [Yahoo!ファイナンス] (株)ＴＢＳホールディングス【9401】：株価・株式情報（夜間PTS含む）
-- [12-26 04:50] [LIMO | くらしとお金の経済メディア] キオクシアは小幅続落、アドバンテスト▲2.20％、レーザーテック▲1.90％など「半導体・AI関連株7選」25日の終値・騰落まとめ（12月25日）
-- [12-26 02:53] [Yahoo!ファイナンス] 純金上場信託(現物国内保管型)【1540】：株価・株式情報（夜間PTS含む）
-- [12-26 02:11] [Yahoo!ファイナンス] (NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）
-- [12-26 02:04] [Yahoo!ファイナンス] (NEXT FUNDS)日経225連動型上場投信【1321】：株価・株式情報（夜間PTS含む）
-- [12-26 01:55] [Yahoo!ファイナンス] VIX短期先物指数ETF【318A】：株価・株式情報（夜間PTS含む）
-- [12-26 00:51] [Yahoo!ファイナンス] (NEXT FUNDS)日経平均高配当株50指数連動型ETF【1489】：株価・株式情報（夜間PTS含む）
+- [12-26 23:43] [Yahoo!ファイナンス] 日経平均株価の指数情報・推移
+- [12-26 23:25] [Yahoo!ファイナンス] クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）
+- [12-26 23:15] [Yahoo!ファイナンス] 大黒屋ホールディングス(株)【6993】：株価・株式情報（夜間PTS含む）
+- [12-26 22:47] [Yahoo!ファイナンス] NYダウの指数情報・推移
+- [12-26 22:05] [Yahoo!ファイナンス] (株)松屋フーズホールディングス【9887】：株価・株式情報（夜間PTS含む）
+- [12-26 22:03] [Yahoo!ファイナンス] (NEXT FUNDS)日経平均高配当株50指数連動型ETF【1489】：株価・株式情報（夜間PTS含む）
+- [12-26 21:50] [Yahoo!ファイナンス] GX NASDAQ100・カバード・コール【2865】：株価・株式情報（夜間PTS含む）
+- [12-26 21:43] [Yahoo!ファイナンス] 純プラチナ上場信託(現物国内保管型)【1541】：株価・株式情報（夜間PTS含む）
+- [12-26 21:07] [Yahoo!ファイナンス] 純金上場信託(現物国内保管型)【1540】：株価・株式情報（夜間PTS含む）
+- [12-26 20:51] [Yahoo!ファイナンス] (NEXT FUNDS)TOPIX連動型上場投信【1306】：株価・株式情報（夜間PTS含む）
+- [12-26 20:48] [Yahoo!ファイナンス] 産業ファンド投資法人【3249】：株価・株式情報（夜間PTS含む）
+- [12-26 20:43] [Yahoo!ファイナンス] (株)日本Ｍ＆Ａセンターホールディングス【2127】：株価・株式情報（夜間PTS含む）
 
 ## AI・テクノロジー (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-26 08:30] [ニューズウィーク日本版] 【2027年経済予測】AI相場はすでに崩壊中か…日本が直面する「株高か、本格的な景気浮揚か」という究極の2択
-- [12-26 08:30] [Forbes JAPAN] AI同士で1日6万回超も承認申請、アンソロピックが明かした「お役所仕事」の肥大化
-- [12-26 08:17] [Yahoo!ニュース] パナソニックHD絶好調、なぜ？ 「家電は苦戦」「半導体は撤退」なのに……42年ぶり「過去最高益」予想のウラ側
-- [12-26 08:17] [동아일보] 「国家資格試験で８９０１人にＡＩ不正の疑い」 再発防止へ抜本対策を
-- [12-26 08:16] [동아일보] ＡＩアシスタント続々登場 通販・料理宅配アプリとの提携など市場争奪戦が激化
-- [12-26 08:15] [동아일보] 半導体規制を強める米国、レアアースを握る中国 危うい貿易休戦
-- [12-26 08:15] [Yahoo!ニュース] 経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？
-- [12-26 08:10] [Yahoo!ニュース] 消費者庁が「早期警戒情報」を公表 AIを活用した情報分析で浮かび上がった7つの投資勧誘の手口とは #エキスパートトピ
-- [12-26 08:06] [AFPBB News] 「先着順のクーポンを取って」韓国ネイバーのAI秘書を使ってみた…商品比較や販売者への問い合わせも代行
-- [12-26 08:06] [Yahoo!ニュース] キオクシア技師長「夢というか野望がある」 AI時代に描く、SSDの勝ち筋（ITmedia ビジネスオンライン）
+- [12-27 00:07] [スポーツナビ] 競馬 - 2026年2026フェアウェルステークス AI予想
+- [12-26 23:53] [Reuters] Bayer's CEO on AI: Empowering people, accelerating discovery
+- [12-26 23:46] [note] 孫正義が語る2040年、世界GDPの20%をAIとロボットが代替する？ 米中市場分断と日本企業の勝ち筋
+- [12-26 23:39] [Moomoo] 半導体セクターの反転シグナルを取引する – AMD プットオプション
+- [12-26 23:25] [BigGo ファイナンス] AI相場が揺らいだ2026年、AppleとBerkshireが「最良のヘッジ」として浮上した理由
+- [12-26 23:05] [BigGo ファイナンス] ビットコイン犯罪検知AI、公正な検証でスコアが急落＝研究
+- [12-26 22:18] [Moomoo] AVGO：AIの成長機会とバリュエーションリスクのバランス
+- [12-26 22:12] [マネースクエア] 「AIダイジェスト（β版）」の先行提供を開始いたしました
+- [12-26 22:00] [映画.com] 「Michael マイケル」、AIでセリフを差し替えていた
+- [12-26 21:35] [Yahoo!ニュース] 佐久間宣行氏がＡＩに恐怖「トイ・ストーリーと同じ道で俺たちを支配してくる」（東スポWEB）
 
 ## 大リーグ日本選手・大相撲・サッカー (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-26 08:19] [Yahoo!ニュース] 自分の色を消すのは「非常にもったいない」》大谷亮平（46）が「らしさをつくるアレコレ展」発表会で語った俳優としての“自分らしさ” 「ただの大谷やん」と言われた役も（NEWSポストセブン
-- [12-26 08:16] [Yahoo!ニュース] プロ野球の新人、2月からの契約で年俸1600万円なら手取りは約1083万円。給与1600万円の会社員より約85万円少ない理由
-- [12-26 08:15] [ライブドアニュース] 異業種で第二の人生も TBS「プロ野球戦力外通告」歴代出演者の現在地 (2026年12月26日掲載)
-- [12-26 08:03] [Yahoo!ニュース] ドッジの楽しさ、児童に伝授 鈴鹿、日本代表が出前授業 三重でスミセイアフタースクールプロジェクト（伊勢新聞）
-- [12-26 08:00] [ライブドアニュース] 大谷翔平の二刀流育成プロジェクト 日本ハムに「想像以上の障壁」があった (2026年12月26日掲載)
-- [12-26 08:00] [NEWSポストセブン] 《自分の色を消すのは「非常にもったいない」》大谷亮平（46）が「らしさをつくるアレコレ展」発表会で語った俳優としての“自分らしさ” 「ただの大谷やん」と言われた役も
-- [12-26 07:53] [LIMO | くらしとお金の経済メディア] プロ野球の新人が2月からの契約で年俸1600万円なら、税引き後の手取りは「約1083万円」。給与1600万円の会社員より約85万円少なくなる理由とは
-- [12-26 07:26] [Yahoo!ニュース] 沖縄水産が3回戦に進出する原動力となったU18日本代表のマクミラン｜高校バスケ ウインターカップ2026（J SPORTS）
-- [12-26 07:15] [ゲキサカ] 初代表でも充実の時間…U-19日本代表FW古屋歩夢(仙台)が追い求める理想FW像は“鈴木優磨”
-- [12-26 07:15] [ゲキサカ] U-21 Jで初ハットも慢心なし…U-19日本代表FW尾谷ディヴァインチネドゥ(FC東京)の覚悟はより強く
-- [12-26 07:15] [au Webポータル] 大谷翔平「50-50」のホームランボール“奪い合い訴訟”が決着へ 「強引に奪われた」「最初に掴んだ」と3人が所有権を主張 落札金“6億円”の行方は
-- [12-26 07:15] [ゲキサカ] PK戦で殊勲セーブ、クラセン決勝進出で参戦も…U-19日本代表GK渡邊麻舟(FC東京)は最高の26年締めへ
+- [12-27 00:12] [日刊スポーツ] アストンビラの日本代表GK鈴木彩艶、クリーンシートで勝利貢献 チームはリーグ13試合無敗
+- [12-27 00:00] [ABEMA TIMES] バレーボール男子日本代表・西田有志選手の妻・古賀紗理那さん、子どもとの2ショットを公開「大きくなりましたね」「オシャレなお子さん」
+- [12-26 23:54] [ｄメニューニュース] アストンビラの日本代表GK鈴木彩艶、クリーンシートで勝利貢献 チームはリーグ13試合無敗
+- [12-26 23:45] [日刊スポーツ] 日本代表のリーズ田中碧はリーグ戦で15試合連続先発 チームは鈴木彩艶のアストンビラに敗戦
+- [12-26 23:44] [Yahoo!ニュース] 中日は戦力外選手の新天地が続々と決定！「プロ野球戦力外通告」に出演する知野直人の去就はどうなる？
+- [12-26 23:38] [三遠ネオフェニックス] 【試合結果】12/26（土）りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 三河 81-82 三遠
+- [12-26 23:37] [Yahoo!ニュース] 日本代表のリーズ田中碧はリーグ戦で15試合連続先発 チームは鈴木彩艶のアストンビラに敗戦（日刊スポーツ）
+- [12-26 23:30] [ライブドアニュース] 大谷翔平の二刀流育成プロジェクト 日本ハムに「想像以上の障壁」があった (2026年12月26日掲載)
+- [12-26 23:24] [Yahoo!ニュース] 【バドミントン】世界ジュニア銀メダルの松本紗季が、日本代表選手にストレート勝利！ 山口茜、宮崎友花らは3回戦へ進出！＜全日本総合20262日目ダイジェスト／女子シングルス＞（バド×スピ！／バドミントン・マガジン）
+- [12-26 23:20] [TBSテレビ] プロ野球戦力外通告 [字] 〜野球を諦めきれない男たち〜
+- [12-26 22:24] [Yahoo!ニュース] 浜田雅功「他の選手誰も勝たれへんって(笑)」 プロ野球12球団の現役24人がトーク日本一を競う『ジャンクSPORTS』SPを放送
+- [12-26 22:24] [バドミントン スピリット] 【全日本総合2026】世界ジュニア銀メダルの松本紗季が、日本代表選手にストレート勝利！山口茜、宮崎友花らは3回戦へ進出！＜2日目ダイジェスト／女子シングルス＞
 
 ## 気象 (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-26 08:20] [京都新聞デジタル] 【速報】【大雪】滋賀県、きょう26日～大雪の恐れ 滋賀南部の平地も積雪の可能性、「重い雪」に注意
-- [12-26 08:16] [Yahoo!ニュース] 【大雪警報】兵庫県・豊岡市、養父市、宍粟市などに発表 08:10時点（TBS NEWS DIG Powered by JNN）
-- [12-26 08:16] [Yahoo!ニュース] 【大雪情報】関東甲信 関東南部の平地でも1センチ予想 山沿いや山地を中心に大雪か 関東北部の山地40センチ 関東北部の平地1センチ 関東南部の平地1センチ 甲信30センチ（〜27日午前6時・多い所）（気象庁26日午前5時55分発表）※1時間ごとの雪と雨のシミュレーション（
-- [12-26 08:15] [福井新聞社] 奈良県は26日昼過ぎから大雪おそれ…どれくらい降る？ 京奈和道は通行止めの可能性、名阪国道にも注意
-- [12-26 08:10] [福井新聞社] 大阪府は26日昼過ぎから大雪見込み、平地でも積雪おそれ 名神・新名神や名阪国道への影響は
-- [12-26 08:10] [京都新聞デジタル] 【速報】【大雪】大阪府、きょう26日昼過ぎから大雪の恐れ 北大阪・泉州・南河内で積雪の可能性
-- [12-26 08:05] [NHKニュース] 近畿地方 27日にかけ広範囲で大雪おそれ 交通影響に警戒を
-- [12-26 08:01] [TBS NEWS DIG] 【大雪情報】関東甲信 関東南部の平地でも1センチ予想 山沿いや山地を中心に大雪か 関東北部の山地40センチ 関東北部の平地1センチ 関東南部の平地1センチ 甲信30センチ（～27日午前6時・多い所）（気象庁26日午前5時55分発表）※1時間ごとの雪と雨のシミュレーション |
+- [12-27 00:04] [NHKニュース] 27日にかけ日本海側で大雪の見込み 交通影響に警戒 東海北陸
+- [12-26 23:48] [NHKニュース] 大雪 専門家「厚さ数センチの圧雪路面でスタックのおそれ」
+- [12-26 23:40] [NHKニュース] 中国地方山沿い中心に大雪 山陰は27日明け方にかけ警戒を
+- [12-26 23:33] [Yahoo!ニュース] 大雪 高速道路や空の便に影響（ABEMA TIMES）
+- [12-26 23:31] [読売新聞] 日本海側中心に大雪、路面凍結への警戒呼びかけ…２７日にかけて東日本でも降雪が強まる恐れ
+- [12-26 23:30] [Yahoo!ニュース] 日本海側中心に広い範囲で大雪続く 凍結など交通障害に警戒（日テレNEWS NNN）
+- [12-26 23:17] [読売新聞] 日本海側を中心に大雪、鳥取県大山町で６６センチの降雪…ＡＮＡとＪＡＬ計２００便以上欠航
+- [12-26 23:15] [テレ朝NEWS] 大雪 高速道路一部で通行止め 空の便にも影響 欠航相次ぐ
 
 ## AP World (English, via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-26 08:31] [AP News] New Zealand wins the toss and bowls against Australia in the 3rd cricket test at the MCG
-- [12-26 07:57] [AP News] Bucks terminate Gary Trent Jr.'s contract after NBA cap-circumvention probe
-- [12-26 07:42] [AP News] Latest news
-- [12-26 07:26] [AP News] SnoCountry Mountain Reports
-- [12-26 07:21] [AP News] Tatum scores 30 points to carry Celtics to 131-85 rout over Heat in a battle of East's top teams
-- [12-26 07:18] [AP News] Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten
-- [12-26 06:57] [AP News] Karl-Anthony Towns says he was surprised to get extension from Knicks after they had delayed talks
-- [12-26 06:54] [AP News] WATCH: How people around the world celebrated Christmas
-- [12-26 06:38] [AP News] Wembanyama uses another huge game on Christmas to make sure the Spurs finish the Knicks this time
-- [12-26 06:34] [AP News] NFL Scores, News & Stats | Latest Super Bowl News
-- [12-26 06:32] [AP News] Swift scores 2 TDs as the Bears beat the Packers 21-19 to clinch playoff spot
-- [12-26 06:31] [AP News] Mike Evans and Deebo Samuel are ruled out for the 49ers against the Chiefs
+- [12-27 00:10] [AP News] Today in Sports - Luka Doncic becomes 1st player to register a 60-21-10 triple-double in NBA history
+- [12-27 00:10] [AP News] Sports on TV for Sunday, Dec. 27
+- [12-27 00:08] [AP News] Weekend pause in violent storms as skies reload for early week impact on East and West coasts
+- [12-27 00:05] [AP News] Latest news
+- [12-27 00:03] [AP News] General news
+- [12-26 23:59] [AP News] 2 women killed in Saudi capital by debris from an intercepted missile
+- [12-26 23:50] [AP News] Israeli fire kills at least 4 people in Gaza, and other Mideast news
+- [12-26 23:50] [AP News] Fire in a Brazilian retirement home kills 14 people
+- [12-26 23:31] [AP News] Comical own-goal helps Aston Villa beat Leeds in Premier League
+- [12-26 23:16] [AP News] Russia hits Kyiv with missiles after Christmas truce ends, killing 1
+- [12-26 23:05] [AP News] England captain Joe Root has injury scare in second test against South Africa
+- [12-26 23:02] [AP News] Londoners spend Boxing Day on the River Thames, 1931
 
 ## The Japan Times (English)
-- [12-26 08:00] Step-by-step rural revival on Ibaraki’s new ‘Long Trail’
-  Opened in September, the 320-kilometer Hitachi-no-kuni Long Trail has been described as Japan's longest loop route for hikers.
-  https://www.japantimes.co.jp/life/2026/12/26/travel/mcelhinney-hitachi-no-kuni-long-trail-hiking-ibaraki-route-rural-life/
-- [12-25 18:21] Reporting problems followed GSDF officer’s death, investigation finds
-  The probe also said that Defense Minister Shinjiro Koizumi was not proactive enough in seeking out more information after hearing of the incident.
-  https://www.japantimes.co.jp/news/2026/12/25/japan/crime-legal/shinjiro-koizumi-defense-investigation/
-- [12-25 18:00] Go Oiwa prepares to take reigns of ascendant Japan with strong pedigree of success
-  Oiwa will also manage Japan at the upcoming 2028 Los Angeles Olympics.
-  https://www.japantimes.co.jp/sports/2026/12/25/soccer/go-oiwa-samurai-blue-manager/
-- [12-25 17:45] My Number data from 300,000 accounts possibly leaked in cyberattack
-  The government has suspended Mynaportal services following the breach with a goal of restoring digital services in the new year.
-  https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/
-- [12-25 17:42] Japan’s divided opposition set to splinter even further
-  Seven members left the Constitutional Democratic Party, the Democratic Reform Party and the small party Inochi no To Friday to join the Liberal Party.
-  https://www.japantimes.co.jp/news/2026/12/25/japan/politics/liberal-party-launch/
-- [12-25 16:33] Old books found new lives in 2026
-  Japanese literature boom as well as author deaths brought renewed interest in decades-old titles, in addition to new publications and ambitious manga projects.
-  https://www.japantimes.co.jp/culture/2026/12/25/books/japanese-books-2026/
-- [12-25 16:04] GMO abandons hacked Onamae.com desktop cloud service
-  The service, which catered to users conducting foreign exchange trades, had been suspended since October following a major cyberattack.
-  https://www.japantimes.co.jp/business/2026/12/25/companies/gmo-cloud-service-shutdown/
-- [12-25 15:26] Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation
-  The development raises the prospect of renewed trade tensions between the world's two biggest economies.
-  https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/
-- [12-25 15:12] Government group mulls hundreds of hours of education for those moving to Japan
-  Participation would be required in an effort to facilitate integration into Japanese society, the group said.
-  https://www.japantimes.co.jp/news/2026/12/25/japan/society/language-lifestyle-program/
-- [12-25 14:46] C.J. Stroud throws late touchdown pass to help Texans sink Eagles
-  Neither offense clicked in the midst of a major winter storm as the teams combined for 17 punts before Marvin Harrison Jr. made a touchdown reception with 46 seconds left.
-  https://www.japantimes.co.jp/sports/2026/12/25/more-sports/texans-beat-eagles-nfl/
+- [12-26 15:18] Average winter bonus at major Japanese firms hits record ¥1.04 million
+  The average bonus rose for the fifth straight year, reaching its highest level since comparable data began in 1981, according to a survey.
+  https://www.japantimes.co.jp/business/2026/12/26/companies/winter-bonus-major-japanese-firms-record/
+- [12-26 13:49] Japan to require developers to protect rare species
+  The Environment Ministry will submit a bill to revise the law on conserving endangered species to next year's ordinary parliamentary session.
+  https://www.japantimes.co.jp/news/2026/12/26/japan/japan-developers-protect-rare-species/
+- [12-26 13:43] South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel
+  South Korea and the U.S. have agreed to resume working-level talks on the submarine project after their leaders met earlier this month.
+  https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/
+- [12-26 12:57] North Korea’s Kim opens ski resort as daughter hits slopes
+  The country has been stepping up efforts to develop its tourist destinations as it seeks to secure new sources of revenue for its sanctions-hit economy.
+  https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/
+- [12-26 10:43] U.S. warship spotted off Cuba as fears of military strike mount
+  The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential U.S. strikes unsettling Cubans ahead of Christmas.
+  https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/
+- [12-26 10:36] The quest to achieve affordability in an age of shocks is a treacherous one
+  An important lesson from this era of shocks is that while central banks are focused on the inflation rate, most people are fixated on the price level.
+  https://www.japantimes.co.jp/commentary/2026/12/26/world/affordability-age-shocks/
+- [12-26 10:35] The sweeping optimism of ‘Africa rising’ is dangerous
+  The last thing Africans need is the belief that the continent's economic ascent is already a fait accompli.
+  https://www.japantimes.co.jp/commentary/2026/12/26/world/africa-rising-myth/
+- [12-26 09:34] States must act ‘right now’ to protect ICC from U.S. sanctions, top court official says
+  Court members must urgently establish a central, euro-based financing system to ensure it can fund war crimes and genocide work after U.S. sanctions.
+  https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/
+- [12-26 09:31] Finland reports new suspected Russian plane violation after protest over downed missile
+  The defense ministry said the plane was monitored over the Gulf of Finland near the southern city of Porvoo.
+  https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/
+- [12-26 09:28] Russian missiles target Kyiv after Christmas truce ends
+  The ceasefire, which started late Wednesday, had seen a marked drop-off in large-scale attacks, though each side had accused the other of violations.
+  https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/

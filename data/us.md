@@ -1,81 +1,98 @@
 # 데일리 미 미국판 자료 (The Daily Me, U.S.)
-모은 때: 2026-12-26 08:35 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-27 00:20 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 면: Top Stories(Nation·Politics) → Business & Money → World → Tech & AI → Science & Health → Sports → Arts & Entertainment
 
 ## AP (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-26 07:57] [AP News] Bucks terminate Gary Trent Jr.'s contract after NBA cap-circumvention probe
-- [12-26 07:42] [AP News] Latest news
-- [12-26 07:18] [AP News] Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten
-- [12-26 07:07] [AP News] Kansas City Chiefs
-- [12-26 07:00] [AP News] Chicago Bears
-- [12-26 06:54] [AP News] New York Knicks
-- [12-26 06:52] [AP News] Green Bay Packers
-- [12-26 06:42] [AP News] San Antonio Spurs
-- [12-26 06:34] [AP News] NFL Scores, News & Stats | Latest Super Bowl News
-- [12-26 06:32] [AP News] Swift scores 2 TDs as the Bears beat the Packers 21-19 to clinch playoff spot
-- [12-26 06:29] [AP News] Storms are still disrupting travel as the holidays provide no break from winter’s grasp
-- [12-26 06:11] [AP News] Pakistan
-- [12-26 06:00] [AP News] Dallas Cowboys
-- [12-26 06:00] [AP News] New York City
-- [12-26 05:41] [AP News] An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news
-- [12-26 05:20] [AP News] College football | Latest News & Updates
-- [12-26 05:13] [AP News] Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues
-- [12-26 05:12] [AP News] Visa executive working at FIFA World Cup says hotel won't pay for losing $100,000 in jewelry
-- [12-26 05:08] [AP News] Jacksonville Jaguars
-- [12-26 05:01] [AP News] Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch
-- [12-26 04:08] [AP News] Baltimore Ravens
-- [12-26 04:08] [AP News] Georgia
-- [12-26 03:40] [AP News] - AP News
+- [12-27 00:05] [AP News] Latest news
+- [12-27 00:03] [AP News] General news
+- [12-26 23:50] [AP News] Israeli fire kills at least 4 people in Gaza, and other Mideast news
+- [12-26 23:16] [AP News] Russia hits Kyiv with missiles after Christmas truce ends, killing 1
+- [12-26 22:56] [AP News] 20 women killed in second Nigeria stampede during Christmas food distribution
+- [12-26 22:39] [AP News] Bangladesh’s ousted leader Hasina to return home Monday as tensions rise
+- [12-26 22:01] [AP News] Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available
+- [12-26 22:00] [AP News] After the border: In recent immigration surge, AP data shows a dramatic shift of more women and kids
+- [12-26 21:51] [AP News] A South Sudan military helicopter crashes on Christmas Day, killing all 15 aboard
+- [12-26 21:48] [AP News] Central America
+- [12-26 21:41] [AP News] Chicago Bears
+- [12-26 21:40] [AP News] Deportes
+- [12-26 21:33] [AP News] Trump lawsuits
+- [12-26 21:13] [AP News] Massachusetts
+- [12-26 21:09] [AP News] Los Angeles Rams
+- [12-26 21:06] [AP News] - AP News
   AP News
-- [12-26 03:19] [AP News] A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead
-- [12-26 03:07] [AP News] - AP News
+- [12-26 21:05] [AP News] Wisconsin
+- [12-26 21:03] [AP News] Christmas
+- [12-26 21:01] [AP News] NFL Scores, News & Stats | Latest Super Bowl News
+- [12-26 20:58] [AP News] Rhode Island
+- [12-26 20:48] [AP News] In the cold dark after Christmas, runners will honor 38 Dakota men executed in 1862
+- [12-26 20:47] [AP News] Cricket
+- [12-26 20:45] [AP News] San Francisco 49ers
+- [12-26 20:44] [AP News] A Boko Haram raid kills 56 Chadian soldiers
+- [12-26 20:37] [AP News] Ukraine
+- [12-26 20:34] [AP News] Europe News | Breaking European News Today
+- [12-26 20:17] [AP News] Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village
+- [12-26 20:07] [AP News] Buffalo Bills
+- [12-26 20:06] [AP News] NBA Scores & Daily News | NBA Stats, Scores & News Today
+- [12-26 20:04] [AP News] Victor Wembanyama
+- [12-26 20:00] [AP News] Congress' outgoing budget scorekeeper expects US will solve fiscal impasse. It's just unclear when
+- [12-26 20:00] [AP News] NFL delivers Christmas Day drama with three tight games that reshape the playoff picture
+- [12-26 19:58] [AP News] Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response
+- [12-26 19:52] [AP News] San Antonio Spurs
+- [12-26 19:52] [AP News] New York Knicks
+- [12-26 19:52] [AP News] Jalen Brunson
+- [12-26 19:15] [AP News] South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved
+- [12-26 19:13] [AP News] Kansas City Chiefs
+- [12-26 18:46] [AP News] Iran war
+- [12-26 18:37] [AP News] - AP News
   AP News
-- [12-26 03:04] [AP News] - AP News
-  AP News
-- [12-26 02:08] [AP News] Arizona
-- [12-26 02:08] [AP News] Legal proceedings
-- [12-26 02:06] [AP News] Trump questions suspected Russian sabotage behind Serbia blasts
-- [12-26 02:05] [AP News] Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations
-- [12-26 01:58] [AP News] Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity in US politics
-- [12-26 01:52] [AP News] Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says
-- [12-26 01:44] [AP News] King Charles’s Christmas speech calls for compassion in an age of rapid tech advances
-- [12-26 01:26] [AP News] In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession
-- [12-26 01:13] [AP News] Chicago
-- [12-26 01:08] [AP News] Colorado
-- [12-26 01:01] [AP News] Japan defense minister admits communication failures as army death scandal widens
-- [12-26 00:42] [AP News] A year after wild OT playoff finish, Broncos’ Bo Nix and Bills’ Josh Allen hit their stride again
-- [12-26 00:29] [AP News] Virginia
-- [12-26 00:15] [AP News] Finnish president says downed object was likely a Russian cruise missile
 
 ## Reuters (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-26 08:11] [Reuters] New Zealand win toss, to field in third test v Australia
-- [12-26 06:46] [Reuters] US artist puts Mary in keffiyeh on Bethlehem barrier for Christmas
-- [12-26 06:40] [Reuters] Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation
-- [12-26 06:23] [Reuters] Crowd crush kills 19 in Nigeria after false report of Christmas food handout
-- [12-26 06:20] [Reuters] Sudan's military and rival RSF battle near Ethiopian border
-- [12-26 06:18] [Reuters] Pope Leo issues Christmas 'wake-up' call over AI and global wars
-- [12-26 05:56] [Reuters] Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation
-- [12-26 05:49] [Reuters] Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree
-- [12-26 05:32] [Reuters] Iran-backed Iraq militia says it attacked US base in Kuwait
-- [12-26 05:24] [Reuters] Alki Consolidated Income ETF (IINC.N) | Stock Price & Latest News
-- [12-26 05:18] [Reuters] Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say
-- [12-26 04:11] [Reuters] EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia
-- [12-26 03:15] [Reuters] Swimmers brave chilly waters in Barcelona's Christmas Day race
-- [12-26 02:15] [Reuters] US military says no major long-range attacks reported during Ukraine ceasefire
-- [12-26 01:35] [Reuters] Hackers stole payment data in cyber incident at Italy's Nexi, company blog says
-- [12-26 01:24] [Reuters] At least five workers killed in coal mine explosion in India's Meghalaya, local media reported
-- [12-26 00:55] [Reuters] Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks
-- [12-26 00:42] [Reuters] King Charles warns AI must not eclipse humanity in Christmas message
-- [12-25 23:45] [Reuters] Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence
-- [12-25 23:31] [Reuters] Why is Sheikh Hasina's planned return to Bangladesh contentious?
-- [12-25 23:29] [Reuters] EQT-backed AI services firm Straive files for IPO in India
-- [12-25 22:56] [Reuters] Pope Leo is so worried about AI it's even in his Christmas sermon
-- [12-25 22:41] [Reuters] Russian government says new equipment at oil plants will boost fuel supply
-- [12-25 22:13] [Reuters] South African sprinter Munyai dies aged 28
-- [12-25 22:07] [Reuters] Kogi Corp (5603.T) | Stock Price & Latest News
+- [12-27 00:02] [Reuters] Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it
+- [12-26 23:34] [Reuters] Russia attacks leave Kyiv apartments damaged after Christmas ceasefire
+- [12-26 23:13] [Reuters] Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says
+- [12-26 23:06] [Reuters] Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats
+- [12-26 22:51] [Reuters] Iraq militia warns residents near US embassy to move away, security tightened in Baghdad
+- [12-26 22:46] [Reuters] Chad President Deby says Boko Haram militants who killed 56 fled to Niger
+- [12-26 22:43] [Reuters] US fire truck maker struggles to clear backlog despite expansion
+- [12-26 22:41] [Reuters] Maldives reassures tourists over Christmas celebrations after ban drew criticism
+- [12-26 22:41] [Reuters] EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia
+- [12-26 22:34] [Reuters] Fire trucks have doubled in price and deliveries are years late
+- [12-26 22:31] [Reuters] Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation
+- [12-26 22:23] [Reuters] Christmas crowd crush kills at least 20 in northern Nigeria, governor says
+- [12-26 22:18] [Reuters] US warship spotted off Cuba as fears of military strike mount
+- [12-26 22:10] [Reuters] CCTV footage shows Christmas Day landslide in Indonesia
+- [12-26 21:52] [Reuters] South Africa captain Bavuma leads fightback against England
+- [12-26 21:13] [Reuters] Why is Sheikh Hasina's planned return to Bangladesh contentious?
+- [12-26 21:09] [Reuters] Italy's Nexi says card data relating to 42,000 transactions affected in hack
+- [12-26 21:08] [Reuters] 4685.JSD - | Stock Price & Latest News
+- [12-26 21:02] [Reuters] Russia attacks Kyiv after Christmas ceasefire, one person killed
+- [12-26 20:43] [Reuters] Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence
+- [12-26 20:41] [Reuters] Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks
+- [12-26 20:40] [Reuters] Ecuador landslides triggered by heavy rains kill 17
+- [12-26 20:37] [Reuters] At least five workers killed in coal mine explosion in India's Meghalaya, local media reported
+- [12-26 20:35] [Reuters] From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers
+- [12-26 20:28] [Reuters] Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage
 
 ## NPR — Top
+- [12-27 00:10] The stirring stories behind 12 of our favorite Global South photos from 2026
+  In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.
+  https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns
+- [12-26 22:00] Perspective: Another year, another chat with the man in the big red suit
+  Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?
+  https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit
+- [12-26 20:32] Boko Haram attack kills dozens of Chadian soldiers
+  Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.
+  https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers
+- [12-26 19:00] Ahead of 2028, Vance navigates the VP trap
+  It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.
+  https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap
+- [12-26 19:00] How one family went from auto shop owners to environmental campaigners
+  Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.
+  https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate
+- [12-26 18:09] Russia hits Kyiv with missiles after Christmas truce ends
+  Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.
+  https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends
 - [12-26 07:23] Faith leaders warn AI personhood would harm society
   Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. "Human identity and human destiny are at stake," they write in an open lette…
   https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence
@@ -88,31 +105,36 @@
 - [12-25 21:21] Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message
   Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting "the darkness and cold" suffered by children in Ukraine, Gaza and Sudan.
   https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message
-- [12-25 21:00] How AI companies can avoid paying their fair share
-  The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.
-  https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share
-- [12-25 19:56] Trump says he will sign a bill curbing China's access to advanced U.S. computing chips
-  President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.
-  https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips
-- [12-25 19:00] How 'love thy neighbor' became a political rallying cry
-  The message is known as Jesus' "greatest commandment," in which he tells Christians to "love your neighbor as yourself." In 2026, the idea of loving one's neighbor became intertwined with political m…
-  https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry
-- [12-25 18:47] Morning news brief
-  Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.
-  https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief
-- [12-25 18:47] Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes
-  Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique…
-  https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes
-- [12-25 18:46] Woman recalls how she became an organ donor for a child
-  This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.
-  https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child
 
 ## NPR — Politics
+- [12-26 21:38] Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028
+  https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028
+- [12-26 21:38] Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire
+  The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.).
+  https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire
+- [12-26 19:00] Ahead of 2028, Vance navigates the VP trap
+  It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.
+  https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap
 - [12-25 19:56] Trump says he will sign a bill curbing China's access to advanced U.S. computing chips
   President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.
   https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips
 
 ## PBS NewsHour
+- [12-26 08:57] Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow
+  According to the announcement on Thursday night, the downgrade in relations was effective immediately.
+  https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow
+- [12-26 08:40] West Bank Christians celebrate Christmas amid attacks on homes and churches
+  In Bethlehem, thousands of people gathered in Manger Square this week to celebrate the place where Christians believe Jesus was born. But for the small Christian community that lives on the West Bank…
+  https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches
+- [12-26 08:35] Brooks and Capehart on what to expect from Congress, Trump and AI in 2027
+  David Brooks of The Atlantic and Jonathan Capehart of MS NOW join William Brangham to discuss the week in politics, including what the 119th Congress accomplished, what to expect from the incoming De…
+  https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027
+- [12-26 08:25] Why "It's a Wonderful Life" still resonates after 80 years
+  The Christmas classic "It's a Wonderful Life" is celebrating its 80th anniversary this year. The iconic Frank Capra film was re-released in theaters this month and continues to reach new audiences. S…
+  https://www.pbs.org/newshour/show/why-its-a-wonderful-life-still-resonates-after-80-years
+- [12-26 08:20] How a Christmas tree sale connects firefighters with their community
+  As millions of Americans celebrate the holiday, we have a look at a Christmas tree sale with a mission. A Maryland firehouse connects the local community with its firefighters while also raising vita…
+  https://www.pbs.org/newshour/show/how-a-christmas-tree-sale-connects-firefighters-with-their-community
 - [12-26 08:00] News Wrap: Finland says object shot down in its airspace was likely a Russian missile
   In our news wrap Friday, Finland says a projectile shot down over its airspace earlier this week appears to have been a Russian cruise missile, days of flooding in the Democratic Republic of the Cong…
   https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile
@@ -143,258 +165,215 @@
 - [12-26 03:31] King Charles III's Christmas speech calls for compassion in age of rapid tech advances
   While he did not directly refer to artificial intelligence in his speech, Charles has made regulating AI one of his priority interests this year.
   https://www.pbs.org/newshour/world/king-charles-iiis-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-advances
-- [12-26 02:40] Pope Leo XIV's Christmas message decries suffering of children in Ukraine, Gaza and Sudan
-  The traditional message was less a list of geopolitical crises and more a reminder of where humanity is falling short.
-  https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan
-- [12-26 02:15] Khanna plans to pitch a 21st-century 'New Deal' as he eyes a White House bid
-  The California representative's proposals include taxing billionaire fortunes, boosting workers' organizing rights and more than tripling the minimum wage.
-  https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid
-- [12-26 02:12] Finnish president says it's 'highly likley' downed object was a Russian cruise missile
-  Finnish President Alexander Stubb identified the missile as a Kh-101, a weapon used in Russian attacks on Ukraine.
-  https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile
-- [12-26 01:45] Storms disrupt Christmas travel, forcing flight cancellations and leaving many without power
-  The storms stranded travelers, forcing flights canceled and thousands of motorists to navigate around flooded roads.
-  https://www.pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power
-- [12-26 01:41] At least 115 people killed in Congo during days of flooding in Kinshasa
-  The flooding caused by heavy rainfall began on Monday and continued throughout Thursday.
-  https://www.pbs.org/newshour/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa
 
 ## ABC News — Top
-- [12-26 06:23] Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention
-  Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba
-  https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507
-- [12-26 04:20] King Charles, William, Kate and kids step out for Christmas service
-  Prince William and Kate, the Princess of Wales, and their three children joined King Charles III for the royal family's Christmas church service Friday.
-  https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490
-- [12-26 01:11] Stampede at Christmas charity event in Nigeria leaves at least 19 dead
-  A stampede in southern Nigeria has killed at least 19 people
-  https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452
+- [12-26 22:47] Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires
+  Russia launched ballistic missiles and 73 drones at Ukraine overnight, killing at least two people and injuring 20 others, Ukrainian authorities said.
+  https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448
+- [12-26 21:10] Death toll in Congo's Ebola outbreak surpasses 7,000 people
+  Congo's Ebola outbreak has claimed over 7,000 lives
+  https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347
+- [12-26 13:23] US warship spotted headed for Cuba
+  The Pentagon said the U.S. is conducting "training events" in the area.
+  https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986
+- [12-26 02:32] WATCH: "Frozen" sculptures come to life in ice
+  Inside China's Harbin Ice and Snow World.
+  https://abcnews.com/video/139180814/
 - [12-26 01:03] WATCH: The stories that made us smile this holiday season
   ABC News' Danny New looks back at some of his favorite holiday stories from this season.
   https://abcnews.com/video/139178671/
 - [12-26 01:02] WATCH: Deck the screens: What to watch this Christmas weekend
   Chris Connelly provides recommendations for the best movies to get cozy with your loved ones this Christmas weekend.
   https://abcnews.com/video/139178858/
-- [12-25 10:43] WATCH: Miami Heat dancer collapses during performance
-  A scary and disturbing scene as a dancer with the Miami Heat collapses during a performance at half-time. Faith Abubey reports.
-  https://abcnews.com/video/139175933/
-- [12-25 09:20] WATCH: How to save holiday leftovers and make last-minute sides
-  Jamila Robinson, editor-in-chief of Bon Appétit and Epicurious, shares tips for keeping holiday leftovers fresh, last-minute side dishes and holiday etiquette.
-  https://abcnews.com/video/139173568/
-- [12-25 08:11] WATCH: Tips to keep pets safe from holiday hazards
-  Dr. Tina Wismer with the ASPCA Poison Control discusses what to know about keeping every member of the household safe this holiday season.
-  https://abcnews.com/video/139174399/
-- [12-25 06:29] Administration must restore names of ICE detainees that 'disappeared' from database
-  The government must restore the names of thousands of migrant detainees that advocates say have "disappeared" from a database of people in ICE detention, a judge ruled.
-  https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571
-- [12-25 06:08] Wildlife officials were left in the dark when Trump upended an endangered species law
-  Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced
-  https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612
-- [12-25 05:55] Judge says man arrested by ICE on airport jetway can't be detained again
-  The judge said Ricardo Larrondo Mendoza was unlawfully detained.
-  https://abcnews.com/Politics/judge-man-arrested-ice-airport-jetway-detained/story?id=139172574
-- [12-25 02:52] WATCH: Victory Challenge raises $7.6 million for pediatric cancer research
-  The Arthur M. Blank Family Foundation donates $600,000 to ESPN as the friendly fundraising competition with "GMA" continues.
-  https://abcnews.com/video/139167404/
-- [12-25 02:50] WATCH: NBA's 'Dunk the Halls' set for Christmas Day
-  The NBA is getting ready to spread Christmas cheer with its third annual "Dunk the Halls" broadcast on Christmas Day.
-  https://abcnews.com/video/139166480/
-- [12-25 02:50] Judge tosses lawsuit challenging Trump’s planned presidential library tower in Miami
-  A federal judge has turned away the latest attempt to block Donald Trump’s future presidential library in Miami, ruling that a group of local residents doesn’t have standing to sue over the planned 4…
-  https://abcnews.com/Politics/wireStory/judge-throws-lawsuit-challenging-donald-trumps-planned-presidential-139170429
-- [12-25 02:46] WATCH: National Geographic reveals top travel destinations for 2027
-  ABC News' Sam Champion highlights picks from National Geographic's annual "Best of the World" list, featuring scenic nature escapes to vibrant cities.
-  https://abcnews.com/video/139167266/
 
 ## CBS News — Latest
+- [12-26 22:24] Russia attacks Kyiv with missiles after ceasefire ends, mayor says
+  Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.
+  https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/
+- [12-26 22:00] Dad's holiday season disrupted after "relatively uncommon" diagnosis
+  Tyler Beck thought his physical was routine. Then his doctor said he had signs of multiple myeloma and needed more tests.
+  https://www.cbsnews.com/news/texas-multiple-myeloma-cancer-diagnosis-treatment/
+- [12-26 19:49] Boko Haram attack kills 56 Chadian soldiers, army says
+  The assault happened Thursday in the Lake Chad region when the armed group stormed a military patrol.
+  https://www.cbsnews.com/news/boko-haram-attack-chad/
+- [12-26 14:15] Ukrainian mother determined to keep holiday spirit despite war
+  "There is no light here," Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children.
+  https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/
+- [12-26 14:07] Winter storm leaves damage, floods and a "bumpy ride" for travelers
+  The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.
+  https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/
+- [12-26 10:04] Neighborhood brought together by child's wave celebrates Christmas
+  Last summer, Steve Hartman told the story of a North Carolina boy who brought his community together by waving and saying hi. This week, they celebrated Christmas. Hartman goes "On the Road" for an u…
+  https://www.cbsnews.com/video/neighborhood-brought-together-by-childs-wave-celebrates-christmas/
+- [12-26 09:58] Blockbusters help Hollywood to best box office year since 2019
+  Hollywood is enjoying a great Christmas. Since last weekend, two blockbuster films, "Avengers: Doomsday" and "Dune: Part Three," have brought in an astounding $600 million. Carter Evans reports on th…
+  https://www.cbsnews.com/video/blockbusters-help-hollywood-to-best-box-office-year-since-2019/
+- [12-26 09:53] "60 Minutes" reports on the human towers of Catalonia, Spain
+  This Sunday, "60 Minutes" reports on the soaring human towers of Catalonia, Spain, and the breakneck competition to create them.
+  https://www.cbsnews.com/video/60-minutes-reports-on-the-human-towers-of-catalonia-spain/
+- [12-26 09:51] Stolen semi-truck sends nearly two-dozen police vehicles on chase across Tennessee
+  A stolen big rig raced across multiple counties in Tennessee on Christmas Eve with nearly two dozen police vehicles in pursuit. Matt Gutman reports.
+  https://www.cbsnews.com/video/stolen-semi-truck-sends-nearly-two-dozen-police-vehicles-on-chase-across-tennessee/
+- [12-26 09:46] Holiday spending puts focus on all-time high U.S. credit card balances
+  Holiday shoppers spent at least 5% more this year over last year, according to Visa and Mastercard. That's with U.S. credit card balances already at an all-time high of nearly $1.3 trillion. Mark Str…
+  https://www.cbsnews.com/video/holiday-spending-puts-focus-on-all-time-high-us-credit-card-balances/
+- [12-26 09:40] Trump marks Christmas with holiday greetings and political grievances
+  In a 372 -word post, President Trump sent out warm holiday wishes while also venting political grievances and blasting criminals. Jonah Kaplan reports.
+  https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/
+- [12-26 09:38] Cross-country storm clears out, but Great Lakes and West Coast see new weather woes
+  Much of the East Coast is drying out after a cross-country storm brought Christmas Eve flooding from the Carolinas up the Northeast Corridor. Meanwhile, a new round of dangerous weather is hitting th…
+  https://www.cbsnews.com/video/cross-country-storm-clears-out-but-great-lakes-and-west-coast-see-new-weather-woes/
+- [12-26 09:34] How the world celebrated Christmas 2026
+  Imtiaz Tyab reports on how the world marked this year's Christmas holiday, from the Vatican to the Middle East and beyond.
+  https://www.cbsnews.com/video/how-the-world-celebrated-christmas-2026/
+- [12-26 08:30] 12/25: CBS Evening News
+  The world celebrates Christmas 2026; cross-country storm clears out, but Great Lakes and West Coast see new weather woes.
+  https://www.cbsnews.com/video/122526-cbs-evening-news/
 - [12-26 08:17] Trinidad and Tobago recalls its diplomats from Cuba
   Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow.
   https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/
-- [12-26 07:50] Winter storm leaves damage, floods and a "bumpy ride" for travelers
-  The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.
-  https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/
-- [12-26 07:35] Ukrainian mother determined to keep holiday spirit despite war
-  "There is no light here," Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children.
-  https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/
-- [12-26 07:33] Ukrainian mother determined to keep holiday spirit despite war
-  With Ukraine in its fourth year of war with Russia, one Ukrainian mother is trying to maintain holiday traditions at home in spite of the air raids.
-  https://www.cbsnews.com/video/ukrainian-mother-determined-to-keep-holiday-spirit-despite-war/
-- [12-26 07:26] Hilary Swank gives birth to her third child at age 52
-  The two-time Oscar-winning actress gave birth to twins in 2023 at the age of 48.
-  https://www.cbsnews.com/news/hilary-swank-gives-birth-third-child-age-52/
-- [12-26 04:51] Stampede at Christmas charity event in Nigeria kills at least 19
-  Another 12 people were reported injured at the event organized by a senator in Calabar, Nigeria.
-  https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/
-- [12-26 01:40] King Charles says tech must not eclipse humanity, compassion
-  It was King Charles' fifth holiday address since ascending to the throne after his mother, Queen Elizabeth II, died in September 2022.
-  https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/
-- [12-26 00:43] Chevy Chase recovering from "a small heart issue," wife says
-  Actor and comedian Chevy Chase is "on the mend" after "a small heart issue," his wife said in a health update posted on his Instagram account.
-  https://www.cbsnews.com/news/chevy-chase-recovering-heart-health/
-- [12-25 23:42] Secret Santa delivers nearly $10,000 in cash to strangers in Baltimore
-  An anonymous wealthy businessman took on the role of Secret Santa, bringing about $10,000 to give out in Baltimore. Steve Hartman goes on the road for this story.
-  https://www.cbsnews.com/video/secret-santa-delivers-nearly-10000-in-cash-to-strangers-in-baltimore/
-- [12-25 23:26] Giving bikes to kids in need
-  Texan John Carona recently set a new Guinness World Record, giving 1,000 bicycles away in an hour to children in need.
-  https://www.cbsnews.com/video/giving-bikes-to-kids-in-need/
-- [12-25 23:22] Adorable pygmy hippo born just days before Christmas at Virginia zoo
-  The Metro Richmond Zoo in Virginia welcomed a male pygmy hippo calf just days before Christmas.
-  https://www.cbsnews.com/video/adorable-pygmy-hippo-born-just-days-before-christmas-at-virginia-zoo/
-- [12-25 23:20] Pope Leo makes appeal for human dignity amid wars, rise in AI
-  He also emphasized the need to recognize human dignity and warned against prioritizing economic interests over human life.
-  https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/
-- [12-25 23:19] Pope delivers Christmas Mass, warns of AI's risk to humanity
-  Pope Leo celebrated Christmas at the Vatican, delivering a Mass that stressed that technology must put humanity first.
-  https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/
-- [12-25 23:08] Winter storm hinders travel with snow, rain, flooding
-  Thousands of flights were canceled or delayed on Christmas Eve amid a widespread winter storm system. Michael George and Tony Sadiku have more on the weather.
-  https://www.cbsnews.com/video/winter-storm-hinders-travel-with-snow-rain-flooding/
-- [12-25 22:58] Finnish president says downed object was likely a Russian missile
-  Finnish fighter jets on Wednesday shot down what officials have determined was "highly likely" a Russian cruise missile carrying explosives.
-  https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/
 
 ## NPR — Business
+- [12-26 09:01] Crashes on a Louisiana road have grown by 3,000% since Meta data center construction
+  Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.
+  https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction
 - [12-25 21:00] How AI companies can avoid paying their fair share
   The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.
   https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share
 
 ## CNBC — Top
-- [12-25 21:00] AI is accelerating cyberattacks. The playbook looks familiar
-  Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.
-  https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html
-- [12-25 11:26] Copper faces a $332 billion mining investment gap even as prices slide
-  Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.
-  https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html
-- [12-25 09:22] UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says
-  The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.
-  https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html
-- [12-25 07:35] Business is booming in the year-round Christmas town
-  Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.
-  https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html
+- [12-26 23:06] Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?
+  Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It "Decide This for Me!"
+  https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html
+- [12-26 22:52] Buffett's children remain in control at Berkshire... for now
+  The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.
+  https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html
+- [12-26 15:00] An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027
+  Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand
+  https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html
 
 ## CNBC — Economy/Finance
 (새 글 없음)
 
 ## Cost of living (mortgage rates, gas prices, inflation — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-26 07:50] [News On Japan] Tokyo Consumer Prices Rise at Fastest Pace in 18 Months
-- [12-26 06:45] [AOL.com] California gas prices smash Christmas Day records
-- [12-26 06:45] [New York Post] California gas prices smash Christmas Day records
-- [12-26 05:08] [KTAR News 92.3 FM] Arizona gas prices dip slightly for Christmas, but remain 44 cents higher than last year
-- [12-26 04:17] [NerdWallet] Today’s Refinance Mortgage Rates | Rates Chart
-- [12-26 04:00] [Maui Now] AAA Hawaiʻi: Holiday travelers face higher gas prices than last year
-- [12-26 03:48] [Cobb Courier] Georgia gas prices drop eight cents ahead of Christmas
-- [12-26 02:42] [MyNewsLA.com] Gas Prices Set Christmas Day Records in LA, Orange County
-- [12-26 02:08] [Small Business Trends] Gas Prices Jump for Holiday Travelers: Christmas Eve Average Hits $3.35
-- [12-26 01:07] [The Mortgage Reports] Mortgage Rates Rise to 7.21% in Freddie Mac Survey | Today, December 25, 2026
+- [12-26 23:57] [Energy News Beat] Christmas Gas Prices Are Up About 50 Cents a Gallon From Last Year, AAA Data Show
+- [12-26 23:00] [Local News Matters] California gas prices up 86 cents from last year
+- [12-26 22:52] [Decatur Radio] Illinois congressman defends ethanol mandate as GAO finds regional differences in gas prices
+- [12-26 22:31] [Norada Real Estate Investments] Today's Mortgage Rates, December 26: Purchase Rates Ease but Remain Well Above Last Week
+- [12-26 22:00] [edhat] Gas prices are falling. Why is airfare still so expensive?
+- [12-26 20:38] [Anadolu Ajansı] Spot market natural gas prices for Friday, Dec. 24
+- [12-26 20:31] [Norada Real Estate Investments] Mortgage Rates Today, December 26, 2026: 30-Year Refinance Rate Climbs Past Its December High
+- [12-26 19:44] [EnergyNow.com] Americans’ Relationship With Gas Prices Is Complicated
+- [12-26 19:33] [联合早报] Wars drive up oil and gas prices, adding S$883 billion to global energy bill this year
+- [12-26 18:27] [KSOM] Iowa Gas Prices Fall 10 Cents in Past Week
 
 ## BBC — World
-- [12-26 08:21] Russia launches missile attack on Kyiv after Christmas ceasefire expires
-  Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
-  https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss
-- [12-26 06:15] US storms leave thousands without power and travel disrupted on Christmas Day
-  The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
+- [12-27 00:19] Boko Haram kills 56 Chad soldiers near Niger border, army says
+  The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
+  https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss
+- [12-27 00:12] US storm continues to disrupt holiday travel
+  The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.
   https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss
+- [12-26 22:50] Finland accuses Russia of new airspace violation, days after shooting down suspected missile
+  Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
+  https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss
+- [12-26 22:05] Russia resumes strikes across Ukraine after ceasefire ends
+  One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
+  https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss
+- [12-26 21:10] At least 14 elderly people killed in retirement home fire in Brazil
+  A number of others were rescued from the facility in the southern Santa Catarina state, officials say.
+  https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss
+- [12-26 16:05] Al Jazeera network banned from operating in Pakistan
+  The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.
+  https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss
+- [12-26 14:10] Japan's defence minister admits failures over soldier's death
+  The case of a young soldier allegedly beaten to death during a training session has shocked Japan.
+  https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss
+- [12-26 12:50] Rescuers search for survivors after deadly Ecuador landslides
+  At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
+  https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss
+- [12-26 11:46] Cockroaches, memes and cricket: What got India talking in 2026
+  Here are some of the memes, personalities and moments that defined the Indian internet this year.
+  https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss
+- [12-26 09:02] Love Is Blind South Africa fuels debate over paying bride prices
+  While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.
+  https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss
+- [12-26 06:01] Bruce Willis' wife calls for US dementia registry
+  Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
+  https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss
 - [12-26 04:26] South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
   Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
   https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss
+- [12-26 02:42] Harry Potter fans and critics give their verdicts on new TV show
+  After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
+  https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss
 - [12-26 01:09] Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
   The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
   https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss
 - [12-25 23:55] Why are tensions high between the US and Cuba right now?
   A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
   https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss
-- [12-25 23:01] China warns of global economic chaos over US chip law
-  Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
-  https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss
-- [12-25 09:22] As Bangladesh's ousted leader says she'll return any minute, people fear violence
-  Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.
-  https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss
-- [12-25 09:09] The Nairobi roundabout home to 50 churches
-  The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.
-  https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss
-- [12-25 09:02] Why the world's seemingly unshakeable powers may be more fragile than they look
-  Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.
-  https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss
-- [12-25 08:45] Australian mainland set for first white Christmas in 20 years
-  Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
-  https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss
-- [12-25 08:14] DR Congo floods kill at least 115 in Kinshasa
-  Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.
-  https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss
-- [12-25 07:55] Where's Santa? Trump answers kids' calls to Norad tracker
-  The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
-  https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss
-- [12-25 05:54] Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station
-  Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
-  https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss
-- [12-25 04:53] 'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians
-  A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.
-  https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss
-- [12-25 04:30] Why talk of US military action against Cuba is growing
-  BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.
-  https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss
 
 ## Al Jazeera
-- [12-26 08:08] Brazil swelters on Christmas Day as Rio hits its highest heat alert
-  Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.
-  https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss
-- [12-26 07:13] Iran threatens US AI infrastructure if war resumes. What is at stake?
-  Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.
-  https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss
-- [12-26 06:58] Analyst criticises closure of Al Jazeera in Pakistan
-  https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss
-- [12-26 05:56] UK homeless remain on streets despite PM’s festive pledge
-  People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.
-  https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss
-- [12-26 05:51] Christmas gifts bring cheer to children with Ebola in DR Congo
-  Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.
-  https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss
-- [12-26 05:18] Ukrainians fear renewed attacks as Christmas ceasefire ends
-  Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.
-  https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss
-- [12-26 05:12] As Trump again threatens Iran, what are the war’s prospects in 2027?
-  A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.
-  https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss
-- [12-26 04:45] Pakistan shuts Al Jazeera bureau in Islamabad
-  CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.
-  https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss
-- [12-26 04:15] Israeli strikes leave widespread destruction across Gaza
-  https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss
-- [12-26 04:12] Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration
-  US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.
-  https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss
-- [12-26 03:45] Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base
-  https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss
-- [12-26 03:23] Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau
-  Authorities had previously tightened controls for international media outlets.
-  https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss
+- [12-27 00:05] Jerusalem Daily: Israeli officer tells class to shoot Palestinian children
+  An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.
+  https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss
+- [12-27 00:04] South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya
+  A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year'.
+  https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss
+- [12-26 23:30] Kim Jong Un opens new ski resort aimed at boosting North Korea tourism
+  North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.
+  https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss
+- [12-26 22:42] South African fitness influencer Sbahle Mpisane found stabbed to death
+  https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss
+- [12-26 22:13] Israeli attacks on Gaza kill at least four Palestinians, wound girl
+  The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.
+  https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss
+- [12-26 22:00] What to expect as Serbia heads to key presidential election?
+  A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.
+  https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss
+- [12-26 21:38] Iraq tightens security across Baghdad as Iran-backed fighters issue threats
+  Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.
+  https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss
+- [12-26 21:17] As the US threatens Cuba, what are the possible scenarios?
+  Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.
+  https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss
+- [12-26 20:50] PSL’s overseas spending spree driven by market reality, says Sultans owner
+  There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.
+  https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss
+- [12-26 20:35] Ebola death toll surpasses 7,000 in DR Congo
+  Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.
+  https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss
+- [12-26 20:30] India’s women Gen Z protesters fighting for change
+  As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.
+  https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss
+- [12-26 19:31] ‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival
+  Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.
+  https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss
 
 ## Just Security
 (새 글 없음)
 
 ## The Verge
-- [12-25 22:19] Jensen Huang and the dark side of the founder myth
+- [12-26 11:00] Jensen Huang and the dark side of the founder myth
   It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wante…
   https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
-- [12-25 06:52] I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good
-  I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, i…
-  https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
 
 ## Ars Technica
 - [12-25 20:00] My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to
   This holiday season, give the gift of repairability.
   https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/
-- [12-25 03:44] Celebrate nature's wild and wacky creatures with Animal Oddballs
-  Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs
-  https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/
 
 ## TechCrunch
+- [12-27 00:00] The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield
+  Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.
+  https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/
+- [12-26 08:45] A look back at the European unicorns of 2026
+  57 new unicorns were born out of Europe in 2026 — more than one a week.
+  https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/
 - [12-26 08:25] 2026 was the year AI pace-quitting became a thing
   Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence…
   https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
-- [12-25 07:32] In defense of OpenAI’s anti-capitalist poet AI agents
-  These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
-  https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
 
 ## ScienceDaily — Science
 - [12-26 00:33] 16,000 whales have found an unexpected feeding paradise in the Arctic
@@ -406,15 +385,6 @@
 - [12-25 02:40] UNESCO warns that a Mediterranean tsunami is inevitable
   UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With s…
   https://www.sciencedaily.com/releases/2026/12/261221073211.htm
-- [12-24 20:11] Just 5 minutes with AI changed nearly 1 in 3 people’s minds
-  A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speakin…
-  https://www.sciencedaily.com/releases/2026/12/261223070758.htm
-- [12-24 19:24] Scientists discover a surprisingly human trait in baboons
-  Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentiall…
-  https://www.sciencedaily.com/releases/2026/12/261222065115.htm
-- [12-24 14:33] Stanford scientists discover a surprising way to reverse memory loss through the gut
-  Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably revers…
-  https://www.sciencedaily.com/releases/2026/12/261218221310.htm
 
 ## ScienceDaily — Health
 - [12-25 21:33] Scientists find a surprisingly effective way to reduce irregular heartbeats
@@ -426,20 +396,11 @@
 - [12-25 12:27] A common dietary fat may be fueling chronic itching
   A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, set…
   https://www.sciencedaily.com/releases/2026/12/261214215235.htm
-- [12-24 23:22] Eating more fiber helps lower blood pressure, and we may finally know why
-  Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpect…
-  https://www.sciencedaily.com/releases/2026/12/261220024136.htm
-- [12-24 20:11] Just 5 minutes with AI changed nearly 1 in 3 people’s minds
-  A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speakin…
-  https://www.sciencedaily.com/releases/2026/12/261223070758.htm
-- [12-24 19:24] Scientists discover a surprisingly human trait in baboons
-  Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentiall…
-  https://www.sciencedaily.com/releases/2026/12/261222065115.htm
-- [12-24 14:33] Stanford scientists discover a surprising way to reverse memory loss through the gut
-  Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably revers…
-  https://www.sciencedaily.com/releases/2026/12/261218221310.htm
 
 ## NASA
+- [12-26 14:05] APOD: 2026 December 26 – Starry Night by Jean-François Millet
+  APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a differe…
+  https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/
 - [12-25 14:05] APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel
   APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a differe…
   https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/
@@ -452,112 +413,106 @@
 - [12-24 07:42] Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars
   Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we p…
   https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/
-- [12-24 02:00] NASA’s MoonFall Lunar Drones Taking Shape at JPL
-  Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward…
-  https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/
 
 ## NPR — Science
+- [12-26 09:18] Sound may someday be an aspect of ice skating judging
+  Figure skating is known for its grace, athleticism, and — evidently — its acoustics. New work suggests the sounds of the sport might one day help inform how it's judged.
+  https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging
 - [12-26 02:33] Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult
   New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.
   https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult
-- [12-25 06:58] A new dinosaur discovery adds a piece to the evolutionary puzzle
-  Researchers at Johns Hopkins University have found a new dinosaur that sheds new light on the link between the prehistoric creatures and birds.
-  https://www.npr.org/2026/12/24/nx-s1-6083885/a-new-dinosaur-discovery-adds-a-piece-to-the-evolutionary-puzzle
 
 ## NPR — Health
+- [12-27 00:10] The stirring stories behind 12 of our favorite Global South photos from 2026
+  In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.
+  https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns
 - [12-25 18:46] Cases of flu, COVID and RSV are rising. What you need to know
   It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating.
   https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know
 
 ## CBS Sports — Top
-- [12-26 07:58] Fantasy football rankings Week 16: Dave Richard's start/sit calls give Rhamondre Stevenson a green light
-  Rhamondre Stevenson draws a favorable matchup, while Anthony Richardson and Breece Hall are risky semifinal options
-  https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-2026-week-16-dave-richards-tough-startsit-calls/
-- [12-26 07:57] Fantasy football Week 16 PPR Cheat Sheet: Sean Tucker edges Jonathan Taylor as Chuba Hubbard earns elite marks
-  Chuba Hubbard earns an elite confidence score, while Matthew Stafford and Jayden Daniels are difficult to trust in Week 16
-  https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-16-ppr-cheat-sheet/
-- [12-26 07:47] Use DraftKings promo code to get $150 bonus bets for Rams vs. Seahawks, NFL Christmas Day
-  DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Christmas Day
-  https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-for-rams-seahawks-nfl-christmas-day/
-- [12-26 07:29] Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets
-  Borgata Sportsbook promo code for new users: CBS100 to bet $20, get $100 instantly in bonus bets
-  https://www.cbssports.com/betting/news/borgata-promo-code/
-- [12-26 07:26] Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report
-  Trent Jr.'s tenure with the Bucks ends after massive penalties for cap circumvention and he will now reportedly return to Portland
-  https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/
-- [12-26 07:16] NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push
-  After some Christmas Eve and Christmas Day action, teams are gearing up for another full weekend of NFL action.
-  https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/
-- [12-26 07:04] Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat
-  We have a packed five-game schedule on Friday and we've got it all covered
+- [12-27 00:08] Virginia vs. Northwestern odds, prediction, time: 2026 Pinstripe Bowl picks from proven model
+  SportsLine's model has locked in best bets for the Pinstripe Bowl 2026 on Saturday between the Virginia Cavaliers and Northwestern Wildcats at Yankee Stadium
+  https://www.cbssports.com/betting/news/virginia-northwestern-odds-prediction-time-2026-pinstripe-bowl-picks-best-bets/
+- [12-27 00:07] Use FanDuel promo code to get $150 in bonus bets on Bengals vs. Colts, Commanders vs. Vikings, NFL Week 16
+  Sign up to wager on NFL Week 16 and more with the latest FanDuel promo code to get your bonus bets
+  https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-in-bonus-bets-bengals-colts-commanders-vikings-nfl-week-16/
+- [12-27 00:05] NFL Week 16 last-minute picks, predictions, best bets: Chiefs continue to tumble, Browns pick up key victory
+  Need some last-minute advice on how to bet the Week 16 slate? Allow us to be of assistance
+  https://www.cbssports.com/nfl/news/nfl-week-16-last-minute-picks-predictions-best-bets/
+- [12-27 00:01] Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for December 26
+  Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet
+  https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-december-26/
+- [12-26 23:49] Fantasy football rankings, projections, lineup advice, sleeper picks for Week 16 from proven model
+  SportsLine's model reveals its Week 16 Fantasy football projections, PPR rankings, start-sit advice for sites like CBS Sports, ESPN and Yahoo
+  https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-playoff-lineup-picks-sleepers-start-sit-advice-week-16-2026/
+- [12-26 23:42] Cowboys' game plan vs. Jaguars compromised? Brian Schottenheimer explains what really happened
+  Dallas hopes to snap a three-game losing streak against the Jacksonville Jaguars on Sunday night
+  https://www.cbssports.com/nfl/news/cowboys-game-plan-vs-jaguars-compromised-brian-schottenheimer-explains-what-happened/
+- [12-26 23:31] WATCH: Leeds hand Aston Villa late Christmas present with shocking own goal
+  Leeds midfielder Ilia Gruev sent the ball into the back of his own net to give Villa a two-goal advantage
+  https://www.cbssports.com/soccer/news/watch-leeds-hand-aston-villa-own-goal-ilia-gruev/
+- [12-26 23:24] Week 16 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 30-1
+  After 10,000 simulations, SportsLine's model reveals its top Week 16 NFL parlay
+  https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-best-bets-today-for-week-16-2026/
+- [12-26 23:18] Use DraftKings promo code to get $150 bonus bets for Bengals-Colts, Commanders-Vikings, NFL, college football
+  DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football bowl, NFL betting on Saturday
+  https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-for-bengals-colts-commanders-vikings-nfl-college-football/
+- [12-26 23:15] Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bengals-Colts, Commanders-Vikings, NFL Saturday
+  Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football bowls, NFL betting on Saturday
+  https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bengals-colts-commanders-vikings-nfl-saturday/
+- [12-26 23:14] Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double
+  We had a packed five-game schedule on Christmas Day and we covered it all
   https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/
-- [12-26 06:30] Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps
-  Find the best Arkansas sports betting apps in December 2026, and all you need to know about Arkansas sports betting.
-  https://www.cbssports.com/betting/news/arkansas/
-- [12-26 05:27] 76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus
-  Here's how users can make NBA predictions for 76ers vs. Lakers on Christmas Day
-  https://www.cbssports.com/prediction/news/76ers-lakers-picks-odds-prediction-nba-christmas-day-use-kalshi-promo-code-cbssports-for-55-bonus/
-- [12-26 05:25] Week 16 Fantasy football sleepers: Elic Ayomanor and Xavier Restrepo could turn injury woes into playoff wins
-  Elic Ayomanor and Xavier Restrepo stand to benefit from Carnell Tate's absence, while Braelon Allen offers RB2 upside
-  https://www.cbssports.com/fantasy/football/news/week-16-2026-fantasy-football-sleepers/
-- [12-26 05:20] Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bills-Broncos, Rams-Seahawks, NFL Christmas Day
-  Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Christmas Day
-  https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bills-broncos-rams-seahawks-nfl-christmas-day/
-- [12-26 05:18] Bills vs. Broncos picks, odds, prediction, time: Betting preview, best bets for NFL Christmas Day, Week 16
-  Here's everything bettors need to know for a big AFC Bills vs. Broncos battle on Christmas Day in NFL Week 16
-  https://www.cbssports.com/betting/news/bills-broncos-picks-odds-prediction-time-betting-preview-best-bets-nfl-christmas-day-week-16/
+- [12-26 23:10] Week 16 NFL odds, picks, predictions: Computer model backs Browns and Buccaneers
+  SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today
+  https://www.cbssports.com/betting/news/nfl-odds-picks-spreads-lines-predictions-best-bets-today-for-week-16-2026/
 
 ## CBS Sports — NFL
-- [12-26 08:13] Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle
-  Chicago is reportedly worried about Monangai's MCL but believe his ACL is intact.
-  https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle/
-- [12-26 08:10] Rams vs. Seahawks odds, NFL Christmas Day predictions: Use Polymarket promo code CBSSPORTS for up to $70 bonus
-  Use the latest Polymarket promo code to make predictions for Rams vs. Seahawks on Christmas Day in NFL Week 16
-  https://www.cbssports.com/prediction/news/rams-vs-seahawks-odds-nfl-christmas-day-predictions-use-polymarket-promo-code-cbssports-up-to-70-bonus/
-- [12-26 07:47] Use DraftKings promo code to get $150 bonus bets for Rams vs. Seahawks, NFL Christmas Day
-  DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Christmas Day
-  https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-for-rams-seahawks-nfl-christmas-day/
-- [12-26 07:16] NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push
-  After some Christmas Eve and Christmas Day action, teams are gearing up for another full weekend of NFL action.
-  https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/
-- [12-26 05:20] Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bills-Broncos, Rams-Seahawks, NFL Christmas Day
-  Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Christmas Day
-  https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bills-broncos-rams-seahawks-nfl-christmas-day/
-- [12-26 05:18] Bills vs. Broncos picks, odds, prediction, time: Betting preview, best bets for NFL Christmas Day, Week 16
-  Here's everything bettors need to know for a big AFC Bills vs. Broncos battle on Christmas Day in NFL Week 16
-  https://www.cbssports.com/betting/news/bills-broncos-picks-odds-prediction-time-betting-preview-best-bets-nfl-christmas-day-week-16/
-- [12-26 05:00] Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Bills vs. Broncos, NFL Week 16 on Christmas Day
-  New Kalshi users can get a $55 bonus after making $25+ in trades on Bills vs. Broncos on Christmas Day
-  https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-bills-vs-broncos-nfl-week-16-christmas-day/
-- [12-26 04:30] NFL odds, picks: Brinson's best bets, player props, NFL Week 16 anytime TD scorers for Christmas Day showdowns
-  CBS Sports NFL expert Will Brinson shares his top picks and props for an exciting Christmas Day NFL tripleheader
-  https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-nfl-week-16-anytime-td-scorers-for-christmas-day-showdowns/
+- [12-27 00:01] Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for December 26
+  Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet
+  https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-december-26/
+- [12-26 23:42] Cowboys' game plan vs. Jaguars compromised? Brian Schottenheimer explains what really happened
+  Dallas hopes to snap a three-game losing streak against the Jacksonville Jaguars on Sunday night
+  https://www.cbssports.com/nfl/news/cowboys-game-plan-vs-jaguars-compromised-brian-schottenheimer-explains-what-happened/
+- [12-26 23:18] Use DraftKings promo code to get $150 bonus bets for Bengals-Colts, Commanders-Vikings, NFL, college football
+  DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football bowl, NFL betting on Saturday
+  https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-for-bengals-colts-commanders-vikings-nfl-college-football/
+- [12-26 23:15] Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bengals-Colts, Commanders-Vikings, NFL Saturday
+  Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football bowls, NFL betting on Saturday
+  https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bengals-colts-commanders-vikings-nfl-saturday/
+- [12-26 23:10] Week 16 NFL odds, picks, predictions: Computer model backs Browns and Buccaneers
+  SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today
+  https://www.cbssports.com/betting/news/nfl-odds-picks-spreads-lines-predictions-best-bets-today-for-week-16-2026/
+- [12-26 23:09] Commanders vs. Vikings odds, NFL picks, prediction, start time: Betting preview, best bets for Saturday
+  Best bets and betting preview for Minnesota Vikings vs. Washington Commanders on Saturday
+  https://www.cbssports.com/betting/news/commanders-vs-vikings-odds-nfl-picks-prediction-start-time-betting-preview-best-bets-for-saturday/
+- [12-26 23:06] Prisco's Week 16 NFL picks: Vikings edge Commanders, Colts scare Bengals
+  Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road
+  https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/
+- [12-26 23:03] NFL Week 16 odds, predictions, expert picks: Can Commanders pull off upset? Can Chiefs beat 49ers?
+  CBSSports.com and SportsLine break down every single NFL game in Week 16
+  https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/
 
 ## CBS Sports — NBA
+- [12-26 23:14] Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double
+  We had a packed five-game schedule on Christmas Day and we covered it all
+  https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/
 - [12-26 07:26] Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report
   Trent Jr.'s tenure with the Bucks ends after massive penalties for cap circumvention and he will now reportedly return to Portland
   https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/
-- [12-26 07:04] Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat
-  We have a packed five-game schedule on Friday and we've got it all covered
-  https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/
 - [12-26 05:27] 76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus
   Here's how users can make NBA predictions for 76ers vs. Lakers on Christmas Day
   https://www.cbssports.com/prediction/news/76ers-lakers-picks-odds-prediction-nba-christmas-day-use-kalshi-promo-code-cbssports-for-55-bonus/
-- [12-26 05:20] Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bills-Broncos, Rams-Seahawks, NFL Christmas Day
-  Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Christmas Day
-  https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bills-broncos-rams-seahawks-nfl-christmas-day/
-- [12-26 02:07] Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Packers-Bears, Bills-Broncos, Seahawks-Rams, NFL
-  New Kalshi users can get a $55 bonus after making $25+ in trades on Christmas Day games
-  https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-packers-bears-bills-broncos-seahawks-rams-nfl/
 - [12-26 00:46] Knicks vs. Spurs odds, picks, NBA Christmas Day: Use Polymarket promo code CBSSPORTS for up to $70 bonus
   New York and San Antonio face off in the NBA on Christmas Day, and you can make picks for the game at Polymarket
   https://www.cbssports.com/prediction/news/knicks-vs-spurs-odds-picks-nba-christmas-day-use-polymarket-promo-code-cbssports-up-to-70-bonus/
-- [12-25 23:15] 2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on Christmas
-  Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet
-  https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-christmas-day/
 - [12-25 22:48] NBA's Christmas Day slate: Expert picks for Knicks vs. Spurs, Lakers vs. 76ers and more
   We have an NBA Finals rematch, the return of LeBron James and more on the calendar
   https://www.cbssports.com/nba/news/nba-christmas-day-2026-expert-picks-predictions/
+- [12-25 19:13] Best NBA Christmas Day odds, parlay: Unwrapping a +600 five-legger featuring Spurs-Knicks & 76ers-Lakers
+  From Erik Spoelstra's unbeaten holiday streak to LeBron James' L.A. homecoming, here is how the slate shapes up
+  https://www.cbssports.com/betting/news/best-nba-christmas-day-odds-parlay-unwrapping-a-600-five-legger-featuring-spurs-knicks-76ers-lakers/
 
 ## CBS Sports — NHL
 (새 글 없음)
@@ -566,42 +521,42 @@
 (새 글 없음)
 
 ## Yahoo Sports
-- [12-26 08:30] [Betting Commercial Content] FanDuel Promo: Get Up To $150 In Bonuses! Start with Rams at Seahawks Tonight.
-  Get $150 in Bonus Bets with the FanDuel promo
-  https://sports.yahoo.com/betting/article/fanduel-promo-get-up-to-150-in-bonuses-start-with-rams-at-seahawks-tonight-233000679.html
-- [12-26 08:29] [Touchdown Wire] Zaire Franklin defends his controversial tackle on Kyle Monangai
-  The Packers linebacker came under scrutiny for his tackle that injured Monangai on Friday.
-  https://sports.yahoo.com/nfl/articles/zaire-franklin-defends-controversial-tackle-232922973.html
-- [12-26 08:26] [SB Nation] Broncos vs. Bills: Week 16 Live Christmas Day Fan Discussion
-  Join Mile High Report to discuss the action from this Week 16 Christmas Day matchup between the Denver Broncos and Buffalo Bills.
-  https://sports.yahoo.com/nfl/articles/broncos-vs-bills-week-16-210000758.html
-- [12-26 08:23] [Bears Wire] Studs and duds from the Bears’ 21-19 Christmas win vs. Packers
-  Here are the studs and duds from the Chicago Bears' 21-19 win against the Green Bay Packers to clinch a playoff berth and improve to 12-3 on the year.
-  https://sports.yahoo.com/nfl/articles/studs-duds-bears-21-19-232300316.html
-- [12-26 08:20] [USA TODAY Sports] Amon-Ra St. Brown listed as limited Friday
-  Lions WR Amon-Ra St. Brown listed as limited on estimated practice report ahead of Week 16 game
-  https://sports.yahoo.com/nfl/articles/amon-ra-st-brown-listed-232042703.html
-- [12-26 08:20] [Celtics Wire] Boston Celtics embarrass Miami Heat on Christmas, securing 11th straight win
-  The Boston Celtics truly dominated the Miami Heat during a 131-85 blowout on Christmas Day.
-  https://sports.yahoo.com/nba/articles/boston-celtics-embarrass-miami-heat-232016455.html
-- [12-26 08:20] [ClutchPoints] Mitch Johnson hopes Spurs fans weren’t ‘too disappointed’ by ‘ugly’ Christmas win over Knicks
-  The San Antonio Spurs improved to 27-6 on the season following a 93-91 Christmas Day victory over the New York Knicks on Friday at Madison Square Garden in a rematch of last season’s NBA Finals . How…
-  https://sports.yahoo.com/nba/articles/mitch-johnson-hopes-spurs-fans-232000099.html
-- [12-26 08:19] [Detroit Sports Nation] Chicago Bears Suffer Massive Blow In Advance of Matchup vs. Lions
-  Chicago's Christmas Day victory over Green Bay could prove costly as the Bears prepare for a potentially division-deciding matchup against Detroit.
-  https://sports.yahoo.com/nfl/articles/chicago-bears-suffer-massive-blow-231956736.html
-- [12-26 08:18] [ProFootball Talk on NBC Sports] Report: Bears concerned about possible MCL, meniscus injuries for Kyle Monangai
-  The Bears saw running back Kyle Monangai leave Friday's win over the Packers on a cart after having his left leg twisted by Packers linebacker Zaire Franklin after a catch and the team is reportedly…
-  https://sports.yahoo.com/nfl/articles/report-bears-concerned-possible-mcl-231853917.html
-- [12-26 08:17] [The Sporting News] LeBron James tribute video: Lakers honor 76ers star on Christmas Day in first matchup since leaving in free agency
-  Before playing LeBron James on Christmas Day, the Lakers honored the superstar for his time in Los Angeles.
-  https://sports.yahoo.com/nba/articles/lebron-james-tribute-video-lakers-231751941.html
-- [12-26 08:15] [Wealth of Geeks] Fans Criticized Miami Heat Dancers for Continuing After a Teammate Collapsed. She Just Thanked the Team
-  One Miami Heat dancer tried to catch Kamalia Soleil as she stumbled during the team’s holiday halftime show. When Soleil fell to the court, a second dancer turned and rushed to her side. Others kept…
-  https://sports.yahoo.com/general/articles/fans-criticized-miami-heat-dancers-231534498.html
-- [12-26 08:15] [Billboard] Los Angeles Rams vs. Seattle Seahawks: Here’s Where to Watch NFL on Christmas Day Game Live Online Free
-  Livestream the NFL holiday game on Friday, Dec. 25 — watch online free.
-  https://sports.yahoo.com/nfl/articles/los-angeles-rams-vs-seattle-231500067.html
+- [12-27 00:11] [GOAL.com] Man Utd transfer boost as Crystal Palace star Jean-Philippe Mateta ready to explore Old Trafford move to save Red Devils from relegation
+  Manchester United have received a significant boost in their desperate search for January reinforcements as Crystal Palace striker Jean-Philippe Mateta has reportedly opened the door to a move. The F…
+  https://sports.yahoo.com/soccer/articles/man-utd-transfer-boost-crystal-151130150.html
+- [12-27 00:10] [Broncos Wire] Pat Bryant may have been down before crucial fumble
+  Video evidence shows that wide receiver Pat Bryant may have been down before he fumbled. Denver may still have had a shot at the end.
+  https://sports.yahoo.com/nfl/articles/pat-bryant-may-down-crucial-151039155.html
+- [12-27 00:10] [Sixers Wire] Jaylen Brown reveals what he's learned from Sixers star LeBron James
+  Philadelphia 76ers star Jaylen Brown reveals what he's learned from LeBron James in their time together.
+  https://sports.yahoo.com/nba/articles/jaylen-brown-reveals-hes-learned-151032300.html
+- [12-27 00:08] [ProFootball Talk on NBC Sports] Micah Parsons defends decision to not speak to reporters after loss to Bears
+  Packers linebacker Micah Parsons exited Soldier Field after Friday's loss to the Bears without speaking to reporters, for the second time in three games.
+  https://sports.yahoo.com/nfl/articles/micah-parsons-defends-decision-not-150835212.html
+- [12-27 00:08] [The Independent] Comical Ilia Gruev own goal helps Aston Villa to comfortable win over Leeds
+  Aston Villa 2-0 Leeds: Nicolas Jackson was also on target for the hosts who extended their unbeaten league run to 13 games
+  https://sports.yahoo.com/soccer/articles/comical-ilia-gruev-own-goal-150822592.html
+- [12-27 00:07] [USA TODAY Sports] Drake Maye ruled out for Week 16's game
+  Drake Maye remains sidelined with fibula injury
+  https://sports.yahoo.com/nfl/articles/drake-maye-ruled-week-16s-150746188.html
+- [12-27 00:07] [Trojans Wire] Season report card grades for USC football running back room
+  The Trojans' running back room was exciting this season, but there is even more reason to be optimistic about the group heading into 2027
+  https://sports.yahoo.com/college-football/articles/season-report-card-grades-usc-150718803.html
+- [12-27 00:06] [BBC] England bowl out South Africa for 247 late on day one
+  Follow live text updates from the opening day of the second Test as England face South Africa in Centurion.
+  https://sports.yahoo.com/cricket/articles/england-search-more-wickets-successful-102401387.html
+- [12-27 00:03] [Badgers Wire] First Wisconsin Badgers quarterback re-signs for 2027 season
+  For the first time in Luke Fickell's tenure with the Wisconsin Badgers, he has some stability at the quarterback position.
+  https://sports.yahoo.com/college-football/articles/first-wisconsin-badgers-quarterback-signs-150323400.html
+- [12-27 00:03] [HEAVY] Maple Leafs Face Inevitable Decision with William Nylander
+  The Toronto Maple Leafs face a decision they cannot avoid involving William Nylander, one that could define the organization. The post Maple Leafs Face Inevitable Decision with William Nylander appea…
+  https://sports.yahoo.com/nhl/articles/maple-leafs-face-inevitable-decision-150311092.html
+- [12-27 00:02] [SB Nation] Saturday morning Rangers stuff
+  Texas Rangers update for Saturday, Dec. 26.
+  https://sports.yahoo.com/mlb/articles/saturday-morning-rangers-stuff-150241059.html
+- [12-27 00:02] [SB Nation] AFC North Preview, Week 16: Browns and Ravens battle in Baltimore
+  Updated Standings: Cincinnati Bengals Matchup: @ Indianapolis Colts, 4:30pm EST (Saturday) The Bengals will travel to Indianapolis for a lone Saturday afternoon matchup this week, looking to bounce b…
+  https://sports.yahoo.com/nfl/articles/afc-north-preview-week-16-150227267.html
 
 ## ESPN — Top
 (못 읽음: ParseError: no element found: line 1, column 0)
@@ -619,6 +574,9 @@
 (못 읽음: ParseError: no element found: line 1, column 0)
 
 ## Variety
+- [12-26 20:05] Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced as Indian Politician Attacks Film
+  Bollywood star Shah Rukh Khan’s action thriller “King” is losing a fight scene set around the Hindu festival of Durga Puja two days after opening in theaters, according to a certification document, f…
+  https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/
 - [12-26 07:40] Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’
   Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram. Guthr…
   https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/
@@ -643,14 +601,23 @@
 - [12-26 01:36] Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’
   Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. “Thanks for all the love and support, our family can feel…
   https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/
-- [12-25 22:00] ‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once
-  “Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight…
-  https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/
-- [12-25 20:00] ‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes
-  SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. Wands at the ready! It’s time to head back to Hogw…
-  https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/
+- [12-26 00:00] ‘Harry Potter’ TV Show Cast Guide: Who’s Who in Hogwarts?
+  It’s finally time to return to Hogwarts with HBO’s highly anticipated TV remake of “Harry Potter.” Releasing on Christmas with two episodes, followed by weekly drops on Sundays, the HBO series reimag…
+  https://variety.com/lists/harry-potter-tv-show-cast-characters/
 
 ## Deadline
+- [12-26 23:00] The Biggest Stories Set To Dominate The International Film & TV Biz In 2027
+  Seismic shocks continued hitting the international film and TV biz in 2026. In an industry that feels as globalized as it has ever been, a number of stories look set to erupt next year. Read on for t…
+  https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/
+- [12-26 15:50] Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint
+  Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. In her first public statement following Clint Eastwood’s death on…
+  https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/
+- [12-26 10:48] Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight
+  You might want to forgo that romantic fire to top off your Christmas; a mandatory wood burning ban has been extended through 11:59 p.m. tonight. The Los Angeles Times reports that the no-burn day ale…
+  https://deadline.com/2026/12/mandatory-wood-burning-ban-in-la-county-through-christmas-1237258704/
+- [12-26 08:46] Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos”
+  Jamie Lee Curtis is sharing a special Christmas Day message for those who may have a woman in the family that seems awfully similar to her character from The Bear. In a Dec. 25 Instagram post, Curtis…
+  https://deadline.com/2026/12/jamie-lee-curtis-shares-holiday-message-the-bear-donna-1237258693/
 - [12-26 08:22] J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast
   Critics have weighed in on HBO’s new Harry Potter series, and now so has Potter author J.K. Rowling. Rowling said her family just watched the series for the first time. How did they rate it? “I got 4…
   https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/
@@ -669,20 +636,17 @@
 - [12-26 01:38] ‘Doomsday’ Ties With ‘Brand New Day’ As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; ‘Jumanji’ Leads Previews
   CHRISTMAS DAY UPDATE: Disney/Marvel’s Avengers: Doomsday began unwrapping more cash before its Christmas week blitz with an estimated $24.7M yesterday, the second best haul for a movie on Christmas E…
   https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/
-- [12-26 01:35] ‘Harry Potter’: What The Critics Are Saying About HBO’s Big-Budget TV Adaptation Of J. K. Rowling’s Book Series
-  The reviews are coming in for the highly anticipated Harry Potter and the Philosopher’s Stone series adaptation, and it is clearly a mixed bag. The first two episodes dropped this morning on HBO Max.…
-  https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/
-- [12-26 01:30] How HBO’s ‘Harry Potter’ Series Introduces Paapa Essiedu’s Professor Severus Snape
-  SPOILER ALERT! This post contains details from the first two episodes of HBO’s Harry Potter and the Philosopher’s Stone. Harry Potter and the Philosopher’s Stone takes its time getting viewers to Hog…
-  https://deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777/
-- [12-26 01:00] HBO’s ‘Harry Potter’ TV Series Distinguishes Itself With Key Changes In Premiere Episode
-  SPOILER ALERT! This post contains details from the premiere episode of HBO’s Harry Potter and the Philosopher’s Stone. HBO’s new Harry Potter television series is setting itself apart from the book a…
-  https://deadline.com/2026/12/hbo-harry-potter-tv-series-premiere-changes-differences-1237257764/
-- [12-26 00:30] A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir
-  Brad Pitt is certainly a Jack of all trades in Netflix’s Christmas release The Further Mis-Adventures of Cliff Booth. In David Fincher’s vision of Quentin Tarantino’s scripted sequel to Once Upon a T…
-  https://deadline.com/2026/12/cliff-booth-cocktails-brad-pitt-david-fincher-quentin-tarantino-1237258504/
 
 ## NPR — Arts
+- [12-27 00:10] The stirring stories behind 12 of our favorite Global South photos from 2026
+  In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.
+  https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns
+- [12-26 21:38] NPR's Scott Simon reflects on the year and thanks Weekend Edition listeners
+  NPR's Scott Simon has thoughts and a thank you for everyone who's listened this year to Weekend Edition.
+  https://www.npr.org/2026/12/26/nx-s1-6091218/nprs-scott-simon-reflects-on-the-year-and-thanks-weekend-edition-listeners
+- [12-26 09:35] A growing movement urges people to mend their clothes instead of buying new
+  Each year tons of old clothes end up in landfills. There's a growing movement to change that by learning how to mend clothing instead of throwing items away.
+  https://www.npr.org/2026/12/25/nx-s1-6085477/a-growing-movement-urges-people-to-mend-their-clothes-instead-of-buying-new
 - [12-26 08:13] A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions
   Children who are deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are deaf professional Santas who make sure they get a dose of Christmas magic.
   https://www.npr.org/2026/12/25/nx-s1-6064016-e1/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions
@@ -692,28 +656,19 @@
 - [12-25 21:21] Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message
   Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting "the darkness and cold" suffered by children in Ukraine, Gaza and Sudan.
   https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message
-- [12-25 19:00] Singer Jill Scott is doing what she wants: 'Everything has led me to this place'
-  The Grammy-winning singer describes herself as a 53-year-old woman "maneuvering her career the way she wants to." Scott's latest album is To Whom This May Concern . Originally broadcast March 19, 202…
-  https://www.npr.org/2026/12/25/nx-s1-6088801/singer-jill-scott-is-doing-what-she-wants-everything-has-led-me-to-this-place
 - [12-25 19:00] How 'love thy neighbor' became a political rallying cry
   The message is known as Jesus' "greatest commandment," in which he tells Christians to "love your neighbor as yourself." In 2026, the idea of loving one's neighbor became intertwined with political m…
   https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry
-- [12-25 19:00] From gospel and bluegrass to country and neo soul. This is what Christmastime sounds like in Nashville
-  At Christmastime, the musicians of Music City can be heard mingling faith and fellowship, contemplation and celebration.
-  https://www.npr.org/2026/12/25/nx-s1-6064887/from-gospel-and-bluegrass-to-country-and-neo-soul-this-is-what-christmastime-sounds-like-in-nashville
-- [12-25 18:47] After musician's death, National Opera of Ukraine debuts new ballet
-  A ballet celebrating the life of a revered Ukrainian composer prepares for its Christmas Eve debut at the National Opera of Ukraine after a Russian drone attack killed a musician in the opera's orche…
-  https://www.npr.org/2026/12/25/nx-s1-6086240/after-musicians-death-national-opera-of-ukraine-debuts-new-ballet
-- [12-25 18:46] Vatican's top representative travels to Gaza for Christmas Mass
-  Since the Gaza war, about half of Gaza's Christians have moved to other countries. The Vatican's top representative in the Holy Land traveled to Gaza for an early Christmas mass.
-  https://www.npr.org/2026/12/25/nx-s1-6088837/vaticans-top-representative-travel-to-gaza-for-christmas-mass
+- [12-25 19:00] Singer Jill Scott is doing what she wants: 'Everything has led me to this place'
+  The Grammy-winning singer describes herself as a 53-year-old woman "maneuvering her career the way she wants to." Scott's latest album is To Whom This May Concern . Originally broadcast March 19, 202…
+  https://www.npr.org/2026/12/25/nx-s1-6088801/singer-jill-scott-is-doing-what-she-wants-everything-has-led-me-to-this-place
 
 ## Weather (major storms, cold, heat — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-26 07:50] [CBS News] Winter storm leaves damage, flooding and a "bumpy ride" for holiday travelers
-- [12-26 07:36] [CBS News] Sierra winter storm warning, avalanche watch issued for Lake Tahoe area
-- [12-26 07:34] [cwibc.co.id] Christmas Storm Brings Sierra Snow and Dangerous California Roads
-- [12-26 06:51] [Noticias Ambientales] Rio de Janeiro suffers an extreme heat wave with 43 degrees; there is a red alert affecting 106 million people in 15 states of Brazil
-- [12-26 06:30] [SBS 뉴스] Winter Storm Disrupts Christmas Travel, Triggering Floods and Landslides
-- [12-26 06:08] [IMDb] The Young and the Restless Spoilers: Winter Storm Threatens New Year’s Eve Gala and Puts Lives at Risk
-- [12-26 05:50] [Anadolu Ajansı] Deadly winter storm causes widespread disruptions across US
-- [12-26 05:48] [The Boston Globe] Winter storm pulls away from Mass., but flooding, power outages still plague New England
+- [12-27 00:19] [The Morning Call] Flood watch issued for Lehigh Valley as next coastal storm moves in; snow possible in Poconos
+- [12-27 00:07] [nny360.com] Winter storm watch covers Franklin and parts of St. Lawrence, with 6 to 16 inches possible
+- [12-26 23:51] [Flack Broadcasting] NWS OUTLOOK: Winter Storm Watch for Old Forge & Western Adirondacks late Sunday through Tuesday
+- [12-26 23:38] [Pro Football Network] NuNu Campbell, Tulsa Golden Hurricane
+- [12-26 23:07] [SILive.com] Major coastal storm forecast to hit Staten Island on Sunday night
+- [12-26 23:00] [828 News Now] Snow returns to Western North Carolina mountains Sunday
+- [12-26 22:48] [Latin Times] Lima reached 32.6°C before noon on Christmas Day—and even hotter weather is forecast across Peru
+- [12-26 22:48] [The News Leader | Staunton, VA] Winter storm could bring wet snow to Staunton, Augusta County
