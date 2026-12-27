@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-26T23:05:57Z",
- "generated_kst": "2026-12-27 08:05",
+ "generated_utc": "2026-12-27T15:43:30Z",
+ "generated_kst": "2026-12-28 00:43",
  "hyOas": {
   "date": "2026-12-23",
   "value": 3.55,
@@ -23,7 +23,7 @@
  "jmaQuakes": {
   "days": 11,
   "rule": "규모 5.0 이상 또는 최대 진도 4 이상",
-  "count": 3,
+  "count": 2,
   "list": [
    {
     "at": "2026-12-22T03:56:00+09:00",
@@ -38,13 +38,6 @@
     "mag": "7.4",
     "maxShindo": "",
     "title": "顕著な地震の震源要素更新のお知らせ"
-   },
-   {
-    "at": "2026-12-16T10:02:00+09:00",
-    "place": "小笠原諸島西方沖",
-    "mag": "6.0",
-    "maxShindo": "2",
-    "title": "震源・震度情報"
    }
   ],
   "source": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map"
