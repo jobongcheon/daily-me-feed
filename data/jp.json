@@ -1,7 +1,7 @@
 {
  "group": "jp",
  "title": "데일리 미 일본판 자료 (デイリー・ミー 朝刊)",
- "generated_utc": "2026-12-27T15:43:30Z",
+ "generated_utc": "2026-12-27T23:19:00Z",
  "sources": [
   {
    "name": "NHK 主要",
@@ -10,53 +10,53 @@
    "error": null,
    "items": [
     {
-     "title": "フィギュア 世界選手権代表に中井亜美 島田麻央 住吉りをん",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98701",
-     "sum": "来年3月にフィンランドで開かれるフィギュアスケートの世界選手権の日本代表に、全日本選手権を制した女子シングルの中井亜美選手や、グランプリファイナルで優勝した島田麻央選手などが選ばれました。",
+     "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98664",
+     "sum": "経済安全保障上、重要な技術をめぐって、国際的な競争が激化する中、経済産業省は、民間企業などが、重要な技術を国外に提供する際には、国への事前の届け出を求める新たな制度の導入を検討していく方針です。 来年…",
      "via": "",
-     "date": "2026-12-27T15:16:19Z"
+     "date": "2026-12-27T21:53:35Z"
     },
     {
-     "title": "【地震速報】茨城県で震度3 津波の心配なし",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261228de98710",
-     "sum": "28日午前0時3分ごろ、茨城県で震度3の揺れを観測する地震がありました。 この地震による津波の心配はありません。",
+     "title": "曽我ひとみさん 母ミヨシさん95歳に 拉致被害者全員の帰国訴え",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98682",
+     "sum": "北朝鮮に拉致され、今も消息が分かっていない曽我ミヨシさんが28日、95歳の誕生日を迎えました。 ともに拉致され帰国を果たした娘のひとみさんは「大好きな母がまだ私のそばに帰ってきていないことがすごくつら…",
      "via": "",
-     "date": "2026-12-27T15:09:00Z"
+     "date": "2026-12-27T21:27:00Z"
     },
     {
-     "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ【速報】",
+     "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98686",
+     "sum": "7月の熊本地震から12月28日で5か月です。 被災者の仮設住宅への入居が徐々に進む一方、今も避難所で生活する人が500人を超えるなど安心して暮らせる住まいを確保できないまま年を越す被災者も多い見通しで…",
+     "via": "",
+     "date": "2026-12-27T20:05:00Z"
+    },
+    {
+     "title": "関文科相 政府与党内で辞任不可避の見方も 審議への影響懸念",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98681",
+     "sum": "政治資金パーティーをめぐる指摘が相次いでいる関文部科学大臣について、政府・与党内では、来年の通常国会でも、野党側から厳しい追及が続き、来年度予算案の審議への影響が懸念されるとして辞任は避けられないとい…",
+     "via": "",
+     "date": "2026-12-27T20:02:00Z"
+    },
+    {
+     "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261228de98715",
+     "sum": "スキーキャンプで新潟県湯沢町を訪れていた横浜市の3歳の男の子が道路脇の側溝で見つかり、死亡した事故を受けて、キャンプを実施した施設が保護者を対象に説明会を開きました。",
+     "via": "",
+     "date": "2026-12-27T16:35:56Z"
+    },
+    {
+     "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
+     "sum": "フィギュアスケートで数々の実績を残した浅田真央さんや荒川静香さんを指導するなど名コーチとして知られるロシア人のタチアナ・タラソワさんが死去しました。79歳でした。",
+     "via": "",
+     "date": "2026-12-27T16:15:23Z"
+    },
+    {
+     "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
-     "sum": "任期満了に伴う宮崎県知事選挙は、27日、投票が行われ、元知事でタレントの東国原英夫氏が、5期目を目指す現職らを抑え、2回目の当選を果たしました。東国原氏は、およそ16年ぶりに知事に復帰することになりま…",
+     "sum": "27日に投票が行われた宮崎県知事選挙は、元知事の東国原英夫氏が、5期目を目指した現職らを抑え、2回目の当選を果たしました。東国原氏は、16年ぶりに知事に復帰することになります。",
      "via": "",
-     "date": "2026-12-27T13:55:00Z"
-    },
-    {
-     "title": "北海道で火事 家族5人と連絡取れず 焼け跡から4人遺体 岩内町",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98430",
-     "sum": "27日未明、北海道岩内町で住宅兼新聞販売店など6棟が焼ける火事があり、警察によりますと、子どもを含む家族5人と連絡がとれなくなっているということです。 焼け跡からはこれまでに4人が遺体で見つかり、警察…",
-     "via": "",
-     "date": "2026-12-27T12:00:26Z"
-    },
-    {
-     "title": "宮崎県知事選挙 2026 出口調査の結果は",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98490",
-     "sum": "NHKは、投票日当日の12月27日、有権者の投票行動や政治意識を探るため、出口調査を行いました。調査は県内32の投票所で投票を終えた有権者3903人を対象に行い、71.8％にあたる2801人から回答を…",
-     "via": "",
-     "date": "2026-12-27T11:46:00Z"
-    },
-    {
-     "title": "フィギュア全日本 ペア 長岡柚奈・森口澄士組が優勝",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98575",
-     "sum": "フィギュアスケートの全日本選手権は大会最終日の27日、ペア後半のフリーが行われ、グランプリファイナルに出場した長岡柚奈選手と森口澄士選手のペアが息の合った演技で今シーズンの国際大会の自己ベストを上回る…",
-     "via": "",
-     "date": "2026-12-27T10:40:55Z"
-    },
-    {
-     "title": "韓国で中高生2000人以上がデモ 最高裁長官弾劾議案可決に抗議",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98616",
-     "sum": "韓国の国会で最高裁判所の長官の弾劾を求める議案が可決されたことを受け、これに反対する中学生と高校生2000人以上が首都ソウルに集まり大規模な抗議集会を開きました。制服姿で集まった生徒たちは「三権分立を…",
-     "via": "",
-     "date": "2026-12-27T09:43:00Z"
+     "date": "2026-12-27T16:01:00Z"
     }
    ]
   },
@@ -66,6 +66,55 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98664",
+     "sum": "経済安全保障上、重要な技術をめぐって、国際的な競争が激化する中、経済産業省は、民間企業などが、重要な技術を国外に提供する際には、国への事前の届け出を求める新たな制度の導入を検討していく方針です。 来年…",
+     "via": "",
+     "date": "2026-12-27T21:53:35Z"
+    },
+    {
+     "title": "【動画】Pickup NEWS（12月28日）",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98594",
+     "sum": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+     "via": "",
+     "date": "2026-12-27T21:41:24Z"
+    },
+    {
+     "title": "曽我ひとみさん 母ミヨシさん95歳に 拉致被害者全員の帰国訴え",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98682",
+     "sum": "北朝鮮に拉致され、今も消息が分かっていない曽我ミヨシさんが28日、95歳の誕生日を迎えました。 ともに拉致され帰国を果たした娘のひとみさんは「大好きな母がまだ私のそばに帰ってきていないことがすごくつら…",
+     "via": "",
+     "date": "2026-12-27T21:27:00Z"
+    },
+    {
+     "title": "家族5人不明の火事 4人が遺体で発見 捜索再開へ 北海道 岩内町",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98690",
+     "sum": "北海道岩内町で住宅兼店舗など6棟が焼けた火事で、27日夜までに焼け跡から4人の遺体が見つかりました。 警察によりますと、子どもを含む家族5人と連絡がとれなくなっているということで、警察と消防は28日も…",
+     "via": "",
+     "date": "2026-12-27T20:49:00Z"
+    },
+    {
+     "title": "再生プラスチック製造拠点の事業者に5年で1000億円支援 環境省",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98660",
+     "sum": "再生プラスチックをめぐって、国内の自動車メーカーなどからの需要が高まっていることを受けて、環境省は、再生プラスチックの大規模な製造拠点を設置する事業者に対し、来年度から5年間で1000億円余りの支援を…",
+     "via": "",
+     "date": "2026-12-27T20:16:00Z"
+    },
+    {
+     "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98686",
+     "sum": "7月の熊本地震から12月28日で5か月です。 被災者の仮設住宅への入居が徐々に進む一方、今も避難所で生活する人が500人を超えるなど安心して暮らせる住まいを確保できないまま年を越す被災者も多い見通しで…",
+     "via": "",
+     "date": "2026-12-27T20:05:00Z"
+    },
+    {
+     "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261228de98715",
+     "sum": "スキーキャンプで新潟県湯沢町を訪れていた横浜市の3歳の男の子が道路脇の側溝で見つかり、死亡した事故を受けて、キャンプを実施した施設が保護者を対象に説明会を開きました。",
+     "via": "",
+     "date": "2026-12-27T16:35:56Z"
+    },
     {
      "title": "私がオーバードーズする理由【20歳】ミサキさんの場合",
      "url": "https://news.web.nhk/newsweb/na/nd-20261226de98000",
@@ -121,55 +170,6 @@
      "sum": "26日、新潟県湯沢町の道路脇の側溝で、3歳の男の子が意識不明の状態で倒れているのが見つかり、死亡が確認されました。男の子は、幼稚園のスキーキャンプのため、神奈川県から訪れていて、現場近くで雪遊びをした…",
      "via": "",
      "date": "2026-12-27T09:01:17Z"
-    },
-    {
-     "title": "シカが橋の柵に挟まりレスキュー隊が救助 けが人なし 静岡",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98588",
-     "sum": "27日朝、静岡市駿河区の橋の柵にシカ1頭が挟まって動けなくなっているのが見つかりました。シカは消防のレスキュー隊などに助け出され、山に戻されたということです。",
-     "via": "",
-     "date": "2026-12-27T08:46:00Z"
-    },
-    {
-     "title": "能登半島地震3年 深刻な介護の人手不足 石川 奥能登地域",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98478",
-     "sum": "2024年の能登半島地震で甚大な被害が出た石川県の輪島市や珠洲市など奥能登地域の4つの市と町では、人口減少に拍車がかかり、2024年1月から2年半余りで人口がおよそ20％減りました。 地震から3年と…",
-     "via": "",
-     "date": "2026-12-27T07:59:36Z"
-    },
-    {
-     "title": "大雨と地震で2年続けて被災 復興願い餅つき大会 熊本 八代",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98542",
-     "sum": "2025年の記録的な大雨とことしの熊本地震で、2年続けて大きな被害を受けた熊本県八代市の龍峯地区で、地域の人やボランティアが復旧・復興への願いをこめて餅つき大会を開きました。",
-     "via": "",
-     "date": "2026-12-27T06:15:00Z"
-    },
-    {
-     "title": "福島 いわき 住宅で火事 2人死亡 居住の70代兄弟と連絡取れず",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98357",
-     "sum": "26日夜、福島県いわき市で住宅1棟が全焼する火事があり、焼け跡から2人が遺体で見つかりました。火事のあとこの家に住む70代の兄弟と連絡が取れなくなっていて、警察は遺体の身元の確認を進めるとともに、消防…",
-     "via": "",
-     "date": "2026-12-27T03:40:18Z"
-    },
-    {
-     "title": "【大雪影響】欠航が相次いだ新千歳空港 一夜明けても混雑続く",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
-     "sum": "新千歳空港では大雪の影響で26日に欠航が相次ぎ、一夜が明けても振り替えの便を予約しようとする人たちなどで混雑が続いています。",
-     "via": "",
-     "date": "2026-12-27T02:59:43Z"
-    },
-    {
-     "title": "オーバードーズ 当事者を長期的に支援 新たな取り組み始まる",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261226de98304",
-     "sum": "若者の薬の過剰摂取＝オーバードーズが深刻な問題となる中、当事者を長期的に支援する民間の新たなプログラムが始まりました。",
-     "via": "",
-     "date": "2026-12-26T23:37:00Z"
-    },
-    {
-     "title": "JR横須賀線 運転再開 大船～逗子",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98389",
-     "sum": "JR東日本によりますと、横須賀線は、人身事故の影響で大船駅と逗子駅の間の上下線で運転を見合わせていましたが、午前8時5分に運転を再開しました。",
-     "via": "",
-     "date": "2026-12-26T23:17:42Z"
     }
    ]
   },
@@ -180,11 +180,18 @@
    "error": null,
    "items": [
     {
-     "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ【速報】",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
-     "sum": "任期満了に伴う宮崎県知事選挙は、27日、投票が行われ、元知事でタレントの東国原英夫氏が、5期目を目指す現職らを抑え、2回目の当選を果たしました。東国原氏は、およそ16年ぶりに知事に復帰することになりま…",
+     "title": "関文科相 政府与党内で辞任不可避の見方も 審議への影響懸念",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98681",
+     "sum": "政治資金パーティーをめぐる指摘が相次いでいる関文部科学大臣について、政府・与党内では、来年の通常国会でも、野党側から厳しい追及が続き、来年度予算案の審議への影響が懸念されるとして辞任は避けられないとい…",
      "via": "",
-     "date": "2026-12-27T13:55:00Z"
+     "date": "2026-12-27T20:02:00Z"
+    },
+    {
+     "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
+     "sum": "27日に投票が行われた宮崎県知事選挙は、元知事の東国原英夫氏が、5期目を目指した現職らを抑え、2回目の当選を果たしました。東国原氏は、16年ぶりに知事に復帰することになります。",
+     "via": "",
+     "date": "2026-12-27T16:01:00Z"
     },
     {
      "title": "宮崎県知事選挙 2026 出口調査の結果は",
@@ -255,13 +262,6 @@
      "sum": "高市総理大臣は、ことしの大相撲秋場所と九州場所で連続優勝を果たした横綱・大の里と面会し、けがを乗り越えた上での優勝は、多くの相撲ファンの心をつかんだと健闘をたたえました。",
      "via": "",
      "date": "2026-12-25T15:50:07Z"
-    },
-    {
-     "title": "高市首相 政府システムの次世代暗号技術移行で工程表を指示",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97885",
-     "sum": "AIの発達でインターネットのセキュリティーに弱点が相次いで報告される中、高市総理大臣は、政府の情報システムを次世代の暗号技術に移行させるため、今年度中に工程表を策定するよう関係閣僚に指示しました。",
-     "via": "",
-     "date": "2026-12-25T13:55:47Z"
     }
    ]
   },
@@ -271,6 +271,20 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98664",
+     "sum": "経済安全保障上、重要な技術をめぐって、国際的な競争が激化する中、経済産業省は、民間企業などが、重要な技術を国外に提供する際には、国への事前の届け出を求める新たな制度の導入を検討していく方針です。 来年…",
+     "via": "",
+     "date": "2026-12-27T21:53:35Z"
+    },
+    {
+     "title": "再生プラスチック製造拠点の事業者に5年で1000億円支援 環境省",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98660",
+     "sum": "再生プラスチックをめぐって、国内の自動車メーカーなどからの需要が高まっていることを受けて、環境省は、再生プラスチックの大規模な製造拠点を設置する事業者に対し、来年度から5年間で1000億円余りの支援を…",
+     "via": "",
+     "date": "2026-12-27T20:16:00Z"
+    },
     {
      "title": "旅行会社に予約システム提供の会社 個人情報約235万件漏えいか",
      "url": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
@@ -361,20 +375,6 @@
      "sum": "東京・昭島市で進められているデータセンターなどの開発計画で、周辺環境が悪化するおそれがあるなどとして、近隣住民が25日、事業者に工事の差し止めを求める訴えを起こしました。原告側によりますと、データセン…",
      "via": "",
      "date": "2026-12-25T10:12:00Z"
-    },
-    {
-     "title": "来年度予算案 閣議決定 総額151兆6587億円 過去最大【詳しく】",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
-     "sum": "政府は、25日の閣議で来年度、2027年度の予算案を決定しました。一般会計の総額を過去最大の151兆6587億円とする一方、税収を過去最高の99兆円余りと見込み、新たな国債発行額は39兆5120億円に…",
-     "via": "",
-     "date": "2026-12-25T10:10:32Z"
-    },
-    {
-     "title": "総務相 岩手の系列異なる民放2社統合“社会的役割を一層期待”",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97442",
-     "sum": "岩手県にある日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビが、来年4月に持ち株会社を設立し経営統合することを決めたことなどについて、藤井総務大臣は25日の閣議のあとの会見で、「ローカル…",
-     "via": "",
-     "date": "2026-12-25T10:06:20Z"
     }
    ]
   },
@@ -384,6 +384,34 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "米 キューバへ軍事的圧力強める カリブ海諸国は懸念の声明発表",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261228de98729",
+     "sum": "アメリカがカリブ海の社会主義国キューバに対する軍事的な圧力を強めるなか、カリブ海の周辺国の首脳は、アメリカ軍による軍事行動の可能性に懸念を表明するとともに仲介の用意があるとする声明を発表しました。",
+     "via": "",
+     "date": "2026-12-27T23:03:04Z"
+    },
+    {
+     "title": "ゼレンスキー大統領“国産ミサイルだけでロシア工場攻撃成功”",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261228de98722",
+     "sum": "ウクライナのゼレンスキー大統領は、国産のミサイルだけを使ったロシア領内の工場への攻撃に成功したと発表し、国産兵器の実戦投入をアピールしました。",
+     "via": "",
+     "date": "2026-12-27T20:47:06Z"
+    },
+    {
+     "title": "フィンランド上空飛行後に撃墜のミサイル ロシアのものと断定",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98695",
+     "sum": "今月、北欧のフィンランドの上空を飛行したあと、空軍に撃墜された巡航ミサイルについて、調査にあたっているフィンランドの当局は、ロシアのものだったと断定しました。",
+     "via": "",
+     "date": "2026-12-27T17:11:09Z"
+    },
+    {
+     "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
+     "sum": "フィギュアスケートで数々の実績を残した浅田真央さんや荒川静香さんを指導するなど名コーチとして知られるロシア人のタチアナ・タラソワさんが死去しました。79歳でした。",
+     "via": "",
+     "date": "2026-12-27T16:15:23Z"
+    },
     {
      "title": "フーシ派がサウジアラビア首都を攻撃 迎撃で外国籍女性2人死亡",
      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98665",
@@ -460,34 +488,6 @@
      "sum": "ロシアとの一時的な停戦が2日目を迎えたウクライナの首都キーウでは伝統的な装いでクリスマスを祝うパレードが行われ、市民の間からはつかの間の停戦を喜ぶ声が聞かれました。",
      "via": "",
      "date": "2026-12-25T17:15:00Z"
-    },
-    {
-     "title": "ローマ教皇 ウクライナ民間人の犠牲増加など懸念 平和実現訴え",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261226de97932",
-     "sum": "ローマ教皇レオ14世はクリスマスのメッセージで、ロシアによる軍事侵攻が続くウクライナや世界各地で続く紛争に言及したうえで、「力による支配ではなく法の力を信じる人々に感謝する」と述べ、平和の実現を訴えま…",
-     "via": "",
-     "date": "2026-12-25T17:07:59Z"
-    },
-    {
-     "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
-     "sum": "経営再建中の日産自動車に対し、資本提携を含めさらなる関係強化を打診しているホンダが、EV用の電池の分野で連携を検討していることがわかりました。ホンダは今後、日産の株式の取得についても交渉したい考えです…",
-     "via": "",
-     "date": "2026-12-25T16:10:03Z"
-    },
-    {
-     "title": "茂木外相 韓国外相と電話会談“首脳会談で具体的成果を”",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97916",
-     "sum": "茂木外務大臣と韓国のイム・ウンスン（任雄淳）外相による初めての電話会談が行われ、日韓関係を安定的に発展させる重要性を共有するとともに、1月に行う方向となっている首脳会談で具体的な成果を出せるよう調整を…",
-     "via": "",
-     "date": "2026-12-25T15:57:07Z"
-    },
-    {
-     "title": "トランプ大統領“半導体の輸出規制強化法案に署名成立させる”",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
-     "sum": "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置の輸…",
-     "via": "",
-     "date": "2026-12-25T14:17:24Z"
     }
    ]
   },
@@ -576,11 +576,18 @@
    "error": null,
    "items": [
     {
+     "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
+     "sum": "フィギュアスケートで数々の実績を残した浅田真央さんや荒川静香さんを指導するなど名コーチとして知られるロシア人のタチアナ・タラソワさんが死去しました。79歳でした。",
+     "via": "",
+     "date": "2026-12-27T16:15:23Z"
+    },
+    {
      "title": "フィギュア 世界選手権代表に中井亜美 島田麻央 住吉りをん",
      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98701",
      "sum": "来年3月にフィンランドで開かれるフィギュアスケートの世界選手権の日本代表に、全日本選手権を制した女子シングルの中井亜美選手や、グランプリファイナルで優勝した島田麻央選手などが選ばれました。",
      "via": "",
-     "date": "2026-12-27T15:16:19Z"
+     "date": "2026-12-27T15:16:00Z"
     },
     {
      "title": "フィギュア全日本 男子シングルは21歳の三浦佳生が初優勝",
@@ -672,13 +679,6 @@
      "sum": "高市総理大臣は、ことしの大相撲秋場所と九州場所で連続優勝を果たした横綱・大の里と面会し、けがを乗り越えた上での優勝は、多くの相撲ファンの心をつかんだと健闘をたたえました。",
      "via": "",
      "date": "2026-12-25T15:50:07Z"
-    },
-    {
-     "title": "カズ 60歳迎える来年へ「試合で力になりたい」自主トレ開始",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97888",
-     "sum": "サッカーJ3・福島ユナイテッドのカズ、三浦知良選手が、60歳を迎える来年に向けて大阪で自主トレーニングを開始し、「試合で力になりたい」と意気込みを話しました。",
-     "via": "",
-     "date": "2026-12-25T14:20:19Z"
     }
    ]
   },
@@ -767,6 +767,97 @@
    "error": null,
    "items": [
     {
+     "title": "リチウムイオン電池の発火、冬場も注意 寒い季節ならではの落とし穴",
+     "url": "http://www.asahi.com/articles/ASVDS1G22VDSUTFL005M.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T22:00:00Z"
+    },
+    {
+     "title": "地震から3カ月余り、妻は突然逝った 命の危機が長引いた能登で何が",
+     "url": "http://www.asahi.com/articles/ASVDT2V8HVDTOXIE043M.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T22:00:00Z"
+    },
+    {
+     "title": "「避難所の外」なぜ関連死が 能登にやって来た職員が気づいた違和感",
+     "url": "http://www.asahi.com/articles/ASVDV0DTKVDVPTIL007M.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T22:00:00Z"
+    },
+    {
+     "title": "北上する「日本最南端」のスキー場 暖冬の影響で遅れてオープン",
+     "url": "http://www.asahi.com/articles/ASVDV2SDLVDVPQIP001M.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T22:00:00Z"
+    },
+    {
+     "title": "大掃除なのに止まった焼却炉 12万人のごみ「私たちが考えないと」",
+     "url": "http://www.asahi.com/articles/ASVDV4DWPVDVUTIL03JM.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T22:00:00Z"
+    },
+    {
+     "title": "公益通報者保護法の改正「知らない」46% 東京商工が5千社調査",
+     "url": "http://www.asahi.com/articles/ASVDV34QRVDVULLI00JM.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T22:00:00Z"
+    },
+    {
+     "title": "核の傘と核軍縮のジレンマ 日本が続けてきた「橋渡し外交」の意義",
+     "url": "http://www.asahi.com/articles/ASVDL3GT1VDLUTFK012M.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T21:02:00Z"
+    },
+    {
+     "title": "核実験停止求めた日本に米国「騒ぎ過ぎ」 仏は反発、中国は無視",
+     "url": "http://www.asahi.com/articles/ASVDL4HVPVDLUTFK005M.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T21:01:00Z"
+    },
+    {
+     "title": "【まとめてわかる】熊本地震から5カ月、年の瀬の避難所に500人超",
+     "url": "http://www.asahi.com/articles/ASVDW1VWDVDWTIPE002M.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T21:00:00Z"
+    },
+    {
+     "title": "AIでパナソニックを変えられるか 責任者「できないと淘汰される」",
+     "url": "http://www.asahi.com/articles/ASVDT0FRSVDTPLFA00GM.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T21:00:00Z"
+    },
+    {
+     "title": "「第1級核国家」目指す中国への警戒 核実験停止へ米大統領に親書",
+     "url": "http://www.asahi.com/articles/ASVDL4CLCVDLUTFK004M.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T21:00:00Z"
+    },
+    {
+     "title": "AIは道徳の敵ではない 懐疑論やめた哲学者マルクス・ガブリエル氏",
+     "url": "http://www.asahi.com/articles/ASVDS4GB3VDSDIFI013M.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T21:00:00Z"
+    },
+    {
+     "title": "東国原氏が知事に返り咲き、なぜ？ 宮崎県民が期待した「一発逆転」",
+     "url": "http://www.asahi.com/articles/ASVDV43QXVDVTIPE00FM.html?ref=rss",
+     "sum": "",
+     "via": "",
+     "date": "2026-12-27T20:00:00Z"
+    },
+    {
      "title": "「絶対に変えない」を変えた 殻破った三浦佳生、涙の全日本初優勝",
      "url": "http://www.asahi.com/articles/ASVDW4K7FVDWPTQP00MM.html?ref=rss",
      "sum": "",
@@ -814,97 +905,6 @@
      "sum": "",
      "via": "",
      "date": "2026-12-27T11:38:07Z"
-    },
-    {
-     "title": "東国原英夫氏が宮崎県知事選で当選確実 元職の返り咲きは74年ぶり",
-     "url": "http://www.asahi.com/articles/ASVDW0V4BVDWTIPE006M.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T11:35:32Z"
-    },
-    {
-     "title": "「連覇のつなぎ目に」 大阪薫英女学院の主将が背負った伝統と未来",
-     "url": "http://www.asahi.com/articles/ASVDW3PLZVDWUTQP00YM.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T11:30:28Z"
-    },
-    {
-     "title": "自民の西村選対委員長、愛知県連と会合 知事選支援で結論持ち越し",
-     "url": "http://www.asahi.com/articles/ASVDW2VG1VDWOIPE008M.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T11:30:00Z"
-    },
-    {
-     "title": "最高裁長官の弾劾に反対、韓国で中高生らもデモ 「三権分立を守る」",
-     "url": "http://www.asahi.com/articles/ASVDW3JSKVDWUHBI00GM.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T11:30:00Z"
-    },
-    {
-     "title": "次の知事に期待「宮崎県を発信する力」が最多 知事選の朝日出口調査",
-     "url": "http://www.asahi.com/articles/ASVDW3CSTVDWOXIE06BM.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T11:00:00Z"
-    },
-    {
-     "title": "どぶ板の「鉄板ネタ」とSNS 東国原英夫氏、宮崎知事選でなぜ逆転",
-     "url": "http://www.asahi.com/articles/ASVDW1PH3VDWTIPE009M.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T11:00:00Z"
-    },
-    {
-     "title": "古都に響く一足早い除夜の鐘 京都・知恩院「日本三大梵鐘」試し撞き",
-     "url": "http://www.asahi.com/articles/ASVDW2V9DVDWPLZB00TM.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T11:00:00Z"
-    },
-    {
-     "title": "「まだ白紙に名前を書いただけ」 しょまりん、未来へのワクワク感",
-     "url": "http://www.asahi.com/articles/ASVDW36SVVDWUTQP00MM.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T10:56:52Z"
-    },
-    {
-     "title": "未明の破裂音、住民「次々に燃え広がりショック」 北海道6棟火災",
-     "url": "http://www.asahi.com/articles/ASVDW3FZWVDWOXIE00LM.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T10:50:48Z"
-    },
-    {
-     "title": "北海道の新聞販売所が火災、4人の遺体発見 計6棟が焼ける",
-     "url": "http://www.asahi.com/articles/ASVDW0J2FVDWUTIL001M.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T10:40:14Z"
-    },
-    {
-     "title": "ヒズボラ軍事部門トップを殺害 イスラエル、新政権でも攻撃を継続",
-     "url": "http://www.asahi.com/articles/ASVDW3CPVVDWUHBI00HM.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T10:26:05Z"
-    },
-    {
-     "title": "「リアルワールド」全公演中止 桐野夏生さん原作を米名優が演出予定",
-     "url": "http://www.asahi.com/articles/ASVDW26LVVDWUCVL003M.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T08:00:00Z"
-    },
-    {
-     "title": "暮らしの中の「経済」を1分間の動画に 小中高生のコンテスト",
-     "url": "http://www.asahi.com/articles/ASVDQ3GHMVDQULZU001M.html?ref=rss",
-     "sum": "",
-     "via": "",
-     "date": "2026-12-27T05:00:00Z"
     }
    ]
   },
@@ -914,6 +914,20 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ “人が作ったBGM”にこだわる理由を聞いた",
+     "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
+     "sum": "AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。",
+     "via": "",
+     "date": "2026-12-27T22:30:00Z"
+    },
+    {
+     "title": "しつこく営業→AI顧客「警察呼びますよ」 609人の銀行員が挑んだロープレ大会の結果は 裏側を聞いた",
+     "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
+     "sum": "全国の第二地方銀行24行から609人の行員がエントリーしたAI営業ロープレ大会。テストでは、しつこい営業にAIが「警察呼びますよ」と怒る一幕もあったという。大会の様子や顧客AIの開発の裏側を取材した。",
+     "via": "",
+     "date": "2026-12-27T22:20:00Z"
+    },
     {
      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
@@ -1004,20 +1018,6 @@
      "sum": "「設備の老朽化と、今後も安定的にサービスを提供し続けることが困難なため」",
      "via": "",
      "date": "2026-12-25T01:55:50Z"
-    },
-    {
-     "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-     "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
-     "sum": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
-     "via": "",
-     "date": "2026-12-25T01:38:45Z"
-    },
-    {
-     "title": "「GMOイエラエ」上場承認 「ネットのセキュリティもGMO」の中核、連結から外し「独立性尊重」",
-     "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004398/",
-     "sum": "GMOグループ各社への不正アクセスによるサービス停止や情報漏えいなどが相次ぐ中、荒波の上場となりそうだ。",
-     "via": "",
-     "date": "2026-12-25T01:29:51Z"
     }
    ]
   },
@@ -1028,88 +1028,88 @@
    "error": null,
    "items": [
     {
-     "title": "日本ホテル＆レジデンシャル投資法人【3472】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KWjU1Rzhzb1VrR2lQVXhCbF80OUJielNpeldOZXdXS0tvZVA5X1RCLS0xRGhjOWRSeXZEQkp1NDNRcVFsOHFqVlRsdE9VUW5FMlE?oc=5",
+     "title": "NYダウの指数情報・推移",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RX1F0c3NoRW1WOGhKVzFzd0tzWTlBS0NtMVZFbUUyZm14Z1Y5VWhzMjctd201Y2RMTFhBSGx0Rmdqc0ZFY1R2VzZUUG9PVjdUaXc?oc=5",
      "sum": "",
      "via": "Yahoo!ファイナンス",
-     "date": "2026-12-27T14:37:53Z"
+     "date": "2026-12-27T23:16:11Z"
     },
     {
-     "title": "クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44LUVXTWV3RVAxeTNQUzUzbWNjUVdocDRmVXAxWGJsck9pWE9VeEZsWHpEU2lLcnkxakVZWVJLRWw1am5zOWMyZnFmMFlWT3BzU2c?oc=5",
+     "title": "視る日経！ニュースNEXT▼2027年の日経平均は「未辛抱」？マーケットのプロが大胆予想",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUnMwcHlPV000YXYtZmc2NFZ2Tkx0cUhlV1BsQUtBc1RpVk1jLWJLSFNIWXJiMjVqLXo0N1RmOXJkejlaZXpZOE1SZXdBc0MtUTY2cDdrTFdtLVY0UFROa0xvQjNrbl9FSVVzOUh0WTgtNXphRVNFVWp5bUk4bzdWNEwtNmdGRmEwamxOT0I3TEtqdw?oc=5",
      "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-27T14:12:00Z"
-    },
-    {
-     "title": "アップル【AAPL】：株価・株式情報",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zdy1BbWVMbngtc25KdnZTclVZbTFNZ1h4dVZCeTZ6c2pUM1k2SVFzZTdiaHZqTFFKZ1pvcUFrdjlhMUVjYXRLLWdjTmZ5Y28?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-27T13:38:14Z"
-    },
-    {
-     "title": "イオンリート投資法人【3292】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuQ0piT2VOTnRBdk8zTVhiOVZnQTRPbTNKMlpHYUJsOHRLZUxUOWdHTnB3Ynp0QWdQdGUtX3FvZDFJUlAtYV9hLXpwN09MT0M4UHc?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-27T13:37:41Z"
-    },
-    {
-     "title": "MIRARTH不動産投資法人【3492】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93eUF6YkF2Z1JkYkRzRkVnS3JNRXlfN21EaEtjY3RRWWV5d1ZKd3lSWGEzaUdYRUYwdWFzWkZSUnA0SkNnSk82aU5pUFJGcU5ZdkE?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-27T13:32:38Z"
-    },
-    {
-     "title": "韓国 総合の指数情報・推移",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nRTBma2x0VFVrNHVDeVBNREtxYVBsTURHRWczNzY5dlFiUDBxOENLZUdwZkNNQjBJc0FMT2Rrcm52MVdzRGVkVXQwT1VFV3ZqbmZr?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-27T13:31:45Z"
-    },
-    {
-     "title": "ミニストップ(株)【9946】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3MDRPWGJFemhwbGNBcnJkNjh4NTBNTDc0Zy1NcWh2ZklIdVlJUVFkV2Q5Z0lEc29Pb0pFblBiNVdFRnZtMGNqZXNkR2diZEhTaFE?oc=5",
-     "sum": "",
-     "via": "Yahoo!ファイナンス",
-     "date": "2026-12-27T12:40:09Z"
+     "via": "www.tv-tokyo.co.jp",
+     "date": "2026-12-27T23:15:42Z"
     },
     {
      "title": "(NEXT FUNDS)東証REIT指数連動型上場投信【1343】：株価・株式情報（夜間PTS含む）",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5cmY3bkVRNUR2Q09qLUdtTTNtM0Q2QkxxOXo1SlVhTDRCYnZNUDkyMmNERXc5RHFUYks5LUo4VFVLQ1MzOFJkTmdDa2hlWG5YZ2c?oc=5",
      "sum": "",
      "via": "Yahoo!ファイナンス",
-     "date": "2026-12-27T12:33:56Z"
+     "date": "2026-12-27T21:59:52Z"
     },
     {
-     "title": "NYダウの指数情報・推移",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RX1F0c3NoRW1WOGhKVzFzd0tzWTlBS0NtMVZFbUUyZm14Z1Y5VWhzMjctd201Y2RMTFhBSGx0Rmdqc0ZFY1R2VzZUUG9PVjdUaXc?oc=5",
+     "title": "(株)石川製作所【6208】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxMU1zcGpNSXJHbWl1bmYtWWJUbTRhY0paWlBHcndaaXkwMlNrQ2JJT1pOV1c0c29BUl9zS0pMdS1yOEY4bndMRDRUNWhMRkRNVEE?oc=5",
      "sum": "",
      "via": "Yahoo!ファイナンス",
-     "date": "2026-12-27T12:25:40Z"
+     "date": "2026-12-27T21:54:38Z"
     },
     {
-     "title": "MAXIS 読売333日本株【348A】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNMERjYUxqRDJ4WnRQaU0ycG0ycFVna1NwdGJWOHRjRmhrbEEwUHhlRTd5RVliMDREcDhpU0tacjFHbzd4MzR4OGhGUlF2Rlp2Vmc?oc=5",
+     "title": "ＨｉＪｏＪｏ Ｐａｒｔｎｅｒｓ(株)【657A】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JR2YzLTVMS1BoV3lTOFRHem5YMVM4YmtiOTVna25WWW9TRHNLNWNjdFFDak51Mk5jQTFBSzFsUEJDeE83Ry1RTFJ4ckp3d0gxNkE?oc=5",
      "sum": "",
      "via": "Yahoo!ファイナンス",
-     "date": "2026-12-27T12:17:29Z"
+     "date": "2026-12-27T21:36:28Z"
     },
     {
-     "title": "(株)ＡＳＮＯＶＡ Ｃｏｍｐａｎｉｅｓ【640A】：株価・株式情報（夜間PTS含む）",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CaUY4enJvbWFJYnhQQmp2M2drVEtJZHViWDNLbFpYNzRLVWdDT3V6VlNHVHpSMm9FWkhnQkdOaEVKeUNQMkJkVGYyYlkzQ0thMlE?oc=5",
+     "title": "アップル【AAPL】：株価・株式情報",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zdy1BbWVMbngtc25KdnZTclVZbTFNZ1h4dVZCeTZ6c2pUM1k2SVFzZTdiaHZqTFFKZ1pvcUFrdjlhMUVjYXRLLWdjTmZ5Y28?oc=5",
      "sum": "",
      "via": "Yahoo!ファイナンス",
-     "date": "2026-12-27T12:01:51Z"
+     "date": "2026-12-27T21:33:02Z"
     },
     {
-     "title": "パランティア・テクノロジーズ【PLTR】：株価・株式情報",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VTElnYlV3WmxIODRSQkFhTFdVZm1BWWRlbnpIVWVxMnFqSktTT3BaWmliWnlkb05vQllHUDRab3FwQktQY0FDaHZjUzVXeFE?oc=5",
+     "title": "iシェアーズ 米国債20年超(H有)【2621】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrVUZhV2tLYmpfb05oTDFaNzdfN3VGZHBqLW5lX09MRmxKczgtMGxYVXA4b1NfaUhJcHp6VFEtRWdOLU9kbmdSc2RKNm9zclo1WkE?oc=5",
      "sum": "",
      "via": "Yahoo!ファイナンス",
-     "date": "2026-12-27T11:53:28Z"
+     "date": "2026-12-27T21:22:31Z"
+    },
+    {
+     "title": "東証、一時２１００円超安 中東混乱の長期化懸念",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CSnZKeVZiYWx5aWFRdVJxZ3dxWk10NDlMdkxzTVZ4YTZiX0dzdUdTN3Rqc25vWFdXMmhRSks4QTVtVFFfLVhoVlVBMVlESE1OWXd5cHFBYWNUVzVBeExIck1oNUNraDBBN0poQjVYZ0FWNUpqYUwwcw?oc=5",
+     "sum": "",
+     "via": "山陽新聞",
+     "date": "2026-12-27T21:07:19Z"
+    },
+    {
+     "title": "(株)電通グループ【4324】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGR3JvWnNKQmFwcFNWek5LZ0ZtZmFmMTJOOGpkMTRQOVpab2RhSGNkRjFWRllvcU5iRGdlcHc3OWYyaWRTbFdZZEdkMzc3WTJMY3c?oc=5",
+     "sum": "",
+     "via": "Yahoo!ファイナンス",
+     "date": "2026-12-27T20:49:55Z"
+    },
+    {
+     "title": "スペース・エクスプロレーション・テクノロジーズ【SPCX】：株価・株式情報",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TNlQzZEhOT2NLUzlIZ1lRejMzX09oV3hCaXNlRVNlemFIVFRQX2xzbHFMQkVlUEhLakxaZzRObGRRRTN1LUhfWXJmQmw2MHc?oc=5",
+     "sum": "",
+     "via": "Yahoo!ファイナンス",
+     "date": "2026-12-27T20:31:50Z"
+    },
+    {
+     "title": "東証、午前終値は５万６７７５円 ＡＩ材料出尽くしで売り広がる",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ycTRIOENVZUpaTnVlNGhCR1BhcXJHZUNkaTFkZ1dLVzNWM1lueDRxOEI4clhhTXFibmRvTU96UTZ0RHlOcE9QTWdnc3lWUnJxV0JNUDNPWTQxR09OcFJuLXZGRTdrd0FYVWEwUWl4Zk9tMmdQaDM1VkFDc1huU3M?oc=5",
+     "sum": "",
+     "via": "山陽新聞",
+     "date": "2026-12-27T20:28:55Z"
+    },
+    {
+     "title": "ヨネックス(株)【7906】：株価・株式情報（夜間PTS含む）",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ya0VCbWJKWWZteHhVZnd2c1pZcGZMSEp5UU5TV0dvRkRrS0VXdzJNRUlCeUJSTGxRVEc0UDJRT1pSNmJVdWN2U3JNQ0dUUjhSRHc?oc=5",
+     "sum": "",
+     "via": "Yahoo!ファイナンス",
+     "date": "2026-12-27T20:19:45Z"
     }
    ]
   },
@@ -1120,74 +1120,74 @@
    "error": null,
    "items": [
     {
-     "title": "期間限定オンデマンド動画公開中『クラウドAI・移り変わるボトルネックとメモリーの壁』",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jQm1oU3UwY2swLXMzMVpYZWdBbTBNQnRwVU1ZeHN2WUZYeHZBSE1oRlZ1V3FFb28yeDRUSWtIOE1McU1Ob3FKU28tOVQtdDJLT3VfNzExM1pCN1AxTmw4dEVxUTVIcFdhUURSeWFweUJBaFAza0FNZg?oc=5",
+     "title": "AIを賢くするだけで社会は良くなるのか 「答えはNo」とマイクロソフトCEO",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oc3U3NWZlWHlXQU5ROWRoNXFmRllrMU5pY0s1T2cxcm5jbU1hNGFWMDFNY0lGc09BM3ZaQ0lZN1VWbF9QSzltTmNpY1NrajRnUW1NMzBoR2JMaW16THRYSHY0S0pieERRVzRGWFJYOV92alBOSXVkM2V5cnR0bzA?oc=5",
      "sum": "",
-     "via": "Counterpoint Research",
-     "date": "2026-12-27T15:19:18Z"
+     "via": "Yahoo!ニュース",
+     "date": "2026-12-27T23:09:07Z"
     },
     {
-     "title": "2027年上半期は知恵と経験が財産に。AI全盛の時代の開運法は「人に求められる」こと【山口知宏の社会運勢学】",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIbFMyY1N3Rjhtd0ZtNnZfMC1XclJNd3hVTEJvMVQtQlhsaE03OHBKSW1VWERmN3pidkFPS2Z3eVJCcnUyVVlDb2JLZG9GQkpPcGU5ZGJfVQ?oc=5",
+     "title": "ChatGPTの広告、Search ConsoleのAIレポートほか 広報がおさえておきたい2026年の生成AIニュース",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52dnhPVHpjZWNCV0hoSjFoS3BXeGE2bmF0d1JlYmhtZWRwSmt3YTctLWpQVGNGQ2NIY3F0WHIzRGZuY3IwdUU2bHVFUWwzT18xM0FfZkJpRQ?oc=5",
      "sum": "",
-     "via": "家庭画報",
-     "date": "2026-12-27T15:12:10Z"
+     "via": "共同通信PRワイヤー",
+     "date": "2026-12-27T23:05:02Z"
     },
     {
-     "title": "【どうなる半導体業界】2027年も爆発的な成長が続く？／大注目の「後工程」とは？ イビデン、レゾナックなど日本勢にも勝機／市場を揺さぶる3つの“リスク”／「国策」ラピダスの量産は始まる？",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vam41N05tQzdheE05MkVRUUhWS204YWZkVzFMT0duWEVORXZYdHNQLWtDOFJXSFJMTUVIWE54RVlvZXQxbHlrU2V5TTNnbUVaZUYxRzZONVJSdk1yeTJR?oc=5",
+     "title": "米半導体規制だけでは中国AIを止められない、2027年に計算資源の3分の1が海外DC経由か",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1IRGhmZFI2b1RRR19lUWpha1d3ZTl3ckFxWFlzaTlzNGZNSWFoTFROeE9Gc2NxTGU0VXdJ?oc=5",
      "sum": "",
-     "via": "東洋経済オンライン",
-     "date": "2026-12-27T15:05:43Z"
+     "via": "36Kr Japan",
+     "date": "2026-12-27T23:04:28Z"
     },
     {
-     "title": "中国の決済会社50社超にAIを使ったハッカー攻撃",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaU9janZBaEt5dUJIZ0lDckROV3ZqbWp5Q2RSVjR6a2Z3dG5DaDVoaTR2ZzZ1SWtFVzdJLXg3ZnpwYTRPODgwV0hWR2FHTm5keUtjNkpIdkR2YlFnSFhoZnRVZjE1U1JWWFY5UEpFdFlZd3BXTVF5RGlZVHRmV2lvS0oyeHhRZ3Bl?oc=5",
+     "title": "農地の土壌水分を可視化し、AIに相談できる営農支援アプリ「農地センス」提供開始",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41SjlaS1NYNWJZRDZueDNUcEowOUxMbHZDQjQ2UEQtSUpDYVRnWlF6Y0hVWThSU1pjcEdpZk81R0h0eHowWjMxWDVyUQ?oc=5",
      "sum": "",
-     "via": "Pasquale Pillitteri",
-     "date": "2026-12-27T15:05:12Z"
+     "via": "農業とITの未来メディア",
+     "date": "2026-12-27T23:03:16Z"
     },
     {
-     "title": "丸紅課長、空港であふれた涙／勝間和代 AI時代に「手に職」は必要？",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMTluUmxQb3ZON0dGaG1EbDEtVjhRSmt6REdYQ2JWYzVRYmVlNzdMaC1NOHVGa3h5a0k1ZnQ1MVBjMGY5NXRHSjZTdUswaVhLbE93WVRBVlJhUGIxQnR0R0VPdWxLNWx6ckdGNGQ5RVVQdEFPWTRKTHQxay1DREFDTXpQZ1F6TklxSUtBVkdCNXNKcjBDQy1B?oc=5",
+     "title": "AIの時代に、身体で働く人の技術と誇りを。アシックス、ドキュメンタリー「現場アスリート 密着したら、凄かった。」Season2を公開",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsNDVUVE1iU1A4bk9vMzc1X2dmWG4xMmJtQnhNS3poMlluS01YQmd5VHkxQm5Pb04zT2pXLXRpVWc4N3pid1ZrcThYWm8zdVBfUmNR?oc=5",
      "sum": "",
-     "via": "日本経済新聞",
-     "date": "2026-12-27T15:01:00Z"
+     "via": "デジコン",
+     "date": "2026-12-27T23:03:04Z"
     },
     {
-     "title": "ＳＫハイ、ＡＩ・半導体ファンドに100億ドル",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14cGh5YmgyWktBR1pqY0UtWDZRQl83dHgyc0ZLTDJ5b0NfdVBhVHN4TXlwZHo2dVo5SUlYbWppbjBUblB3bnc?oc=5",
+     "title": "「唯一の競合は攻撃者」--トレンドマイクロとSakana AIの両CEOが語る連帯と防御",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wcG1YWmc1S0VHVXZqSVdWdmhPZi1QZndSd25PY2VQVllfbVN4ekhnVFRzX2ZpRUlQNzdMR1ZIbzZNTmtXc1NpVkpNZTd1cE5FNE9HUHg5dkdPSDJ1NS10WXFKVDVPU21qRFhZME14akpaalZqQmFtSVZBOFkzQmM?oc=5",
      "sum": "",
-     "via": "NNAアジア",
-     "date": "2026-12-27T15:00:00Z"
+     "via": "Yahoo!ニュース",
+     "date": "2026-12-27T23:02:56Z"
     },
     {
-     "title": "オープンＡＩ、結婚式企画ＡＩの実験再開",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Ld2lMWmxvc2Fyc2FaWXg4LU9aWlVYSEY4RWE1Sm1UdGNPZGszeF9NMnBnSUdZcHN0NWpIQnpKUXVsYjhCZ2c?oc=5",
+     "title": "脱毛サロン・クリニック10社のAI回答を調査｜「料金」20問ではリゼクリニックが言及率25.2%、「サポート」20問ではレジーナクリニックが18.9%で首位",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13X3JCb3I1MGdRbDJiX0V4aE8zTERIZkFvZ0Y3Q3hvdmV4ckZKWTJZMHU1NEQ2Vldhb2NWWWc2TlQ1RGlhWHpIUFBtdHE4Z0Y2bkpzZC1rVV9wNHJNMDFvbDNFdmY5VjZlUHJ3?oc=5",
      "sum": "",
-     "via": "NNAアジア",
-     "date": "2026-12-27T15:00:00Z"
+     "via": "PR TIMES",
+     "date": "2026-12-27T23:00:02Z"
     },
     {
-     "title": "MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tVmthX29jVENOMjVWNDRIQ0hrZ3d4dDFta2RtNEhMS3M2LV9oZ08zdEduTFBka3hTY285MGw0R29yQ1NwckM0LVRhdTEtRzhJMGdfSkhQbmpKZXVIYVRhWnYtSV9Uek02QTk1ZjhHaW5HQQ?oc=5",
+     "title": "キャリアボット、中村学園大学で実証実験を重ねた「ES作成AIサポート」を刷新し本格導入",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvd1FkWXV3UWVfbXFxc2g4M2FvTDIzT3pNYW1kbVlOb0NidmRjQ2R1RUpRU01mWHBvNG13cFU3N2NiMl9TNHFLeXllM283Vy1Ja2Q2eTI2WVJGQUdXLTg2SzRrRWxIUF9UUWZJ?oc=5",
      "sum": "",
-     "via": "ケータイ Watch",
-     "date": "2026-12-27T15:00:00Z"
+     "via": "PR TIMES",
+     "date": "2026-12-27T23:00:02Z"
     },
     {
-     "title": "ウィズ．ＡＩ、新音声ＡＩモデルを比で導入",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9rV0dJZEh5UGZhTFVXZGZCSlJpZUlzazJ2aEdMLXVmTWpPN2toZjJPUnVJam5EMVZnQ3Y4NVU3ZXVrM2N6Mmc?oc=5",
+     "title": "成否を分けるコンテキストとコスト Google Cloud「Data & AI Summit ‘26 Fall」に見る、AIエージェント活用の現在地",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJQjBmbXBHS1dBZmJfWnNmQkNUMXUzMFNVVVk0YWE2NlZwdHhrNFRFQ1VfMGV6cHFWeGFyZzg3bGRDOE1IM2h5cDhvcWNLaWpNVTd6LWItbGpZdw?oc=5",
      "sum": "",
-     "via": "NNAアジア",
-     "date": "2026-12-27T15:00:00Z"
+     "via": "EnterpriseZine",
+     "date": "2026-12-27T23:00:00Z"
     },
     {
-     "title": "ＶＮＰＴ、国産初のＡＩ搭載ノートＰＣ発表",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1UbVpnejdBakpWWFdLeVZiQ3l6akJHemhSN3RpQVE5YUlHZEUwbTlCMExHTWVBa2MydVNJNGdySmlYRlpqcEE?oc=5",
+     "title": "AI活用から売り場改善まで。2026年のCommerceZine人気記事ランキングTOP20",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3UV9ONS15U3pBT01xQTlEOVpSdE4xdEdDS3NRZk9iU2NSbHZja3NFWlJuZVJQWjVSeW9BUHVwYzJjQko4Si1RakJwOXJrQ2V0eFZB?oc=5",
      "sum": "",
-     "via": "NNAアジア",
-     "date": "2026-12-27T15:00:00Z"
+     "via": "MarkeZine",
+     "date": "2026-12-27T23:00:00Z"
     }
    ]
   },
@@ -1198,88 +1198,88 @@
    "error": null,
    "items": [
     {
+     "title": "サッカー日本代表・上田綺世選手のモデル妻・由布菜月、長女と日帰りでパリ満喫",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TM0d6blV6eVB2VHlWM25uUmt2VWotd0s3Q3pDZXo3Zm43VXdrTGg1M195SkpBbEVOY3FTTkU3dTFIRlJYeUJuUHV1TlA3a1hOYlZVRjNVcUJFWUNYZ2FmdVBuT01kanlnamFTUkJwWDU?oc=5",
+     "sum": "",
+     "via": "テレ朝NEWS",
+     "date": "2026-12-27T22:47:22Z"
+    },
+    {
+     "title": "石川雅規が来場者一人ひとりとキャッチボール。「プロ野球＋〇〇2027」を1月4日、秋田市・CNAアリーナ★あきたで開催",
+     "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQbGlJZFZmd3JwVElMaWV2aE5LRDloQmVmTTFyaEZha0sxbVJjMTZvbXdfWk54QjlDSzhaVXZMSlluTENFUngtcjN0bkJRbndBYlJDdVV4Y2Q1VUdzVHh5LVRHS0o0ZnRSeHBVMlpiVWZDTE5sRWpQUEdtelVKRHNVZ0swWnhNYXVMRWgwc0dDcHBTNFZQRktZU19heklEcGU3dEVNdzNReV92WWcwVVkzT2ZzeEY5LXk0aUpxZXppT2hDSXVLUUVqNnZzX05oTHJFcXQwZlZfdy1mRHpaTi1tdEJjeHdWNWV3YUlTdFFRTU14bGpqVldvZzVfLTVjRVh2Qjl2allMeTg2NVNzVWt1S2xycVVJQ29vVGlvNUF2X3BCa1RzUTViUHEtMlprWVlqVjNRVkRiQnpwUUxjRUhuU0NhTmZhNjh3MFo3WQ?oc=5",
+     "sum": "",
+     "via": "ラブすぽ",
+     "date": "2026-12-27T22:32:39Z"
+    },
+    {
+     "title": "大谷翔平、愛犬の手作りクッキー披露も…天板の〝謎のマ･マー〟に騒然！「デコピン見てたから気づかなかった」「主張が強い」",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91ZHZqcHJaTEplakJXWkdiUGlFSHM3YUFCWmxRU0pqdzF1dEpJMVhucVk2U081enJPTTY4bUUwalFfLUVIQXY2bU1aemlhdUtPM1Z3azYydUFubnJhVXRyYjRlS0hrdXc5TllvLUl5M2NQMGVOcHJZUEp5d2l3aGM?oc=5",
+     "sum": "",
+     "via": "Yahoo!ニュース",
+     "date": "2026-12-27T22:21:11Z"
+    },
+    {
+     "title": "Ｂリーグ（２７日）の結果",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wTGE1Z25hVFlKeWJqeTR4cDU5ZkhtRlRKajFSUlFKT1R2YUc4NU5vc3Jtbm5aZFhDaF9kNE9aSmlLdFFJN3ZKS0wxVk9Idw?oc=5",
+     "sum": "",
+     "via": "静岡新聞DIGITAL",
+     "date": "2026-12-27T22:18:00Z"
+    },
+    {
+     "title": "【高校ラグビー】福島・聖光学院 2年連続の初戦突破 7トライで快勝 監督は元日本代表（スポニチアネックス）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwdWgzbVpxd2hEcjhCdTVmVjBCMFJ3Q21sM1E1Y295YUVsTFlmZFY1YmdIcFdFcU9WaFZnVXVTNzZLc09EYlVjei13SHVFckN0S2RaSnRpRW55VXExc0gtSTlMOGtuNVlZZ0dSYmZFV1VZWEpqWVZvZHNoRW5XUms?oc=5",
+     "sum": "",
+     "via": "Yahoo!ニュース",
+     "date": "2026-12-27T22:14:32Z"
+    },
+    {
+     "title": "元サッカー日本代表の美人妻 「21年間、一緒に戦ってきました」結婚16周年報告 夫婦ショットに反響（スポニチアネックス）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FQndkX0czUXlHdGZCN1IzZ21ScTkxbFB2c0NZTVprQl9mOU1qalRhZ2ZEZXlkanJwUE5jYnVFOFBoTElYYnNRQ1JaNXF0SWprQ0RESVZMOTFqRTZRZnItZ3dMOFM3X0VnN0VMQXBJM0UtV1gzOXV5Zm5HUk96UXM?oc=5",
+     "sum": "",
+     "via": "Yahoo!ニュース",
+     "date": "2026-12-27T21:40:53Z"
+    },
+    {
      "title": "「なめてんのか！」江本孟紀が『プロ野球ニュース』を去ったフジ約束反故の真相と、功労者への“仕打ち”",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkZ6WXV4RUR1UW9fS0V0QkRnX1hUckQ2dTZrUXYwdWhtXzliZWFxM19icEpSMmtSYXhYSnZUdmI3a0p1ZlgyLUV3Nno1X2xXZFZXWllYN2NWbHRHczRCT2dEZHg3enVrR2ZBdmh0YzJLbFB0QTlFeUJVQjVORElXSUoza2lyQk10dGJn?oc=5",
      "sum": "",
      "via": "Yahoo!ニュース",
-     "date": "2026-12-27T15:27:15Z"
+     "date": "2026-12-27T21:38:35Z"
     },
     {
-     "title": "サッカー日本代表・上田綺世選手のモデル妻・由布菜月、長女と日帰りでパリ満喫",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LRUVIeDlxWHF4MFNJOERVRVFNZE5Ca3l1WjB6cFc3d1k5T0pxeDg4WFpDd2IyOERVVzhTbnpscUhEMG5QbG9iOXZpdGdsZTRfaE84Zw?oc=5",
+     "title": "槙原寛己氏、日本代表のWBC敗退予想していた「当てちゃいけないんですけど」",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSV9Nd2FFZWV1bW1Da29xbC1TTGtYMzdWUWlYSUtobHRpZ1IzSHZMdTNEcGpWemU0UTVhRjJuUHgtWWkyWWJJeDFyRVItWXBDOXJBWFZVZ3RaZmJNc3pLbDl1SzBWTTM5bUlaR19EUXV2c1BvOUJsZzBDT3VhLWVPUmlFMFlwSkY1R1JZaFpVMlUyWkJUVFE?oc=5",
      "sum": "",
-     "via": "ABEMA TIMES",
-     "date": "2026-12-27T15:05:00Z"
+     "via": "日刊スポーツ",
+     "date": "2026-12-27T21:18:13Z"
     },
     {
-     "title": "大谷翔平 故障に泣かされ不完全燃焼の１年「悔しさを来年腫らす」逆境をはね返す伝説はまだ続く…Ｍｙ Ｌｏｖｉｎｇ Ｂａｓｅｂａｌｌ",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hN1ZEMTNxbXR5S0tQb0JpY3NaOEU2ZWU3TmFFMUdfYVA3M0pNLTVCTzNIU2EzVDN2WEtvakxET1U1QlV1aVlwdHpJejdRV3ZwM3lpVjlZNXFmRHBGUnZLZmFn?oc=5",
+     "title": "「ショウヘイは正直だった」元MLB名手が大谷翔平の“使い捨て”発言に意見 米番組で語ったシビアな球界の現実「選手は使い捨てか？ そうだ」",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xNzVobFNpd2VCaG01Sl8yOFhmb0R5UXNfQnlDOGUtUjZwMXpIeExLOVNFRE5zSVprUWpxWG41TzBaU3g2M2dMMTVQcjdtVU9RNWxEYVZzY0laa252bEVJeHJIdGFwVVVEWnBHNG1nMkxGc1VvZXc?oc=5",
      "sum": "",
-     "via": "スポーツ報知",
-     "date": "2026-12-27T15:00:00Z"
+     "via": "ココカラネクスト",
+     "date": "2026-12-27T21:16:37Z"
     },
     {
-     "title": "野洲市議が滋賀ダイハツアリーナを訪問。Bリーグプレミアのレイクス戦の熱気から得た視点",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BWXdIMS10VmQwZTNYX2J6MkQ3YlJQMnctallKRmpIOG9iUkFRSk0yaEZ6d2hKX1hfRUFnZzVIbzZCc2RwWEhlb3IxWnl6X0VveUh0X1VvV04ySUZ0bi1J?oc=5",
+     "title": "制度最後の移籍となるか…プロ野球、2026年オフのFA人的補償候補と目される選手7人",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mMjJVWWVuQnE4YjdTVVBIYzZicG9RU05Yd0l4eFB3bUJ0YUtCNVVvbm4tZTIxRjVfV09pNE5UaUZ4ZFRjRk0zRExHZVlxVC12RDFUWQ?oc=5",
      "sum": "",
-     "via": "選挙ドットコム",
-     "date": "2026-12-27T14:44:14Z"
+     "via": "ベースボールチャンネル",
+     "date": "2026-12-27T21:15:10Z"
     },
     {
-     "title": "【フィギュア】「四大陸」日本代表を発表 男子は中田璃士、友野一希、吉岡希 女子は島田麻央、千葉百音、青木祐奈",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RQktydzdmdU14bDd1dlI5YWtiZDgweVRMT1hGMVM5Z0JZYmtUZlpiSGZiSW8tbWN6Y0N3dmp4M2lyNHpLOHFSX055X01xRWc5RFk4LUNjMUJrSWxtU1pvQ1dLeVBlYVRENjJBb2l6eDRXNVJsYzI3Sko2U2xQTVU?oc=5",
+     "title": "【プロ野球去る人】“由伸２世”は第二の人生で野球振興に取り組む 元広島・日高暖己が球団職員でオリックス入社「社会人１年目らしく、いただいた仕事を全力で」高卒１年目の２３年オフにＦＡ人的補償で移籍",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BcVlINnFla21tbHphenBMSENfVFZ6TXZSU3M1UFpKWmZLVk1DQzluZzgzTmRPenczem50RWJnQVdLLUQ3aVVCdDN2RENFVG1YeV9rMmlWdV80MDJIejNFdWVPUnF2REFTSU1mNGJB?oc=5",
      "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-27T14:36:52Z"
+     "via": "au Webポータル",
+     "date": "2026-12-27T21:15:00Z"
     },
     {
-     "title": "世界選手権日本代表に三浦佳生や住吉りをんら選出 | スマートニュース",
-     "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQQ08wbWJrUzVtZVJYY05fdFNtQTZVSjBwYUlvOGFtQ2RfRkhlM3FKSEdnR0QtenJMMU1tOHl1bjZYR01DTHNNd1FCUzBaY0hVRmtiUk9VZ2REenZUQzFYN1hLaS1hcElmUTJEUXZ0SWVpb3JTZHd2RlZKbXBsYWN5X3ZrOHEzRVBNMlRqblQzM0FLVjl5TGxyZ05OeUdSMzg1OEVZdmJDUWh5cWMteWgyUHktd2pjQ1l6MmhlTjRhbXZUcDN3VTVTY0Jsc2xUSTFHc3U1Qk1KZ252TmFrZzh3RVV4c01EZzNVRE50YnNjX2x0OGU1UWlCb3ZReUh2elVQbERRLXBVNHY2dmNqdXBNX3FkVG9RYTR2WGJMZ2x5b2h0c2tvVGh0VWRLT1BmVl9iMGRVbkdwMW9xOFVjU2d3Rl9uYW5YdlNOR2pwQ050S0wzZWpkbkpxY3h6b3Qzc0ZYN3JUamRwMmVvZnVCay1MYlRBQkFFRk5Nd1VraGg5UQ?oc=5",
+     "title": "村上無安打、地区Ｖならず 大谷１安打、松井は５勝目",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VTVlkLXpZaGRJYU9rcnJtaDVqMDk2V0YxNmZWNHBsTU1LNEUyc1YwVDRSMVlCaFlSdTktaHYzVTFodzB3N2lRX3hsSWJ2YnJUYndGOFI2M3M?oc=5",
      "sum": "",
-     "via": "SmartNews",
-     "date": "2026-12-27T14:35:00Z"
-    },
-    {
-     "title": "レバンガ、4連勝逃す Bリーグ・プレミア、順位下げ6位",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EUFd0cHpwTlcyRzJmS2luRzNyaWJlZzRVbnJHRS1Kb0FUNWRPZDRRRlNIUFlUcjhIWURyV05WZ3RXNlFWS2ptODBLaEpxN1czQ29iY2pDMWRwQQ?oc=5",
-     "sum": "",
-     "via": "北海道新聞デジタル",
-     "date": "2026-12-27T14:14:37Z"
-    },
-    {
-     "title": "【フィギュア】男子は全日本Ｖの三浦佳生、中田璃士、佐藤駿 女子は中井亜美、住吉りをん、島田麻央 ペア「ゆなすみ」 アイスダンス「りかしん」は条件付き 「世界選手権」日本代表発表：中日スポーツ・東京中日スポーツ",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zUmE1OUVqbEx0M0pHczJmbTl1SzdmMWtTT2stc3ZPNUE3aXhyVnJCQzlBZlhETHRVdklPTG9JU0FqWUpVUWZIQlV6NU9GNWxwNEYwag?oc=5",
-     "sum": "",
-     "via": "中日新聞Web",
-     "date": "2026-12-27T13:57:56Z"
-    },
-    {
-     "title": "サッカー日本代表・佐野海舟と結婚 年上美人妻が「いつ見ても美しすぎる」「めちゃお綺麗」抜群スタイルの木下桜（スポーツ報知）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kWk1OZzdrLWJMcXRfS2VVRnhRUng3NXVuYVlpXzdESmhhY211UWpVMmpub0hfWlpFU01rUlR4VC1SX2U4Tmwya2pNQTlzZWR2NTQ5dHViS19lYmQwWmIxN0R3WHJhTmNVNXMwVkVZUXpIa0U2Q2xLamh2bWI4Wmc?oc=5",
-     "sum": "",
-     "via": "Yahoo!ニュース",
-     "date": "2026-12-27T13:43:45Z"
-    },
-    {
-     "title": "世界選手権2027ほかISU選手権 日本代表決定",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SLWVMNm1DN2h0dmNPMnV0d1FYekZJNThwMFgwSFk3UEN4WmtXYzBKXzNsWE45NlRNS0RDZmpucWMzbWVwWkN2dE9LS1czajE5aWc2aVpMU3Y?oc=5",
-     "sum": "",
-     "via": "https://worldfigureskating-web.jp/",
-     "date": "2026-12-27T13:30:08Z"
-    },
-    {
-     "title": "【詳報】栃木ホンダヒート、拠点移転後の初白星つかむ 元日本代表の田村優も活躍",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yenBNcXF4SGYwSWdrT3lGRXFMUW4xcjh1TTZFeVF3amxCeTduNzEyeGhLYUpUeGlRN2RsaGJrdHlRUnVYb2tWb3ZqM3c4aXBNLWlkcG1rRE12UVU?oc=5",
-     "sum": "",
-     "via": "下野新聞社",
-     "date": "2026-12-27T12:59:37Z"
-    },
-    {
-     "title": "りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/27 京都 vs 琉球",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVDh5SVJvWHl5QWFXWmNHaWlfSlRLYlkxaEpHdTFLZVJEM01tM2kyLU1VQjNvYUtCQjd0dERDbW1oZ3N0SWZRX05mWUhQMllhRXhKQS1JWkhKbVFLZXJWTm96UktkTThXV3FOeGhZNmVkOW00ZHllZjYyYUVGVDhJQVNqVWVvM0pj?oc=5",
-     "sum": "",
-     "via": "琉球ゴールデンキングス",
-     "date": "2026-12-27T12:57:46Z"
+     "via": "山陽新聞",
+     "date": "2026-12-27T21:12:35Z"
     }
    ]
   },
@@ -1290,60 +1290,60 @@
    "error": null,
    "items": [
     {
-     "title": "震源・震度＝気象庁発表（２８日０時６分）",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAycGpyVVNXWEhHeWpITHpadlBPLWVDNWlNd0gycllENlEyX1hIUGo2blhvZ2h0T1NJY2htZ1pSZjE0WlFjYjZIZWtRd2llQzdVNXNzS3RPNWU3VEJQaVE?oc=5",
-     "sum": "",
-     "via": "沖縄タイムス社",
-     "date": "2026-12-27T15:07:07Z"
-    },
-    {
-     "title": "震源＝気象庁発表（２８日０時６分）",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45djEtVGFoMHpIaFFTeXUtdUdrOUNkcFJ1OUtySHFoUXh2TlFaams4aFNGWXl2bHN3bGxmZ2k2YnVadHZrX2xHZXFPVDVTczZON2VfVjBPRnVNbm90YXc?oc=5",
-     "sum": "",
-     "via": "沖縄タイムス社",
-     "date": "2026-12-27T15:06:59Z"
-    },
-    {
-     "title": "震度＝気象庁発表（２８日０時６分）震度順・市区町村別 ：地震",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4X0Vkdzk2TG9lZVJxd3VCZzA5S2Fnb1JKU1NqUGRualJCRFQ4UG1tTVlpSHZKam9Qd3FzSm5EMFg3eERNUE95RVBWcVY1S2JydWpRUVIxNnZOXzA?oc=5",
-     "sum": "",
-     "via": "山陰中央新報デジタル",
-     "date": "2026-12-27T15:06:56Z"
-    },
-    {
-     "title": "震度＝気象庁発表（２８日０時６分）震度順・市区町村別 ：地震",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iT3NBTUZaZ2xsVmZVT0REM0tUV2VXM2E5bVJvZVBoN1FTakMxOHhZRlBmaWFZOWJmNWNGaUtkQ0VxSVJjVTI2dklwYjh2UVhCVGNqUlZjUHV3NzVablE?oc=5",
-     "sum": "",
-     "via": "沖縄タイムス社",
-     "date": "2026-12-27T15:06:56Z"
-    },
-    {
-     "title": "大雪でスリップ事故59件、少なくとも3人けが 石川",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rOXVsOUp3X1F4S0YzY0dDaGhIUXVwbVljYkVCMDMxa3dtV3lXWVgwU3R3YXQ5ejE2NE9kWVZvajZsRnk5Y2NjdVlvRWFxQk45Nm9pcXp1SQ?oc=5",
-     "sum": "",
-     "via": "TBS NEWS DIG",
-     "date": "2026-12-27T14:52:23Z"
-    },
-    {
-     "title": "大雪でスリップ事故59件、少なくとも3人けが 石川（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LQXg1bUVHVFpPWDdfZXN4aVpmY3pnR251dDdwbmtiUTEtTzZhTUgtdGc4eHlhTmV5dkJYaWduUldRQWJ5Vkt4U3dsbThlX19VN0dPX1FMdnRhTTVxbXRielBwRHREeUtoZm1EeW9qYTN3Z21nSVEtdW5tSW1PczA?oc=5",
+     "title": "帰省ラッシュを警報級の大雪直撃、新千歳空港で３９００人が一夜過ごす…列車再開で一層混雑か（読売新聞オンライン）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tSGV3Vi1ubVQwaHNvekpsc3VaTkw4SE91LXptWVE3bWVPcHYtSWFjRHlRX0xGenpPUV9obFpSQmRxY3hLNGpuaGVkSGtBUURLU3RwNmVWem13UjBrWVVvZmlrNUVBclpRNEtjRGJfZzZaai0yRDctOEpBRmRscXc?oc=5",
      "sum": "",
      "via": "Yahoo!ニュース",
-     "date": "2026-12-27T14:52:05Z"
+     "date": "2026-12-27T23:04:38Z"
     },
     {
-     "title": "【大雪】京都・天橋立が「白い龍」のように 宮津市や舞鶴市など今冬初の大雪 (京都新聞)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTZ2ektXd21iZDZ2Y1dhbzZCR2xxcXdCQURFYUZMcTJzZncxM2licGRuT3gtN0lpN01ndXd6ek80Qzg4WHZkd3haSldWWm9DX0FlenZmTlNVQnRyd3BjQ29fWFRQeDJmV2hUTER2T0J5ZG9HcmpWNmtVVjhDUUNSUmVVd2hWSDltQy00aTVR?oc=5",
+     "title": "日中ようやく気温上昇／新年は元日から「正月寒波」に…関東も九州も「警報級」か：気象予報士解説（植松愛実） - エキスパート",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVXdqQ1ktU1hzejVZQzJqbHVySmU2T1hjYXNDRFJjZVBUSmJLQ2NjZVBNd0g3OFZEYkJNbzNWODQ5ekpmcjN2RUlWeEFOYzBlaE55bVYza1BxYjhaM252QkRObkhxUm9PZVRQV3hwaFVXSUJRblB3Mzk0V0dFQ3pncFpqNHdxLUtX?oc=5",
      "sum": "",
      "via": "Yahoo!ニュース",
-     "date": "2026-12-27T14:12:16Z"
+     "date": "2026-12-27T23:02:38Z"
     },
     {
-     "title": "【大雪情報】島根・鳥取、27日も降雪 倒木で停電発生、路面凍結に注意 大山（鳥取）で80センチ、赤名（島根・飯南町）で積雪41センチ（山陰中央新報）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qajJORFJYVTRPakg4d1prd3JscFM5SHg5Z0tPWmZTVl84UkJxU256cjNISDItU0dGWWlCS2RmMjF6NUttdjNYbHVJWFM2d1RDTDhRT216RllwU0ZjYUYwMl9qeWNVZ3NEVmN1SEtRVUZPRllPNEowNWN1a2hCUzA?oc=5",
+     "title": "大晦日〜元日は低気圧が急発達、山は大荒れの恐れ｜2日から強い冬型で日本海側は大雪",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ORy1NdHFVQTR0WmJtOUdhM3dDaUI3MEpWMlRES0NfVTNDREJmUFhvQkNLVDJ5TkRrSGxrczNNOFZJalpQQlBfQkhmZ3VremNoWlE?oc=5",
+     "sum": "",
+     "via": "山旅旅",
+     "date": "2026-12-27T22:43:05Z"
+    },
+    {
+     "title": "大雪が収まった翌朝なのに列車が来ない！ 気温マイナス14度の「北海道の駅」で直面したまさかの事態",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQW9xUTlzdVVyS2RLM0hzSXY0U1pRb1paQnRlV3oxcENic211dU5LQnR0QTZiT1JzTG8yMnNqcFFqU0t5enRjMzQ0MFpJMXJXR0poVFlCWTlOQmJ2Unh5bkZlcUpMUlFWMTNMWFR1cEp2RGd4d2E1cWlpeDhvOXZJOTBxS1Q0QVlY?oc=5",
      "sum": "",
      "via": "Yahoo!ニュース",
-     "date": "2026-12-27T13:22:21Z"
+     "date": "2026-12-27T22:36:38Z"
+    },
+    {
+     "title": "【大雪】福井県大野市で36センチ…現在の積雪状況や今後の降雪量は 北陸地方、12月29日夜にかけて大気の状態が不安定に",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qZWRKTUJxV3RRMWJuUzdBRWp4ejZBejNZaHlvTWY3ckw5cklXMG5SWFZhRnd5c0M0TnZDVnRnTTJqMzdGYzBoRm9QbkRnZkpuOUpIOFc2eVFRRmI4Unc?oc=5",
+     "sum": "",
+     "via": "福井新聞社",
+     "date": "2026-12-27T22:10:00Z"
+    },
+    {
+     "title": "錦鯉10万匹が流出 台風25号で印旛沼が決壊 被災した養魚場が営業再開も残された課題 千葉・成田市",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Cb200b1loTUVfc0U3dlBtMTV6SWVxWjRQOTdaS2Q0WUxZMzJvbkJyZWpCMW1TN29SUW9zZ05tUFdIcjBRdUlsZWd3WEU1dw?oc=5",
+     "sum": "",
+     "via": "FNNプライムオンライン",
+     "date": "2026-12-27T22:00:00Z"
+    },
+    {
+     "title": "週末に札幌で大雪 交通に大打撃 ＪＲや路面電車で運休相次ぐ 空港内で一夜を明かす人も",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByVVZlNmlQRVN2UHh2X3A5RlhqbXlnQ3Z3SmZpZG5yd214dHRxNU1LOHg1Uy1LY2NVSm1LcWIzTUVvRk1WbXMxc05UYWFqMHlaNEo1R0drV2FOa3ZkYUROd3YySTNiX0lyLWJ1MUktNzFmbFNnZ01qUkhFaWVaUjQ?oc=5",
+     "sum": "",
+     "via": "日テレNEWS NNN",
+     "date": "2026-12-27T20:42:03Z"
+    },
+    {
+     "title": "【記事全文】冬型強まり日本海側で大雪 交通障害に警戒呼びかけ",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFNQT2RFQnlmTDhBOEJSb0JkaXJMcU9hRFNBTU5QSXJVM3g5RHJvRFhEdTNwdklpN0lzUzZKMVBRSjZQVkFhMlhKUlNkMWJwMXpyT0xYQld1dXAxOW1ZaDR1THp5VUI2VVBnMW9UNG54RnZCUHlYQlhJWUhydUd6ZlhpTE4yUXVIQVBUWnpuM1NYUE0?oc=5",
+     "sum": "",
+     "via": "スポニチ Sponichi Annex",
+     "date": "2026-12-27T20:30:00Z"
     }
    ]
   },
@@ -1354,88 +1354,88 @@
    "error": null,
    "items": [
     {
-     "title": "Ebola in Congo tops 14,000 confirmed cases",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnNqNFgwRFZkYVJNd0c0QnNPQmtQeTdHcUF0Q19GMUd4Y3pUeUlraWo3d3RJVWMyQlZVTW9FVFdBVDRmSThab3B3VWZLNG81THg3MktISm5xS253b2RCcmhFbzZhNTZHdGM4V0FQOUNjRFBlZEVSQWc1V1RyeHZrdGh3dktTUG8?oc=5",
+     "title": "Jets quarterback Geno Smith believed to have an MCL injury in left knee and will undergo tests",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWZfUDN6cHRzU203QUtCTV9ta1hWRjNQbUNvcnNFSV90a3haWHV6NFE3RDg4ZHJlQzdaclp0QmxIb3dmeWp4aWlEc1hnVWZhRnR4YWNSNEJsdkdlU3Q4Wkp5ZlN6QjdFc0lmazNtWEpQZzhvS0djUVU5VjBSX2ttd0ZrN2F2OWhtZEI5aHZGRkdYcjFYbWN4eA?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T15:29:00Z"
+     "date": "2026-12-27T23:07:00Z"
     },
     {
-     "title": "UK’s biggest cellphone company Vodafone says digital business hit by a cyberattack",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5",
+     "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T15:21:00Z"
+     "date": "2026-12-27T23:02:00Z"
     },
     {
-     "title": "One of nation’s largest malls gets a scare when gunfire sends visitors scurrying for cover",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVNBdzdWMm5pbmUxUnRsbGFrV3RDM2YxSHgzR013NFRhSmJTOHNWZU9CbEtFeHFyZW9Cem1aTlFwN2VLSnhHTW4xWGNqMmJwMEJvc2VEOWdzUjFCVV9mXzU0WTV4Qnp3VnZRa2RxMFdtNUpENlZEWnJQR2l0bENHbGhOSGJiQTFSdENWWktia2lRakE?oc=5",
+     "title": "Trump targets Somali remittances in new national security move",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVW1QdlB5dmFLNFc1SmM4a0xlM3RYbkhFN0pxQXkteHNtUnJXNXRoNGdZRy1ieFpWOVN6WDV3M01TRWVDOVBGODJoVTlheElTaFhYSUpURlVEQ2ZOeFI3U1I1VlpNdENVZWlZZFJueUU0WEFGZWlWejBRWVNwNVRCRzMyejZKYkZ5RzFLTlVTeUd1OGZwVzZzQzEzQQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T15:15:00Z"
-    },
-    {
-     "title": "Latest news",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T14:42:43Z"
-    },
-    {
-     "title": "Europe News | Breaking European News Today",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T14:00:26Z"
+     "date": "2026-12-27T22:53:00Z"
     },
     {
      "title": "NFL Scores, News & Stats | Latest Super Bowl News",
      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T13:54:05Z"
+     "date": "2026-12-27T22:51:33Z"
     },
     {
-     "title": "Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBoLUFxWVlhd0NHcHV5UjVHdVQtVjc0LUx3V08zeVNpdE5IS2Jtc3BFOUJnRktJVDdzczRIN1ZZaTNTbjd4?oc=5",
+     "title": "Trump says he won’t sign chips export control bill but it can become law without him",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T13:38:54Z"
+     "date": "2026-12-27T22:41:00Z"
     },
     {
-     "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+     "title": "Top photos from Week 16 of the NFL season as the 49ers and Chiefs meet in a Super Bowl rematch",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYkYzUUVXMzRFYnNnTFhFZHR2VjJZbWZOLU5WNmd3TFpoTWo0Zkl1NFRhOTNKVUdscXBUWmROOTNuUDY2NWRKUlU5VUtnbVprMHVsTHlHX2RKdTdvSVhySjl2STZVTUZ0TEtDQVUyNWJxZHp0ZHcwcmpKX3VJYnNkSE5pS3UzU2IydzhIX2Yzdk9NWlhKLVdXZXZNQlRsS2NLXzRvSWlVOUlTekNLRE9zR1lNZ3JjWTBQSFU2Qktkei1fQTJKclllcVF0M2k?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T13:27:00Z"
+     "date": "2026-12-27T22:30:00Z"
     },
     {
-     "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
+     "title": "Man arrested in 1970 killing of teen in Colorado",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONGhwUHZTV0xLZTRvdEl0dnBpV1Q5VTl5WVI5SC1URDI0M0l5WkktTUgxX19RRjFLbEdjSHhSVGprdmhFX2I5UXUycHVMMXlCN1E5LUwxT041NF80aVNPSDVELUFUYlMxbWlCdkJWenNtd0E0T0lKZ0dfakRiaDFiU1VkMDlXNm1fNm5RMGNFV1pGZ2cxOEE?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T13:18:00Z"
+     "date": "2026-12-27T22:18:47Z"
     },
     {
-     "title": "Texas",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE10bnA2UDhzd2JCUU9oNUNpSDhhSlhZcmUwYko1ckxUeHA0NjZ5TE55Q0VVSURBc1NOVmd1YVJNRG5PQQ?oc=5",
+     "title": "New York family killed in crash while driving son home from jail after his charges were dropped",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa05qM0Y5UnU4VHpORlZFVDkzNVZFQWxZbmxGTkFTZUwwY0l1d1JYbkMtVk5hWkZGWk15SjR5TkxCcjNycXpiTUlaeXJUcUd3dnhVWXpHMEc1VUM4cmhlR3hhMUVocnFLUnp1T1FGZHlUR3ZEOXV1SjZsdmRZRDE3aDIzbWk1cUFZc3E1c0hwdDFDcWp6WWlN?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T13:13:13Z"
+     "date": "2026-12-27T22:18:00Z"
     },
     {
-     "title": "College football | Latest News & Updates",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
+     "title": "Beau Greaves becomes first woman to reach last 16 of the world darts championship",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWp5cTJNUmFHZ1RiVkZlNlRtaVZFVkYwUlIwelZWdjc5bmpOa25uVGRNUExrVENZcUhMdDZGSmhhUzg2dFNPQXpfUHU0eXNPZkJHU09HeTRfLXhsN1plQWttT3JHOEdOU25LZVRvSzlkZVd4Q29jUGJydWtBbmxSbUZDbFo?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T13:11:26Z"
+     "date": "2026-12-27T22:10:00Z"
     },
     {
-     "title": "Serbia votes in presidential election as students remove parts of Vucic’s power structure",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+     "title": "STEVE DOUGLAS",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkQjRHOFBja1k1Q3F5bjVuZWN1Y29reEE1MnFxdEJvQzhqUmdIcHRpUGg4RWlvQWpJRUlGYy00Tl81d0xCaGtpZ3paU0MwTFZz?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T12:58:00Z"
+     "date": "2026-12-27T22:01:50Z"
+    },
+    {
+     "title": "Central America",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XSWlYQmNKM2ZFVlFhdnFlRHh2ZE9MNGZseENncnBGZmRrSWs1LWtLTGE0NTRsZlUzSnVibXByR0s2d25OMG5OSWI3TERvNFU?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T21:37:37Z"
+    },
+    {
+     "title": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaWM0VldNeUxQWnJzczJxYjJncm9YdTI1ODFSNk1HZUptTDV1U08yTjRsSjlhRGw5eFMxb2xId002UDBJaFAzOFQyNlNFVUVDR0NpM1pIS1Awd3I2QVplQ29OTHlRd25LeDhIUWQ2X2lLd09kb2FXX2c0dUZTdElkcFBHb1lHdXBZaHFv?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T21:29:00Z"
     }
    ]
   },
@@ -1445,6 +1445,20 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "‘Extraordinary Attorney Minami’ is a remake done right",
+     "url": "https://www.japantimes.co.jp/culture/2026/12/28/tv-streaming/extraordinary-attorney-minami/",
+     "sum": "Kansai TV's take on the popular K-drama puts a fresh spin on the story while artfully avoiding tropes about disabilities.",
+     "via": "",
+     "date": "2026-12-27T23:15:00Z"
+    },
+    {
+     "title": "Why Sanae Takaichi remains Japan’s Teflon prime minister",
+     "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/japan-sanae-takaichi-scandal/",
+     "sum": "From party loyalty to international tensions, several factors explain why Takaichi has weathered repeated controversies without losing public support.",
+     "via": "",
+     "date": "2026-12-27T22:50:00Z"
+    },
     {
      "title": "Houthi attack kills two and injures dozens in Riyadh",
      "url": "https://www.japantimes.co.jp/news/2026/12/27/world/houthi-riyadh-attack-kills-two/",
@@ -1500,20 +1514,6 @@
      "sum": "The Philippine's political turmoil coincides with regional-high inflation, sluggish growth, repeated interest rate hikes and a weakening peso.",
      "via": "",
      "date": "2026-12-27T06:26:00Z"
-    },
-    {
-     "title": "Japan automakers to roll out AI-powered driving systems",
-     "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/",
-     "sum": "Although drivers will remain responsible for operating the vehicle, the systems will allow hands-free driving even on regular roads.",
-     "via": "",
-     "date": "2026-12-27T05:10:00Z"
-    },
-    {
-     "title": "Japan to examine AI use in suicide prevention",
-     "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-ai-use-suicide-prevention/",
-     "sum": "A pilot project involving private-sector organizations will begin in fiscal 2027 to explore ways to use AI for suicide prevention.",
-     "via": "",
-     "date": "2026-12-27T05:09:00Z"
     }
    ]
   }

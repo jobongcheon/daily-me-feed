@@ -1,7 +1,7 @@
 {
  "group": "us",
  "title": "데일리 미 미국판 자료 (The Daily Me, U.S.)",
- "generated_utc": "2026-12-27T15:43:30Z",
+ "generated_utc": "2026-12-27T23:19:00Z",
  "sources": [
   {
    "name": "AP (headlines via Google News)",
@@ -10,284 +10,284 @@
    "error": null,
    "items": [
     {
-     "title": "Latest news",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
+     "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T14:42:43Z"
+     "date": "2026-12-27T23:02:00Z"
     },
     {
-     "title": "Europe News | Breaking European News Today",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU?oc=5",
+     "title": "Trump targets Somali remittances in new national security move",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVW1QdlB5dmFLNFc1SmM4a0xlM3RYbkhFN0pxQXkteHNtUnJXNXRoNGdZRy1ieFpWOVN6WDV3M01TRWVDOVBGODJoVTlheElTaFhYSUpURlVEQ2ZOeFI3U1I1VlpNdENVZWlZZFJueUU0WEFGZWlWejBRWVNwNVRCRzMyejZKYkZ5RzFLTlVTeUd1OGZwVzZzQzEzQQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T14:00:26Z"
+     "date": "2026-12-27T22:53:00Z"
     },
     {
-     "title": "Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBoLUFxWVlhd0NHcHV5UjVHdVQtVjc0LUx3V08zeVNpdE5IS2Jtc3BFOUJnRktJVDdzczRIN1ZZaTNTbjd4?oc=5",
+     "title": "Football",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqM1RVV09LRGlzYXByb181eVVTcnpRVmNYamtVX3BMVVFlUGJ6X3hsRXFpMG9BZXNrXzduOTUxNEdiWnRkcnc?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T13:38:54Z"
-    },
-    {
-     "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T13:27:00Z"
-    },
-    {
-     "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T13:18:00Z"
-    },
-    {
-     "title": "Texas",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE10bnA2UDhzd2JCUU9oNUNpSDhhSlhZcmUwYko1ckxUeHA0NjZ5TE55Q0VVSURBc1NOVmd1YVJNRG5PQQ?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T13:13:13Z"
-    },
-    {
-     "title": "College football | Latest News & Updates",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T13:11:26Z"
-    },
-    {
-     "title": "Serbia votes in presidential election as students remove parts of Vucic’s power structure",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T12:58:00Z"
+     "date": "2026-12-27T22:52:28Z"
     },
     {
      "title": "NFL Scores, News & Stats | Latest Super Bowl News",
      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T12:54:04Z"
+     "date": "2026-12-27T22:51:33Z"
     },
     {
-     "title": "General news",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HN3pOX3BwUVlhRUx6THFjbWxPZURFUWgyLTdVemZNakVwaFRRU0luSWt0ZURFSXY4SHF3cjdUY05tQmdLWVk1SHh5dw?oc=5",
+     "title": "Trump says he won’t sign chips export control bill but it can become law without him",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T12:33:34Z"
+     "date": "2026-12-27T22:41:00Z"
     },
     {
-     "title": "College Football Full FBS Schedule",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16eW1Td0daU1ZoSWxZbzZwUHFJZ1JQRmRnbmRLRXJPZkt4dmtLWDdfenJtZDA3WENFYnZ2eDQ4TlYxOVVGNWpCTndyLUZSSXRyVEVrSDY2QWtYOFBlQzRvcGxfd1U3WE9a?oc=5",
+     "title": "STEVE DOUGLAS",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkQjRHOFBja1k1Q3F5bjVuZWN1Y29reEE1MnFxdEJvQzhqUmdIcHRpUGg4RWlvQWpJRUlGYy00Tl81d0xCaGtpZ3paU0MwTFZz?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T12:26:37Z"
+     "date": "2026-12-27T22:01:50Z"
     },
     {
-     "title": "Several killed in stampede ahead of French rapper Tiakola’s concert in Cameroon",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5",
+     "title": "Central America",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XSWlYQmNKM2ZFVlFhdnFlRHh2ZE9MNGZseENncnBGZmRrSWs1LWtLTGE0NTRsZlUzSnVibXByR0s2d25OMG5OSWI3TERvNFU?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T12:23:00Z"
+     "date": "2026-12-27T21:37:37Z"
     },
     {
-     "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHJIeFJxQ3hDYWxDRmFoMExZd3NWdm1YMEF2TXB5Vi1SYm1JYV9zSFRyOVhSLUZsZnh5MVVjbUs3R2dXQTBFc0xTR1dRQ1did2JOSlVhYlIweXF5cE9JaVlvNXI2dVFTcWNfa3BVaFFlejh3WkJlQ3pFbktZbHVBTEpWbkJoWG5OaXc?oc=5",
+     "title": "Trump lawsuits",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fUnNRWEZzMy1LU2hpcHJ1bkg3cExpVjZVTzVfUTBrT0Zya0lfSGx0U1RmcnpNYzBWTUk2LTE4ZkNWU0NfY3YwNjVmMG1SUQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T12:21:00Z"
+     "date": "2026-12-27T21:21:44Z"
     },
     {
-     "title": "Sports",
-     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5tUkV5MHdMcTdZamNZUmVsUHU1N0FSQ2daMXpzdmRQajFDanhlNGJ4QXJubmU1bmZlcEF0elRn?oc=5",
+     "title": "Utah",
+     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA4bzl4MHhMTlhCa2t3SFVPQi1pZVBSTUhIMXFUSjRvUzNvU0NBNXJteXhRQndaVDk3YUszMWhxT1o?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T12:20:14Z"
+     "date": "2026-12-27T21:18:06Z"
     },
     {
-     "title": "North Carolina",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56M3ptMjJ4OGlvUjl6dVY3TTI0eEozUWN6SXFJMmhtQ2ZnSmhDcm9LVDFpb25FQm5fSGRtLTJVR3luaU56UXdZM1pGZ01uZw?oc=5",
+     "title": "District of Columbia",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15MDExVnFuRDQzamVlSVlCVFNibExOMVlkZXBGMEdKMWxhendWNHRpWktDLWtpNlRjYjkwclhGSGUwX0NXank0dlFJT0NveGlldnBfREVR?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T12:18:16Z"
+     "date": "2026-12-27T21:03:12Z"
     },
     {
-     "title": "Green Bay Packers",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93ejZFdEVFTGdEZ210MmdPY3dkM25Da21Rek0zbjdhOUxfQzhDQ3pPaEg0Q2xVMEFTcjRablM0UFB3c2JBRzJ2V1ZyX21OWGJ2N2c?oc=5",
+     "title": "Tennessee",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oTF9ybnpkOUF1YjVDdnBKbGoxdFBtSHNUejlCLU5YeE9ZY1c2UUs2eFd6NXNZN2FYWVZ1UzlPQWVsNS1UVDZN?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T12:13:16Z"
+     "date": "2026-12-27T20:48:09Z"
+    },
+    {
+     "title": "What to know about rising tensions between the US and Cuba",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T20:44:00Z"
+    },
+    {
+     "title": "Weather, Hurricanes and Storms | Latest News & Updates",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GMXV4dG1uemVFQU4tR1liSktIVXRORUNuQkRUbnl1TTZGdmJqaUpMYlVHMmxad1otUDhrU0RmRURzWWxY?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T20:39:38Z"
     },
     {
      "title": "Indiana",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9wYzlwT0ROcXdjR1I1d3lud0dOb2RzUVZFcjFlNmJfWGdlWnY5UnRLOFJwMnFZeXhnQXc3ZUdFTHVuOGZh?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T12:13:06Z"
+     "date": "2026-12-27T20:38:14Z"
     },
     {
-     "title": "Wake Forest's offense has overwhelmed foes. Up next is a rugged Texas defense in a CFP quarterfinal",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR293MTBhYkhqQ3hqRzBpNDhRVUptTGRuTGhMQnVZNU1qWlFqNmRoX000THktOXlsbDBza3JLZ1pYSDk4Zjhxcnh6MUJmTjdDdFNzTGd6eGI0czRKYVlxR090UzN0Q1pWT0pNM1NWQnJsOHIzdkRBQ09fazV0QTRWMUliOUxuY1VMSUZ5LWF2dHY?oc=5",
+     "title": "Maryland",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZRGdzVEt5MGozbEdfX3ZFZ0dObnBUQmctdWtPeDB1dGhaUkhOeTBkQ2FlbktvTk5zN1JxWWNuTk9ydUp3NHc?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T12:10:00Z"
+     "date": "2026-12-27T20:28:17Z"
     },
     {
-     "title": "Soccer",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBfZHpFVUZWQUc5bHNGTFMxVF9QSkh2RUlzRVRMMEFSR3diQjdYWjIzMUllOHRFWGJ6SmVNZzNCaWFPUFk?oc=5",
+     "title": "Ohio",
+     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8xOXluQWtwTGprc2dkRnBmUEJuU1BmWjlsNFNmb1pZRF9NYTJySnF0WTVnTDZDZEZETXZHQkpZdWU?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T11:53:11Z"
+     "date": "2026-12-27T20:28:01Z"
     },
     {
-     "title": "England",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5heUl4dlBVZ3p1YU50MFpWelRsS2ZCTVVuRXBpMndjTjRIZTRULWI3OGYtcFg5NFNENnB0LVU4VnRFc0dD?oc=5",
+     "title": "NFL Inactive Report",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUXllNXRDb2NZMk9qR0pLMEVtLVUwNTVtaWs2dFdsbkd0RE40VUg1TUYyOGFKR0hXQkZMbk1sM2RTMDVkUm91YVUzdkRhZ1NsRThFLWEzTFd1cU9QVFkzQzdKblhFanF5ZFBvakJYcVJvNTNTM0xjcWlTMHZ3b3FzR1V2UTdXUQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T11:53:06Z"
+     "date": "2026-12-27T20:06:00Z"
     },
     {
-     "title": "Russia",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE45R0JYQ0dqdWxiMFhWUjVGbTlsRDVOUlNEU1p3aXNZQXVuaHVka1BRV1pxV1VwTVg3WFpjYWtQUlhPekU?oc=5",
+     "title": "Texas",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE10bnA2UDhzd2JCUU9oNUNpSDhhSlhZcmUwYko1ckxUeHA0NjZ5TE55Q0VVSURBc1NOVmd1YVJNRG5PQQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T11:38:58Z"
+     "date": "2026-12-27T20:03:17Z"
     },
     {
-     "title": "Deportes",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKSWFUbk02V3BrdWJEU1B4SnVtaS03Y3JDVlM1emM2LTdBbUJlQWZXbllpNnJHMXVhcEhCY3BaX2ZQSEFCY1E?oc=5",
+     "title": "Powerful nor’easter poised to strike 14-state region to start year’s final week",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQalh1bmRrZ2QxYkMtYl9yTmhjTlFodGZEcUVvUWMxVVpfbkpsdW15akZtZERFaXFoTzU0ZmEzYVQ5RFVLRHZTdlF3N25Bdi15ZUt3X0tUYnduOWZkaWYxMjRadXZGYjc4SUtlb1VRa0pDSTZULWxrWndxak0wS0tnQ1lCRWtuUVFHeHpKQTU1TXFRR2pESHc2dQ?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T11:28:01Z"
+     "date": "2026-12-27T20:00:00Z"
     },
     {
-     "title": "Chicago Bears",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TQXJ4TXBndldXTnVpTmdqWmpING5za3hxNEZkMWZ0RDZ5QVF0cko4djRUaEhvRmlYQzRkSl9CUVo2djNPMDQ5a0RPSjc?oc=5",
+     "title": "Cincinnati Bengals",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EN2pYcTZDdzBScjV5NDFBRHBvUy1sNmpLTWNYdkFfWVJLeWNzT1AtR0VPNThDMVFhaHlpa0Nkbm03SFlvWWlOdTd2aHhocndETUkw?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T11:06:29Z"
+     "date": "2026-12-27T19:58:38Z"
     },
     {
-     "title": "Wyoming",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9KMUxMVjYtVlM0cXczUTNYVlY0OURWSWhVUGoxNTdqQk9hRldMWWNFYXVvRllMTlBOTFM4S1dMc0tEbGxJ?oc=5",
+     "title": "TIM REYNOLDS",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LNEk2NkVhMkQ2dzB4UzF4Z1dxalZiY2ZkejNOSl82M2pJendaY0liMWJkYm1zNzdKblpKcEpnSU1TUDJHWVlxV0kwdW5Pd00?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T11:03:04Z"
+     "date": "2026-12-27T19:48:28Z"
     },
     {
-     "title": "South Africa",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kRnlWYklYeFVXajY1dlVtV0tFQnJ4VzFrQjgyNUxBdzl1UEkzdDFPUVFsWTNCaDhwYk00MVlLSEk2QVg1LWtJWkJicw?oc=5",
+     "title": "Latest news",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T10:51:17Z"
+     "date": "2026-12-27T19:45:02Z"
     },
     {
-     "title": "Caleb Williams",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sVzh5X2FnR21LV01LYVhUQXpkdU0yVXVXZmRFNUVpNk9sbl9EWnlpNTNSbklYV2NIY0VjVkVLR3VDR09FODBkcW52TzBMUQ?oc=5",
+     "title": "Arizona",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBnczZhTnZEWEFqUXdKY3FjQTl4Z1B1SXg1cDNRVlVtTDMtZFRYNTJ3REFBdzF6SlhrQWZQbTZFcE9aTS0z?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T10:48:24Z"
+     "date": "2026-12-27T19:43:02Z"
+    },
+    {
+     "title": "A fire in a town on Japan’s island of Hokkaido leaves 2 dead and 3 missing",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFJaWXJFejJRVlA4NWJRX2Y2Tnc0R25KVkh0V2F0cGMzOGZ1Vmo1TXRudkFPV0dNTl9aYkhfdGJvaWcxZ2pocjJMNi16bHhiaUpBVWhYQ0EzZkpldWF2XzVsZVJVOXdlNG8tVDVZdnBzdWd1X043RDl2bENlQzBHaUZvT2lQNGtTZ0ZacExZZw?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T19:30:00Z"
+    },
+    {
+     "title": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T19:24:00Z"
+    },
+    {
+     "title": "College Football Full FBS Schedule",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16eW1Td0daU1ZoSWxZbzZwUHFJZ1JQRmRnbmRLRXJPZkt4dmtLWDdfenJtZDA3WENFYnZ2eDQ4TlYxOVVGNWpCTndyLUZSSXRyVEVrSDY2QWtYOFBlQzRvcGxfd1U3WE9a?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T19:13:48Z"
+    },
+    {
+     "title": "- AP News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjRzUmExOEZFRmV3QVpnbm51ZEs3cWNjOGI3bHRoZFFfN2tIZ3Ywa2djS0NCaDBtR2o0VXRDZ1hGNEFtSDgxUE5LQmQ0c1luSy1MNUhMYTJ0N3N2LVU4QUtsVHBmU3NZSnZGSTVPakdTRVYyRUxYazQ3dzg2WHVRWXppaWFtdktMcVJObEhBenktZFhLWDdXSjd5cEZFeFlhdXc?oc=5",
+     "sum": "AP News",
+     "via": "AP News",
+     "date": "2026-12-27T19:09:58Z"
     },
     {
      "title": "Cricket",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfY1ozNUxwdEpqZFVSUXZlNG5IM3FGMzFJVUg2ZjIwVXpxWmMxNmppaUJDbTNWQS0zR1NPbW5pZTJzTGY3?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T10:44:00Z"
+     "date": "2026-12-27T18:52:25Z"
     },
     {
-     "title": "Russia-Ukraine | Breaking News & Live Updates",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw?oc=5",
+     "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWc2M1JoMHVxc28yNnUzcVJTMHVqaGZicUNiWEFXZndKWllzNEc3R3RjRWtBMGs1ZXFkSjNHRTl5Q2NGQUNIMDdWcVd5WXhnRVZQTi1BallnRW1NZjFwLVFKQkpkNVpoQVEtN2MxbngzWExvdjN0aWN3T3dxTS1kbW1UVlFtQVpjSmE3elFPSy12MUpDWGRna3Bn?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T10:28:14Z"
+     "date": "2026-12-27T18:31:00Z"
+    },
+    {
+     "title": "- AP News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeVRsellXVTNXdndaUmxuRXBOUkozYkQxSzBzUElIejNKc1JneVVNMV9DeDdkMjllVHoyeUtFR3BlR3Eyd2FIYlJUSUxjd0tBQTZQUDBzcTBoMW81MjBkbFduU3JBd0g5dGg0OG1XN092Z2pwSDhYTDd6dkNhTWVtTnU4Vl9zNDVCYXZucHl2NmNyQVNTelNFd3paUmlockw4dndtQlVDRQ?oc=5",
+     "sum": "AP News",
+     "via": "AP News",
+     "date": "2026-12-27T18:29:37Z"
+    },
+    {
+     "title": "- AP News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdEVYaGxqem44U01DTmh2cXVyd3ZJSnNVeVYtWXdrRnNWUThZanF2STRUOFpwNFNlRkdnVENORklFMVNQaUhNeE5Pb1ZSOFJLRDJQZkg3M0JISXY2M3R2SzdaOFhZMXh0Rm1WSGp5YWo4RFNqYXI0cnJQSWNRLVFSZ2cxckZTNWF4SG0taUhLNVB4Njc5VE1mTjcwb1B4MlktNWpycDk3dw?oc=5",
+     "sum": "AP News",
+     "via": "AP News",
+     "date": "2026-12-27T18:29:37Z"
+    },
+    {
+     "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjNpODU5N2RBQjlvT0V0ZEt2bUxaN1h5YkUzMDJuMnQyZVM1OURlOTBQM2ZweEZRTWltVFl6UVZCN2VsbzRlbVEyNHpNRnY4Z2x3QzJ1ZEdOOVRFLUFqVVhvRlI3dHkySjdvOWI1UUtEeWlIT1h1bDk5eEdlbVVsWF9PUnQ4ZUtISEtlMUFJLWhtQQ?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T18:13:00Z"
+    },
+    {
+     "title": "Wyoming",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9KMUxMVjYtVlM0cXczUTNYVlY0OURWSWhVUGoxNTdqQk9hRldMWWNFYXVvRllMTlBOTFM4S1dMc0tEbGxJ?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T18:08:18Z"
+    },
+    {
+     "title": "Mamdani attends Kwanzaa celebration in New York City",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeFFJV1dDeDJqQ0NBUmp4M1JMWVhES0R1RUIwdE9yVHRlelZQRjRVMlZvX3BQS1E0ZHhrVUY2VmF1QWhwMWc0anpLVEFHa2ZpTy16c2FNajlXSk81cFJ2QXY2V0xrS1lRaHM3ZFZqRWw0ajJNQXRwbms2ZDJkeFBVMnFETU5FOXBMUExvTUNLeEVSWkVmQVk3QTFtamZLMEdtRHAwOFBGRE9GTF9EYTdv?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T18:07:00Z"
+    },
+    {
+     "title": "College sports",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fSTVmVF9lbm9YLWNlRWlMU3hCTEYtNGg5X2xxZm5JLTlMSkkwS2JweXFTdDRzRnRLaVhtaG12OHhjR3hwdGVpTno2RzIwQQ?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T18:05:00Z"
+    },
+    {
+     "title": "Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBoLUFxWVlhd0NHcHV5UjVHdVQtVjc0LUx3V08zeVNpdE5IS2Jtc3BFOUJnRktJVDdzczRIN1ZZaTNTbjd4?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T17:59:42Z"
+    },
+    {
+     "title": "Russia",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE45R0JYQ0dqdWxiMFhWUjVGbTlsRDVOUlNEU1p3aXNZQXVuaHVka1BRV1pxV1VwTVg3WFpjYWtQUlhPekU?oc=5",
+     "sum": "",
+     "via": "AP News",
+     "date": "2026-12-27T17:39:19Z"
     },
     {
      "title": "New York Knicks",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94QmY2Q01iOWc4amE5cERpZmpmbks5WlVfelh1bThDWnZha01jbnNHeFhwZkZGOU9hZXJ0emRxeEFXblFmdXFOVEE5eFVlVUk?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T10:22:50Z"
+     "date": "2026-12-27T17:39:19Z"
     },
     {
-     "title": "A helicopter crash on a Nepal mountain kills all 4 aboard",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
+     "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T09:21:44Z"
+     "date": "2026-12-27T17:36:00Z"
     },
     {
-     "title": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYm8zZC1SM2trY0lIdDBoR3lrT3dwbmtxQjRzZ1Z5R3NvaDF2WHVXVXlfTS13TkZMOENNZXAyeXNHX0hlQVBMZFhTdkV1YW9PbUxjTGhSYWY4a2VLZFQ0bVRBSzdzVml5eTU4NjkxRlJHXzBPZFBDblpJZy1mQjB1Y3piTHJZbzFHbXVpNXZxOUVZRlk2N19tMm81RFlNdlpBcnRoRlpwWQ?oc=5",
+     "title": "Green Bay Packers",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93ejZFdEVFTGdEZ210MmdPY3dkM25Da21Rek0zbjdhOUxfQzhDQ3pPaEg0Q2xVMEFTcjRablM0UFB3c2JBRzJ2V1ZyX21OWGJ2N2c?oc=5",
      "sum": "",
      "via": "AP News",
-     "date": "2026-12-27T09:02:57Z"
-    },
-    {
-     "title": "Los Angeles Rams",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mRVVLMUc5TzVoaTgydlU1bTVQV1lVUW0xaFk3N2E5N0lnX2VhbmhQVmtpaXNqdmE4d0gtWDFRWWZ2TkI0LTFKMS04WlBDaXVk?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T08:02:42Z"
-    },
-    {
-     "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFJaWXJFejJRVlA4NWJRX2Y2Tnc0R25KVkh0V2F0cGMzOGZ1Vmo1TXRudkFPV0dNTl9aYkhfdGJvaWcxZ2pocjJMNi16bHhiaUpBVWhYQ0EzZkpldWF2XzVsZVJVOXdlNG8tVDVZdnBzdWd1X043RDl2bENlQzBHaUZvT2lQNGtTZ0ZacExZZw?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T07:12:00Z"
-    },
-    {
-     "title": "Vikings’ offense has more crucial breakdowns at home as the boos grow louder",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNk56Y3pMQ1gteFAzTlF1WWYtcTUzdjMyOXI5SXdBMVk5S1p0OGdrdDZ3U3hwQXEwMjNTeG9BWUtCRkY0cHJXVFdXY1lHamU0R3AxZlNxMnZYaWd1VXFUQkE2bkdDNXdqMDJXWFF5anNmcVVMVWdpRGhPcVZxUEczWDg0RUY2NEJzLTJmR0g2VTFCS2ZtU1E?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T06:51:00Z"
-    },
-    {
-     "title": "Simon Nemec has a goal and an assist, Flames beat the Canucks 2-1",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVWl4YmtIdkRDM18wT1FjWmYtelVsZTQyazFjbDhRQkFISGdzc1A5cXdrY005ZERNbmtPVTVOWWRaWFdvUXZneUV1UDdJTTVGMEpFbXJhekdzdkJJbzVNaWllTUpPLXZuci0zcHdVT2xJZV9PYVdOZ19rLTFPTUhJNWtmbWZDdG8?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T06:30:00Z"
-    },
-    {
-     "title": "Grizzlies remain comfortable on road, cruise past Clippers 122-100",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFR6dlNGbklHOTRObUVHREVnclh2RlZROE1DMGhndWQ0S2IyYm5FS3VGY2JYR2cxSUxDM2ltSjdKTjVXVV96R3VDN0pEQWJxSUNzakJGV2VqcVNSeVZkQnlfQ04yME43ZXhqV19xZGlNcEIwX19vd0R5aExsVnF1T21LLTlaX1Rfbnk5eg?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T06:12:00Z"
-    },
-    {
-     "title": "Celebrini scores lone shootout goal, Sharks beat Golden Knights 4-3 for 6th straight win",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ3RFOENTMTNLMFJ3b3ZZcXQ4dk5ISlRmUjdUMEFvTm8xdUZNQ1ozR2RMR09QMVlwZDlyRnQ2UzBqN19adW8wa3lRam9JMmJMMi03NzlxSFJveUZ3WWVHNUpCd29DWFpzM0l2YlFhdHhJQmJPOE4xYmdWMmhlQVNQcjU4ZEt2cEtzUlgtaHpfMGU?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T06:05:00Z"
-    },
-    {
-     "title": "Commanders get late stop in 17-10 win to keep Vikings from clinching",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSldpWGFUVF95bXgtWkppN3JkVV94Zm8yS2NJdlFPZWFwWmFQNFFPVmZrQThodlZjOWlWMHNFTjVwSlVaaWloaTlLcjNWUWhCejNzUWJfQk9sY2IzOUx2VVdEMVlHZC0taS0zMFJ6TnY3Zk1nMFNMMTZFc2JHWm1oTC0zQ1FRcXNsa3pUcQ?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T05:54:00Z"
-    },
-    {
-     "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T05:47:00Z"
-    },
-    {
-     "title": "Denver Broncos",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HaGtuRGJIdnh4SzJVM2pSbFI5aXI3QzExSFZqSTdpOVpqcW5lOGo3M1NsQkZXYnUxSXZ1SDVHeUVJMC1vMFBlMXJUeU40QQ?oc=5",
-     "sum": "",
-     "via": "AP News",
-     "date": "2026-12-27T05:41:00Z"
+     "date": "2026-12-27T17:33:16Z"
     }
    ]
   },
@@ -298,179 +298,179 @@
    "error": null,
    "items": [
     {
-     "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
+     "title": "Trump won't sign China AI chip bill but will let it become law",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T15:05:16Z"
+     "date": "2026-12-27T23:01:55Z"
     },
     {
-     "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
+     "title": "Wild, Golden Knights search for answers amid recent struggles",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVHZqdVdlc1VpcVJ0MzVLOWpRQkJTNHNvN3JMY2hqOGMzWi1KQkJTOW1KUkdIa2cyLUZhSmVXaks1ZHpjbjBSNW9ZR0NjNC1LWVFidW9HTHhpYWd1UDFMbzVtOHJMbnVvOHZLWWp2UkJZMVFxSGZpLTlkdW9JWkliaTMwUmMzN3JwUzNUZGlpcFVTYWsxY1ZLTW0wbFRwRU5nZGYzb05yMFp0UWVF?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T14:46:52Z"
+     "date": "2026-12-27T22:55:00Z"
     },
     {
-     "title": "Islanders look to shake off loss as rested Senators visit",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2c3SUNvVmswbGNNLVVQajdsdlBranhCaDhkMndVY01yYW5JQVQ4Ny1kcHEwQ3Q1NjNZSHhyUE5iX3JlZHVjWGNqR0N6VUxlM0RYbkNfdF9PTkxxbHRzZW5QZjE2UXNhYUxpQTFvaWJmc1FGOTltUUhmbk42d3R2S1A0REtnZVdaOGw3Q0stUktScUFUZUxPS0Ffb0xBSFA4cUtiYkxR?oc=5",
+     "title": "Greaves becomes first woman to reach last 16 at world championship",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0FrVnUzNXpla3ZwaXVkU3ZfSkFodTVPdlhkM0dGNUdsVnRpZkJ2d3NMdDdSQ3A0TUMxNENsMFRGQllhdjBqZ2kyNkxsR3RWVzE3ZVZVdWFIM1RNR05PZDJSWFNnQTJ5UUZpQzB1SkdVeGRJeE1xaDNGX1VMbVNfSjdEMWVyN0xsNHBCVVVVbWl4VU5TRUdFbW1CVGVSaWt4SXZQZjdn?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T14:37:47Z"
+     "date": "2026-12-27T22:42:23Z"
     },
     {
-     "title": "Too soon to blame Russia for blast: Serbia's presidential frontrunner",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WXzA5ZEUtZUtUNVdjRDBWMVJjQVFSNk95cksyd2NsTlJWSFc3MXRCX2Z2blI1Wno1Z2FDeHgzX3N2X2Y1UmxDYmhUcXNCQ01JU0o3ZzNqYVl2MHQ2cU50ano0dlZkdDg?oc=5",
+     "title": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T14:37:39Z"
+     "date": "2026-12-27T22:13:28Z"
     },
     {
-     "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+     "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T14:27:56Z"
+     "date": "2026-12-27T22:09:43Z"
     },
     {
-     "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW1pYkRzYnRRTGFFckQwanlvckxNTGNkWjR5YjJBcThTazJTYU5RT3ZYanlOWmZZa1BwaDMxRzJydTlTUVkzeTFNOFVCT2UxSTZlTmFReEx0X0l0RHdZZ1M5MW1DUDBRTmJQQWw2bE5nS0N5VllvQlZZTnA2Yzdab2xWbXhFdzFQUlE0TkNETUljdnhVRWdyNXNIVlU3a3hWVk5sQzFNeVZfTTVYMjZ3c1diSk44U0ROamJEWUV6NVlRZVhJcEY3eHA0MjE?oc=5",
+     "title": "Sean Tucker rushes for 125 yds, Buccaneers complete sweep of Falcons",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2tYNzhJa3BfTXJsaWVvYjFGRWRYTWZjRnkteWwxZS1ncHFqUF9XNXdYYnR0ampNWjlrSXBtRnR2aHNuU2pWUkZuci0zUThJNmFtcjV1MGw5c1gzUXFpM1ZGRmR5ckNxdXRraDZrZE9UVjZuT0xfN3BjT0Rabno1VUtMYTU3cVJjTkhVR2VZYUNjcmwwYnh5UnNRM1JSamNjTk5ZWGZZMGw1WnVPdW5VSndn?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T14:27:51Z"
+     "date": "2026-12-27T21:43:53Z"
     },
     {
-     "title": "Switzerland's Rieter to cut 100 jobs at Heinsberg plant in Germany",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ2ZMQlptQUtacjh2VEFMWll1LUViWGJPWWc4eDRmS3owLWNISWxKXzZOUGRHTWRNSjByeHpPeDVXYWZVcTc3VzBoUHZwZ2FxbHdlVjhqem1YX052eGdEVEpXdGV2cG5FYVdxTEk4N2d4Y1AtZGRneXdCRlhvTE1BZ2hTZXFycVlaQVRlMlVvUXhLZTN0cHBGWmFCOEp0VElOX0FTZkRLcTl3SWVfMThMd09WX05oUQ?oc=5",
+     "title": "Arsenal held at Palace, Rashford helps fire Man United out of drop zone",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTg4ZHl1ci1QY0xLakhDUFA0YzVBNVVvM2pDempPOXEtOV9CN3E2bWI5Rk9iSW9ienJvVHhIQUprRDhwc0laajNEN3JzclFwRl91a2E0TWdscWd0MkZxTi1SQV9iblZTMzhQS1dZdUJZNkNyN3RZamRYWjZndUZPLWNmVl8zNHR5S0xCcGhaN3d0UFNLUmVWVzgtY0RNWngwQlpCYjR5NmFSZ1dSX0RROWVTdW51X0lURTlIb240X00?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T14:26:59Z"
+     "date": "2026-12-27T21:42:13Z"
     },
     {
-     "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5",
+     "title": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPek92Mkx0aHluQzlVbGlLdEpDQ19OUndzdWdwU1J2dFBPU190am1BT0FMaDFHaFo5YnNQaWcwbEtvcEhqOW9EWWZsM0d6UEJDV3pmbkM2R1NaNkluaElRaHprV0Y2SHR5dFZZMXdyWjh4VThWRUtUa29fa2xuVVBibVZJbXR0LWo1aU54Mlk5Ty13aWxiVGdDb08yNDFVbkxvaE5vbVVwYk9CQUh5Mno0cDQ4ay1FNHRF?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T14:18:05Z"
+     "date": "2026-12-27T21:39:10Z"
     },
     {
-     "title": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSGhOQUtDSzIwQ01WTFYyODgxRmdXWlhCTWVZWmpqNWkwekhHbXdvOWNpbF8wNjZoR21tVEE5ZzJmOE1kTUNKTTVkaDRxQ1lCZ3NvX1JZeGJQcVpLNFpwaUlkeHROUzl3bE4yRzhUWE9EOHN3cU1qU0FxMmlvcXNXZGxfTldKeDJZMy1tdmpuUEQ0VGdJdUdTaVJmalZvZkh0U0pJd0g4VVd0bUlwcFVhTVBaRFVqd01YM0VhVzJVLVVTQllabURJT1hKYlJPVWtaQWhZN003UmRIemxlYzI3djdORjBjUnM1MG9zQ2w3Y0FTei04R3p6dnY5dXB0Z3JFaEZSMXE4bEtUM2FvRDYwZi1ObFN2eTBQUE5sNG9jZVRxSGYwZGcyOUpoRHo?oc=5",
+     "title": "Panthers rack up 5 interceptions, beat flailing Steelers",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeE1RMy1FNUE3LTZoNEctbTZXeElqS292YTZpOHNabWt6ZmJqc3JSSk93LUl5Rkprcy12Z1FLYnZScEptSDZDNEFFcks2TGhrYUE2ei1kVEs2SUhIaUVWOEJMOXhOUTNlZ0JYaGJLeS1NVzVRMGJzZ3dRbHFzN1pYNnd1WktFSEp0a25RM0F4TlVqZHlYVEhpTkhERDE5ZWRJVVBndEtTa0VqeFk?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T14:10:54Z"
+     "date": "2026-12-27T21:29:39Z"
     },
     {
-     "title": "Modest win streaks at stake as Pacers conclude trip at Nuggets",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY0VhYnRvT1JHRThxU1M0QkY3NTYzcEtCVUx3dklrR0NBZ0cxcVVXVnNtS3UtNldYeTRMbmUwbjd0WUcybnYwSGEycG1sT2xxUGY4U2o3MGNwWjh1aGI5MVd5aHhIaEpSQjBtNDMzdUJTR0xpT0JteVFGZlR3X29nY0VIbWtleFY5YWN2QlM1ZkhhekJMb3FUR0N1RkF6VVAwVGlsblRnYkxBMUJ3emdhVF9R?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-27T14:06:02Z"
-    },
-    {
-     "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-27T14:00:11Z"
-    },
-    {
-     "title": "Crush at rapper's concert in Cameroon results in 'some casualties', minister says",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-27T13:49:03Z"
-    },
-    {
-     "title": "Israel's central bank governor Amir Yaron announces his resignation",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-27T13:41:37Z"
-    },
-    {
-     "title": "Stars, Canadiens both ailing heading into matchup in Montreal",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV1pYNF92OU1PTWtKUFFFUEV4ZVlXbEs1WFgzbXllZktZTGU0akxJVGNDMUE0d1VFNjF1OEljTWUzYXI3NGhyelJ6OEJ0WTNSTWM5bUZUWHE3QVBsM2VwaWZtak41WmVQd3I1Mm1lZjJpNnZVOGJHaXotLXd3QnN4VGlqOUwwSFoybUJaN3FTa1FsbGx5SGVzVWE1R1FRYk45RklhaF8xcGlmMHhRU1E?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-27T13:39:33Z"
-    },
-    {
-     "title": "China completes US trade barrier probes, holds back findings",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-27T13:33:26Z"
-    },
-    {
-     "title": "Four killed in Nepal helicopter crash",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-27T13:12:57Z"
-    },
-    {
-     "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
-     "sum": "",
-     "via": "Reuters",
-     "date": "2026-12-27T13:11:22Z"
-    },
-    {
-     "title": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
+     "title": "India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T13:09:43Z"
+     "date": "2026-12-27T21:28:59Z"
     },
     {
-     "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+     "title": "Russian drone strikes on Ukraine's Kyiv kill one, four dead in other regions",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T12:59:24Z"
+     "date": "2026-12-27T21:11:15Z"
     },
     {
-     "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
+     "title": "US asked Iran for direct talks, says senior Iranian official",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T12:55:27Z"
+     "date": "2026-12-27T20:57:43Z"
     },
     {
-     "title": "5632.JNU - | Stock Price & Latest News",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPbDZVNnNlZ3UwcmMxSXRtbmNPY2ZzaEdrMHlaVlBNTUhMYmZFbmJRNmRSUU5KZFZ0WlNwU0ItSThMTWJ3QUZxbng5bV9tS0N1MzhmcUZiUnF5TUg1UHlDc21vb2VoUFNZMGRmUHNMaXJVak1uaGJoR0R0OA?oc=5",
+     "title": "Cardinals C Jon Gaines II (ankle) ruled out vs. Saints",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSFFLY0ZYX3JhREk1ZXd5emxVR0pwQ05rUFgyN3o4Q29JblBQYWRYWk9abmlxR2lWbk9GZGpSRHZ1MTVlTW1XeGlJVXQ3NlRISjExdGwwRkE1S2JvN2NvWkNEeE1pY0p6TnBEeDFUU280QVJHNTVNWElaaFdoWmREN2tNbmFpc0w1X1diMFU0NTU5X1FhbjNGYk5jZzUtUGlC?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T12:42:32Z"
+     "date": "2026-12-27T20:53:06Z"
     },
     {
-     "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion",
+     "title": "Serbia's Saicic set to win presidential vote",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T11:52:43Z"
+     "date": "2026-12-27T20:52:40Z"
     },
     {
-     "title": "Iran prioritises military spending as war squeezes finances",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+     "title": "Trump seeks to ban remittances from US to Somalia",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T11:50:09Z"
+     "date": "2026-12-27T20:49:32Z"
     },
     {
-     "title": "ProShares UltraShort Materials ETF (SMN.N) | Stock Price & Latest News",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41NzVGLXJPT1ZBc2tvN3FENW9XQkZtQW5QZTRaQzZxYTN0XzFfWW9iX1ZOcTJWUFdrbnlvTDlMVzlWQ2FQR1NjMC1JYzFGam0ybVgyQlh2dw?oc=5",
+     "title": "Pelicans, Raptors enter matchup eager to end losing streaks",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVk13SW1VNHgycjRVTVdrdXJ5UWlLMzRuemc2YlE0RHdOUjRodVo0MmFYcURCWDJ4XzlNVU9lbDZEZVA0Vm5XTG54VmNTcHBTbDYyRnFQNW03cHNkVmtsS3JmZldPeFR5Ym41QllLb3RUc0FWV0xxU1htdm91Y29sX0ZRTXBTSm9LUnBINVAtS3BGVVZ6bHhQbEFfVHBsNkRkY1pXNkNfOF90RGxvOHh5SkFIblc?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T11:49:44Z"
+     "date": "2026-12-27T20:29:12Z"
     },
     {
-     "title": "Pathfinder Focused Opportunities ETF (PFOE.OQ) | Stock Price & Latest News",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ma3BGU2dHRHMtQ2hUdERlSFVLZUdSX0syc0xrMEh0bDlsS2MwblJJU2RQNHRDb3BBQ1lNakdTOFhhUGJlNURfNlFEYjg2Mzc2Z1laMm9KZjZ1UQ?oc=5",
+     "title": "Serbia's Saicic set to win presidential vote-pollster",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
      "sum": "",
      "via": "Reuters",
-     "date": "2026-12-27T11:43:40Z"
+     "date": "2026-12-27T20:18:44Z"
+    },
+    {
+     "title": "Sirens F Katelyn Roberts has suspension rescinded",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2RMNXN1X054Tk12M2hURTJiQnBURmFoblE3MFVKM0Uzb1RtbEQtM2xFMWU4bmdzLVNIeF9NRzhvNExKdGl4QTF2cjlHRWRfQjhRYTNSQUNVcnhhWmxoM0FVZVl0TUxYWG15QVJ5WlpjVjNob3YxNkdaMnU5SlV4bEVIZzUtUE1jYUJmb082YVR5RjdGM0VrWmxsRUlvQQ?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-27T20:04:45Z"
+    },
+    {
+     "title": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-27T19:51:16Z"
+    },
+    {
+     "title": "2026 from above: Best aerial photos of the year - December 27, 2026 | رويترز",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xaFpyaW0ybC1pZFFRVnA5X29peUJsNXFqSnJvZVhwYnBNa3REMkhiOHB6cERLaTZYeUlYSXlLWHhKU3FxbDNWd0p3N3VXRUlmTkhLS3lWY3FiNWI2ZWhQcXNOdkRlRjRUYUYwc3FBbUVZQzRrc0pReUlrY2JETmc?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-27T19:50:48Z"
+    },
+    {
+     "title": "Tatyana Tarasova, coach of many Olympic champions, dies at 79",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVFXR2M4SllfRlExSnoySHpIYk9XMThiR294THExMFZySXpod0lDWHNtX1VwbjFDUVJsblFFN0RELVBFS0NCbHZJNEsxc2hpOXpUZER5VlRDbU9QenFNTHZ4dTV5QTRXNDQ5M3lMRjZEUWF6cnNJTS1NVlpWUl92ZHdBRlRKV1lUVXp0SDZMdFRQaGc3NmpKRG14S1Q?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-27T19:44:33Z"
+    },
+    {
+     "title": "João Pedro treble as Lampard suffers unhappy Chelsea reunion",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc1gwaEJoM3VHWGpMeGtxR20zb0dIZGJXWWdOellkZ05tYlVOWlljTnBYUF9EaXVPOEt6OElkeDBqVDZuR043bjlMMXlheHpDTFZjNmZPRmhJcnFucnp5MXpScDZ0RnZhY284anhRUnZzYTJlc1VpYmU3UHNjLUF5OUlQNTlEenpfZFdoNHI4Tm5wZW1HY0lfaU1FV29CRTRPd0o0alMzcXpEZGs?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-27T19:32:39Z"
+    },
+    {
+     "title": "Israel central bank chief to step down nearly two years early",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-27T19:31:52Z"
+    },
+    {
+     "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-27T19:30:24Z"
+    },
+    {
+     "title": "Houthis claim responsibility for attack on Saudi power station",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5",
+     "sum": "",
+     "via": "Reuters",
+     "date": "2026-12-27T19:25:02Z"
     }
    ]
   },
@@ -480,6 +480,20 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "sum": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased…",
+     "via": "",
+     "date": "2026-12-27T21:12:10Z"
+    },
+    {
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "sum": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+     "via": "",
+     "date": "2026-12-27T19:07:38Z"
+    },
     {
      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
@@ -532,23 +546,9 @@
     {
      "title": "Nor'easter could disrupt travel as millions head home after Christmas",
      "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-     "sum": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+     "sum": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service.",
      "via": "",
      "date": "2026-12-26T23:30:51Z"
-    },
-    {
-     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-     "sum": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-     "via": "",
-     "date": "2026-12-26T17:13:16Z"
-    },
-    {
-     "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-     "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-     "sum": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-     "via": "",
-     "date": "2026-12-26T15:10:21Z"
     }
    ]
   },
@@ -559,6 +559,20 @@
    "error": null,
    "items": [
     {
+     "title": "What are the Trump administration's goals with Cuba?",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+     "sum": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba.",
+     "via": "",
+     "date": "2026-12-27T22:01:22Z"
+    },
+    {
+     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "sum": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased…",
+     "via": "",
+     "date": "2026-12-27T21:12:10Z"
+    },
+    {
      "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
      "url": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
      "sum": "NPR's Tamara Keith and Time Magazine Washington Bureau Chief Molly Ball discuss the wide-open fields for the 2028 presidential nominations.",
@@ -566,8 +580,8 @@
      "date": "2026-12-27T13:09:53Z"
     },
     {
-     "title": "Rep. Jim Hines discusses the possibility of a U.S. invasion of Cuba",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-hines-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
+     "title": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
      "sum": "NPR's Tamara Keith asks Rep. Jim Himes, D-Conn., about U.S. military exercises near Cuba and the possibility of a U.S. invasion.",
      "via": "",
      "date": "2026-12-27T13:01:26Z"
@@ -613,20 +627,6 @@
      "sum": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.).",
      "via": "",
      "date": "2026-12-26T12:38:18Z"
-    },
-    {
-     "title": "Ahead of 2028, Vance navigates the VP trap",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-     "sum": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
-     "via": "",
-     "date": "2026-12-26T10:00:00Z"
-    },
-    {
-     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-     "sum": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-     "via": "",
-     "date": "2026-12-25T10:56:42Z"
     }
    ]
   },
@@ -636,6 +636,83 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "Trump says he won't sign AI chips export control bill but it can become law without him",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+     "sum": "The measure had passed Congress unanimously, spurred by bipartisan anger over the Nvidia scandal and the Trump administration's handling of the chipmaker's technology making its way into China.",
+     "via": "",
+     "date": "2026-12-27T22:11:32Z"
+    },
+    {
+     "title": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Niño",
+     "url": "https://www.pbs.org/newshour/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-amid-floods-linked-to-el-nino",
+     "sum": "The El Niño weather pattern has unleashed heavy rains in Ecuador and Peru in December that have led to landslides and floods in several cities.",
+     "via": "",
+     "date": "2026-12-27T21:07:27Z"
+    },
+    {
+     "title": "Trump targets Somali remittances in new national security move",
+     "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+     "sum": "Trump's announcement comes a week after his administration moved to deport more than 4,000 Somali refugees, an action temporarily halted by a judge.",
+     "via": "",
+     "date": "2026-12-27T20:01:16Z"
+    },
+    {
+     "title": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
+     "sum": "Here is the latest news from the Middle East on Sunday.",
+     "via": "",
+     "date": "2026-12-27T19:29:30Z"
+    },
+    {
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "sum": "The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.",
+     "via": "",
+     "date": "2026-12-27T19:08:05Z"
+    },
+    {
+     "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+     "url": "https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
+     "sum": "The nor'easter, named for its powerful winds that blow from the northeast, was projected Sunday to blanket a region composed of about 60 million people in at least 14 states and Washington D.C., stre…",
+     "via": "",
+     "date": "2026-12-27T18:20:57Z"
+    },
+    {
+     "title": "2026 in environment and climate",
+     "url": "https://www.pbs.org/newshour/science/2026-in-environment-and-climate",
+     "sum": "Despite record warming and its consequences, growing renewable energy use and various conservation efforts brought reasons for optimism.",
+     "via": "",
+     "date": "2026-12-27T17:47:22Z"
+    },
+    {
+     "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+     "url": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate",
+     "sum": "In a statement, the trade bloc known as CARICOM said its leadership was willing to act as an \"interlocutor\" to facilitate a \"constructive diplomatic process\" that would seek to de-escalate tensions.",
+     "via": "",
+     "date": "2026-12-27T17:19:05Z"
+    },
+    {
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+     "sum": "Both Russia and Ukraine have increasingly relied on long-range aerial strikes as movement along the front line has stagnated.",
+     "via": "",
+     "date": "2026-12-27T16:42:46Z"
+    },
+    {
+     "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+     "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon",
+     "sum": "The stampede happened late Saturday evening as thousands of fans headed for the Ngoa-Ekelle Military Stadium for the concert, part of Tiakola's African tour to promote his latest album.",
+     "via": "",
+     "date": "2026-12-27T16:22:19Z"
+    },
+    {
+     "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+     "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+     "sum": "Official results are yet to be released, but an early official tally of votes counted at fewer than half of the polling stations also gave Saicic an unsurmountable lead of around 82%.",
+     "via": "",
+     "date": "2026-12-27T16:10:01Z"
+    },
     {
      "title": "Kwanzaa marks 60 years as Detroit, New York and other cities host public celebrations",
      "url": "https://www.pbs.org/newshour/nation/kwanzaa-marks-60-years-as-detroit-new-york-and-other-cities-host-public-celebrations",
@@ -663,83 +740,6 @@
      "sum": "The governing council of the Organization for Security and Cooperation in Europe unanimously agreed on the countries to chair the security body for the next four years, diplomats said Saturday.",
      "via": "",
      "date": "2026-12-26T20:25:00Z"
-    },
-    {
-     "title": "Israel's latest anti-government protest turns violent as new leader warns against incitement",
-     "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
-     "sum": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to portray Israel's Pa…",
-     "via": "",
-     "date": "2026-12-26T20:01:29Z"
-    },
-    {
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-     "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
-     "sum": "The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday. Mayor Vitali Klitschko reported the attack on Kyiv an hour later.",
-     "via": "",
-     "date": "2026-12-26T19:14:07Z"
-    },
-    {
-     "title": "Why your electric bills have gone up so much in recent years",
-     "url": "https://www.pbs.org/newshour/economy/why-your-electric-bills-have-gone-up-so-much-in-recent-years",
-     "sum": "Average national retail residential electricity prices rose 10.9% from 2024 to 2026, according to the U.S. Energy Information Administration.",
-     "via": "",
-     "date": "2026-12-26T18:22:32Z"
-    },
-    {
-     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
-     "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
-     "sum": "This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar.",
-     "via": "",
-     "date": "2026-12-26T17:49:14Z"
-    },
-    {
-     "title": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
-     "url": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when",
-     "sum": "\"We still as a nation come together and solve problems,\" said Phillip Swagel, who will leave the Congressional Budget Office next month after running the agency for more than seven years. \"Maybe we d…",
-     "via": "",
-     "date": "2026-12-26T17:22:41Z"
-    },
-    {
-     "title": "Storms pause as skies reload for early week impact on East and West coasts",
-     "url": "https://www.pbs.org/newshour/nation/storms-pause-as-skies-reload-for-early-week-impact-on-east-and-west-coasts",
-     "sum": "Severe weather that ravaged holiday travel for days largely took a weekend breather before new storms were expected to snarl travel plans and deal a second blow to start the new week in coastal commu…",
-     "via": "",
-     "date": "2026-12-26T17:01:18Z"
-    },
-    {
-     "title": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
-     "url": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
-     "sum": "In a post on X, Lee Jae Myung said the government has established a budget to develop a detailed blueprint for the submarine. Seoul still needs to work out how to obtain enriched uranium from the Uni…",
-     "via": "",
-     "date": "2026-12-26T16:27:07Z"
-    },
-    {
-     "title": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-     "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
-     "sum": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under att…",
-     "via": "",
-     "date": "2026-12-26T16:15:23Z"
-    },
-    {
-     "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
-     "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
-     "sum": "According to the announcement on Thursday night, the downgrade in relations was effective immediately.",
-     "via": "",
-     "date": "2026-12-25T23:57:42Z"
-    },
-    {
-     "title": "West Bank Christians celebrate Christmas amid attacks on homes and churches",
-     "url": "https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches",
-     "sum": "In Bethlehem, thousands of people gathered in Manger Square this week to celebrate the place where Christians believe Jesus was born. But for the small Christian community that lives on the West Bank…",
-     "via": "",
-     "date": "2026-12-25T23:40:04Z"
-    },
-    {
-     "title": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
-     "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
-     "sum": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join William Brangham to discuss the week in politics, including what the 119th Congress accomplished, what to expect from the incoming De…",
-     "via": "",
-     "date": "2026-12-25T23:35:53Z"
     }
    ]
   },
@@ -750,25 +750,25 @@
    "error": null,
    "items": [
     {
-     "title": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
-     "url": "https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720",
-     "sum": "Katherine \"Katie\" Timmerman was killed Dec. 15 in Burns, Oregon.",
+     "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t controlled",
+     "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+     "sum": "Nobel laureate Geoffrey Hinton, Sen. Bernie Sanders and consumer advocate Erin Brockovich appear on a special edition of \"This Week,\" AI: The Promise & the Peril.",
      "via": "",
-     "date": "2026-12-27T01:27:18Z"
+     "date": "2026-12-27T21:38:36Z"
     },
     {
      "title": "US Navy warship spotted near Cuba",
      "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
      "sum": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
      "via": "",
-     "date": "2026-12-26T23:01:29Z"
+     "date": "2026-12-27T20:33:41Z"
     },
     {
-     "title": "Four killed, including three children, in stabbing in Florida apartment",
-     "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
-     "sum": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said",
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
+     "sum": "There have been 7,066 deaths since the outbreak was declared in May.",
      "via": "",
-     "date": "2026-12-26T22:10:19Z"
+     "date": "2026-12-27T18:42:18Z"
     },
     {
      "title": "WATCH: Countdown to 2027 begins in earnest",
@@ -863,18 +863,88 @@
    "error": null,
    "items": [
     {
-     "title": "\"Hail and Farewell\": A tribute to those we lost in 2026",
-     "url": "https://www.cbsnews.com/news/hail-and-farewell-a-tribute-to-those-we-lost-in-2026/",
-     "sum": "\"Sunday Morning\" looks back at some of the newsworthy men and women who passed away this year – storytellers, musicians, activists and innovators who'd touched us with their creativity and humanity.",
+     "title": "Potential nor'easter could cause another holiday travel headache",
+     "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+     "sum": "The West Coast is also looking at more rain and snow at the beginning of the week.",
      "via": "",
-     "date": "2026-12-27T15:39:59Z"
+     "date": "2026-12-27T22:59:34Z"
+    },
+    {
+     "title": "Trump says he won't sign chip export bill, but will allow it to move forward",
+     "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+     "sum": "The bill, known as the Export Controls Modernization Act, aims to stem the flow of advanced chips to China and other countries, while improving oversight of the chips.",
+     "via": "",
+     "date": "2026-12-27T22:43:01Z"
+    },
+    {
+     "title": "At least 21 dead in stampede ahead of French rapper's concert",
+     "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
+     "sum": "A stampede in Cameroon's capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday.",
+     "via": "",
+     "date": "2026-12-27T20:43:18Z"
+    },
+    {
+     "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+     "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-27-2026/",
+     "sum": "On this \"Face the Nation with Margaret Brennan\" broadcast, CBS News political correspondents join Margaret Brennan.",
+     "via": "",
+     "date": "2026-12-27T19:46:44Z"
+    },
+    {
+     "title": "CBS News correspondents share the biggest stories of 2026 and what's ahead for 2027",
+     "url": "https://www.cbsnews.com/video/cbs-news-correspondents-share-the-biggest-stories-of-2026-and-whats-ahead-for-2027/",
+     "sum": "Nancy Cordes, Weijia Jiang, Caitlin Huey-Burns, Nikole Killion and Jan Crawford join \"Face the Nation with Margaret Brennan\" to discuss the biggest stories of 2026 and what's ahead in 2027. Editor's…",
+     "via": "",
+     "date": "2026-12-27T18:24:01Z"
+    },
+    {
+     "title": "CBS News national security experts on the current state of the AI threat",
+     "url": "https://www.cbsnews.com/video/cbs-news-national-security-experts-on-the-current-state-of-the-ai-threat/",
+     "sum": "CBS News national security contributors Chris Krebs and Samantha Vinograd join our top national security correspondents, Nicole Sganga and Olivia Gazis, to discuss tech and AI as we look ahead to 202…",
+     "via": "",
+     "date": "2026-12-27T18:23:11Z"
+    },
+    {
+     "title": "U.S. lawmakers warn Trump against military action in Cuba",
+     "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "sum": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unc…",
+     "via": "",
+     "date": "2026-12-27T17:52:46Z"
+    },
+    {
+     "title": "Spacewalkers free jammed coolant line, proceed with pump swap out",
+     "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
+     "sum": "Spacewalkers successfully disconnected a jammed coolant line to clear the way for replacement of a failed pump.",
+     "via": "",
+     "date": "2026-12-27T16:41:50Z"
     },
     {
      "title": "This week on \"Sunday Morning\" (Dec. 27)",
      "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
      "sum": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
      "via": "",
-     "date": "2026-12-27T15:32:57Z"
+     "date": "2026-12-27T16:31:22Z"
+    },
+    {
+     "title": "Open: This is \"Face the Nation with Margaret Brennan,\" Dec. 27, 2026",
+     "url": "https://www.cbsnews.com/video/open-this-is-face-the-nation-with-margaret-brennan-dec-27-2026/",
+     "sum": "This week on \"Face the Nation with Margaret Brennan,\" it's the last broadcast of 2026, so our CBS News correspondents will discuss the major news stories of the year and give their predictions for 20…",
+     "via": "",
+     "date": "2026-12-27T16:13:00Z"
+    },
+    {
+     "title": "\"Hail and Farewell\": A tribute to those we lost in 2026",
+     "url": "https://www.cbsnews.com/news/hail-and-farewell-a-tribute-to-those-we-lost-in-2026/",
+     "sum": "\"Sunday Morning\" looks back at some of the newsworthy men and women who passed away this year — storytellers, musicians, activists and innovators who inspired us with their creativity and humanity.",
+     "via": "",
+     "date": "2026-12-27T15:46:15Z"
+    },
+    {
+     "title": "Russian attacks kill 10 in Ukraine",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+     "sum": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week.",
+     "via": "",
+     "date": "2026-12-27T15:43:21Z"
     },
     {
      "title": "Nature: Sunrise on the Texas Gulf Coast",
@@ -896,76 +966,6 @@
      "sum": "Tech and AI are two issues that have grabbed headlines as we near the end of year. For a look ahead to 2027, Margaret Brennan spoke with CBS News Cybersecurity Analyst Chris Krebs, CBS News National…",
      "via": "",
      "date": "2026-12-27T15:30:18Z"
-    },
-    {
-     "title": "Look Back at 2026: Photos of the year",
-     "url": "https://www.cbsnews.com/video/look-back-at-2026-photos-of-the-year/",
-     "sum": "\"Sunday Morning\" looks back at some of the most memorable news images of the past year.",
-     "via": "",
-     "date": "2026-12-27T15:26:00Z"
-    },
-    {
-     "title": "America's priorities: 2027",
-     "url": "https://www.cbsnews.com/video/americas-priorities-2027/",
-     "sum": "What's on the mind of Americans as they enter the new year?",
-     "via": "",
-     "date": "2026-12-27T15:22:18Z"
-    },
-    {
-     "title": "2026: The year in slang",
-     "url": "https://www.cbsnews.com/news/2026-the-year-in-slang/",
-     "sum": "Will fetch finally happen? Faith Salie is mogging as she catches all the uncs up on the latest entries in teenage slang, terms that – who knows? – may still be around in 2027.",
-     "via": "",
-     "date": "2026-12-27T15:20:48Z"
-    },
-    {
-     "title": "2026: The year in slang",
-     "url": "https://www.cbsnews.com/video/2026-the-year-in-slang/",
-     "sum": "Will fetch finally happen? Correspondent Faith Salie is mogging as she catches all the uncs up on the latest entries in teenage slang, terms that – who knows? – may still be around in 2027.",
-     "via": "",
-     "date": "2026-12-27T15:19:14Z"
-    },
-    {
-     "title": "Look Back at 2026: The year's top TV",
-     "url": "https://www.cbsnews.com/video/look-back-at-2026-the-years-top-tv/",
-     "sum": "\"Sunday Morning\" checks out the biggest hits on the tube from the past year.",
-     "via": "",
-     "date": "2026-12-27T15:15:19Z"
-    },
-    {
-     "title": "\"Hail and Farewell\": A tribute to those we lost in 2026",
-     "url": "https://www.cbsnews.com/video/hail-and-farewell-a-tribute-to-those-we-lost-in-2026/",
-     "sum": "Correspondent Lee Cowan looks back at some of the newsworthy men and women who passed away this year – storytellers, musicians, activists and innovators who'd touched us with their creativity and hum…",
-     "via": "",
-     "date": "2026-12-27T15:11:17Z"
-    },
-    {
-     "title": "3 children, 1 adult killed in Florida stabbing",
-     "url": "https://www.cbsnews.com/news/florida-stabbing-children-adult-killed/",
-     "sum": "The suspect allegedly stabbed and killed a woman and three children and then tried to kill himself, police said. Two other children were wounded.",
-     "via": "",
-     "date": "2026-12-27T14:59:31Z"
-    },
-    {
-     "title": "The year in review: 2026's most popular movies, music, and more",
-     "url": "https://www.cbsnews.com/news/the-year-in-review-2026-most-popular-movies-music-and-more/",
-     "sum": "\"Sunday Morning\" looks back at the tops in pop culture from the past year.",
-     "via": "",
-     "date": "2026-12-27T14:46:26Z"
-    },
-    {
-     "title": "Look Back at 2026: The year's top movies",
-     "url": "https://www.cbsnews.com/video/look-back-at-2026-the-years-top-movies/",
-     "sum": "\"Sunday Morning\" checks out the highest-grossing films of the past year.",
-     "via": "",
-     "date": "2026-12-27T14:45:00Z"
-    },
-    {
-     "title": "Look Back at 2026: The year's top books",
-     "url": "https://www.cbsnews.com/video/look-back-at-2026-the-years-top-books/",
-     "sum": "\"Sunday Morning\" checks out the bestselling fiction and non-fiction titles of the past year.",
-     "via": "",
-     "date": "2026-12-27T14:44:15Z"
     }
    ]
   },
@@ -998,18 +998,25 @@
    "error": null,
    "items": [
     {
-     "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-     "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-     "sum": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+     "title": "Trump says he will let export-control bill become law without his signature",
+     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+     "sum": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
      "via": "",
-     "date": "2026-12-27T14:17:41Z"
+     "date": "2026-12-27T22:58:31Z"
     },
     {
-     "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
-     "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
-     "sum": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
+     "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+     "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+     "sum": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
      "via": "",
-     "date": "2026-12-27T14:15:01Z"
+     "date": "2026-12-27T22:45:36Z"
+    },
+    {
+     "title": "2 big things we're watching in the stock market in the week ahead",
+     "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+     "sum": "The Federal Reserve's December meeting minutes are the main event.",
+     "via": "",
+     "date": "2026-12-27T22:30:10Z"
     },
     {
      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
@@ -1024,13 +1031,6 @@
      "sum": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
      "via": "",
      "date": "2026-12-27T06:00:01Z"
-    },
-    {
-     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-     "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-     "sum": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-     "via": "",
-     "date": "2026-12-26T21:04:40Z"
     },
     {
      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
@@ -1080,27 +1080,6 @@
      "sum": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
      "via": "",
      "date": "2026-12-24T22:35:24Z"
-    },
-    {
-     "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-     "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-     "sum": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-     "via": "",
-     "date": "2026-12-24T16:44:04Z"
-    },
-    {
-     "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-     "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-     "sum": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-     "via": "",
-     "date": "2026-12-24T14:18:35Z"
-    },
-    {
-     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-     "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-     "sum": "Bitmine is down about 51% this year, while ether has fallen 48%.",
-     "via": "",
-     "date": "2026-12-24T13:43:10Z"
     }
    ]
   },
@@ -1118,74 +1097,74 @@
    "error": null,
    "items": [
     {
-     "title": "Today’s Mortgage Rates, December 27: Steady Rates Provide Relief to Buyers",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWE5oYmRta3dGZ2d0U3hUa1dfNWc2cTVQSGctQmxlWjlqZ3hOSTljX0ZxWkxUZnRDUVZaRkRNVVI2VGZnUjdCUzlmODhpa0wxSG9QSVc2U25KeXN2UHJoT1Z6YzFpQ1dkdXdaMS1YVnotMmlaZWpVcGswb1hjYUZlcjkzT28zOVFrbU1HYg?oc=5",
+     "title": "U.S. and Israeli Attack on Iran Sent Gas Prices Above $4: 14 outlets compared",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON2FPc2xOeDAySmthaGtLNExsMXJGVkgwa01WUWhua2V4bjdFSnQ4MjB0MWJHcVhULVRQTWhFalZqMDlZb1V3TG0zWm40Vlg1LURUWS1JTTFOWU5YNmxUMkZrYXBPQnBZRmoxanZ2dXJWdFdLczdhdHMxdV9semJZWldWb3BrRFNmMDhScE53OWlDZXhCTkVBdTMyLW1GTmpOUlJwbV9DVE4zNi1rT3Z1UnFVSHZkQ2thX2txY2tONi1KSWthYnc?oc=5",
+     "sum": "",
+     "via": "NewsCord",
+     "date": "2026-12-27T22:37:28Z"
+    },
+    {
+     "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+     "sum": "",
+     "via": "NerdWallet",
+     "date": "2026-12-27T22:13:31Z"
+    },
+    {
+     "title": "NY-Area Inflation Outpaced U.S. in Mamdani's First 11 Months",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTXVyOFJYdURCOUVXRmVrMlIxTEYxQVFVVEVSWTBoWF9kSzJiY2R2YWxsVTBoSlZVb2ZOejQ0QlhhdVp4aXk5MjBtdFhBM1kxaTcwX2VOVGRaUENzLVpNdlNYS2ZSRF9XR0dsbUFRRU5VX3pIZVYzSGVhenZRTkhkVEN5dmlOUnl5UU9uelMweTVlQ1M3YXR4aHZJbw?oc=5",
+     "sum": "",
+     "via": "Bushwick Daily",
+     "date": "2026-12-27T21:58:27Z"
+    },
+    {
+     "title": "Would a Cuba invasion impact mortgage rates?",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11T3pMd3dvRVZIdFpsa2VOZUhUR1ZnSm5RdEtPZUdHNDFTdC0wYndEOXJJX3FCaDN0ZDVCYVAwSGZnY1RrTFVuQWxmWG5VN0lHaDZ5UlZjU1BWdDJoVE1RWEs2MTByNFZ6T0NUaDNncWJyUVNC?oc=5",
+     "sum": "",
+     "via": "HousingWire",
+     "date": "2026-12-27T20:43:04Z"
+    },
+    {
+     "title": "Road Warrior: Ohio gas prices poised to spike as tax holiday ends",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNENkZ19fMTYwakVya1R2T0J4VkE3YXI0aVc5YmZyOWdYaUo3eEd3dW4xdEVOQlFEeHdkZFRXSEtJMllESTN1Vi1FXzZnLTUyR2hnOUJQM0dMaTRPV0lVaWp6V0FfM1lpQlJyYTRQT0ZVcWVkTmJhamZOV1JaX3FmMzBHRkZPVXRlZ2R6Wk9HdXl3dU1WdjJJZ2tLcGQyZTZsUVZMV0NUUGpmNlVaelloSGpRX0RzX1VBYXp4Q0tKckpyeGhyT1VGV3hUdFNOZEV4eTBhQQ?oc=5",
+     "sum": "",
+     "via": "Toledo Blade",
+     "date": "2026-12-27T19:44:34Z"
+    },
+    {
+     "title": "Fannie Mae Mortgage Rates Forecast for 2027",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY3hXamowbmdiTU5zNEpsaUJTVHh1ZmpvVFFTaEVaWm1tTHBzWFgtZjVfeVVKVVk2U3VISmcxV2w1MG1YaEk2UVg0eV9wV3lkYXA0dmhvRHBfOTR0T21FYWZGYWJoVWl3S3VWSWp1MUpXR28ySmw0RmNoYmd0Wkh1NHEzODI?oc=5",
      "sum": "",
      "via": "Norada Real Estate Investments",
-     "date": "2026-12-27T13:32:18Z"
+     "date": "2026-12-27T17:25:28Z"
     },
     {
-     "title": "Mortgage Rates Today, December 27, 2026: Fixed Refinance Rates Split as the 15-Year Eases",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWWlPQ0cxcEozeGFNd0xVaWhRZzNRUWk3SW4tbkdGLXg2VHdNbUhLbVR3eGZGUzBYMDRwX0FRXzN5N2V1YldPWmpIUG5fWmZ0Q1dBRzJ3ajZlQ3Fya2k1UWlQOTg0VExzcF93QWxkdENQa1k2QzBpbkNYMHZsZzJWVGJKcFFQZXdEbFBmdEh6QQ?oc=5",
+     "title": "Falling gas prices help ease inflation as annual rate drops to 3.8%",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkx4LTdwX0JvYmppbndtTmxwXzVYQWpmODY0TEVfZFp6WGVqR2VmZWo5WGgwZGxBSjhkcnc5WHQ0Mlg0ZmtzNEVOVTl3RjFEZjNDV19pZElGX3RpNFNheUxXWmZsMGF6M3BhYThZSWYwTGZHMTdDNWM3eThHVm1lS1BfVWJXSXZQUXVsV21lU0ZtRnNsRkNFSk52M0d0czFSeUE1NkZXUC1HSVJaMl82OTNZd2RDb0k0MGxPVHpCOWk5a0FMemFWdGxwVDRVTWFpc2pLUXVZUQ?oc=5",
      "sum": "",
-     "via": "Norada Real Estate Investments",
-     "date": "2026-12-27T11:32:18Z"
+     "via": "13WMAZ",
+     "date": "2026-12-27T15:55:00Z"
     },
     {
-     "title": "Spot market natural gas prices for Saturday, Dec. 26",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZWdWdXZpdTF4VGlCRHhLdjdTamVEZE5BVjd0LXNmQTlwUEgtVjFRN19pNlJjV3FYeVE4d1pLSWhreVZNWDlLcF9pOW9tNUVZVFg2dzlYemk3V1Z1MmxRd0lyTnFPeWhtUVh3aktMZXZ2ZjNmcGVEbFJIcUxLQnJlMHZUOEJQZGk1WGxnRWhxaVdYS3BpeDZTN2dRZTdIaE12RkE?oc=5",
+     "title": "High home prices and mortgage rates drive buyers away as new home sales fall",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObVZORjB6aWoySW9feHVDd3dPVTdxTkNFV0hTX0p6T1lvTDNVMjhlRlZlMG00VnBzYVBWQ2ZuTEFvODFmWWpaZnQwSy1hUld2SjZEeXgxRXJreEh5VG9xczhXQmEyaElOM1pqSS1fbjJ5b3lHd0ViSldrbXZyS01JbUplRUhQLWFIY0lBLVpfWGxPZ3B4LUQ2Yk5NQ2pTcDBQbHM0YnU5b0ZzVVhOdXhsSUFxczVZV1E0bWdVWFRzOXF3RjFWLXp6YTRJU0ZBZk9rZThBNE83MVRvWlZiRmpWU0ZIX1B2VlBEQ0ZWSmJqczA?oc=5",
      "sum": "",
-     "via": "Anadolu Ajansı",
-     "date": "2026-12-27T11:21:06Z"
-    },
-    {
-     "title": "More homebuyers looking for low mortgage rates used this search term on Zillow this year",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcG5IbHcxRlRKMkdwU216bjZIQUJyTGdPcGN0dlhQWGhPcTlNVFRsMm1SQjg5UWRpaVJLbmlWd3JjS0hDeU4teXN5QVJ5a3lpX0M4Mk9RWDVfaGhEeHd3dUZfMDlULUVOeHI1M2ltV052bXFXYXBsUVg2OHhRSHlqNU9SNkJWRUxPZXl4MENfOXhheURZcFRfOXludVpvQkFmcXEzcU5lZGRGOXRJYUE?oc=5",
-     "sum": "",
-     "via": "Inquirer.com",
-     "date": "2026-12-27T11:01:00Z"
+     "via": "13WMAZ",
+     "date": "2026-12-27T15:53:00Z"
     },
     {
      "title": "Rising Cooking Gas Prices Deepen Hardship For Enugu",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42NHQ0cl9VV1oxT0FZOVhuZWFGODJsWmxtN2JJeWQ3UGotei1xajV0QnR0MTdTVkRlbFdMdVZETkVTUlUtWnBKazQ5RV9CZEhZdTNOamZTZl9IMzF2SlpxWVRWTFViZDhxYkFEbjBhc1c2MHRQZkVocFBmNVpIZXc?oc=5",
      "sum": "",
      "via": "LEADERSHIP Newspapers",
-     "date": "2026-12-27T10:13:31Z"
+     "date": "2026-12-27T15:44:35Z"
     },
     {
-     "title": "Gas Prices Near $4 Put Republicans Under Pressure Ahead of 2026 Midterms",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYS1FZnJzXzhlR0s0QmFXbXRYdjNDWVQ0ZWtoNUFmanNDVThINWRjRm5Qb1NDYU1abGhWUmY0VVhUdVVuOUlnWlFDb1VLOFdlWjNfajVCbjRiTm9Md1lxYkxpOVI0VzBBWlNfR0xXc1djd1dpeXRXTWNSWnF1VzNCVVBTRWdQSXJEUE5ZUXV2MTVUbV9XbXlBclZ5czNCMHc?oc=5",
+     "title": "Today’s Mortgage Rates, December 27: Steady Rates Provide Relief to Buyers",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWE5oYmRta3dGZ2d0U3hUa1dfNWc2cTVQSGctQmxlWjlqZ3hOSTljX0ZxWkxUZnRDUVZaRkRNVVI2VGZnUjdCUzlmODhpa0wxSG9QSVc2U25KeXN2UHJoT1Z6YzFpQ1dkdXdaMS1YVnotMmlaZWpVcGswb1hjYUZlcjkzT28zOVFrbU1HYg?oc=5",
      "sum": "",
-     "via": "ariananews.co",
-     "date": "2026-12-27T10:11:34Z"
-    },
-    {
-     "title": "California Suing Truck Stop Giant Over Alleged Gas Price Manipulation",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yMlNPNnFFNUFzdTVNbTFOM0czN2ppQmFEb2xsZGhKWGc2TVlTYnYwNXN4YnM1dTNORGdGcUJzOU1ZTkZjWXJ2UFVhRDdwdEdmWU91bC1EVmRRYVZSak16Z3UxVDZWMnkxSENjb29vMDZ6ZGNHWm9zYy13?oc=5",
-     "sum": "",
-     "via": "Motor1.com",
-     "date": "2026-12-27T09:18:08Z"
-    },
-    {
-     "title": "Pump relief: Gas prices tumble in Jackson",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQllIUTVfUkZGWDZDLXNYNllEVXpvdjBib1c1V0xweDFBOEJZTWxlZVl6LXl4bExVWldjN3BFZGtCczBNLUpjWncxdFVkYzdZbC1FSFZlcTllS3d2WmVPTWpLZFVJRHF4ZTVxNXp2T1pac1U2dGowdmhQVm12MTItRGNB?oc=5",
-     "sum": "",
-     "via": "WLBT",
-     "date": "2026-12-27T04:46:01Z"
-    },
-    {
-     "title": "Retail gas prices today, December 27",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZaV9JdGQ4UXVYSnp2NnlQd2JITHNVSzFlejkyV0Y4Z1NsdGFjM3hPWnJGa1k5MlVfNTh1T19RSnhhVTB1ZmQyXzN6M3RiUE1MUVRBMUhsbHoyUktnTThUeUhtZFlwRXdrdjdJUEV0a05GZlJsVks2UC1NSlQ5Smc?oc=5",
-     "sum": "",
-     "via": "Laodong.vn",
-     "date": "2026-12-27T04:11:39Z"
-    },
-    {
-     "title": "Gas prices up in the Killeen area",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWhJY3ViM3dNTDBhcV9OUWs5RU9ReEoyQURjNDFRZ0VZeDBFRUtXdHNySV9Iay0zZjQzQlBCRUZLV0hXaWYycjl2Sk03TUFVYl8tRTRMcE0xWnhjamtYbDA3V3hlc21yVFU1RUZqdHVGdDRjWk1WVXR3cjFCc0tLRXg4QzZOalk1WlBuajQ2aEZUeXo0cGhZZjBLT194NlZveVpjNFdwZFAtc213NnQzR21rNTQ?oc=5",
-     "sum": "",
-     "via": "The Killeen Daily Herald",
-     "date": "2026-12-27T01:00:00Z"
+     "via": "Norada Real Estate Investments",
+     "date": "2026-12-27T13:32:18Z"
     }
    ]
   },
@@ -1196,18 +1175,53 @@
    "error": null,
    "items": [
     {
+     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+     "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+     "sum": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+     "via": "",
+     "date": "2026-12-27T22:37:54Z"
+    },
+    {
      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
      "sum": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
      "via": "",
-     "date": "2026-12-27T15:37:15Z"
+     "date": "2026-12-27T21:55:31Z"
     },
     {
-     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-     "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-     "sum": "At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "sum": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
      "via": "",
-     "date": "2026-12-27T15:04:29Z"
+     "date": "2026-12-27T21:08:48Z"
+    },
+    {
+     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+     "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+     "sum": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+     "via": "",
+     "date": "2026-12-27T19:07:14Z"
+    },
+    {
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "sum": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+     "via": "",
+     "date": "2026-12-27T17:51:10Z"
+    },
+    {
+     "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+     "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+     "sum": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+     "via": "",
+     "date": "2026-12-27T16:40:24Z"
+    },
+    {
+     "title": "Historic Paris BHV department store closes after 170 years",
+     "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+     "sum": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+     "via": "",
+     "date": "2026-12-27T16:09:39Z"
     },
     {
      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -1215,13 +1229,6 @@
      "sum": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
      "via": "",
      "date": "2026-12-27T13:34:38Z"
-    },
-    {
-     "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-     "sum": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-     "via": "",
-     "date": "2026-12-27T12:53:59Z"
     },
     {
      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
@@ -1271,34 +1278,6 @@
      "sum": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
      "via": "",
      "date": "2026-12-26T23:06:43Z"
-    },
-    {
-     "title": "Korean food is having a global moment - but is struggling at home",
-     "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-     "sum": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-     "via": "",
-     "date": "2026-12-26T23:05:52Z"
-    },
-    {
-     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-     "sum": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-     "via": "",
-     "date": "2026-12-26T20:45:16Z"
-    },
-    {
-     "title": "Watch: Landslide captured on CCTV in Indonesia",
-     "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-     "sum": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-     "via": "",
-     "date": "2026-12-26T20:33:37Z"
-    },
-    {
-     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-     "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-     "sum": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-     "via": "",
-     "date": "2026-12-26T19:03:59Z"
     }
    ]
   },
@@ -1309,88 +1288,88 @@
    "error": null,
    "items": [
     {
-     "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-     "sum": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
+     "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+     "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+     "sum": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
      "via": "",
-     "date": "2026-12-27T15:06:02Z"
+     "date": "2026-12-27T23:11:19Z"
     },
     {
-     "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-     "sum": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
+     "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+     "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+     "sum": "Kai Havertz opener cancelled out by Axel Disasi's dramatic equaliser as Premier League leaders and holders frustrated.",
      "via": "",
-     "date": "2026-12-27T15:00:43Z"
+     "date": "2026-12-27T23:03:37Z"
     },
     {
-     "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-     "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
-     "sum": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
+     "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+     "sum": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
      "via": "",
-     "date": "2026-12-27T14:54:31Z"
+     "date": "2026-12-27T22:41:07Z"
     },
     {
-     "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
-     "sum": "A crowd crush has killed at least nine concertgoers in Cameroon.",
+     "title": "Serbia’s student-backed Saicic projected to win presidential election",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+     "sum": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
      "via": "",
-     "date": "2026-12-27T14:50:32Z"
+     "date": "2026-12-27T20:50:19Z"
     },
     {
-     "title": "Tracking the US warship spotted off Cuba",
-     "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
-     "sum": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+     "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+     "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+     "sum": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
      "via": "",
-     "date": "2026-12-27T14:02:39Z"
+     "date": "2026-12-27T20:45:19Z"
     },
     {
-     "title": "Israeli forces bombard several areas of southern Syria",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-     "sum": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
+     "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+     "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+     "sum": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
      "via": "",
-     "date": "2026-12-27T13:09:16Z"
+     "date": "2026-12-27T20:37:26Z"
     },
     {
-     "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-     "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-     "sum": "Arrests and Kataib Hezbollah threats leave Iraq's PM walking a tightrope between disarmament and conflict.",
+     "title": "Can Iraq’s PM bring armed factions under government control?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+     "sum": "He has pledged to end their activities within six months.",
      "via": "",
-     "date": "2026-12-27T13:07:15Z"
+     "date": "2026-12-27T19:53:49Z"
     },
     {
-     "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-     "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-     "sum": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
+     "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+     "sum": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
      "via": "",
-     "date": "2026-12-27T13:03:18Z"
+     "date": "2026-12-27T19:27:35Z"
     },
     {
-     "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
-     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
-     "sum": "Follow updates, build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+     "sum": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
      "via": "",
-     "date": "2026-12-27T13:00:54Z"
+     "date": "2026-12-27T19:20:39Z"
     },
     {
-     "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
-     "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
-     "sum": "Foreign Minister Amir Khan Muttaqi welcomes mediation in Afghanistan-Pakistan conflict, seeks better US ties.",
+     "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+     "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+     "sum": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
      "via": "",
-     "date": "2026-12-27T12:35:57Z"
+     "date": "2026-12-27T19:04:23Z"
     },
     {
-     "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-     "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
-     "sum": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+     "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+     "sum": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
      "via": "",
-     "date": "2026-12-27T12:13:07Z"
+     "date": "2026-12-27T18:46:51Z"
     },
     {
-     "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
-     "url": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
-     "sum": "Trabzon is basking in the attention after Mohamed Salah's arrival, and the city is trying to ensure lasting gains.",
+     "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+     "sum": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
      "via": "",
-     "date": "2026-12-27T11:35:26Z"
+     "date": "2026-12-27T18:04:36Z"
     }
    ]
   },
@@ -1405,7 +1384,7 @@
      "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
      "sum": "A timeline that provides all the relevant warnings, actions, and inactions on the part of the Trump administration, including recent remedies to address past lapses. The post Nvidia Chips to China: T…",
      "via": "",
-     "date": "2026-12-26T12:52:32Z"
+     "date": "2026-12-27T12:52:32Z"
     }
    ]
   },
@@ -1428,27 +1407,6 @@
      "sum": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, i…",
      "via": "",
      "date": "2026-12-24T21:52:25Z"
-    },
-    {
-     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-     "sum": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic oper…",
-     "via": "",
-     "date": "2026-12-24T16:13:17Z"
-    },
-    {
-     "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-     "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-     "sum": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particula…",
-     "via": "",
-     "date": "2026-12-24T15:07:42Z"
-    },
-    {
-     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-     "sum": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained o…",
-     "via": "",
-     "date": "2026-12-24T13:08:03Z"
     }
    ]
   },
@@ -1471,27 +1429,6 @@
      "sum": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
      "via": "",
      "date": "2026-12-24T18:44:38Z"
-    },
-    {
-     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-     "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-     "sum": "Watching Earth from spacecraft to understand what living planets look like.",
-     "via": "",
-     "date": "2026-12-24T15:00:23Z"
-    },
-    {
-     "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-     "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-     "sum": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-     "via": "",
-     "date": "2026-12-24T13:00:41Z"
-    },
-    {
-     "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-     "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-     "sum": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-     "via": "",
-     "date": "2026-12-24T12:00:10Z"
     }
    ]
   },
@@ -1501,6 +1438,55 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "sum": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+     "via": "",
+     "date": "2026-12-27T22:15:00Z"
+    },
+    {
+     "title": "Tired of doomscrolling? Try these apps instead",
+     "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+     "sum": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+     "via": "",
+     "date": "2026-12-27T22:00:00Z"
+    },
+    {
+     "title": "Elizabeth Holmes has a new legal team",
+     "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+     "sum": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+     "via": "",
+     "date": "2026-12-27T20:46:37Z"
+    },
+    {
+     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "sum": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+     "via": "",
+     "date": "2026-12-27T19:32:22Z"
+    },
+    {
+     "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+     "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+     "sum": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+     "via": "",
+     "date": "2026-12-27T17:18:49Z"
+    },
+    {
+     "title": "Asia-Pacific ends 2026 on high cyber alert",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "sum": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+     "via": "",
+     "date": "2026-12-27T17:00:00Z"
+    },
+    {
+     "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+     "sum": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along wit…",
+     "via": "",
+     "date": "2026-12-27T16:00:00Z"
+    },
     {
      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
@@ -1535,55 +1521,6 @@
      "sum": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a no…",
      "via": "",
      "date": "2026-12-26T16:00:00Z"
-    },
-    {
-     "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-     "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-     "sum": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-     "via": "",
-     "date": "2026-12-26T15:00:00Z"
-    },
-    {
-     "title": "A look back at the European unicorns of 2026",
-     "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-     "sum": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-     "via": "",
-     "date": "2026-12-25T23:45:00Z"
-    },
-    {
-     "title": "2026 was the year AI pace-quitting became a thing",
-     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-     "sum": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence…",
-     "via": "",
-     "date": "2026-12-25T23:25:29Z"
-    },
-    {
-     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-     "sum": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-     "via": "",
-     "date": "2026-12-24T22:32:42Z"
-    },
-    {
-     "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-     "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-     "sum": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-     "via": "",
-     "date": "2026-12-24T16:38:02Z"
-    },
-    {
-     "title": "Why tech made us feel insane this year",
-     "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-     "sum": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-     "via": "",
-     "date": "2026-12-24T16:01:28Z"
-    },
-    {
-     "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-     "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-     "sum": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-     "via": "",
-     "date": "2026-12-24T15:40:17Z"
     }
    ]
   },
@@ -1593,6 +1530,41 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+     "sum": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5…",
+     "via": "",
+     "date": "2026-12-27T16:03:59Z"
+    },
+    {
+     "title": "The mummy’s curse may be real, but it’s not supernatural",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+     "sum": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety preca…",
+     "via": "",
+     "date": "2026-12-27T15:58:36Z"
+    },
+    {
+     "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+     "sum": "Ancient tombs discovered in southern Spain reveal that massive communal burial monuments remained in use far longer than previously understood. Researchers suspect these structures may have even been…",
+     "via": "",
+     "date": "2026-12-27T15:36:54Z"
+    },
+    {
+     "title": "The Moon may be hiding 100 million years of exploding stars",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+     "sum": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model tha…",
+     "via": "",
+     "date": "2026-12-27T15:12:28Z"
+    },
+    {
+     "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+     "sum": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could tra…",
+     "via": "",
+     "date": "2026-12-27T11:04:16Z"
+    },
     {
      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
@@ -1627,41 +1599,6 @@
      "sum": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital win…",
      "via": "",
      "date": "2026-12-26T06:29:17Z"
-    },
-    {
-     "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-     "sum": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scient…",
-     "via": "",
-     "date": "2026-12-26T04:28:36Z"
-    },
-    {
-     "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-     "sum": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a…",
-     "via": "",
-     "date": "2026-12-25T15:33:18Z"
-    },
-    {
-     "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-     "sum": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galacti…",
-     "via": "",
-     "date": "2026-12-25T13:46:57Z"
-    },
-    {
-     "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-     "sum": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With s…",
-     "via": "",
-     "date": "2026-12-24T17:40:53Z"
-    },
-    {
-     "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-     "sum": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speakin…",
-     "via": "",
-     "date": "2026-12-24T11:11:57Z"
     }
    ]
   },
@@ -1671,6 +1608,34 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+     "sum": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5…",
+     "via": "",
+     "date": "2026-12-27T16:03:59Z"
+    },
+    {
+     "title": "The mummy’s curse may be real, but it’s not supernatural",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+     "sum": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety preca…",
+     "via": "",
+     "date": "2026-12-27T15:58:36Z"
+    },
+    {
+     "title": "Blocking just one protein supercharges the immune system against cancer",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+     "sum": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatme…",
+     "via": "",
+     "date": "2026-12-27T01:41:20Z"
+    },
+    {
+     "title": "Autism’s many genetic causes may share a surprising biological connection",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+     "sum": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to…",
+     "via": "",
+     "date": "2026-12-27T00:46:06Z"
+    },
     {
      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
@@ -1712,27 +1677,6 @@
      "sum": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, set…",
      "via": "",
      "date": "2026-12-25T03:27:26Z"
-    },
-    {
-     "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
-     "sum": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpect…",
-     "via": "",
-     "date": "2026-12-24T14:22:59Z"
-    },
-    {
-     "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-     "sum": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speakin…",
-     "via": "",
-     "date": "2026-12-24T11:11:57Z"
-    },
-    {
-     "title": "Scientists discover a surprisingly human trait in baboons",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-     "sum": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentiall…",
-     "via": "",
-     "date": "2026-12-24T10:24:55Z"
     }
    ]
   },
@@ -1762,13 +1706,6 @@
      "sum": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a differe…",
      "via": "",
      "date": "2026-12-25T05:05:00Z"
-    },
-    {
-     "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-     "sum": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-     "via": "",
-     "date": "2026-12-24T10:00:00Z"
     }
    ]
   },
@@ -1798,20 +1735,6 @@
      "sum": "Researchers at Johns Hopkins University have found a new dinosaur that sheds new light on the link between the prehistoric creatures and birds.",
      "via": "",
      "date": "2026-12-24T21:58:10Z"
-    },
-    {
-     "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-     "sum": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space c…",
-     "via": "",
-     "date": "2026-12-24T10:01:00Z"
-    },
-    {
-     "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-     "sum": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
-     "via": "",
-     "date": "2026-12-24T10:00:00Z"
     }
    ]
   },
@@ -1821,6 +1744,13 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "sum": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+     "via": "",
+     "date": "2026-12-27T19:07:38Z"
+    },
     {
      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
      "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
@@ -1855,13 +1785,6 @@
      "sum": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating.",
      "via": "",
      "date": "2026-12-25T09:46:26Z"
-    },
-    {
-     "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-     "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-     "sum": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
-     "via": "",
-     "date": "2026-12-24T10:00:00Z"
     }
    ]
   },
@@ -1872,88 +1795,88 @@
    "error": null,
    "items": [
     {
-     "title": "Browns vs. Ravens odds, Week 16 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-     "url": "https://www.cbssports.com/prediction/news/browns-ravens-odds-week-16-nfl-predictions-best-kalshi-promo-code-cbssports55-55-bonus/",
-     "sum": "The Ravens host the Browns in an NFL Week 16 AFC North battle, and we're looking at the prediction markets available for the game on Kalshi",
+     "title": "Cowboys vs. Jaguars odds, picks, prediction, time: Use Polymarket promo code CBSSPORTS for $70 bonus on SNF",
+     "url": "https://www.cbssports.com/prediction/news/cowboys-vs-jaguars-odds-picks-prediction-time-use-polymarket-promo-code-cbssports-for-70-bonus-on-snf/",
+     "sum": "Use the latest Polymarket promo code to make predictions for Cowboys vs. Jaguars in NFL Week 16 on Sunday Night Football",
      "via": "",
-     "date": "2026-12-27T15:36:02Z"
+     "date": "2026-12-27T22:52:54Z"
     },
     {
-     "title": "Patriots vs. Jets odds, picks, prediction, spread: NFL Week 16 betting preview, best bets for Sunday",
-     "url": "https://www.cbssports.com/betting/news/patriots-jets-odds-picks-prediction-spread-nfl-week-16-betting-preview-best-bets/",
-     "sum": "Here's everything bettors need to know for Patriots vs. Jets in NFL Week 16",
+     "title": "Jaguars vs. Cowboys odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+     "url": "https://www.cbssports.com/prediction/news/jaguars-vs-cowboys-odds-sunday-night-football-preview-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
+     "sum": "Here are the prediction markets available at Kalshi for Jaguars vs. Cowboys SNF in NFL Week 16",
      "via": "",
-     "date": "2026-12-27T15:34:28Z"
+     "date": "2026-12-27T22:52:31Z"
     },
     {
-     "title": "49ers vs. Chiefs prediction, odds, time: 2026 Week 16 NFL picks from proven model",
-     "url": "https://www.cbssports.com/betting/news/49ers-chiefs-prediction-odds-time-nfl-week-16-picks-bets/",
-     "sum": "SportsLine's model reveals its San Francisco 49ers vs. Kansas City Chiefs picks for their Sunday showdown",
+     "title": "Cowboys vs. Jaguars odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
+     "url": "https://www.cbssports.com/betting/news/cowboys-vs-jaguars-odds-prediction-betting-preview-start-time-sunday-night-football-picks-best-bets/",
+     "sum": "Best bets and betting preview for Cowboys vs. Jaguars on Sunday Night Football in Week 16",
      "via": "",
-     "date": "2026-12-27T15:34:19Z"
+     "date": "2026-12-27T22:49:07Z"
     },
     {
-     "title": "Panthers vs. Steelers odds, Week 16 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-     "url": "https://www.cbssports.com/prediction/news/panthers-vs-steelers-odds-week-16-nfl-predictions-best-kalshi-promo-code-cbssports55-55-bonus/",
-     "sum": "We'll go through the latest prediction markets available at Kalshi for Panthers vs. Steelers in Week 16",
-     "via": "",
-     "date": "2026-12-27T15:29:20Z"
-    },
-    {
-     "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Oregon, Oklahoma",
-     "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-picks-best-bets-today-for-bowl-games-playoffs-2026-27/",
-     "sum": "SportsLine's model has revealed its college football score predictions for every 2026-27 postseason game",
-     "via": "",
-     "date": "2026-12-27T15:21:19Z"
-    },
-    {
-     "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for 49ers-Chiefs, Jaguars-Cowboys, NFL picks, predictions",
-     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-49ers-chiefs-jaguars-cowboys-nfl-picks-predictions/",
-     "sum": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL Week 16 games",
-     "via": "",
-     "date": "2026-12-27T15:12:45Z"
-    },
-    {
-     "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 27",
-     "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-december-27/",
-     "sum": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-     "via": "",
-     "date": "2026-12-27T15:12:06Z"
-    },
-    {
-     "title": "NFL DFS, Week 16: Daily Fantasy football picks, lineups for the Sunday afternoon main slate",
-     "url": "https://www.cbssports.com/betting/news/nfl-dfs-week-16-2026-daily-fantasy-football-picks-lineup-advice-draftkings-fanduel-sunday-afternoon/",
-     "sum": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for the Sunday afternoon main slate",
-     "via": "",
-     "date": "2026-12-27T15:11:17Z"
-    },
-    {
-     "title": "Use FanDuel promo code to get $150 in bonus bets for Chiefs vs. 49ers, Jaguars vs. Cowboys, Sunday NFL Week 16",
-     "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-chiefs-vs-49ers-jaguars-vs-cowboys-sunday-nfl-week-16/",
-     "sum": "Sign up to wager on NFL Week 16 Sunday games and more with the latest FanDuel promo code to get your bonus bets",
-     "via": "",
-     "date": "2026-12-27T15:06:11Z"
-    },
-    {
-     "title": "SportsLine Newsletter December 27, 2026",
-     "url": "https://www.cbssports.com/",
-     "sum": "Sunday Betting Guide: NFL Week 16 picks including Chiefs vs. 49ers, Steelers vs. Panthers and Cowboys vs. Jaguars on 'SNF'",
-     "via": "",
-     "date": "2026-12-27T15:00:26Z"
-    },
-    {
-     "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Steelers-Panthers, 49ers-Chiefs, NFL Week 16",
-     "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-steelers-panthers-49ers-chiefs-nfl-week-16/",
+     "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Cowboys-Jaguars, Sunday Night Football betting",
+     "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-cowboys-jaguars-sunday-night-football-betting/",
      "sum": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
      "via": "",
-     "date": "2026-12-27T15:00:25Z"
+     "date": "2026-12-27T22:44:24Z"
     },
     {
-     "title": "Use DraftKings promo code to get $150 bonus bets for Browns-Ravens, 49ers-Chiefs, Cowboys-Jaguars, NFL Week 16",
-     "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-browns-ravens-49ers-chiefs-cowboys-jaguars-nfl-week-16/",
+     "title": "Use FanDuel promo code to get $150 in bonus bets for Jaguars vs. Cowboys, Sunday Night Football, NFL Week 16",
+     "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-jaguars-cowboys-sunday-night-football-nfl-week-16/",
+     "sum": "Sign up to wager on NFL Week 16 Sunday games and more with the latest FanDuel promo code to get your bonus bets",
+     "via": "",
+     "date": "2026-12-27T22:43:13Z"
+    },
+    {
+     "title": "Use DraftKings promo code to get $150 bonus bets for Cowboys-Jaguars, NFL Week 16 Sunday Night Football",
+     "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/",
      "sum": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Sunday",
      "via": "",
-     "date": "2026-12-27T14:40:33Z"
+     "date": "2026-12-27T22:40:50Z"
+    },
+    {
+     "title": "Mike McCarthy changing Steelers' starting QBs again following Sunday's disaster vs. Panthers",
+     "url": "https://www.cbssports.com/nfl/news/mike-mccarthy-names-drew-allar-starting-qb-after-disaster-vs-panthers/",
+     "sum": "The move comes after Will Howard threw four interceptions in a loss to Carolina",
+     "via": "",
+     "date": "2026-12-27T22:33:59Z"
+    },
+    {
+     "title": "'Sunday Night Football' odds, prediction, time: Cowboys vs. Jaguars picks by expert on 29-19 roll",
+     "url": "https://www.cbssports.com/betting/news/sunday-night-football-odds-prediction-time-cowboys-jaguars-expert-picks-bets/",
+     "sum": "Mike Tierney reveals his picks for Jacksonville Jaguars vs. Dallas Cowboys in the 2026 Week 16 'Sunday Night Football' matchup",
+     "via": "",
+     "date": "2026-12-27T22:33:13Z"
+    },
+    {
+     "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Jaguars-Cowboys, Sunday Night Football predictions",
+     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-jaguars-cowboys-sunday-night-football-predictions/",
+     "sum": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL Week 16 games",
+     "via": "",
+     "date": "2026-12-27T22:26:06Z"
+    },
+    {
+     "title": "NFL DFS, Cowboys vs. Jaguars: Daily Fantasy picks, lineups, advice for 'Sunday Night Football'",
+     "url": "https://www.cbssports.com/betting/news/nfl-dfs-cowboys-jaguars-daily-fantasy-picks-lineup-advice-sunday-night-football/",
+     "sum": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for Jaguars vs. Cowboys on 'Sunday Night Football'",
+     "via": "",
+     "date": "2026-12-27T22:08:28Z"
+    },
+    {
+     "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
+     "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick/",
+     "sum": "Jets currently have two picks in the top 9 of the draft",
+     "via": "",
+     "date": "2026-12-27T21:54:28Z"
+    },
+    {
+     "title": "Jets QB Geno Smith suffers MCL injury in win over Patriots, will undergo further testing",
+     "url": "https://www.cbssports.com/nfl/news/jets-qb-geno-smith-heads-locker-room-questionable-return-knee-injury/",
+     "sum": "The Jets only other quarterback, rookie Cade Klubnik, finished the game",
+     "via": "",
+     "date": "2026-12-27T21:42:17Z"
     }
    ]
   },
@@ -1964,60 +1887,60 @@
    "error": null,
    "items": [
     {
-     "title": "Browns vs. Ravens odds, Week 16 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-     "url": "https://www.cbssports.com/prediction/news/browns-ravens-odds-week-16-nfl-predictions-best-kalshi-promo-code-cbssports55-55-bonus/",
-     "sum": "The Ravens host the Browns in an NFL Week 16 AFC North battle, and we're looking at the prediction markets available for the game on Kalshi",
+     "title": "Cowboys vs. Jaguars odds, picks, prediction, time: Use Polymarket promo code CBSSPORTS for $70 bonus on SNF",
+     "url": "https://www.cbssports.com/prediction/news/cowboys-vs-jaguars-odds-picks-prediction-time-use-polymarket-promo-code-cbssports-for-70-bonus-on-snf/",
+     "sum": "Use the latest Polymarket promo code to make predictions for Cowboys vs. Jaguars in NFL Week 16 on Sunday Night Football",
      "via": "",
-     "date": "2026-12-27T15:36:02Z"
+     "date": "2026-12-27T22:52:54Z"
     },
     {
-     "title": "Patriots vs. Jets odds, picks, prediction, spread: NFL Week 16 betting preview, best bets for Sunday",
-     "url": "https://www.cbssports.com/betting/news/patriots-jets-odds-picks-prediction-spread-nfl-week-16-betting-preview-best-bets/",
-     "sum": "Here's everything bettors need to know for Patriots vs. Jets in NFL Week 16",
+     "title": "Jaguars vs. Cowboys odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+     "url": "https://www.cbssports.com/prediction/news/jaguars-vs-cowboys-odds-sunday-night-football-preview-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
+     "sum": "Here are the prediction markets available at Kalshi for Jaguars vs. Cowboys SNF in NFL Week 16",
      "via": "",
-     "date": "2026-12-27T15:34:28Z"
+     "date": "2026-12-27T22:52:31Z"
     },
     {
-     "title": "Panthers vs. Steelers odds, Week 16 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-     "url": "https://www.cbssports.com/prediction/news/panthers-vs-steelers-odds-week-16-nfl-predictions-best-kalshi-promo-code-cbssports55-55-bonus/",
-     "sum": "We'll go through the latest prediction markets available at Kalshi for Panthers vs. Steelers in Week 16",
+     "title": "Cowboys vs. Jaguars odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
+     "url": "https://www.cbssports.com/betting/news/cowboys-vs-jaguars-odds-prediction-betting-preview-start-time-sunday-night-football-picks-best-bets/",
+     "sum": "Best bets and betting preview for Cowboys vs. Jaguars on Sunday Night Football in Week 16",
      "via": "",
-     "date": "2026-12-27T15:29:20Z"
+     "date": "2026-12-27T22:49:07Z"
     },
     {
-     "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for 49ers-Chiefs, Jaguars-Cowboys, NFL picks, predictions",
-     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-49ers-chiefs-jaguars-cowboys-nfl-picks-predictions/",
-     "sum": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL Week 16 games",
-     "via": "",
-     "date": "2026-12-27T15:12:45Z"
-    },
-    {
-     "title": "Use FanDuel promo code to get $150 in bonus bets for Chiefs vs. 49ers, Jaguars vs. Cowboys, Sunday NFL Week 16",
-     "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-chiefs-vs-49ers-jaguars-vs-cowboys-sunday-nfl-week-16/",
-     "sum": "Sign up to wager on NFL Week 16 Sunday games and more with the latest FanDuel promo code to get your bonus bets",
-     "via": "",
-     "date": "2026-12-27T15:06:11Z"
-    },
-    {
-     "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Steelers-Panthers, 49ers-Chiefs, NFL Week 16",
-     "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-steelers-panthers-49ers-chiefs-nfl-week-16/",
+     "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Cowboys-Jaguars, Sunday Night Football betting",
+     "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-cowboys-jaguars-sunday-night-football-betting/",
      "sum": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
      "via": "",
-     "date": "2026-12-27T15:00:25Z"
+     "date": "2026-12-27T22:44:24Z"
     },
     {
-     "title": "Use DraftKings promo code to get $150 bonus bets for Browns-Ravens, 49ers-Chiefs, Cowboys-Jaguars, NFL Week 16",
-     "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-browns-ravens-49ers-chiefs-cowboys-jaguars-nfl-week-16/",
+     "title": "Use FanDuel promo code to get $150 in bonus bets for Jaguars vs. Cowboys, Sunday Night Football, NFL Week 16",
+     "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-jaguars-cowboys-sunday-night-football-nfl-week-16/",
+     "sum": "Sign up to wager on NFL Week 16 Sunday games and more with the latest FanDuel promo code to get your bonus bets",
+     "via": "",
+     "date": "2026-12-27T22:43:13Z"
+    },
+    {
+     "title": "Use DraftKings promo code to get $150 bonus bets for Cowboys-Jaguars, NFL Week 16 Sunday Night Football",
+     "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/",
      "sum": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Sunday",
      "via": "",
-     "date": "2026-12-27T14:40:33Z"
+     "date": "2026-12-27T22:40:50Z"
     },
     {
-     "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for NFL Week 16",
-     "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-nfl-week-16/",
-     "sum": "Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+     "title": "Mike McCarthy changing Steelers' starting QBs again following Sunday's disaster vs. Panthers",
+     "url": "https://www.cbssports.com/nfl/news/mike-mccarthy-names-drew-allar-starting-qb-after-disaster-vs-panthers/",
+     "sum": "The move comes after Will Howard threw four interceptions in a loss to Carolina",
      "via": "",
-     "date": "2026-12-27T14:11:17Z"
+     "date": "2026-12-27T22:33:59Z"
+    },
+    {
+     "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Jaguars-Cowboys, Sunday Night Football predictions",
+     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-jaguars-cowboys-sunday-night-football-predictions/",
+     "sum": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL Week 16 games",
+     "via": "",
+     "date": "2026-12-27T22:26:06Z"
     }
    ]
   },
@@ -2027,6 +1950,13 @@
    "direct": true,
    "error": null,
    "items": [
+    {
+     "title": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
+     "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/",
+     "sum": "Here's what's going on around the league on Sunday, Dec. 27",
+     "via": "",
+     "date": "2026-12-27T21:10:10Z"
+    },
     {
      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 27",
      "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-december-27/",
@@ -2075,13 +2005,6 @@
      "sum": "Here's how users can make NBA predictions for 76ers vs. Lakers on Christmas Day",
      "via": "",
      "date": "2026-12-25T20:27:10Z"
-    },
-    {
-     "title": "Knicks vs. Spurs odds, picks, NBA Christmas Day: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
-     "url": "https://www.cbssports.com/prediction/news/knicks-vs-spurs-odds-picks-nba-christmas-day-use-polymarket-promo-code-cbssports-up-to-70-bonus/",
-     "sum": "New York and San Antonio face off in the NBA on Christmas Day, and you can make picks for the game at Polymarket",
-     "via": "",
-     "date": "2026-12-25T15:46:30Z"
     }
    ]
   },
@@ -2097,29 +2020,7 @@
    "feed": "https://www.cbssports.com/rss/headlines/mlb/",
    "direct": true,
    "error": null,
-   "items": [
-    {
-     "title": "NFL expert picks for 49ers-Chiefs, loaded Week 16; Christmas wish lists for NBA, MLB teams",
-     "url": "https://www.cbssports.com/nfl/news/nfl-expert-picks-for-49ers-chiefs-loaded-week-16-christmas-wish-lists-for-nba-mlb-teams/",
-     "sum": "Plus, Tom Fornelli knows who's been naughty or nice in the sports world",
-     "via": "",
-     "date": "2026-12-24T14:13:22Z"
-    },
-    {
-     "title": "MLB CBA negotiations timeline: League claims it's lost money for last seven seasons in response to Congress",
-     "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
-     "sum": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
-     "via": "",
-     "date": "2026-12-24T13:56:46Z"
-    },
-    {
-     "title": "A holiday gift idea for every MLB team: Breakout seasons, better health, new ownership and more",
-     "url": "https://www.cbssports.com/mlb/news/mlb-christmas-wish-list-2026/",
-     "sum": "With Christmas on the horizon, here's what all 30 teams should be asking for from Santa this year",
-     "via": "",
-     "date": "2026-12-24T13:20:47Z"
-    }
-   ]
+   "items": []
   },
   {
    "name": "Yahoo Sports",
@@ -2128,88 +2029,88 @@
    "error": null,
    "items": [
     {
-     "title": "South Africa grind into a lead against England on hard-fought day two",
-     "url": "https://sports.yahoo.com/cricket/articles/root-brook-steady-england-absorbing-090152931.html",
-     "sum": "Follow live text updates from day two of the second Test as England face South Africa in Centurion.",
-     "via": "BBC",
-     "date": "2026-12-27T15:35:21Z"
+     "title": "Fantasy Football Booms and Busts: Unsung heroes outshine superstars in Week 16 playoff semifinals",
+     "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-booms-and-busts-unsung-heroes-outshine-superstars-in-week-16-playoff-semifinals-231140328.html",
+     "sum": "Fantasy football analyst Scott Pianowski examines the winners and losers of the all-important Week 16.",
+     "via": "Yahoo Sports",
+     "date": "2026-12-27T23:11:40Z"
     },
     {
-     "title": "The fun part of Bowl Week: Duke's Mayo, Pop-Tarts, Snoop Dogg, The Onion and more steal the show",
-     "url": "https://sports.yahoo.com/college-football/articles/fun-part-bowl-week-dukes-153516735.html",
-     "sum": "Jars of Duke's Mayo will be inside more shopping carts than usual over the next few days. Sales of Pop-Tarts will soar as well.",
-     "via": "Associated Press",
-     "date": "2026-12-27T15:35:16Z"
-    },
-    {
-     "title": "Atkinson keeps England alive in gripping Test",
-     "url": "https://sports.yahoo.com/cricket/articles/atkinson-keeps-england-alive-gripping-153316287.html",
-     "sum": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
-     "via": "BBC",
-     "date": "2026-12-27T15:33:16Z"
-    },
-    {
-     "title": "Playing with broken finger, 'tough as teak' Alex Carey lauded for taking stunning catch in Boxing Day Test",
-     "url": "https://sports.yahoo.com/general/articles/playing-broken-finger-tough-teak-153300411.html",
-     "sum": "Former wicketkeeper Alyssa Healy also praised Carey for his effort, particularly at a crucial stage of the match “He did not flinch at any point either ... that’s bravery epitomised,” she said.",
-     "via": "Willow Sports",
-     "date": "2026-12-27T15:33:00Z"
-    },
-    {
-     "title": "Ben Rothwell credits BKFC KnuckleMania 7 opponent's repeated callouts",
-     "url": "https://sports.yahoo.com/mma/articles/ben-rothwell-credits-bkfc-knucklemania-153028061.html",
-     "sum": "Ben Rothwell heard Leonardo Perdomo loud and clear",
-     "via": "MMA Junkie",
-     "date": "2026-12-27T15:30:28Z"
-    },
-    {
-     "title": "Dabble Promo Code YAHOOBONUS. $50 For 49ers at Chiefs",
-     "url": "https://sports.yahoo.com/betting/article/dabble-promo-code-yahoobonus-50-for-49ers-at-chiefs-153000698.html",
-     "sum": "Use the Dabble promo code YAHOOBONUS to claim a 100% deposit match up to $50",
-     "via": "Betting Commercial Content",
-     "date": "2026-12-27T15:30:00Z"
-    },
-    {
-     "title": "Tailgate forecast: Rain and cold impact games this weekend",
-     "url": "https://sports.yahoo.com/nfl/articles/tailgate-forecast-christmas-nfl-games-143912301.html",
-     "sum": "Weather forecast for the holiday weekend NFL tailgates and weekend games: rain in Atlanta and cold in the Northeast.",
-     "via": "The Weather Channel",
-     "date": "2026-12-27T15:30:00Z"
-    },
-    {
-     "title": "Harry Kane tops Guardian Top 100 list, eight Bayern Munich players make cut",
-     "url": "https://sports.yahoo.com/soccer/articles/harry-kane-tops-guardian-top-153000740.html",
-     "sum": "FC Bayern had good representation on the list.",
+     "title": "New York Jets vs. Minnesota Vikings odds: Opening lines for Week 17 matchup",
+     "url": "https://sports.yahoo.com/betting/articles/york-jets-vs-minnesota-vikings-231116948.html",
+     "sum": "The Jets will play their final home game of the 2026 season when they take on the Minnesota Vikings next Sunday",
      "via": "SB Nation",
-     "date": "2026-12-27T15:30:00Z"
+     "date": "2026-12-27T23:11:16Z"
     },
     {
-     "title": "How the Cowboys can beat the Jaguars",
-     "url": "https://sports.yahoo.com/nfl/articles/cowboys-beat-jaguars-153000474.html",
-     "sum": "Can the Cowboys actually beat the Jaguars?",
+     "title": "Raiders lose $81 million offensive line anchor to injury in costly blow",
+     "url": "https://sports.yahoo.com/nfl/articles/raiders-lose-81-million-offensive-231113549.html",
+     "sum": "The Raiders lost the leader of their offensive line early in the third quarter against the Titans on Sunday when center Tyler Linderbaum left the game with an elbow injury...",
+     "via": "NY Post Sports",
+     "date": "2026-12-27T23:11:13Z"
+    },
+    {
+     "title": "Short-handed OKC Thunder earns unlikely win over Kevin Durant, Rockets",
+     "url": "https://sports.yahoo.com/nba/articles/short-handed-okc-thunder-earns-230936603.html",
+     "sum": "The OKC Thunder defeated the Houston Rockets on the road Sunday despite being without Shai Gilgeous-Alexander and others. Here are takeaways.",
+     "via": "The Oklahoman",
+     "date": "2026-12-27T23:09:36Z"
+    },
+    {
+     "title": "Short-handed OKC Thunder earns unlikely win over Kevin Durant, Rockets",
+     "url": "https://sports.yahoo.com/nba/articles/short-handed-okc-thunder-earns-230936326.html",
+     "sum": "The OKC Thunder defeated the Houston Rockets on the road Sunday despite being without Shai Gilgeous-Alexander and others. Here are takeaways.",
+     "via": "The Oklahoman",
+     "date": "2026-12-27T23:09:36Z"
+    },
+    {
+     "title": "Lance Heard, Tavion Gadson, Willie Rodriguez, more NFL hopefuls still practicing with UK",
+     "url": "https://sports.yahoo.com/college-football/articles/lance-heard-tavion-gadson-willie-230925855.html",
+     "sum": "Kentucky got a nice boost in Nashville as NFL Draft prospects practiced ahead of the Music City Bowl vs. Penn State.",
      "via": "SB Nation",
-     "date": "2026-12-27T15:30:00Z"
+     "date": "2026-12-27T23:09:25Z"
     },
     {
-     "title": "When Kevin Durant revealed what will instantly trigger is NBA retirement",
-     "url": "https://sports.yahoo.com/nba/articles/kevin-durant-revealed-instantly-trigger-153000824.html",
-     "sum": "Houston Rockets star Kevin Durant would rather retire than play for either of these two NBA teams. Since leaving the Oklahoma City Thunder in 2016, Kevin Durant has already been on four different NBA…",
-     "via": "HITC",
-     "date": "2026-12-27T15:30:00Z"
+     "title": "📉 Check out Brazilian football's 10 worst transfers of 2026",
+     "url": "https://sports.yahoo.com/soccer/articles/check-brazilian-footballs-10-worst-230900381.html",
+     "sum": "Not every signing turns out to be the answer. And in 2026, some Brazilian clubs spent big on transfers but got far less than they bargained for.Between injuries, lackluster performances and multimill…",
+     "via": "OneFootball",
+     "date": "2026-12-27T23:09:00Z"
     },
     {
-     "title": "Fanatics Sportsbook Promo Code YAHOO26. Get Up To $1,000 In FanCash When You Bet NFL Week 16",
-     "url": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-get-up-to-1000-in-fancash-when-you-bet-nfl-week-16-153000844.html",
-     "sum": "The Fanatics Sportsbook promo code YAHOO26 matches your daily wagers in FanCash for 10 days, up to $100 a day, and you can start with the Week 16 game of your choice.",
-     "via": "Betting Commercial Content",
-     "date": "2026-12-27T15:30:00Z"
+     "title": "Buccaneers’ 7-round 2027 NFL Draft according to PFF mock draft simulator after playoff elimination",
+     "url": "https://sports.yahoo.com/nfl/articles/buccaneers-7-round-2027-nfl-230850361.html",
+     "sum": "The 2026 season is turning into a disaster for the Tampa Bay Buccaneers. Tampa is now 6-9 after defeating Atlanta in Week 16. Unfortunately, it is all for nothing as they’ve already been eliminated f…",
+     "via": "ClutchPoints",
+     "date": "2026-12-27T23:08:50Z"
     },
     {
-     "title": "IND vs SL 3rd T20I 2026 live scorecard, toss winner, winning probability, result and highlights from Pune",
-     "url": "https://sports.yahoo.com/cricket/articles/ind-vs-sl-3rd-t20i-124318271.html",
-     "sum": "Here are the live updates for the third T20I between India and Sri Lanka straight from Pune.",
-     "via": "The Cricket News",
-     "date": "2026-12-27T15:30:00Z"
+     "title": "Kayden Maxwell, knowing ‘defense can’t be negotiable,’ sparks Yorkville Christian at Plano Christmas Classic",
+     "url": "https://sports.yahoo.com/high-school-sports/articles/kayden-maxwell-knowing-defense-t-230800934.html",
+     "sum": "As could be expected of a fourth-year varsity player, Kayden Maxwell regularly puts up strong numbers on Yorkville Christian’s stat sheet for first-year coach Mike Rembert. Equally impressive, howeve…",
+     "via": "Chicago Tribune",
+     "date": "2026-12-27T23:08:00Z"
+    },
+    {
+     "title": "Grizzlies vs Lakers score updates, Cam Boozer, Austin Reaves highlights, TV channel",
+     "url": "https://sports.yahoo.com/nba/articles/grizzlies-vs-lakers-score-updates-230751800.html",
+     "sum": "The Memphis Grizzlies are on the road against the Los Angeles Lakers. Follow along for live updates from The Commercial Appeal.",
+     "via": "The Commercial Appeal",
+     "date": "2026-12-27T23:07:51Z"
+    },
+    {
+     "title": "Ravens face quick turnaround after Kyle Hamilton suffers groin injury",
+     "url": "https://sports.yahoo.com/nfl/articles/ravens-face-quick-turnaround-kyle-230611835.html",
+     "sum": "Kyle Hamilton suffered a groin injury against Cleveland, leaving the Ravens with a quick turnaround before Thursday's matchup against Cincinnati",
+     "via": "Ravens Wire",
+     "date": "2026-12-27T23:06:11Z"
+    },
+    {
+     "title": "Jared McCain leads short-handed Thunder to shocking win in Houston",
+     "url": "https://sports.yahoo.com/nba/articles/jared-mccain-leads-short-handed-230554110.html",
+     "sum": "Justin Martinez: Final: Thunder 119, Rockets 102 Jared McCain: 29 points and 5 assists; Nikola Topić: 20 points and 3 rebounds; Bennett Stirtz: 19",
+     "via": "HoopsHype",
+     "date": "2026-12-27T23:05:54Z"
     }
    ]
   },
@@ -2255,74 +2156,74 @@
    "error": null,
    "items": [
     {
-     "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
+     "title": "David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’",
+     "url": "https://variety.com/2026/film/news/david-krumholtz-stop-acting-clarifiy-career-on-hold-1236984831/",
+     "sum": "Months after “Supergirl” and “10 Things I Hate About You” star David Krumholtz announced he was putting his acting career on pause, he is now clarifying that he didn’t mean he would “stop acting” and…",
+     "via": "",
+     "date": "2026-12-27T22:46:42Z"
+    },
+    {
+     "title": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
+     "url": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/",
+     "sum": "Norbert Putnam, whose career as a musician ranged from playing bass on more than 120 Elvis Presley tracks to producing the career-establishing hits of Jimmy Buffett and Dan Fogelberg, has died at age…",
+     "via": "",
+     "date": "2026-12-27T21:04:51Z"
+    },
+    {
+     "title": "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
+     "url": "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/",
+     "sum": "Oscar nominations might not be announced for another month, but Jack Black is making his choice for best actress crystal clear. While guesting on Dana Carvey and David Spade’s “Fly on the Wall” podca…",
+     "via": "",
+     "date": "2026-12-27T20:53:30Z"
+    },
+    {
+     "title": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
+     "url": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/",
+     "sum": "Denosh Bennett, a singer and dancer who competed on “Making the Band,” died Friday after a six-year battle with cancer. She was 50. Bennett’s husband, Greg Sieradzan, announced her death on social me…",
+     "via": "",
+     "date": "2026-12-27T19:55:03Z"
+    },
+    {
+     "title": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
+     "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+     "sum": "Emma Watson is adding another degree to her resume. The “Harry Potter” actress shared that she’d earned her Master’s in Creative Writing from Oxford University on Thursday, the day before the first t…",
+     "via": "",
+     "date": "2026-12-27T18:40:07Z"
+    },
+    {
+     "title": "Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal",
+     "url": "https://variety.com/2026/biz/news/uncle-nearest-fawn-keith-weaver-charges-fraud-shock-1236984661/",
+     "sum": "The shock was profound on Dec. 7 as news of the federal indictment and arrests spread through Hollywood and private investment circles on both coasts. Three days before, Fawn Weaver, the dynamic seri…",
+     "via": "",
+     "date": "2026-12-27T17:30:00Z"
+    },
+    {
+     "title": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
+     "url": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/",
+     "sum": "Billie Lourd took to social media Sunday morning to remember her late mother, Carrie Fisher, on the 10-year anniversary of her death. The “Star Wars” actress died on Dec. 27, 2016, after suffering wh…",
+     "via": "",
+     "date": "2026-12-27T17:15:59Z"
+    },
+    {
+     "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+     "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
+     "sum": "Disney’s Marvel sequel “Avengers: Doomsday” dominated at the box office over the Christmas weekend with $118 million from 4,020 North American theaters. The comic book epic, along with a smattering o…",
+     "via": "",
+     "date": "2026-12-27T16:26:13Z"
+    },
+    {
+     "title": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
+     "url": "https://variety.com/2026/music/news/frank-ocean-surprise-drop-new-song-1236981690/",
+     "sum": "It wasn’t a full-length album and feature film dropping on Christmas Day, as had been widely (if dubiously) rumored, but Frank Ocean did drop his first new music in six years in the wee hours of the…",
+     "via": "",
+     "date": "2026-12-27T16:18:21Z"
+    },
+    {
+     "title": "Shah Rukh Khan’s ‘King’ Cuts Durga Puja Fight Scene After Religious Backlash, but Protests Continue",
      "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
-     "sum": "Bollywood superstar Shah Rukh Khan has spoken out on the backlash to his action thriller “King,” confirming that a sequence has been removed from the film two days after it opened in theaters. In a p…",
+     "sum": "Bollywood superstar Shah Rukh Khan has addressed the religious backlash to his action thriller “King” after a fight sequence set during the Hindu festival of Durga Puja was cut from the film, but pro…",
      "via": "",
      "date": "2026-12-27T12:27:10Z"
-    },
-    {
-     "title": "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
-     "url": "https://variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719/",
-     "sum": "Voice actors Nakamura Yuichi, Sakura Ayane and Ishikawa Yui have joined the cast of “Mobile Suit Gundam RG Xarx-Zero,” an upcoming anime series in Japan’s long-running giant robot franchise, which ha…",
-     "via": "",
-     "date": "2026-12-27T08:49:28Z"
-    },
-    {
-     "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
-     "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
-     "sum": "Christmas Day brought the unveiling of the first two episodes of HBO’s highly anticipated “Harry Potter” series, which, as one might expect, has also drawn a mixed bag of opinions, analysis and prais…",
-     "via": "",
-     "date": "2026-12-27T00:48:40Z"
-    },
-    {
-     "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
-     "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/",
-     "sum": "A certain generation of fans might best know Jamie Dornan for his role as Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the role — and why he to…",
-     "via": "",
-     "date": "2026-12-26T22:28:28Z"
-    },
-    {
-     "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
-     "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
-     "sum": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a…",
-     "via": "",
-     "date": "2026-12-26T21:47:25Z"
-    },
-    {
-     "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
-     "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
-     "sum": "Doja Cat is sliding into the end of the year with the surprise release of “Girljunk Mixtape,” which arrived on Saturday. The pop star dropped the project on streaming platforms and announced its rele…",
-     "via": "",
-     "date": "2026-12-26T19:55:51Z"
-    },
-    {
-     "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
-     "url": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/",
-     "sum": "HBO’s new “Harry Potter” series has officially debuted, and J.K. Rowling has taken to social media to share her thoughts on the reimagining of her book series — and specifically to praise actor Paapa…",
-     "via": "",
-     "date": "2026-12-26T19:19:34Z"
-    },
-    {
-     "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
-     "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/",
-     "sum": "“Werwulf” composer Robin Carolan and director Robert Eggers became fast friends over their mutual fascination with folklore and “obscure” medieval history long before it was “trendy.” “We were both h…",
-     "via": "",
-     "date": "2026-12-26T19:15:00Z"
-    },
-    {
-     "title": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
-     "url": "https://variety.com/2026/tv/news/emily-in-paris-series-finale-how-it-ends-1236977331/",
-     "sum": "SPOILER ALERT: This article contains spoilers for the final season of “Emily in Paris,” now streaming on Netflix. “Emily in Paris” came to a close with its sixth and final season on Christmas Eve, bu…",
-     "via": "",
-     "date": "2026-12-26T19:00:00Z"
-    },
-    {
-     "title": "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
-     "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/",
-     "sum": "If watching Robert Eggers’ “Werwulf,” starring Aaron Taylor-Johnson, leaves you feeling unholy, grossed-out and even dirty, then the filmmaker and his department heads achieved their goal. Hair and m…",
-     "via": "",
-     "date": "2026-12-26T17:55:18Z"
     }
    ]
   },
@@ -2333,74 +2234,74 @@
    "error": null,
    "items": [
     {
-     "title": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
-     "url": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
-     "sum": "Marvel’s Avengers: Doomsday has just propelled the Walt Disney Studios past the $6 billion mark at the annual global box office. Walt Disney is the first studio to pull off this milestone this year,…",
+     "title": "Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack",
+     "url": "https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/",
+     "sum": "After 25 years of sharing her onscreen talents with the world, Emma Watson has added writer to her resume with her latest degree. The actress revealed that she recently graduated from Oxford Universi…",
      "via": "",
-     "date": "2026-12-27T15:36:18Z"
+     "date": "2026-12-27T22:01:38Z"
     },
     {
-     "title": "Deadline’s International Disruptors: A Look Back At 2026’s Most Dynamic Global Execs",
-     "url": "https://deadline.com/2026/12/international-disruptors-2026-jo-nesbo-mercedes-ron-1237257486/",
-     "sum": "In an entertainment landscape constantly being reshaped by shifting business models and evolving audience habits, disruption has become the name of the game to cut through. The business continues to…",
+     "title": "Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts",
+     "url": "https://deadline.com/2026/12/horror-movies-2027-release-dates-1236690410/",
+     "sum": "It was another strong year for horror in 2026, with the genre bringing in more than $1 billion at the domestic box office, spearheaded by indie breakouts from Curry Barker with Obsession and Kane Par…",
      "via": "",
-     "date": "2026-12-27T14:15:00Z"
+     "date": "2026-12-27T21:30:00Z"
     },
     {
-     "title": "Robert Eggers Says His & Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West & Johnny Depp “Beat Us To It”",
-     "url": "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/",
-     "sum": "Although Robert Eggers and Willem Dafoe scored a Christmas release date for their latest collab, it was far from the holiday classic they planned to make. The Werwulf co-writer/director recently reve…",
+     "title": "David Krumholtz Doesn’t Plan To “Stop Acting,” Considering Getting Therapist License To Be “More In Service”",
+     "url": "https://deadline.com/2026/12/david-krumholtz-doesnt-plan-stop-acting-considering-therapist-license-1237259065/",
+     "sum": "With more than three decades of onscreen roles under his belt, David Krumholtz isn’t planning to abandon his acting career. Following his announcement that he’s taking an “indefinite break” from acti…",
      "via": "",
-     "date": "2026-12-27T04:30:52Z"
+     "date": "2026-12-27T21:28:57Z"
     },
     {
-     "title": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
-     "url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
-     "sum": "Although HBO has yet to cast “He Who Must Not Be Named,” Voldemort made a brief appearance in Harry Potter‘s first episode. Following the show’s Christmas premiere, British actor Ashley Bagley reveal…",
+     "title": "Michael Johnston “Felt Crazy” Working With Brendan Fraser As Fan Of ‘The Mummy’, Forgot His Lines",
+     "url": "https://deadline.com/2026/12/michael-johnston-forgot-lines-brendan-fraser-the-mummy-1237259017/",
+     "sum": "As Brendan Fraser returns to The Mummy franchise after nearly 20 years, his reputation as an actor has preceded him on set. Michael Johnston, who joins the Oscar winner in The Mummy: Book of the Dead…",
      "via": "",
-     "date": "2026-12-27T02:51:15Z"
+     "date": "2026-12-27T19:15:19Z"
     },
     {
-     "title": "‘Yellowjackets’ Stars Jasmin Savoy Brown & Liv Hewson On Tai & Van’s Relationship “Collapse,” Coming Out To Molly Ringwald & Covering Up [SPOILER]’s Death",
-     "url": "https://deadline.com/2026/12/yellowjackets-jasmin-savoy-brown-liv-hewson-relationship-collapse-1237258934/",
-     "sum": "SPOILERS: This post contains details about the Yellowjackets, Season 4 episode “Other Ty” After four seasons, this week’s Yellowjackets reached the moment every LGBTQ fan has dreaded in Tai and Van’s…",
+     "title": "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office",
+     "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
+     "sum": "The onscreen mash-up between the X-Men, Fantastic Four, Avengers and Thunderbolts –we’re talkin’ Avengers: Doomsday— continues to pay dividends to Disney as the Russo brothers directed MCU title has…",
      "via": "",
-     "date": "2026-12-27T02:13:36Z"
+     "date": "2026-12-27T18:36:41Z"
     },
     {
-     "title": "James Garner’s Daughter Praises David Boreanaz’s “Brilliant Job” With ‘Rockford Files’ Reboot After “Helping Him” Get Into Character",
-     "url": "https://deadline.com/2026/12/james-garner-daughter-praises-david-boreanaz-rockford-files-1237258929/",
-     "sum": "More than 50 years after Jim Rockford was sprung from the clink, The Rockford Files reboot was blessed with the spirit of James Garner. The late Oscar-nominated actor’s daughter Gigi Garner recently…",
+     "title": "Denosh Bennett Dies: ‘Making the Band’ & ‘Hairspray Live!’ Performer Was 50",
+     "url": "https://deadline.com/2026/12/denosh-bennett-dies-making-the-band-1237259043/",
+     "sum": "Denosh Bennett, the singer and dancer who competed on Making the Band, has died. She was 50. On Saturday, Bennett’s husband Greg Sieradzan announced that she died that morning “very peacefully, pain-…",
      "via": "",
-     "date": "2026-12-27T00:59:12Z"
+     "date": "2026-12-27T18:14:58Z"
     },
     {
-     "title": "J.K. Rowling Sparks Backlash Over Response To Anti-Trans Parody Account",
-     "url": "https://deadline.com/2026/12/jk-rowling-backlash-response-trans-parody-account-1237258919/",
-     "sum": "As Harry Potter makes its way to HBO, J.K. Rowling is continuing to stir up anti-trans sentiment on social media. After sharing her family’s response to the series on X, the author came under fire fo…",
+     "title": "‘Artificial’ Models A Top Limited Opening, Sold-Out Screenings; ‘The Debut’ Sings In Wide Release — Specialty Box Office",
+     "url": "https://deadline.com/2026/12/indie-film-box-office-strong-with-artificial-the-debut-1237258979/",
+     "sum": "It was a super indie weekend. On the second-biggest holiday box office frame on record, Neon’s Artificial by Luca Guadagnino delivered a terrific limited opening with an estimated three-day gross of…",
      "via": "",
-     "date": "2026-12-27T00:13:43Z"
+     "date": "2026-12-27T18:09:34Z"
     },
     {
-     "title": "‘Yellowjackets’ Director Aisha Tyler On The “Pure Unadulterated Horror” In Wilderness Origin Scene: “I Got To Pay Off So Much Of The Lore”",
-     "url": "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/",
-     "sum": "SPOILERS: This post contains details about the Yellowjackets, Season 4 episode “Other Ty” With less than half a season left for Yellowjackets fans, this week’s episode featured a much anticipated gli…",
+     "title": "Billie Lourd Remembers Mom Carrie Fisher 10 Years After Her Death: “My Momby’s Love Was Perfect”",
+     "url": "https://deadline.com/2026/12/billie-lourd-remembers-carrie-fisher-10-years-after-death-1237259025/",
+     "sum": "A decade after Carrie Fisher’s death, Billie Lourd paid tribute to her late mother with a heartfelt statement. On Sunday, the Artificial actress opened up about how 10 years later, her grief is “fore…",
      "via": "",
-     "date": "2026-12-26T23:01:33Z"
+     "date": "2026-12-27T17:40:27Z"
     },
     {
-     "title": "Olivia Rodrigo Ruled The U.S. Album Chart Like No One Else In 2026",
-     "url": "https://deadline.com/2026/12/olivia-rodrigo-album-most-weeks-no-1-2026-1237258897/",
-     "sum": "The Music Year 2026 will be remembered as the time the USA was “Choosin’ Texas” as its No. 1 single for a historic, absolutely monumental 30 weeks. But the Queen of the Album Chart was a former Disne…",
+     "title": "Deadline’s Top 10 Broadway Breakout Performances Of 2026",
+     "url": "https://deadline.com/2026/12/broadway-breakout-performances-2026-1237253659/",
+     "sum": "Every year on Broadway sees the steady influx of Hollywood names and, increasingly, reality stars, but that most Broadway of all performers — the newcomer or the under-the-radar or the former underst…",
      "via": "",
-     "date": "2026-12-26T20:53:18Z"
+     "date": "2026-12-27T17:15:00Z"
     },
     {
-     "title": "‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale",
-     "url": "https://deadline.com/2026/12/harry-potter-uk-rating-hbo-biggest-game-of-thrones-finale-1237258849/",
-     "sum": "You’re a (ratings) wizard, Harry! Harry Potter and the Philosopher’s Stone premiered on Christmas Day, helping an HBO series reach its biggest UK audience in more than seven years when comparing over…",
+     "title": "‘Terrifier’s David Howard Thornton Reacts To Robert Eggers’ Criticism With Scathing ‘Werwulf’ Dig",
+     "url": "https://deadline.com/2026/12/terrifier-david-howard-thornton-reacts-robert-eggers-criticism-1237258994/",
+     "sum": "As Werwulf howled into theaters this weekend, Robert Eggers might have sparked a feud of modern horror icons. Following Eggers comments that “I hate a Terrifier movie,” Art the Clown himself has issu…",
      "via": "",
-     "date": "2026-12-26T17:57:33Z"
+     "date": "2026-12-27T17:09:41Z"
     }
    ]
   },
@@ -2475,60 +2376,60 @@
    "error": null,
    "items": [
     {
-     "title": "Winter storm warnings: Up to 15 inches of snow and 60 mph gusts threaten Virginia",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUNodS04T1BNaDdyeGdXN1FHS1lLX3NwZTJ4MVFmZjNxM0RwbjhfZTExU041Zm5XWEhWN2s4YWNmbU11X2hFOXJEVExjVkFDV193N2tveGtJbE1qQ1Nyc1Zfd1Zzd2gwU1B3MEhvQnhhOWs5VURQOVNGWUtpUW1FNFFLREZDTTRhUDRFMzdOSUZDdmg3anpWZm5fc0FtZGQyakhNQk5BQnVIRWFxRmt6NnNOdEF3eUpsSFg4?oc=5",
+     "title": "Potential nor'easter could cause another holiday travel headache",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5",
      "sum": "",
-     "via": "AgroLatam",
-     "date": "2026-12-27T15:37:39Z"
+     "via": "CBS News",
+     "date": "2026-12-27T22:59:34Z"
     },
     {
-     "title": "Winter Storm Forecasts Issued for 2 Regions as Up to 15 Feet of Snow Approaches",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS3Y2RnNOWnZtQWVGUGlscTVEbTFsQzduVEt1djBjQTlSenlqaWl4NHBnYUJ0dEY3cjNSOHc1NXVwN2JKWlV5eU1HcXYtRkFQSm1acXhwVW8wSGUwM2RTempiUFFHOUloQzk1Z1RDejVEZXVtODBtSDVFMWg5d2tVLVdTeGdEMWxqMTFBczF1R1hKa2ljeTJmZmVwMWRnSloyY3prWlhpV0lCdFFYZGc5VXc1ZWE?oc=5",
+     "title": "Winter storm watch in place for Western Siskiyou County from Tuesday to Friday",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpM2NWbmNHMk1Lc1NqbDJLRnd2RlAtRjlpeURtMjJlelJvM3dNX2tOT3k5ZjctSHFULWlIZUZQS2FPRjc0bDEzZlRsWTE1bjVoMEhLT051cWEwb045SGE0aEcydTdodFRKbWloTDJoNA?oc=5",
      "sum": "",
-     "via": "Audio Ink Radio",
-     "date": "2026-12-27T15:37:21Z"
+     "via": "Sacramento Bee",
+     "date": "2026-12-27T22:46:06Z"
+    },
+    {
+     "title": "Modoc County placed under a winter storm watch from Tuesday to Friday, says the NWS",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mUHoyNUJvb1Azdi1FMndBQ0x1NTdrT294OXhJeExlNEhQR2pqU05pX1NTZ25VZGVWb2stRDVXS1Rfa3BvVUlDM1ROQ09FWFV2eWZPcTlXeGJyS2FRZkZlWEZndDhCWlJ5QUgzcXdzOA?oc=5",
+     "sum": "",
+     "via": "Sacramento Bee",
+     "date": "2026-12-27T22:44:08Z"
+    },
+    {
+     "title": "The NWS issues winter storm watch from Tuesday to Friday",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YQXltak54TlEzRl9MQ21kdkpONno3cnkwRWFSVHplb1JGbkJPZEVkQmpyc19lZExFamR5MEo3MW9QeGdBcHhmZHdDd0RudkFNYnlEY3JRRzBXc2lEZURrUkw4NmN2UTZxd2ZQTGRpdw?oc=5",
+     "sum": "",
+     "via": "Sacramento Bee",
+     "date": "2026-12-27T22:44:08Z"
+    },
+    {
+     "title": "Atlantic Low Prompts Special December Hurricane Center Outlook",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQejZTLUNvTXdPWnBKTGYwVlY2N3NiZ2xJanJVcEpOQnhUZHRMU3FJNm9BVnhNcVlIODJfc1dZMV9NakpGTUdLTFh5VlFyVmNlbFlSYU9LemVYS1lGanJLVkQ5VThKcUZjbXJUSks3cVdQNHlWQmhpVlFvVjJRZG03YVJQS09qWnh4YlVsMVdNNA?oc=5",
+     "sum": "",
+     "via": "Weatherboy",
+     "date": "2026-12-27T22:12:41Z"
+    },
+    {
+     "title": "Nor’easter aiming at region likely bringing high winds, more...",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWVGempGeUpmVzhYME4zRlpTTkJsLXVpZko0TEQ1RHYwTzJnMnpOVS01d2NtTkEySDBLOEF1MXZZM0kwdldjNjBhT2Z1YTlsQ3BLeFVhN1U1a0FmN0J1WThSNGM3aHdoVXNDZ185R3pRSmdISDZ2N0RydEttODMtRW91dHAxdU1mQWRoalA3d1lPckwtRTkzaVd2djMya0pDa1IxeXpIN0JhZw?oc=5",
+     "sum": "",
+     "via": "Rappahannock News",
+     "date": "2026-12-27T22:10:00Z"
+    },
+    {
+     "title": "Yosemite under a winter storm watch from Tuesday to Saturday – gusts could peak at 70 mph",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWmFjSnlNbEpUY0NUQ0gtN0dGdUFGSGVKRERlN2w3Y0FFRnB4LTVIdWtsMk1Fc1RJRm4yRHh1VUtBbEFhQ1VBd0U5T2Q0aWM1VndaTXo0YzdYQ2FUb1dvT2hPOUtpN3h0ZTZkMmcxSjR6ZTlGX2p6SDJDVTNqMll1YkhXME9TT29KdFpSVnVNUlpRZjA2NC1kcDhtVEYwYVY4T1F0M0l2ZzJnVmRjTE1OdWRtVUs0blctVXk2d1lGNVduVzNrMkk2dlVZTQ?oc=5",
+     "sum": "",
+     "via": "www.pressenterprise.com",
+     "date": "2026-12-27T22:08:49Z"
     },
     {
      "title": "Powerful Nor'easter will bring flooding & up to 60 mph winds to Long Island",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjJ1WkhUZnF3ZUU4Qm8zSzdrZV9aVk9GSHk5MnpyaEljYUM5REJqS1lmVGpmTWhtejZjMjBUcUN1UHJnbF9wMktZWTlNNENOd3FxbHVCSXM3Z3NOTzZqVWUzLTc0UTloSDQwc1czYUhBdG0wMVJydllxQUNKbTBtNlhEV3A5dFhpQnJBSFdVZ0U3V2sxT1hRcjRnd1NpbHYycGpaNA?oc=5",
      "sum": "",
      "via": "News12 | Long Island",
-     "date": "2026-12-27T15:33:21Z"
-    },
-    {
-     "title": "New Winter Storm Watches Issued as 16 Inches of Snow, 60 MPH Winds Loom",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTZZalFsVlBGUU1uOEZUZjdDN0NydWJaN2RMcFlvRy12Q1lvbVhLZEZvRmttbjd6dUVPekttakF3X3ltM09fSlVMeTBQVnRjWmVTM2ViQUVFY0pRM0o3RWFvdzB3ZnJRYTFYczF3RVJiRkNFbzlUTkFzdTI3SmQzU0Q0eGZtNkRoNlFONTUtdGZOSHhzdmxtZ1RCVVhNSUVUOVBFWGxsVHY?oc=5",
-     "sum": "",
-     "via": "Audio Ink Radio",
-     "date": "2026-12-27T15:32:08Z"
-    },
-    {
-     "title": "Fall Is the Cheapest Time to Cruise the Caribbean – Ships Can Steer Around Storms",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82Y0Rrdmdwc1lxTUY2RGRNNmJDX3FLYjlHWlkyc0JXSG51UWE4a0tDTmwwcHp0SXFvUzF2YkxkNE40Rm43UGJ4UjlNMDB2R2xLWmMxWDhPZDFxVE9ORzVoOTFRc2NNUi1GaEZhNlNn?oc=5",
-     "sum": "",
-     "via": "Money Crashers",
-     "date": "2026-12-27T15:30:00Z"
-    },
-    {
-     "title": "Winter Storm Track Shifts: See Latest Forecast",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVpTdzNqNDBlYTFpVEhrQXgzMzdJYTJFTXVFSVE1VkhYUGVjcVE1MlVSdWR0VVFaMWlJOTc3eWNMOTl0WU5VNEdud2VqaGtjbThha1RMeVVfOWVORlRvLTlTaWZScm9lMndRUHdUYi1iSXJPR2Jnb3VCNlZhYkEyYXdxdnNJXzJiTHBVY9IBngFBVV95cUxQa3cySVZLVll1ckdLNVpCczlxRE1XRnlMeml1ZWZxOUR6UlU0VnV2VHdMdjltWmxBYlNrVXc1RmMwM0VzbHd5cEV0OE5lekczaDA4VlBQNmZGVHZLc3EwS1FFWDl4d1JxSXA3cGtEa25ORlp0RUY0TVY5VkFGNmNORmluSWxwWGhfV2hCZGg1ZEFaVmZuUEZkZ0p0S2lydw?oc=5",
-     "sum": "",
-     "via": "Patch",
-     "date": "2026-12-27T15:28:23Z"
-    },
-    {
-     "title": "In Pics| Rio De Janeiro Sizzles As Heatwave Draws Crowds To Ipanema Beach",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdC1wbTRXMmNhZGhIenhUQVBJNzlCa1RHcjVyb1FBRWxQUE5YSVRLVndKenJlckN2b1didWVEcmlxYzFBeHVWYnN4UEtyRzhINGlFVS1YZHBKOURfZUF1RDJXMEVHOTVXWHE5ZWJFMHV1cXozYnhvd1AwaExRVmJrRWpRc1NHcnpVbVpiZ0tfTzcxVmtTT0FmTUk4cmVNWjhDM3ZDX01yTHFuVlltTkszOUhWa2tmUdIBwwFBVV95cUxQU3UySEpRTlExRXY4X0JqZWltQXZpdTFlM0l5UGZkMnV0R0tkMUJfc1RURlZxR3FqU1dNYWFRdm54TG9GcVllQ1o0SDlFMldxUGZmRUY4c3lMM3poQ1FvaXRQMXpIbG56TGRHcVBCd1h6VUh1Z0hCcjlId25CODRBTFZlaUk0SGxZUGdlM3NuSXpsV3NhX2xZa1lqRXBtaEdHeW5tWVNZMTVjMTFCQ3kwOXpLUWh1QTdiY050LVpvRjJJWEE?oc=5",
-     "sum": "",
-     "via": "Outlook India",
-     "date": "2026-12-27T15:02:05Z"
-    },
-    {
-     "title": "Coastal storm to bring high winds along with flood threat to Lehigh Valley. Latest on timing, amounts",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYmY1SEg0dHd0Mzk4ejFDbkRSdS1MQWhycDJMVkFLRU4xOHdUbEstOHZpaHhSZTBLaGdINGNNZUJJUjdocERfc21CUUJxS0taYTVmbFVhM203YkhvNjZIX1E4YTRVRkpTNFI2ZXJqbFhOenR5NnRTS1lqbU0wTlpxVFd0WHhDTjZpbXlHZWxxS3k?oc=5",
-     "sum": "",
-     "via": "The Morning Call",
-     "date": "2026-12-27T14:51:07Z"
+     "date": "2026-12-27T21:35:52Z"
     }
    ]
   }
