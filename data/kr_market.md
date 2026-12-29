@@ -1,31 +1,97 @@
 # 경제 위기와 기회 판독기 자료 (한국 시장·세계 큰 뉴스)
-모은 때: 2026-12-29 11:37 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-30 01:49 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 외국인 순매수 금액·코스피 종가는 마감 시황 기사 제목·요약에 있는 숫자만 쓴다. 신용융자 잔고는 '○일 기준'이 분명한 것만.
 
 ## 코스피 마감 시황·외국인 수급 (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-29 10:33] [기독일보] 코스피 대중 수출통제 우려에 2% 급락… 5139선 마감
-- [12-29 07:08] [https://www.newscenterkorea.com/] 나스닥 0.38% 하락에도 필라델피아 반도체지수 0.84% 상승…28일 코스피선 개인 2조2849억 순매도
-- [12-29 06:35] [머니투데이] 외인 '사자' 돌아섰는데...2조원 던진 개미, 코스피 2%대 하락 마감
-- [12-28 23:18] [네이버 프리미엄콘텐츠] 내일 삼성전자 배당락 -60포인트…밤사이 쿠바 공습이 던진 변수
-- [12-28 18:51] [네이버 프리미엄콘텐츠] 개인 2.1조 투매에 코스피 -2% 급락! 그런데 외국인은 SK하이닉스 & 삼성전자 5,817억 매수! (12.28)
-- [12-28 18:48] [위클리오늘] [마감시황] 코스피 2.05% 하락 5139···SK하이닉스 4.16%·삼성전자 2.45% 하락
-- [12-28 17:11] [Queen 이코노미퀸] [오늘증시] 코스피, 미중 반도체 갈등·연말 매물에 2% 급락…5139선 마감
-- [12-28 17:11] [https://www.newscenterkorea.com/] 코스피 2.05% 내린 5,139…SK하이닉스 4.75% 급락, 개인 2조1610억 매도에 외국인은 5384억 순매수
-- [12-28 17:04] [YTN] 반도체 규제·배당락일 앞두고 코스피 하락 마감
-- [12-28 17:02] [인포스탁데일리] [1228마감체크] 코스피, 美 대중 반도체 수출 규제 우려에 2.05% 급락... 5200선 붕괴
-- [12-28 17:00] [자본시장뉴스] [마감시황] 코스피 배당 막차에도 급락…개인 2조대 순매도
-- [12-28 16:46] [강릉뉴스] [증시분석] 외국인·기관 2조2천억원 샀는데 코스피 2.05% 급락…왜?
-- [12-28 16:41] [증권일보] 코스피, 반도체 투톱 약세에 2.05% 하락한 5140선 마감...코스닥은 강보합
-- [12-28 16:40] [한양경제] [마감 시황] 코스피, 반도체주 약세에 2.05% 하락...5130선 후퇴
-- [12-28 16:35] [스페셜타임스] 미중 반도체 긴장에 코스피 2% 하락…개인 2조1천699억원 순매도
-- [12-28 16:33] [재경일보] 미중 반도체 갈등에 원·달러 환율 1,335.8원 마감
-- [12-28 16:25] [https://www.theconnectmoney.com/] 기관·외국인 2.3조원 순매수에도 무너진 5200선…코스피 연말 급락
-- [12-28 16:23] [핀포인트뉴스] 코스피, 2%대 하락해 5130선 마감...개인 2조원대 매도·반도체株 급락
-- [12-28 16:23] [남도일보] [마감시황] 코스피, 반도체 투톱 동반 하락 속 2.05%↓…5,139.09 마감
-- [12-28 16:21] [데일리25] 코스피 2.05% 급락…반도체주 약세에 5139.09 마감
+- [12-29 22:54] [https://www.newscenterkorea.com/] 코스피 1.93% 오른 5,238…외국인 4127억 매도에 개인은 5156억 순매수
+- [12-29 19:36] [https://www.ppss.kr/] [증시마감] 코스피, 개인 매수세에 5,200선 탈환…코스닥 3.27% 급등
+- [12-29 18:26] [위클리오늘] [마감시황] 코스피 1.93% 오른 5238.44 마감···배당락일 개인 5245억 순매수
+- [12-29 17:00] [자본시장뉴스] [마감시황] 배당락에도 코스피 1.93% 반등…개인 순매수
+- [12-29 16:57] [한국면세뉴스] [특징주] 삼성전자 1.34%·SK하이닉스 2.03% 상승 마감… 외국인은 두 종목 순매도 1·2위
+- [12-29 16:44] [증권일보] 코스피, 배당락 딛고 1.93% 상승한 5230선 마감...코스닥도 3.27% 급등
+- [12-29 16:41] [글로벌경제신문] 코스피, 배당락일에도 1.93% 상승 마감... 코스닥도 3.27%↑
+- [12-29 16:39] [스페셜타임스] 배당락일에도 코스피 5,238.44 마감…코스닥 3.27% 상승
+- [12-29 16:35] [IT조선] [마감] 코스피, 대외 악재에도 1.9% 상승… 2차전지·방산株 강세
+- [12-29 16:34] [데일리바이트] 코스피지수, 저가 매수세 유입에 1.93% 상승하며 5200선 회복 마감
+- [12-29 16:31] [한국면세뉴스] [KDF 시황] 코스피 1.93% 상승한 5238.44 마감… 방산주 급등
+- [12-29 16:24] [https://www.moneystorm.kr/] [증시 프리즘] 코스피 5200선 회복, 코스닥도 3.27% 급등 마감...美 쿠바 공습에도 영향 제한적
+- [12-29 16:21] [OBC 뉴스] 마감｜코스피 5200선 탈환…개인은 대형주, 외국인은 코스닥 샀다
+- [12-29 16:09] [블루밍비트] 코스피 5238.44 마감…개인 순매수 전환에 1.93% 상승
+- [12-29 16:07] [파이낸셜포스트] 삼전닉스 약진에...외국인·기관 '팔자'에도 코스피 5200선 탈환
+- [12-29 16:02] [오피니언뉴스] 개인 순매수 코스피, 1.93% 오른 5238 마감...이차전지·방산·전력기기 강세
+- [12-29 16:02] [뉴스투데이] (마감시황) 코스피, 개인 저가 매수에 5,230선 회복…코스닥도 3%대 상승
+- [12-29 16:00] [이투데이] 코스피 2%ㆍ코스닥 3% 강세 마감⋯배당락·美 쿠바 공격에도 반등
+- [12-29 15:58] [뉴스핌] [마감시황] 美 쿠바 공습에도 저가매수 유입…코스피 1.93% 상승
+- [12-29 15:57] [데이터투자] [마감 시황] 코스피, 개인 5,248억 순매수에 1.93% 오른 5,238.44…코스닥 3.27% 급등
 
 ## 연합뉴스 — 마켓+
+- [12-30 00:02] 뉴욕증시, 국채금리 상승 속 혼조 출발
+  ·
+  https://www.yna.co.kr/view/AKR20261230000300009
+- [12-29 17:50] 프리티 "타우루스1호투자조합 주식 50억원에 취득"
+  (서울=연합뉴스) 코스피 상장사 프리티[006490]는 투자사업 업체 타우루스1호투자조합의 주식 5천주를 50억원에 취득한다고 29일 공시했다.
+  https://www.yna.co.kr/view/AKR20261229162300008
+- [12-29 17:00] 내년 국고채 219.8조원 발행…1만원으로도 국채 투자
+  (세종=연합뉴스) 이미령 기자 = 내년 국고채 총 발행계획이 219조8천억원으로 정해졌다.
+  https://www.yna.co.kr/view/AKR20261229142900002
+- [12-29 16:49] 국고채 금리 일제히 상승…코스피 반등·외인 매도(종합)
+  (서울=연합뉴스) 강수지 기자 = 29일 국고채 금리는 증시 반등과 외국인 국채선물 매도 등에 일제히 상승했다.
+  https://www.yna.co.kr/view/AKR20261229149651008
+- [12-29 16:40] 국고채 금리 일제히 상승…3년물 연 3.511%
+  (서울=연합뉴스) 29일 국고채 금리가 일제히 상승했다.
+  https://www.yna.co.kr/view/AKR20261229149600008
+- [12-29 16:35] HLB글로벌 "계열사 오리지널아카이브 주식 41억원에 취득"
+  (서울=연합뉴스) 코스피 상장사 HLB글로벌[003580]은 전자상거래 소매업 계열사 오리지널아카이브의 주식 2만5천500주를 41억원에 취득한...
+  https://www.yna.co.kr/view/AKR20261229148300008
+- [12-29 16:35] [표] 코스피 지수선물·옵션 시세표(29일)-3
+  ◇주가지수옵션 (C:콜옵션,P:풋옵션) (단위:포인트,계약)
+  https://www.yna.co.kr/view/AKR20261229147300008
+- [12-29 16:34] [표] 코스피 지수선물·옵션 시세표(29일)-2
+  ◇개별주식선물(기초자산 기준 시총 상위 100개) (단위:원,계약)
+  https://www.yna.co.kr/view/AKR20261229147500008
+- [12-29 16:34] [표] 코스피 지수선물·옵션 시세표(29일)-1
+  ◇주가지수선물 (단위:포인트,계약)
+  https://www.yna.co.kr/view/AKR20261229147400008
+- [12-29 16:34] 배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)
+  (서울=연합뉴스) 조현영 기자 = 코스피가 29일 전날의 하락을 딛고 2% 가까이 오르며 5,200선을 회복했다.
+  https://www.yna.co.kr/view/AKR20261229134051008
+- [12-29 16:10] 원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저
+  (서울=연합뉴스) 김지연 기자 = 원/달러 환율이 29일 월말 수출업체의 달러 매도 물량 등의 영향으로 5원 넘게 하락했다.
+  https://www.yna.co.kr/view/AKR20261229140100002
+- [12-29 15:52] [특징주] 삼전, 배당락에도 1%대 상승 마감…하닉은 2.0%↑(종합)
+  (서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 29일 각각 1%와 2%대의 상승률을 기록한 채 정규장 ...
+  https://www.yna.co.kr/view/AKR20261229040051008
+- [12-29 15:46] [표] 코스닥 외국인 순매수도 상위종목(29일)
+  (단위:만원, 주)
+  https://www.yna.co.kr/view/AKR20261229135400008
+- [12-29 15:45] [표] 코스닥 기관 순매수도 상위종목(29일)
+  (단위:만원, 주)
+  https://www.yna.co.kr/view/AKR20261229135600008
+- [12-29 15:45] [표] 거래소 외국인 순매수도 상위종목(29일)
+  (단위:억원, 만주)
+  https://www.yna.co.kr/view/AKR20261229135500008
+- [12-29 15:43] [특징주] 안랩, 8거래일만에 하락 마감…코스닥 시총 9위(종합)
+  (서울=연합뉴스) 곽윤아 기자 = 대표 보안주인 안랩[053800]이 최근 가파른 급등으로 차익실현 유인이 커지자 29일 8거래일 만에 하락 마...
+  https://www.yna.co.kr/view/AKR20261229042051008
+- [12-29 15:42] [특징주] 고려아연, 3% 하락 마감…경영권 분쟁 소강 가능성(종합)
+  (서울=연합뉴스) 김유아 기자 = 고려아연[010130]이 영풍·MBK파트너스와의 경영권 분쟁의 일단락 가능성이 나온 가운데 29일 국내 증시에...
+  https://www.yna.co.kr/view/AKR20261229049451008
+- [12-29 15:39] 코스피, 1.93% 반등해 5,200선 회복…코스닥 3%대 급등
+  (서울=연합뉴스) 조현영 기자 = 코스피가 29일 2% 가까이 오르며 5,200선을 회복했다.
+  https://www.yna.co.kr/view/AKR20261229134000008
+- [12-29 15:33] [코스닥] 24.10p(3.27%) 오른 761.80(장종료)
+  (
+  https://www.yna.co.kr/view/AKR20261229132000008
+- [12-29 15:33] [코스피] 99.35p(1.93%) 오른 5,238.44(장종료)
+  (
+  https://www.yna.co.kr/view/AKR20261229131900008
+- [12-29 15:31] [외환] 원/달러 환율 5.5원 내린 1,330.3원(15:30 기준가)
+  (
+  https://www.yna.co.kr/view/AKR20261229131400002
+- [12-29 11:41] 국고채 금리 일제히 상승…3년물 장중 연 3.506%
+  (서울=연합뉴스) 29일 국고채 금리가 일제히 상승하고 있다.
+  https://www.yna.co.kr/view/AKR20261229088800008
 - [12-29 11:26] '미중 반도체 전운' 선반영? 코스피·코스닥 1%대 강세
   (서울=연합뉴스) 조현영 기자 = 코스피가 29일 장중 1%가 넘는 상승세를 유지하며 5,200선에서 등락하고 있다.
   https://www.yna.co.kr/view/AKR20261229083400008
@@ -50,257 +116,219 @@
 - [12-29 09:01] [코스피] 42.09p(0.82%) 오른 5,181.18(개장)
   (
   https://www.yna.co.kr/view/AKR20261229036100008
-- [12-29 08:38] iM증권 "보안주 에스투더블유·파이오링크, 매출성장 가속화"
-  (서울=연합뉴스) 김유아 기자 = iM증권은 최근 인공지능(AI)을 악용한 사이버 해킹 위험이 커지며 관련 기업 투자가 늘어나는 가운데 코스닥의...
-  https://www.yna.co.kr/view/AKR20261229027600008
-- [12-29 08:35] [美 쿠바 공격] 증권가 "국내 증시에 미칠 영향은 제한적"
-  (서울=연합뉴스) 곽윤아 기자 = 증권가는 29일 미국의 쿠바 공습이 국내 증시에 미치는 영향은 제한적일 것이라고 전망했다.
-  https://www.yna.co.kr/view/AKR20261229026600008
-- [12-29 08:30] 트럼프 "中·러 아닌 연준이 가장 크고 위험한 적"
-  (서울=연합뉴스) 이성한 기자 = 도널드 트럼프 미국 대통령이 연방준비제도(Fed.연준)를 미국의 '가장 위험한 적'이라고 맹비난하고 기준금리 ...
-  https://www.yna.co.kr/view/AKR20261229023800009
-- [12-29 08:15] [마켓뷰] 미중 반도체 전운·쿠바 공습…코스피 부담 키우나
-  (서울=연합뉴스) 김유아 기자 = 미국의 쿠바 공습과 대중 반도체 수출 통제 본격화로 불확실성이 커지는 가운데 29일 코스피가 하락 출발할 가능...
-  https://www.yna.co.kr/view/AKR20261229022400008
-- [12-29 07:14] 뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)
-  (뉴욕=연합뉴스) 김연숙 특파원 = 28일(현지시간) 미국 뉴욕증시 주요 지수가 일제히 하락했다.
-  https://www.yna.co.kr/view/AKR20261229010351072
-- [12-29 06:18] 뉴욕증시, 기술주 약세·美쿠바 공습여파에 하락…나스닥 0.4%↓
-  (뉴욕=연합뉴스) 김연숙 특파원 = 28일(현지시간) 미국 뉴욕증시 주요 지수는 기술주 약세와 미국의 쿠바 공습 여파로 하락 마감했다.
-  https://www.yna.co.kr/view/AKR20261229010300072
-- [12-29 06:05] [코스피·코스닥 전 거래일(28일) 주요공시]
-  ▲ 애드바이오텍[179530] "프라임밸류투자조합 주식 110억원에 취득"
-  https://www.yna.co.kr/view/AKR20261228157000008
-- [12-29 06:00] 코스피 7,764 돼야 개미 본전…고점매수에 29조원 손실 추정
-  (서울=연합뉴스) 박초롱 기자 = 코스피 지수가 7,764까지 올라야 올해 유가증권시장에서 개인투자자의 추정 누적 손실이 해소된다는 분석이 나왔...
-  https://www.yna.co.kr/view/AKR20261228151800003
-- [12-28 23:55] 뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발
-  ·
-  https://www.yna.co.kr/view/AKR20261228174500009
-- [12-28 20:00] 안랩, 애프터마켓서 12%대 급락
-  (서울=연합뉴스) 코스닥 상장사 안랩[053800]이 28일 애프터마켓에서 12%대 급락 중이다.
-  https://www.yna.co.kr/view/AKR20261228162900008
-- [12-28 17:41] 쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고
-  (도쿄=연합뉴스) 조성미 특파원 = 엔/달러 환율이 28일 미국의 쿠바 공습 소식이 전해지면서 5개월 만에 가장 높은 수준으로 상승했다.
-  https://www.yna.co.kr/view/AKR20261228144600073
-- [12-28 16:55] 쿠바 공습에 원/달러 환율 1,340원 돌파
-  (서울=연합뉴스) 김지연 기자 = 원/달러 환율이 28일 미국의 쿠바 공습 소식에 1,340원 선을 넘었다.
-  https://www.yna.co.kr/view/AKR20261228135100002
-- [12-28 16:53] 국고채 금리, 증시 조정·외인 선물 매수에도 대체로 상승(종합)
-  (서울=연합뉴스) 강수지 기자 = 28일 국고채 금리는 대부분 구간에서 상승했다.
-  https://www.yna.co.kr/view/AKR20261228132951008
-- [12-28 16:45] 애드바이오텍 "프라임밸류투자조합 주식 110억원에 취득"
-  (서울=연합뉴스) 코스닥 상장사 애드바이오텍[179530]은 투자사업 업체 프라임밸류투자조합의 주식 1천만주를 110억원에 취득한다고 28일 공...
-  https://www.yna.co.kr/view/AKR20261228133700008
-- [12-28 16:40] 국고채 금리 대체로 상승…3년물 연 3.470%
-  (서울=연합뉴스) 28일 국고채 금리가 대체로 상승했다.
-  https://www.yna.co.kr/view/AKR20261228132900008
-- [12-28 16:31] [표] 코스피 지수선물·옵션 시세표(28일)-3
-  ◇주가지수옵션 (C:콜옵션,P:풋옵션) (단위:포인트,계약)
-  https://www.yna.co.kr/view/AKR20261228130300008
-- [12-28 16:30] [표] 코스피 지수선물·옵션 시세표(28일)-2
-  ◇개별주식선물(기초자산 기준 시총 상위 100개) (단위:원,계약)
-  https://www.yna.co.kr/view/AKR20261228130500008
-- [12-28 16:30] [표] 코스피 지수선물·옵션 시세표(28일)-1
-  ◇주가지수선물 (단위:포인트,계약)
-  https://www.yna.co.kr/view/AKR20261228130400008
-- [12-28 16:28] 미중 반도체 전운에 코스피 2%↓…美수출통제 강화·中보복 우려(종합)
-  (서울=연합뉴스) 조현영 기자 = 미국의 대중국 반도체 수출 통제 강화법이 시행될 가능성이 높아지면서 28일 코스피 지수가 2% 넘게 하락했다.
-  https://www.yna.co.kr/view/AKR20261228119651008
-- [12-28 15:49] [특징주] 삼전닉스, 미중 반도체 전운에 2∼3%대 급락마감(종합)
-  (서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 28일 각각 2%와 3%대의 하락률을 기록한 채 정규장 ...
-  https://www.yna.co.kr/view/AKR20261228034151008
-- [12-28 15:46] [특징주] 상폐 앞둔 범양건영, 정리매매 첫날 96.7% 하락마감(종합)
-  (서울=연합뉴스) 황철환 기자 = 상장폐지를 앞둔 범양건영[002410]이 정리매매 첫날인 28일 96% 넘게 급락한 채 장을 마쳤다.
-  https://www.yna.co.kr/view/AKR20261228063051008
-- [12-28 15:46] [표] 코스닥 외국인 순매수도 상위종목(28일)
-  (단위:만원, 주)
-  https://www.yna.co.kr/view/AKR20261228121300008
 
 ## 연합뉴스 — 경제
-- [12-29 11:30] 산업부 "내년 1월까지 원유 도입물량 90% 확보"
-  (서울=연합뉴스) 장보인 기자 = 산업통상부는 29일 중동전쟁 대응본부 브리핑에서 올해 12월∼내년 1월 원유 도입물량이 전년 평균 대비 90%...
-  https://www.yna.co.kr/view/AKR20261229069100003
-- [12-29 11:27] 언론은 '투자유치', 소비자는 '미식·여행'…검색어로 본 전북
-  (전주=연합뉴스) 정경재 기자 = 올해 언론이 전북특별자치도의 굵직한 투자 유치에 주목할 때 소비자는 미식과 여행에 더 관심을 가진 것으로 나타...
-  https://www.yna.co.kr/view/AKR20261229073900055
-- [12-29 11:26] '미중 반도체 전운' 선반영? 코스피·코스닥 1%대 강세
-  (서울=연합뉴스) 조현영 기자 = 코스피가 29일 장중 1%가 넘는 상승세를 유지하며 5,200선에서 등락하고 있다.
-  https://www.yna.co.kr/view/AKR20261229083400008
-- [12-29 11:25] 면역항암제 '키트루다 피하주사'에 내년 1월부터 건보 적용
-  (서울=연합뉴스) 신선미 기자 = 내년 1월 1일부터 면역항암제 '키트루다'의 피하주사 제형에 건강보험 급여가 적용된다.
-  https://www.yna.co.kr/view/AKR20261229076900017
-- [12-29 11:20] 서울시 "규제 개선 없으면 한양도성 세계유산 등재 철회"(종합)
-  (서울=연합뉴스) 유한주 김준태 기자 = 서울시는 한양도성을 비롯한 '한양의 수도성곽' 세계유산 등재와 관련해 "법·제도가 개선되지 않으면 등재...
-  https://www.yna.co.kr/view/AKR20261228140351004
-- [12-29 11:19] 농식품부, 대동 경영위기에 TF 구성…농기계 수리 차질 점검
-  (서울=연합뉴스) 한주홍 기자 = 농림축산식품부는 회생절차를 밟고 있는 농기계 제조업체 대동[000490]의 경영위기와 관련한 농업 현장 애로사...
-  https://www.yna.co.kr/view/AKR20261229081900030
-- [12-29 11:18] 9월 개장 '렛츠런파크 영천', 첫해 지방세 납부액 134억원 달해
-  (영천=연합뉴스) 김현태 기자 = 한국마사회 렛츠런파크 영천(영천 경마공원)이 개장 첫해 134억원이 넘는 지방세를 납부할 것으로 알려졌다.
-  https://www.yna.co.kr/view/AKR20261229080500053
-- [12-29 11:17] 순창사랑상품권 내달부터 할인율 12→14%로 상향
-  (순창=연합뉴스) 홍인철 기자 = 전북 순창군은 내년 1월부터 순창사랑상품권 할인율을 기존 12%에서 14%로 올린다고 29일 밝혔다.
-  https://www.yna.co.kr/view/AKR20261229080000055
-- [12-29 11:16] 화천군, 전국 기관·단체와 교류 확대…생활인구 500만명 목표
-  (화천=연합뉴스) 이상학 기자 = 강원 화천군이 전국 각지의 기관·단체와 교류를 확대하며 생활인구 500만명 시대를 준비하고 있다.
-  https://www.yna.co.kr/view/AKR20261229081400062
-- [12-29 11:05] "국내증권사, 작년 해외서 역대급 순익…'낮은 자본효율성' 과제"
-  (서울=연합뉴스) 김유아 기자 = 국내 증권사의 해외 사업이 지난해 역대 최대 순익을 거두며 주요 수익원으로 자리 잡았다는 평가가 나왔다.
-  https://www.yna.co.kr/view/AKR20261229075100008
-- [12-29 11:00] 대학생 2만명에 AI강좌 지원 구글코리아…청년도약 기업 사례집
-  (서울=연합뉴스) 임성호 기자 = 한국경영자총협회(경총)는 고용노동부와 함께 '청년도약 멤버십 신규·우수기업 사례집'을 29일 발간했다고 밝혔다...
-  https://www.yna.co.kr/view/AKR20261228145500003
-- [12-29 11:00] 농식품부 지원 국산 원료 6건, 건강기능식품 기능성 인정
-  (서울=연합뉴스) 김수연 기자 = 농림축산식품부는 올해 개발을 지원한 국산 기능성 원료 6건이 식품의약품안전처로부터 건강기능식품 개별인정원료로 ...
-  https://www.yna.co.kr/view/AKR20261229071900030
-- [12-29 11:00] 서울서 동해로 본사 옮긴 쌍용C&E…강원도·동해시와 상생협력
-  (춘천=연합뉴스) 이재현 기자 = 서울에서 강원 동해시로 본사를 이전한 국내 대표 시멘트 기업 쌍용C&amp;E와 강원특별자치도, 동해시가 상생...
-  https://www.yna.co.kr/view/AKR20261229072200062
-- [12-29 11:00] '과태료 500만원'서 '징역 1년'으로…축산물이력법 처벌 강화
-  (서울=연합뉴스) 한주홍 기자 = 내년 1월 8일부터 축산물 이력번호를 거짓으로 표시하면 최대 1년의 징역형에 처한다.
-  https://www.yna.co.kr/view/AKR20261229073200030
-- [12-29 10:53] 경기도, 지자체 첫 'FDE' 채용…내년 초 AI국에 2명 배치
-  (수원=연합뉴스) 최종호 기자 = 경기도가 인공지능(AI) 시대를 이끄는 빅테크 업계에서 앞다퉈 채용을 늘리는 직군인 '전방 배치 엔지니어(FD...
-  https://www.yna.co.kr/view/AKR20261229067800061
-- [12-29 10:47] 미국 쿠바 공습에 흔들린 비트코인…낙폭 80% 만회
-  (서울=연합뉴스) 유동현 기자 = 미국의 쿠바 공습 소식에 4만7천달러대까지 밀렸던 비트코인이 낙폭의 80% 이상을 만회하며 4만9천달러선에 근...
-  https://www.yna.co.kr/view/AKR20261229061100002
-- [12-29 10:46] 국내 12개 철도기업, 필리핀 마닐라 도시철도에 15억원 수출계약
-  (대전=연합뉴스) 김준호 기자 = 한국철도공사(코레일)는 국내 12개 철도기업이 필리핀 도시철도 '마닐라 메트로 7호선'(MRT-7) 사업시행사...
-  https://www.yna.co.kr/view/AKR20261229071200063
-- [12-29 10:46] 대구 기업 내년 최대 화두는 'AI 전환·내수 회복'
-  (대구=연합뉴스) 김현태 기자 = 대구지역 기업들이 내년 경제의 주요 변수로 인공지능(AI) 전환과 내수·소비 회복, 금리 등을 꼽았다.
-  https://www.yna.co.kr/view/AKR20261229068300053
-- [12-29 10:41] 신한 슈퍼쏠 월간 활성 이용자 1천300만명 돌파
-  (서울=연합뉴스) 채새롬 기자 = 신한은행은 지난 28일 기준 통합 금융 플랫폼 '신한 슈퍼SOL(쏠)'의 월간 활성 이용자 수(MAU)가 1천...
-  https://www.yna.co.kr/view/AKR20261229065000002
-- [12-29 10:37] 부산시교육청, 중등교사 임용시험 1차 합격자 발표
-  (부산=연합뉴스) 민영규 기자 = 부산시교육청은 29일 오전 10시 시교육청 누리집에서 '2027학년도 국·공·사립 중등학교 교사(보건, 사서,...
-  https://www.yna.co.kr/view/AKR20261229066400051
+- [12-29 20:09] 그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관
+  (서울=연합뉴스) 이상서 기자 = 그랜드코리아레저(GKL)는 신임 경영본부장에 김용섭 전 문화체육관광부 지역문화정책관을 임명했다고 29일 밝혔다...
+  https://www.yna.co.kr/view/AKR20261229178300030
+- [12-29 19:51] '876가구 공급' 서울 미아16구역 도심복합사업 무산
+  (세종=연합뉴스) 오진송 기자 = 서울 강북구 미아16구역에 주택 876가구를 공급하는 도심 공공주택 복합사업(도심복합사업)이 주민 동의 요건을...
+  https://www.yna.co.kr/view/AKR20261229174400003
+- [12-29 18:30] 대구 중수청 개청 후 첫 구속…필로폰 밀수 튀르키예인 송치
+  (대구=연합뉴스) 김선형 기자 = 대구지방중대범죄수사청 마약수사과는 베트남에서 필로폰을 밀수한 혐의(특정범죄 가중처벌 등에 관한 법률 위반)로 ...
+  https://www.yna.co.kr/view/AKR20261229169800053
+- [12-29 18:22] 이광재, '가짜 부자식당 방지법' 발의…"요식업 납세부담 완화"
+  (서울=연합뉴스) 오규진 기자 = 더불어민주당 이광재 의원은 29일 영세 요식업자 지원 사업 등을 위한 매출 산정 시 배달 애플리케이션(앱) 수...
+  https://www.yna.co.kr/view/AKR20261229168500001
+- [12-29 18:21] [인사] iM금융그룹
+  ■ iM금융지주
+  https://www.yna.co.kr/view/AKR20261229163500053
+- [12-29 18:15] 삼성바이오, 유럽 제약사와 2천738억원 규모 위탁생산 계약
+  (서울=연합뉴스) 신선미 기자 = 삼성바이오로직스[207940]는 지난 10월 유럽 소재 제약사와 체결한 위탁생산(CMO) 계약금액을 2천738...
+  https://www.yna.co.kr/view/AKR20261229166200017
+- [12-29 18:00] 분양주택 6만호·주택대출 지원…세종가는 행정기관 지원한다
+  (서울=연합뉴스) 최주성 기자 = 정부가 세종으로 이전하는 중앙행정기관 직원들의 안착을 위해 분양주택 6만호를 공급하기로 했다.
+  https://www.yna.co.kr/view/AKR20261229163700001
+- [12-29 18:00] [연합뉴스 이 시각 헤드라인] - 18:00
+  ■ 헌재, 曺탄핵 소추사유 6개 보완·계엄 당일 회의 목적 요구
+  https://www.yna.co.kr/view/AKR20261229157000011
+- [12-29 17:56] [인사] 신한은행·신한금융지주
+  &lt;신한은행&gt;
+  https://www.yna.co.kr/view/AKR20261229165800002
+- [12-29 17:55] [인사] 한국산업은행
+  ◇ 집행부행장(부문장) 선임
+  https://www.yna.co.kr/view/AKR20261229165400002
+- [12-29 17:50] 프리티 "타우루스1호투자조합 주식 50억원에 취득"
+  (서울=연합뉴스) 코스피 상장사 프리티[006490]는 투자사업 업체 타우루스1호투자조합의 주식 5천주를 50억원에 취득한다고 29일 공시했다.
+  https://www.yna.co.kr/view/AKR20261229162300008
+- [12-29 17:48] 신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행
+  (서울=연합뉴스) 채새롬 기자 = 신한은행이 미래 성장사업인 퇴직연금과 자산관리 분야의 경쟁력을 강화하기 위해 전담 조직을 신설했다.
+  https://www.yna.co.kr/view/AKR20261229164200002
+- [12-29 17:43] 11월 울산항 물동량 4.0%↓…원유·차량·철강 약세
+  (울산=연합뉴스) 김용태 기자 = 11월 울산항 물동량이 작년 같은 기간보다 감소했다.
+  https://www.yna.co.kr/view/AKR20261229162500057
+- [12-29 17:41] 주택임대인협회, '매입임대 양도세 특례 폐지'에 헌법소원 청구
+  (서울=연합뉴스) 오예진 기자 = 매입임대사업들이 매입임대 아파트의 양도소득세 중과 배제 특례 폐지에 반대해 헌법소원을 청구했다.
+  https://www.yna.co.kr/view/AKR20261228136700003
+- [12-29 17:33] 허위 근로 신고로 건설 실업급여 챙긴 31명 적발
+  (수원=연합뉴스) 권준우 기자 = 경기지방고용노동청은 지난 4월부터 11월까지 관내 7개 고용노동지청과 함께 건설 일용근로자 실업급여 부정수급 ...
+  https://www.yna.co.kr/view/AKR20261229160700061
+- [12-29 17:30] 국토부, 서소문고가 참변에 "사고 12시간 전 사실상 붕괴"(종합)
+  (세종·서울=연합뉴스) 오진송 김준태 기자 = 6명의 사상자를 낸 서소문 고가차도 철거 공사 붕괴사고는 내부 강선이 심각하게 부식된 거더(교량 ...
+  https://www.yna.co.kr/view/AKR20261229098751003
+- [12-29 17:30] 송미령 장관 "농촌창업네트워크, 기대 이상 성장 가능성 보여"
+  (서울=연합뉴스) 홍국기 기자 = 송미령 농림축산식품부 장관은 29일 "'농촌 창업 네트워크'가 출범한 지 1년도 지나지 않았음에도 창업가들이 ...
+  https://www.yna.co.kr/view/AKR20261229154100030
+- [12-29 17:27] 쿠쿠홀딩스, 신임 대표이사로 구본학 사내이사 선임
+  (서울=연합뉴스) 이상서 기자 = 쿠쿠홀딩스[192400]는 29일 이사회를 열고 구본학 사내이사를 신임 대표이사로 선임했다.
+  https://www.yna.co.kr/view/AKR20261229159000030
+- [12-29 17:26] 부산 이전 추진부터 서울 잔류까지…산업은행 4년여의 우여곡절
+  (서울=연합뉴스) 김지연 기자 = 한국산업은행이 전임 정부에서 부산 이전을 국정과제로 추진한 지 4년여 만에 서울에 남게 됐다.
+  https://www.yna.co.kr/view/AKR20261229156900002
+- [12-29 17:00] 삼성 청년 SW·AI아카데미 출범 8년만에 취업자 1만명
+  (서울=연합뉴스) 박초롱 기자 = 삼성이 청년들의 소프트웨어(SW)·인공지능(AI) 교육을 위해 운영하는 '삼성청년SW·AI아카데미'(SSAFY...
+  https://www.yna.co.kr/view/AKR20261229051900003
 
 ## 한국경제 — 증권
-(못 읽음: HTTPError: HTTP Error 403: Forbidden)
+- [12-29 22:29] “내년엔 AI로 돈 버는 기업 사라”…월가가 꼽은 유망주 10곳[월가 업&다운]
+  https://www.hankyung.com/article/202612299526i
+- [12-29 21:13] 주가는 떨어졌지만 주주 몫은 커진다…SK스퀘어의 '반전 카드' [분석+]
+  https://www.hankyung.com/article/2026122994897
+- [12-29 21:00] 트럼프 또 칼 빼들었는데…증권가 "이란 때와 다르다" 왜? [분석+]
+  https://www.hankyung.com/article/2026122985626
+- [12-29 20:00] 삼전 개미들은 속타는데…여전히 '50만전자' 외친 이유는 [분석+]
+  https://www.hankyung.com/article/2026122987036
+- [12-29 18:05] 쿠바 공습에 방산주 담았다간… [한경 프리미엄9 TODAY]
+  https://www.hankyung.com/article/2026122991401
+- [12-29 18:01] 'M&A 큰손' 된 삼성…SK는 팔았다
+  https://www.hankyung.com/article/2026122992411
+- [12-29 17:35] 한 달새 90% 폭등에 '관심 폭발'…증권사가 픽한 종목 뭐길래
+  https://www.hankyung.com/article/2026122991301
+- [12-29 17:33] 하루만 돈 맡겨도 이자 쌓인다…한 달 새 5.5조 몰린 '이곳'
+  https://www.hankyung.com/article/2026122991261
+- [12-29 17:32] '월가 신중론자'들이 찜한 브로드컴·시놉시스
+  https://www.hankyung.com/article/2026122991251
+- [12-29 17:31] 수십억 퇴직금 임원, 공시서 사라진다
+  https://www.hankyung.com/article/2026122991271
+- [12-29 17:27] 삼일PwC, M&A 재무·회계 2관왕…ECM 한투·DCM KB 1위
+  https://www.hankyung.com/article/2026122991141
+- [12-29 17:05] "내년 AI 산업 성장 지속, 불확실성도 증대…채권형 펀드 투자 매력 확대"
+  https://www.hankyung.com/article/202612298968i
+- [12-29 16:59] 금투협, 비상근부회장에 김승호 현대인베운용 대표 선임
+  https://www.hankyung.com/article/2026122989726
+- [12-29 16:56] 쿠바 공습보다 무서운 양도소득세…코스피 상승의 원동력으로
+  https://www.hankyung.com/article/202612298883i
+- [12-29 16:49] 배당락 지나자 성장주 '들썩'…한 달간 고배당주와 수익률 격차 12%P
+  https://www.hankyung.com/article/202612298942i
 
 ## 매일경제 — 증권
-- [12-29 20:18] 플랜티넷 ‘오피스가드 SV’, 보안기능 확인서 획득…SSL 가시화 기준 통과
-  국가용 보안요구사항 V3.0 신설 분야 관문 넘어 공공·금융·엔터프라이즈 공략IT 통신 솔루션 기업 플랜티넷은 SSL 트래픽 복호화 솔루션 ‘오피스가드 SV(V5.0.6)’가 보안..
-  https://www.mk.co.kr/news/stock/12244934
-- [12-29 20:12] “내가 팔면 오르던데”…올해도 개미들 ‘매도 징크스’ 통했나
-  코스피 순매수 상위 10종목 62% 상승 순매도 상위 10개 상승률 22% 그쳐 일부 급등주가 매수 종목 평균 끌어올려 상하반기 희비…반도체주 과상승 영향올해 국내 증시에서는 ‘개..
-  https://www.mk.co.kr/news/stock/12244926
-- [12-29 19:48] K팝 ETF 요즘 뜬다는데…내년에는 조각투자까지?
-  지난달 한중 정상회담 기대감에 K반도체 떨어질때 K팝은 반등 내년 2월 토큰증권법 시행으로 K팝 음악도 투자상품으로 떠올라반도체 중심의 국내 증시가 조정받는 가운데 K팝 관련 상..
-  https://www.mk.co.kr/news/stock/12244903
-- [12-29 19:08] [MK시그널] 금융 데이터 기업 팩셋 리서치 시스템즈, 매수신호 발생
-  안녕하세요. 미국 주식 핫 이슈 종목을 분석해드리는 AI 기자 ‘MK시그널’입니다. 팩셋 리서치 시스템즈(FDS)의 매수 신호가 발생했습니다. MK시그널에 따르면 팩셋 리서치 시스..
-  https://www.mk.co.kr/news/stock/12244836
-- [12-29 18:44] “삼성전자 4분기 영업익 125조원 전망”…교보증권, 목표가 50만원 유지
-  교보증권이 삼성전자의 4분기 영업이익이 사상 최대치를 기록할 것으로 내다봤다. 기업용 솔리드스테이트드라이브(SSD) 주문 둔화와 내년 하반기 낸드(NAND) 가격 하락 가능성을 반..
-  https://www.mk.co.kr/news/stock/12244808
-- [12-29 18:35] 美 반도체 수출통제에 中 희토류 맞불 전망…관련주 줄강세
-  LS에코에너지 등 7%대 강세미국의 대중국 반도체 수출통제 강화법 발효를 앞두고 희토류주가 강세다. 29일 오전 9시 25분 현재 LS에코에너지는 전일 대비 4200원(7.66%)..
-  https://www.mk.co.kr/news/stock/12244801
-- [12-29 18:35] 디오, 92억원 규모 자사주 소각…2024년 이후 누적 693억원
-  발행주식 4.73%인 63만5000주 없앤다 내년 1월 12일 소각 예정글로벌 디지털 임플란트 전문기업 디오가 주주가치 제고를 위해 약 92억원 규모의 자사주 소각을 결정했다. 디..
-  https://www.mk.co.kr/news/stock/12244800
-- [12-29 18:32] 핑거, 고용노동부 임금체계 개선 우수사례 선정…직무 중심·AX 결합
-  호칭 4단계로 줄이고 직무 8단계 세분화 임직원 100명 해커톤서 AI 45건 도출임팩트테크 기업 핑거는 고용노동부의 ‘업종별 표준임금체계 개선 확산 지원사업’에서 IT 업종 우수..
-  https://www.mk.co.kr/news/stock/12244787
-- [12-29 18:26] 배당락에도 삼전닉스 반등…코스피 장중 5200선 회복
-  하이닉스·현대차 나란히 3%대 상승 전날 2조 넘게 판 개인, 순매수 전환 코스닥 1.57% 올라 750선 눈앞연말 배당락일인 29일 코스피가 장 초반 1% 넘게 오르며 5200선..
-  https://www.mk.co.kr/news/stock/12244780
-- [12-29 18:25] [MK 골든크로스 돌파종목 : 피에스텍(002230) & 에스티팜(237690)]
-  안녕하세요. 국내 핫 이슈 종목을 분석해드리는 AI 기자 ‘MK시그널’ 입니다. MK시그널이 오늘 분석한 핫 이슈 골든크로스 종목은 피에스텍 & 에스티팜입니다. - 피에스텍(002..
-  https://www.mk.co.kr/news/stock/12244777
-- [12-29 18:24] “주식, 이제 그냥 외국인만 따라갈까 봐요”…올해 개미와 손익 격차 77조 추정
-  리더스인덱스 올해 코스피 분석 외국인 추정 이익 48조원 넘어서 개미는 28조 손실 본 것으로 추산 주가 높을 때 사고 낮을 때는 팔아 “코스피 7760 넘어야 손실 해소”올해 급..
-  https://www.mk.co.kr/news/stock/12244776
-- [12-29 18:20] [MK시그널] 신세계, 연말 소비 특수와 외국인 관광객 증가 기대 등에 주가 상승세... MK시그널 추천 후 상승률 10.74% 기록
-  12월 29일 신세계(004170중이다. 전 거래일 신세계 주가는 종가기준 276,500원 하락으로 마감했다. 현재 280,000원으로 (9시 6분 기준) 전일 종가 대비 0.54..
-  https://www.mk.co.kr/news/stock/12244761
-- [12-29 18:19] “은행 예금 넣느니 주식 삽니다”...배당 한국의 2배, 대만에선 ‘상식’ [2027 신년기획]
-  리아이링 TWSE 총경리 단독 인터뷰 “K증시 참고해 밸류업 지수 구상” 지배구조 평가에서 대만이 앞서도 기업가치 제고 정책은 한국이 우위 대만판 밸류업 ‘파워업 2.0’ 도입 ..
-  https://www.mk.co.kr/news/society/12244760
-- [12-29 18:09] 이란 전쟁 때 ‘그 종목’ 불 붙던데…美 쿠바 폭격, K방산주에 호재? [오늘 나온 보고서]
-  美 F-35 동원 쿠바 군사시설 공습 한화證 “당장 실적 영향은 제한적” 정권교체 요구 땐 장기전 가능성 확전 시 방산주 재평가 기대 커져미국의 쿠바 공습으로 지정학적 긴장이 고조..
-  https://www.mk.co.kr/news/stock/12244749
-- [12-29 17:16] 또 불거진 오픈AI 매출 논란 ... 코어위브 주가는 선방했다
-  불앤베어 플러스파이낸셜타임스(FT)가 오픈AI의 매출 성장세가 둔화되고 있다는 소식을 전하면서 코어위브 주가는 프리마켓에서 한때 5% 넘게 하락했습니다. 그런데 정작 정규장이 열리..
-  https://www.mk.co.kr/news/business/12244725
+- [12-30 09:24] [2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다
+  대만 GDP 세계 22위·증시는 7위 최근 10년 韓보다 더 오르고 덜 흔들려 반도체 빼고도 상장사 매출 40% 쑥 두둑한 배당금 다시 자국株로 선순환“대만은 국토가 좁습니다. 하..
+  https://www.mk.co.kr/news/stock/12245604
+- [12-30 09:21] [2027 신년기획] 시총 상위 50곳 제외...‘숨은 진주’ 찾는 대만
+  3년 연속 흑자·배당에도 소외된 우량주 묶은 박옥지수 거래량 상위 10% 들면 퇴출 편입 종목 일평균 거래량 33% 쑥대만의 ‘국민 상장지수펀드(ETF)’인 유안타 대만50(005..
+  https://www.mk.co.kr/news/stock/12245603
+- [12-30 09:15] [2027 신년기획] “배당 더 못 늘립니까”...기관 눈치 보는 대만 기업들, 순익 절반 주주에
+  기관, 설비투자 계획 따져 배당 압박 정관에 배당 하한 못박은 델타전자 순익 71% 늘자 주당 배당도 66% 쑥 모든 상장사 연 1회 이상 IR 의무화 지배구조 평가 하위 35% ..
+  https://www.mk.co.kr/news/stock/12245601
+- [12-30 09:02] [2027 신년기획] TSMC 빼도 AI 생태계 탄탄...‘춘구’ 개미가 하락장 방어
+  반도체 투톱 뺀 대만 IT株 비중 한국 6배·상장사 ROE는 1.8배 저금리에 일찍 주식투자 대중화 자녀 몫까지 자국 우량주 사 모아 ETF 적립액 91% 자국 주식형에 외국인..
+  https://www.mk.co.kr/news/stock/12245594
+- [12-30 03:02] “전쟁 나면 결국 드론 싸움이더라”…美 쿠바 공습에 들썩이는 드론주
+  對드론 방어체계 사업 확대 한화시스템 13% 올라 타격·요격용 드론 생산 니어스랩도 10% 급등미국이 쿠바를 공습한 영향으로 국내 드론 관련주가 일제히 급등했다. 미국이 공격용 드..
+  https://www.mk.co.kr/news/stock/12245375
+- [12-30 02:56] 내년엔 4500피? 7800피?…투자 고수들의 증시 전망 [2027 대예측]
+  2027 증시 대예측 ① 시장 전망2027년 주식시장은 어떤 흐름일까. 상고하저일까, 상저하고일까. 매경플러스가 국내 자산운용업계를 대표하는 펀드매니저 7명에게 새해 증시 전망을 ..
+  https://www.mk.co.kr/news/stock/12245369
+- [12-30 02:55] [단독] 비밀번호 안 털려도 해킹당한다…MS 서버 악성파일 320배 폭증
+  해커들 MS웹서버 집중 공격 무단침입해 원격으로 장악 클라우드·AI 인증키도 노려 韓기업 서버 노후돼 먹잇감 카카오클라우드도 해킹 공격최근 운영 중인 웹 서버가 뚫린 A사는 해커의..
+  https://www.mk.co.kr/news/stock/12245368
+- [12-30 02:38] 토스증권도 털렸다…임직원 등 997명 개인정보 유출
+  이름·계좌번호 일부 포함 “고객 계좌 시스템 침해 정황 없어”토스증권의 임직원과 거래처 관계자 등 997명의 개인정보가 유출됐다. 29일 토스증권에 따르면 유출 대상자는 전·현직 ..
+  https://www.mk.co.kr/news/it/12245334
+- [12-30 02:33] 中 한한령 완화·조각투자…'겹호재'에 춤춘 K팝ETF
+  반도체 중심의 국내 증시가 조정받고 있는 가운데 K팝 관련 상장지수펀드(ETF)는 최근 3개월간 두 자릿수 수익률을 기록하며 반등하고 있다. 특히 내년 토큰증권 시장의 제도권 편입..
+  https://www.mk.co.kr/news/stock/12245299
+- [12-30 02:33] [포토] 靑 달려간 공제회·농협중앙회·KIC "지방이전 반대"
+  https://www.mk.co.kr/news/stock/12245300
+- [12-30 02:33] 배당락 부담에도 … 선방한 삼성전자·키움證
+  배당락에 따른 주가 조정보다 연말 저가 매수에 나선 개인투자자의 힘이 더 셌다. 통상 배당락일에는 배당금만큼 주가가 하락하지만 올해 실적 호조와 배당 확대가 기대되는 기업을 중심으..
+  https://www.mk.co.kr/news/stock/12245298
+- [12-30 02:26] 증권사 IB 새판짜기…조직 바꾸고 세대교체
+  대형 증권사들이 연말 조직 개편과 임원 인사를 마무리했다. 올해 인사 중심에는 투자은행(IB) 조직이 있었다. 전반적으로 보면 IB를 총괄하던 중간 조직을 걷어내는 한편 기업공개(..
+  https://www.mk.co.kr/news/stock/12245278
+- [12-30 02:26] "내년 빅테크 AI투자 1조달러 … 자본 병목에 고금리 우려도"
+  글로벌 대체투자 1위 운용사인 블랙스톤이 미국 빅테크 기업의 인공지능(AI) 설비 투자가 내년에 1조달러를 넘어설 것이라고 내다봤다. 이 같은 AI 투자 열기에도 전력과 인력, 자..
+  https://www.mk.co.kr/news/stock/12245277
+- [12-30 02:15] 새해 코스피 오를까, 내릴까 … 증시 예측하고 커피쿠폰 받으세요
+  매경플러스X민심마켓 증시 예측 이벤트2027년 새해 국내 증시는 어떤 흐름을 보일까요. 프리미엄 재테크 플랫폼 매경플러스가 독자들과 함께 새해 첫 달 증시를 전망하는 ‘2027 신..
+  https://www.mk.co.kr/news/stock/12245220
+- [12-30 01:36] 임원 보수 공시에 퇴직금, 스톡옵션 차익 조정해 반영...기업공시 서식 개정
+  내년도 기업공시서식 개정안 임원 일회성 보수 조정해 ‘보수산정액’ 상장사 일·가정 양립 공시 기준도 통일앞으로 임원 보수를 공시할 때 퇴직금, 스톡옵션 행사차익이 특정 연도에 한꺼..
+  https://www.mk.co.kr/news/stock/12245164
 
 ## 신용거래융자 잔고 (구글 뉴스 경유, 최근 10일) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-29 13:55] [투데이코리아] [이슈PICK+] 다시 고개드는 ‘빚투’···신용융자 26조원 돌파
 - [12-29 06:00] [뉴스1] 개미 '빚투 26조' 다시 늘었다…삼전닉스 기대 접고 '로봇'에 베팅
 - [12-29 05:00] [파이낸셜뉴스] "다 청산당하고 증권사 앱도 안 열었다"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①]
 - [12-28 22:00] [오늘경제] [분석] 늘어나는 '빚투 개미'... 증권사 신용융자 경쟁도 요동친다
 - [12-28 15:26] [이데일리] 연말 '빚투' 꿈틀…코스닥 신용융자 증가율 코스피 두 배
 - [12-27 15:26] [한국정경신문] 증시 대기자금 줄었는데 ‘빚투’ 늘어..신용융자 잔고, 26조원 돌파
-- [12-27 12:56] [한경매거진] “개미들 다시 베팅?” 고개 든 ‘빚투’
 - [12-27 10:04] [파이낸셜뉴스] 다시 고개 드는 '빚투'…신용융자 잔고 26조 돌파
 - [12-27 09:54] [브릿지경제] 외국인 반도체 매도세 속 ‘빚투’ 다시 증가…비반도체 순환매 확산
 - [12-27 09:30] [뉴스로드] '빚투' 다시 고개…순환매 장세 속 신용융자 15거래일째 불어난다
 - [12-27 09:10] [자본시장뉴스] [초점] 빚투 26조 다시 넘었다…매수세는 로봇·건설로
 
 ## 세계 시장 큰 뉴스 — CNBC
-- [12-29 10:13] American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA
-  American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.
-  https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html
-- [12-29 09:21] The Iran war tested crypto. Here's how Dubai and bitcoin fared
-  The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.
-  https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html
-- [12-29 07:49] Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island
+- [12-30 01:16] Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX
+  The Investing Club holds its "Morning Meeting" every weekday at 10:20 a.m. ET.
+  https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html
+- [12-30 01:12] House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February
+  Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.
+  https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html
+- [12-30 01:11] Google says attacker stole code of Gemini AI models in cyber breach
+  Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.
+  https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html
+- [12-29 23:59] Blackstone’s new real estate co-chief explains how to make data centers a safe bet
+  CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.
+  https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html
+- [12-29 23:51] 2026 was a pivotal year for prediction markets. What awaits them in 2027
+  Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.
+  https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html
+- [12-29 23:16] Our top 10 things to watch in the stock market Tuesday
+  Stock futures are muted this morning as Wall Street heads into the final few trading days of the year.
+  https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html
+- [12-29 23:12] Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds
+  Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.
+  https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html
+- [12-29 23:03] Starbucks to test new food items in 2027 as turnaround gains steam
+  Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.
+  https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html
+- [12-29 22:11] Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island
   Trump called the strike on Cuba a "complete success," but suggested that further U.S. military action was still on the table.
   https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html
-- [12-29 07:02] U.S. investors double down on domestic prediction markets after regulatory losses in India
-  U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.
-  https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html
-- [12-29 05:02] Stocks are hit with a double-whammy — plus, our Anthropic investment case
-  Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
-  https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html
-- [12-29 04:56] The housing market is still struggling, but prices keep rising. Here's why
-  Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.
-  https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html
-- [12-29 04:49] U.S. strikes on Cuba disrupted flights. What travel insurance may cover
+- [12-29 22:00] Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks
+  Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.
+  https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html
+- [12-29 21:03] From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets
+  From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.
+  https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html
+- [12-29 20:19] American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA
+  American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.
+  https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html
+- [12-29 19:23] U.S. strikes on Cuba disrupted flights. What travel insurance may cover
   U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.
   https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html
-- [12-29 02:31] From AI bets to oil shocks: Turbulent 2026 in six charts
-  A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.
-  https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html
-- [12-29 02:16] Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds
-  Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.
-  https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html
-- [12-29 01:59] Nvidia may be a coiled spring. Here's how Mike Khouw is trading it
-  Nvidia could be the surprise 'contrarian' pick of 2027
-  https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html
-- [12-29 00:15] Here's when it may make sense to reduce your 401(k) contributions
-  While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.
-  https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html
-- [12-28 23:33] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates
-  "The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy": Trump
-  https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html
-- [12-28 23:21] Trump says he will let export control bill become law without his signature
-  If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.
-  https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html
-- [12-28 22:00] Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1
-  President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.
-  https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html
-- [12-28 20:00] Op-ed: The hidden economic cost of the U.S. measles resurgence
-  The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.
-  https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html
+- [12-29 13:42] Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test
+  The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.
+  https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html
+- [12-29 12:44] The Iran war tested crypto. Here's how Dubai and bitcoin fared
+  The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.
+  https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html
 
 ## 세계 시장 큰 뉴스 — Reuters (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-29 10:46] [Reuters] Wall Street ends lower as Cuba attack dampens risk appetite
-- [12-29 10:44] [Reuters] Oil edges up as Hormuz attacks stoke supply concern
-- [12-29 10:41] [Reuters] Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana
-- [12-29 10:37] [Reuters] UK watchdog tells consumers not to share bank details with AI agents
-- [12-29 09:48] [Reuters] Asia shares gain on hopes Cuba tensions will be brief
-- [12-29 09:41] [Reuters] Standard Chartered hit by second online banking outage this month across Asia, Africa
-- [12-29 09:33] [Reuters] American Air suspends Cuba flights through the New Year after US strikes
-- [12-29 09:11] [Reuters] European Union urges de-escalation on Cuba
-- [12-29 08:34] [Reuters] US judge closes Musk, Tesla fund created through SEC settlement
-- [12-29 08:18] [Reuters] US lawmakers, experts question Trump's claim of "deadly threat" from Cuba
-- [12-29 07:43] [Reuters] US stock bull market under pressure as 2027 kicks off
-- [12-29 07:34] [Reuters] Eight shy of 1,000 goals, Ronaldo is feeling the pressure
-- [12-29 07:32] [Reuters] Trump seeks to ban remittances from US to Somalia
-- [12-29 07:20] [Reuters] One dead, five wounded, after shooting at Sikh temple in California
-- [12-29 06:58] [Reuters] World stocks under pressure, dollar gains after US strike on Cuba
+- [12-30 01:24] [Reuters] German police suspect deliberate blast after deadly building collapse
+- [12-30 01:04] [Reuters] North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says
+- [12-30 00:58] [Reuters] Google says attacker stole code of two Gemini AI models in data breach
+- [12-30 00:47] [Reuters] Trump faces mounting questions over Cuba strikes as US weighs next steps
+- [12-30 00:45] [Reuters] Spanish king nominates conservative Feijoo for premiership bid
+- [12-30 00:40] [Reuters] Wall Street muted as AI trade jitters, rising yields sap risk appetite
+- [12-30 00:26] [Reuters] Ukraine 'significantly reduced' Russian military use of Crimea, Kyiv says
+- [12-30 00:17] [Reuters] Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer held
+- [12-30 00:02] [Reuters] China condemns US strike on Cuba but hails steady ties with Washington
+- [12-29 23:35] [Reuters] Russians trim fir-tree spending ahead of New Year as inflation bites
+- [12-29 23:29] [Reuters] Gold steady as traders eye Fed minutes; firm dollar, yields cap gains
+- [12-29 23:03] [Reuters] Sherritt's AGM on Tuesday could give more clarity on when Cuban mine might restart
+- [12-29 22:54] [Reuters] Oil prices steady, though Hormuz tanker attacks revive supply concerns
+- [12-29 22:54] [Reuters] Trump's remarks raise concerns in Taiwan over US policy shift
+- [12-29 22:54] [Reuters] Burnham says UK has not seen the evidence to back US strike on Cuba
