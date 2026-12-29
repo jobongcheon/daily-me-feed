@@ -1,7 +1,7 @@
 {
  "group": "disaster",
  "title": "재난 시나리오 플레이북 자료 (최근 10일)",
- "generated_utc": "2026-12-28T19:28:32Z",
+ "generated_utc": "2026-12-29T02:37:48Z",
  "sources": [
   {
    "name": "南海トラフ (Google ニュース)",
@@ -10,18 +10,18 @@
    "error": null,
    "items": [
     {
+     "title": "和歌山県独自の南海トラフ被害想定と行動指針を公表へ",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KZE5tZERUR0lYNU9XdzZRSklVV2VaaDJ4N2tCUWI1Uml4OG9WalhwR0ozMjJ5N3g4QUg1dlhQT3hLbTBIZS1laDNHc1ZIM2Z2ZzV4REFucFN1QXQyVHRB?oc=5",
+     "sum": "",
+     "via": "NHKニュース",
+     "date": "2026-12-28T20:55:23Z"
+    },
+    {
      "title": "高知県、地震対策も自然保護も",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tTmE3WmJZUEFxRkRkdXZwdFlrUWk0M0N5eFV2bzlIb2dCLW1zemRxdWItdGZZcFIxeG51OTRHNDVmclVZLUFwZUtZT0FOOVA2?oc=5",
      "sum": "",
      "via": "https://c-eye.co.jp/",
      "date": "2026-12-28T15:25:14Z"
-    },
-    {
-     "title": "徳島県で最大震度1の地震 徳島県・牟岐町",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pNWNvVXpGNEY1ME0yVmxLcC1pb1k2V3JqVUlCNnhKRTVOa1lKWUlZNDhMVjRsYTJvQmZPclJoNmtyOVR6d09xbkxRLW1KV1BpVFIzY2RSN0s0TVpPY2NBYkE2WGk1bXA2NFhiLWtR?oc=5",
-     "sum": "",
-     "via": "au Webポータル",
-     "date": "2026-12-28T02:47:00Z"
     },
     {
      "title": "展望２０２７香川 リーダーに聞く（４）金田義行香川大地域強靱化研究センター長 南海トラフ地震 自発的に備えを進めて｜四国新聞WEB朝刊",
@@ -45,6 +45,13 @@
      "date": "2026-12-27T13:20:00Z"
     },
     {
+     "title": "熊本県で最大震度3の地震 熊本県・芦北町",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04SEVOQTdwSmo1VmQ1UVdOSWpIcTVGM1o5Wkl2WXBUeGMydkNUeTJFT1RDMVJXWDlsekxsUGRPRGN3VmlMRXM3WjJtVjdweFhfRHRNOER2clRHc0xseTlDRFJZMTczV2JyNUdVRFdB?oc=5",
+     "sum": "",
+     "via": "au Webポータル",
+     "date": "2026-12-27T13:18:00Z"
+    },
+    {
      "title": "熊本県で最大震度1の地震 熊本県・上天草市",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVa3NPNEJuYkYtTld4cno0bFBrd0RUTkdtaXdlSTRFQ1EtT3ltUzVrMV95bERtNGx0Qkh3U1RETFdrUmtDcm8yU2VzX2I2aDlEWURVMEprUmhLNjZPekc5Zk9Mc1cwMlh5N25iOWR3?oc=5",
      "sum": "",
@@ -57,6 +64,13 @@
      "sum": "",
      "via": "静岡新聞DIGITAL",
      "date": "2026-12-26T23:02:00Z"
+    },
+    {
+     "title": "茨城県で最大震度1の地震 茨城県・日立市",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6ZGhpM0doTURVNGQta3hVRC1fN2p5V0tLVm9nOUdVZzVRNlRqUWdNZ2FUTXJHd0E0QWhrby0tTHIyS2pHc2hlN0pWd2NPc0dNcjRiWVp3eXJnZ3VxX0swc180MmdtOFdzUkpueVRB?oc=5",
+     "sum": "",
+     "via": "au Webポータル",
+     "date": "2026-12-26T21:11:00Z"
     },
     {
      "title": "南海トラフ地震の被害新想定を公表 負傷者増、対策「果てがない」―２０２６高知年末回顧（３）",
@@ -99,20 +113,6 @@
      "sum": "",
      "via": "Yahoo!ニュース",
      "date": "2026-12-25T06:45:29Z"
-    },
-    {
-     "title": "大分県に関わる7つの地震 震度・津波・ライフライン被害想定一覧 最大被害は中央構造線断層帯で死者数約1万8000人、次いで南海トラフ | 大分のニュース｜OBS NEWS｜大分放送 (2ページ)",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EYmRfdG84NWE5bHRJcDQwZlhRaWlpcHRjX2ZDVmNSeEtZd25HeHpuanR1YlJndWZxekFCR1Brdml6bl8zd1BpN2R1S2J6OGdJZ3VwTGtlZGpYTGN4NEwtdXpTdw?oc=5",
-     "sum": "",
-     "via": "TBS NEWS DIG",
-     "date": "2026-12-25T06:44:00Z"
-    },
-    {
-     "title": "大分県に関わる7つの地震 震度・津波・ライフライン被害想定一覧 最大被害は中央構造線断層帯で死者数約1万8000人、次いで南海トラフ",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tVmFQZ09zS3BtQW5BMUVfbXdjT1J0Ny1sLW9OM05kc2oycl80UDR3RFQwRHR0bTY3eFZoVWFuUmZfMDNKTlV5TnEwMkJBbnJFbDJkclNIWQ?oc=5",
-     "sum": "",
-     "via": "TBS NEWS DIG",
-     "date": "2026-12-25T06:44:00Z"
     }
    ]
   },
@@ -123,6 +123,27 @@
    "error": null,
    "items": [
     {
+     "title": "震度＝気象庁発表（２９日６時５分）震度順・市区町村別 ：地震",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzNUhtMi14eHRqWnVDQWdNSFlsYzA2TkI5UjhZd181TThGaHRsYXNNRzN6LV8zcm9hUk8tRzdVVjdNNDVWVXNBbzZmQ3ZMUkFVS2hxSkZJY3RSWnU2c2c?oc=5",
+     "sum": "",
+     "via": "沖縄タイムス社",
+     "date": "2026-12-28T21:05:57Z"
+    },
+    {
+     "title": "震度＝気象庁発表（29日6時5分）震度順・市区町村別 ：地震",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82NC11bU5POXBYZkd4djdFS1k4X1Q1dV9mRG1KdUc0NWUxaTVWUF9ma09MeDRuWjZMdU56d0I5d0ppTXgyN2ZnMzRSMkVXbGxUbDlaaHNOWW1ZRFBSVkpkMkQycGlGa2dOZWFB?oc=5",
+     "sum": "",
+     "via": "信濃毎日新聞デジタル",
+     "date": "2026-12-28T21:05:57Z"
+    },
+    {
+     "title": "震度＝気象庁発表（２９日６時５分）震度順・市区町村別 ：地震",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBULWR6WVZqWDNBaExtVnd5UlJ1ckplWEh2RTA1cTNQa0dVeWhiZHpUMGtRajE0VDlvckt5T0taQ2k2d1BRdGxZcWt3TERienlaTmlvOUJrVnI?oc=5",
+     "sum": "",
+     "via": "京都新聞デジタル",
+     "date": "2026-12-28T21:05:57Z"
+    },
+    {
      "title": "震度＝気象庁発表（２８日１７時３９分）震度順・市区町村別 ：地震",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmbkFDbTJuZ3VuOFpUTEVoM2NsQWlUcmltWlJZLWJZTFQ1UlRnWVdHR2NUY2ZTVmVpN3VuYWJycHAySWQ0NllxdV9kUlJTS0V1dXNlT1ZwMGpxNjlBc2c?oc=5",
      "sum": "",
@@ -130,10 +151,31 @@
      "date": "2026-12-28T08:39:40Z"
     },
     {
+     "title": "震度＝気象庁発表（28日17時39分）震度順・市区町村別 ：地震",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YaXJPM045cmJib29sZXdObC0wajRpSWtKZWNGRlpoSmhDeG9FU2tCTm9wckFSOGpVUExJVFdKTDR1dENBLThrbXBrd20xb0FGWDhNZGRKNkFSUlNETU5hbnk5TVRKOXBpYlFj?oc=5",
+     "sum": "",
+     "via": "信濃毎日新聞デジタル",
+     "date": "2026-12-28T08:39:40Z"
+    },
+    {
+     "title": "震度＝気象庁発表（２８日１７時３９分）震度順・市区町村別 ：地震",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HSDhZNFpYSnJwN1RpbjljWGFyS0d4VEhMV180bC1yekNYMnVzd2ZWTUd5Mk5oVXotR2NjaWN1ZXljZmZjNm1xQnk5ODFaZlZYcnVKMUFyZVU?oc=5",
+     "sum": "",
+     "via": "京都新聞デジタル",
+     "date": "2026-12-28T08:39:40Z"
+    },
+    {
      "title": "震度＝気象庁発表（２８日１５時３７分）震度順・市区町村別 ：地震",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sYWdFVTRWNEhaVlcxTXd3emowUTF3bzVQck5fSUZVbnYyVkZkQk53d2NrZGtQV0xVdEptSlFQZVhmQ201c2p1Z3dhRFktUkt6LWZ1bV9CaklKbC1iaHc?oc=5",
      "sum": "",
      "via": "沖縄タイムス社",
+     "date": "2026-12-28T06:37:52Z"
+    },
+    {
+     "title": "震度＝気象庁発表（２８日１５時３７分）震度順・市区町村別 ：地震",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12LW5DUWY5RmoxT3JaTHd5cnZaRGtrYlI3VU1qMEloRDNwUUgwZzRYaW5HTzBQTy1PYnd1eEhGcmV3a2pxd2h6OUp4NDNJWW9VMVJ5bU12Rno?oc=5",
+     "sum": "",
+     "via": "京都新聞デジタル",
      "date": "2026-12-28T06:37:52Z"
     },
     {
@@ -151,60 +193,18 @@
      "date": "2026-12-28T02:47:34Z"
     },
     {
-     "title": "震度＝気象庁発表（２８日１時３６分）震度順・市区町村別 ：地震",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoNkNWT0d0S0N4YWhzRE9tWVhqZEwyMUQ4VHI2cjVvazB3bDhWVjRpZFJjdDJfQ0ZUOHdvUURiNUJzYkZoVHVaLUEwSC1NbnJCSnR1RmlZS2FkSnAtVnc?oc=5",
+     "title": "震度＝気象庁発表（28日11時47分）震度順・市区町村別 ：地震",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zT2N1ZlVtYTNPZ2ZQVFBON0tmVmxhejZma3VNSHZEYno4VUFYWFNKbERvMXFkM1JHbngyYkg0QldGdlVzMmxsLU9RTnVsQmk5ZDVya3hZSkRRU0dheE5UNThITDRsQmpKbUhB?oc=5",
      "sum": "",
-     "via": "沖縄タイムス社",
-     "date": "2026-12-27T16:37:01Z"
+     "via": "信濃毎日新聞デジタル",
+     "date": "2026-12-28T02:47:34Z"
     },
     {
-     "title": "震度＝気象庁発表（２８日０時６分）震度順・市区町村別 ：地震",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iT3NBTUZaZ2xsVmZVT0REM0tUV2VXM2E5bVJvZVBoN1FTakMxOHhZRlBmaWFZOWJmNWNGaUtkQ0VxSVJjVTI2dklwYjh2UVhCVGNqUlZjUHV3NzVablE?oc=5",
+     "title": "震度＝気象庁発表（２８日１１時４７分）震度順・市区町村別 ：地震",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jOUhxNFJfalExc3ZIemcxbWlweFJhLTNWTUxGOEN1engwbVUtZG1BYm9MUHhoV3VmeUhMRzBlVkJIMXVNclYtdWdMRy1TcmhJN21tT1NpNnQ?oc=5",
      "sum": "",
-     "via": "沖縄タイムス社",
-     "date": "2026-12-27T15:06:56Z"
-    },
-    {
-     "title": "震度速報＝気象庁発表（２８日０時５分） ：地震（震度３以上）",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rMFE3eGJiZVZycmZwekNYZ285WEdFSHgyNGdkdFhxSUpaWjNPOEtDUUhsdklRT1VKZmlxUTJCaVpPTWYza3ZXODdieUFrQy1CVkdkbXQtSXZiRkkxU2c?oc=5",
-     "sum": "",
-     "via": "沖縄タイムス社",
-     "date": "2026-12-27T15:05:18Z"
-    },
-    {
-     "title": "震度速報＝気象庁発表（２８日０時５分） ：地震（震度３以上）",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhYXk2Z2M1cUhocFk1N25tMEJGWVlkWjVNenVheXh4TkdhUWwtT1JTT0Zna050dm5DNC1ZSVV6NFVHaTVBc3V4eEx6Y3BPUlQwdHRsTzN3?oc=5",
-     "sum": "",
-     "via": "佐賀新聞",
-     "date": "2026-12-27T15:05:00Z"
-    },
-    {
-     "title": "震度＝気象庁発表（２７日２２時２０分）震度順・市区町村別 ：地震",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11SEJ0Q3IzOXZUbHpuLTd6empnZWpkZjVsdFByVzZsR1k5TThZb2ZNTGNjUTRadW9xdlFDUm1samdkQzYxTjNPWkt4dUZDWGU2cUFTYVZiRUh6eDBnOHc?oc=5",
-     "sum": "",
-     "via": "沖縄タイムス社",
-     "date": "2026-12-27T13:20:09Z"
-    },
-    {
-     "title": "震源・震度＝気象庁発表（２７日２２時１８分）",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yTl9vR3J4Y0NGbHpBRllkNzhFY0ZRMGYtcXRpazlNTm5IeXdmVXgzblBfQTdVRVlSUS02OXduY2piaTdyN2tuUHpZUnRjU0huNWlxWGV4ZjdEQnh2bUE?oc=5",
-     "sum": "",
-     "via": "沖縄タイムス社",
-     "date": "2026-12-27T13:18:50Z"
-    },
-    {
-     "title": "震度＝気象庁発表（２７日２２時１８分）震度順・市区町村別 ：地震",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sZlk0WXZZejdHc1F5dl96Vko2ZFFrTGpXTllUMEpsMUdPMk5QNFpzNjdReU9LSlN2aVBFSlJreFN2NDhrblpLemlsWmFjOC1RRWJFVDd2MHpJM0lDTkE?oc=5",
-     "sum": "",
-     "via": "沖縄タイムス社",
-     "date": "2026-12-27T13:18:40Z"
-    },
-    {
-     "title": "震度速報＝気象庁発表（２７日２２時１６分） ：地震（震度３以上）",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YYWJhZ3pnWDh5S3NoYVdGbzNhaVd0UkM1UVkyLVQzMEl0dWNGNlpUSmhvaGV4dUI1WFk1ME01X1Y3OTU3NUlCS01OdXpTeEVIV2hJNTZoRzVXTUFrV3c?oc=5",
-     "sum": "",
-     "via": "沖縄タイムス社",
-     "date": "2026-12-27T13:16:41Z"
+     "via": "京都新聞",
+     "date": "2026-12-28T02:47:34Z"
     }
    ]
   },
@@ -307,11 +307,18 @@
      "date": "2026-12-23T01:59:00Z"
     },
     {
-     "title": "강원 양양군 동남동쪽 17㎞ 해역서 규모 2.4 지진…\"피해 없을 듯\"",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPdXJZeHc4amhzNVBhZ3dnRk1YbHlXem9ORjMta3pHTS03QXBOV25IRDVlZ1RCS2QyVmZTUnJnZGJYT0dRaUY2UHFnZ3FHZHN1UlJ3UVpYeXA5X0pfaVNXTE5XMA?oc=5",
+     "title": "백두산 천지 20억 톤 물과 마그마 충돌 시 폭발 위력은",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UNkFxYVg5Z0JVeEZXdzZobW9Eb25KOFdIeFRMNTB0NzgtNzFEcUJPZzlrbFJlUGVRdkhhYVhrS1RsMUFvVm9CWU1OUkZ6NWhNZDNZRmlwMVJPTm9melhuTDJsQ1BPWWxPQTZscGVR?oc=5",
+     "sum": "",
+     "via": "팸타임스 FAM Times",
+     "date": "2026-12-22T23:53:00Z"
+    },
+    {
+     "title": "[속보] 기상청 \"충남 서천서 규모 3.6 지진\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vN3dmUFppbVF4MmFia0NrYzdCUDRKOGZEdU9ROGx4OWxrSjAybUc4d3d0MWJYWEJTZHVKYlhvbFlDUURuLTlfc2RNdFFhT3otOWhGTUhUUzl6ck5JZm9BSg?oc=5",
      "sum": "",
      "via": "뉴스1",
-     "date": "2026-12-19T08:00:00Z"
+     "date": "2026-12-22T15:08:31Z"
     }
    ]
   },
@@ -329,11 +336,11 @@
      "date": "2026-12-28T13:00:00Z"
     },
     {
-     "title": "일본은 후지산 분화 위험에 대한 감시를 강화하고 있다.",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQmhiU0FTTlpXXzZISDlkSDBBb2liazV5MExyRXRrUjY5WTBtYkM3Vl9rbDVvNGtuV1JBdFQ2TFMyUVlJb1RFUUxoalNiMGg5WGhCWVNWc00zVkE0SzJKV2wxMTBaamJYc214Tm83VVVTQnFiNVYzVGs2Z1M5WWQ4QW5wUndoUmlqLXFF?oc=5",
+     "title": "원전 사고 후 2년 반, 후쿠시마의 오늘",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNYlcwVUJFQUZSUHZrMWx4RGtFSGhsc25ya3VKaHlPRzRDMk54VlNzWW5mZl8tbG91NDN6aUpRMHdOZ3RoT2Y5UzZKaThUUl9wbVRhZHVrR05vLXA4YVo3QkJIdEp0Qk1mbWRVZi1vekFsUQ?oc=5",
      "sum": "",
-     "via": "Vietnam.vn",
-     "date": "2026-12-28T06:58:34Z"
+     "via": "가톨릭뉴스 지금여기",
+     "date": "2026-12-28T07:38:00Z"
     },
     {
      "title": "日노토지진 관련사망40%, 석달 뒤 발생 직접사망 두배 넘어",
@@ -357,11 +364,25 @@
      "date": "2026-12-27T10:37:15Z"
     },
     {
+     "title": "일본 시장의 '샴 고양이 비서'",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5obHAzdGZMbC1CcDZPSkh6emhFS25TOUphWWVqcWNRMDNVV3NDTEVkTTJ6M2RnazJCR0RkdlNQcGtkYVEzY1FuVE83N093Y3NKdmNiQ2ZJMGJJMUJmQWk0bHJ5WlFDLXdJTU5HbGZLWnAwY0E?oc=5",
+     "sum": "",
+     "via": "Vietnam.vn",
+     "date": "2026-12-27T10:07:39Z"
+    },
+    {
      "title": "[증권정보] \"강남 부자들, 일본지진",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1dlpEV0xwMUJCaVpLOGZRRDFxUm1zTGlXenphQ1NnQjVwYU5lcW42WVdaeFhRWkctc3ZxdGZHeURJMk5DdTk1RkZuV2FpWUUwcW4wTUh1WkJzRTViY20wckRRdFctZ2M?oc=5",
      "sum": "",
      "via": "이투데이",
      "date": "2026-12-25T11:42:02Z"
+    },
+    {
+     "title": "[안전진단] 잠잠하던 한반도.. 서천 지진에 다시 고개 드는 불안감",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94aFNTRnJZOEhJcDRnTjFHUzVVbHdscXRIRjgtNEdEbDd6LUtKRWVZUi03cFA4RjJjaWJRcURQbDhrWC1IWHdfY1lNUEY4OXg3S3p2RzNSMHgwNmR4RGc?oc=5",
+     "sum": "",
+     "via": "한국재난안전뉴스",
+     "date": "2026-12-23T02:39:26Z"
     },
     {
      "title": "환태평양 조산대 홋카이도 규모 7.4 지진…후발지진 주의",
@@ -390,20 +411,6 @@
      "sum": "",
      "via": "조선일보",
      "date": "2026-12-22T08:51:00Z"
-    },
-    {
-     "title": "[영상] 중국이 치켜세운 ‘지진 속 수술실 천사’…소름 돋는 반전",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2M3pnS0FqRDNwYjU5dkZ2NHprU1c5a0dBMHRhRWlPb0lRRHcxZlBvcUhhWXdrdVdkcTF6bjUzd05pckdEWkh2TmFTWkg0dlAtNlZRajVQU3RKX0U?oc=5",
-     "sum": "",
-     "via": "KBS 뉴스",
-     "date": "2026-12-22T08:23:00Z"
-    },
-    {
-     "title": "일본, 다음 출근 전 휴식시간 보장 의무화 추진",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Wc3pCVGxiWTlEMHhsUkFFOTRvbUZnVWk1OGh3Y0hwMXg5VF9XeS1KX0tRU1AzU0lKbzNsR3ROd3I5X3JpOWpseVRPYnhGZm1ubEtYS29zQVlwWlJ5c1VSZnpXS3lJWWJDMGhPU3lMTFd4TEk?oc=5",
-     "sum": "",
-     "via": "스페셜타임스",
-     "date": "2026-12-22T02:09:37Z"
     }
    ]
   },
@@ -414,6 +421,13 @@
    "error": null,
    "items": [
     {
+     "title": "성탄 휴전 끝나자마자 날아온 미사일…젤렌스키 \"북한제였다\"",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91NGVEbGFiQ1MyZFltZzlKN204REFXQ2FHMXAtQnBJSUV5Yno4cGFuVlVUNDA4UHJTSnc1eFd1eWQzcWpGM0lzQ2g3QndfNHc2Z01LV1dBU1dqNU1PeGU3VU42ajBLbllIbXFiN2FRMjI?oc=5",
+     "sum": "",
+     "via": "시애틀코리안데일리",
+     "date": "2026-12-28T18:30:11Z"
+    },
+    {
      "title": "北 미사일 잡을 韓 이지스함 또 떴다…1조 2800억 들여 사는 ‘이 무기’ [밀리터리+]",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hM1BQaHB1enRwek43OFlEaWpQSGNTVDJoaFo0MDdtZlFhREJlVEZycHdYOFFNY2V3cmUwcU9WdVl1Umpqd285WmI2eVNycmNNa2NXM2FGZ1A0ZVlNMnF1bS1JQWdpcWtUZl9UVkVkS2k?oc=5",
      "sum": "",
@@ -422,17 +436,17 @@
     },
     {
      "title": "젤렌스키 \"북한제 미사일이 키이우 발전소 공격\"…휴전 끝난 우크라, 하루 새 12명 사망",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DcVg0elN4aWVFUGNmN2UxNV8tVVNtaWZOSWF0cEdmV014THB6WE9idVJZU3FDNmZ0cm54QmkzaW5vTUxab2x5V0EyMXliVDdrcEE?oc=5",
-     "sum": "",
-     "via": "JTBC",
-     "date": "2026-12-28T07:25:36Z"
-    },
-    {
-     "title": "젤렌스키 \"북한제 미사일이 키이우 발전소 공격\"…휴전 끝난 우크라, 하루 새 12명 사망",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40WjZfRGlpa3JaY1hsYlV4Tk1uNnYydTJDYVB3QjBieW1VTXpfbmFHbkxfdVBLRWc1MXRKYVpTTzhlNXRjazhKNGFCTnpuejB2NDl3Wg?oc=5",
      "sum": "",
      "via": "JTBC",
      "date": "2026-12-28T07:16:24Z"
+    },
+    {
+     "title": "젤렌스키 \"북한제 미사일이 키이우 발전소 공격\"…휴전 끝난 우크라, 하루 새 12명 사망",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DcVg0elN4aWVFUGNmN2UxNV8tVVNtaWZOSWF0cEdmV014THB6WE9idVJZU3FDNmZ0cm54QmkzaW5vTUxab2x5V0EyMXliVDdrcEE?oc=5",
+     "sum": "",
+     "via": "JTBC",
+     "date": "2026-12-28T06:57:22Z"
     },
     {
      "title": "김정은 없이 쏘는 미사일 늘었다…개발 넘어 '실전 운용' 단계 고착",
@@ -475,13 +489,6 @@
      "sum": "",
      "via": "글로벌이코노믹",
      "date": "2026-12-27T04:59:24Z"
-    },
-    {
-     "title": "젤렌스키 \"러시아가 북한산 탄도미사일로 키이우 발전소 공격\"… \"요격미사일 PAC-3·PAC-2 공급이 절대적 우선순위\"",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDdXBxNmhYd0NidWtNM1JPblZwUzBMak5GZ2pmQjNWSlpYS2ZiZjc5NWlNRGhCQkFtV3p0QlNkZ1ZEY2wwcV8wTmhnV2tYdXl5b2NaYVc5V2FCdDk0LWNCMmRCdUpNU3FpaWhkMm5KMDhsUQ?oc=5",
-     "sum": "",
-     "via": "https://www.newscenterkorea.com/",
-     "date": "2026-12-27T01:40:21Z"
     }
    ]
   },
@@ -497,6 +504,13 @@
      "sum": "",
      "via": "KBC Digital",
      "date": "2026-12-28T13:40:41Z"
+    },
+    {
+     "title": "Fujian will speed up the exploration and construction of a cross-strait common market",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTXRmZ04xeGxaLUZmVV84aVh1aDRwOXd5ZWF5VzYxR0ozSUY2Q1YyM19xbFF3QUIwLVlkam1zckpiazNnaHowYTdQR0JaeVVLallXa214LVoyODdOdThqTk1fSmhPTDdqOUlScHhxbzR4dkJmejN3VnR4dUd6N052MjJ3OXpPeEk1QWJKbHRJODNCNC12Y1Yzb0VWMDJiLU1BMDVzQjkzVnd5WTg?oc=5",
+     "sum": "",
+     "via": "The Taiwan Times",
+     "date": "2026-12-28T12:54:50Z"
     },
     {
      "title": "Trump says chip curbs on China could spark third world war",
@@ -518,13 +532,6 @@
      "sum": "",
      "via": "primetimer.com",
      "date": "2026-12-28T07:27:00Z"
-    },
-    {
-     "title": "Taiwan rejects Trump's claim that it is part of China",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DQjJoWjJPUTZobkRoamdHZEdGWHpORnNtOUw5RWQ1R0pacW5vLVBLZTVadzZfLWxKYkh1N0lRT1BjNXpwQkw1SlF2bWpZUGd6TzhLNQ?oc=5",
-     "sum": "",
-     "via": "Taiwan News",
-     "date": "2026-12-28T05:57:00Z"
     },
     {
      "title": "Has Trump’s Taiwan Remark Raised New Questions About America’s One China Policy?",
@@ -588,7 +595,21 @@
      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPU193bGFlLVMtOGMxMVJnazJHX05VbzlqT3NmZmlWUnpLVUR5ZDZLN20zZHF2dWJuVzdaZ2dpd1dqTTlaTldHeDNDdmJjdmhlalNGRi1RX2phS1dfSWZOR2hpSFRvdVdXWWRLX1RwX2pVZzdJMzRrU21zc25nMFlyNFI3UHE0UjFWNTRNYkNNWEI2MEY1aEN0bkgzRXdHT1BXbS1NYWtxUC1DbFZIMml2VF9WSGJMQllqamdUWkI4QVg5WHdLcVg2UllFYjFKeDdmVXBBMXd3UUdORk5HbndDSzZQQUNEeEZQUFhMRWctSmxwbWR5dkF5T25OQ1VPQ3lTTktGRm9hSmFOZnZHb1B4Y1d3cDRDX2tDWnJpeFBR0gGjAkFVX3lxTE1DeU1iTnJhT2ZTWnphTWhxclMtSlNLVFBxYUpuZVp2dWhDaGhZRG5zNU9pRVpmb2d0OVZlaEtFd0U4Qzh3YVN4bkFjWjJpS2JKbDJqcTRBSER3TWUyXzIyUFBuaklrRDlxV2hxT1c0Q0REbDJESjBqR0FXZm9zS0owdVhlZGFEYUhGOXVKS0F5RF9GWFB0V2dDcHNHZ2NYV215aEtSSFBrbTh6QXdxM3N6TlA3SDh6TGxxWUgzMkdESzc5NU5kaWNwMUlaQVJpNE43empBN3FyNUZpWHExMEtUUl9iN3NyMXdXeWtMQ0ktTnVJUHRBdno3TUN0dU9POGpnTTdTN1U4UVo0RThsV3VLUXlaR205U3Y3U2YxeFFJamZQQQ?oc=5",
      "sum": "",
      "via": "News.com.au",
-     "date": "2026-12-28T17:05:37Z"
+     "date": "2026-12-29T02:09:08Z"
+    },
+    {
+     "title": "Russia rules out permanent ceasefire in Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWTVSMUc5M0NTbUE3NmljMVhUdUItNVpUMGloVGVWVEtGNjBxLU45MWY3NmxZX19GdlhFb2k0Y3BIbVV3MVJ1eVpta19wdm5aa2hpb3FWZURObDRkcUg5VGZkSFctNlpHaHlJZlVHeVdOSG9sSjZNWnpsT1dEaEY2a0JSaG0wOVFLdGc?oc=5",
+     "sum": "",
+     "via": "Tamil Guardian",
+     "date": "2026-12-29T00:50:21Z"
+    },
+    {
+     "title": "Is Ukraine Winning the War With Russia? The Frontline Numbers, the Peace Talks and the Answer Nobody Can Prove Yet",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUm9jOXdoVTR4a1MyM29fcWluSWRLWnZsZ2d1aU9vSmgtVElwajd1d0tKcmRRLVdrZHJ2d2xFeS1wanRQZmFlYnBLRXdxbW1OZ0xjZG9BWU1UWG9PZS1VSTFDbFBKWlJnOXVwNkxOOUVrTVQ0ZHVOYUgyS3dwT1hLazk4bUlGeERqWFBmSTFoTi1VQ0VhZlhTMjRjQ3dubXNTRXJCSG5XdlZ3S1hHN2tPeG1Ldm5CR3hFaGl4WjB6a2dteUY1eGNaLWh0TXVrVlFQY3pobw?oc=5",
+     "sum": "",
+     "via": "www.mcgoo.com.au",
+     "date": "2026-12-28T19:47:52Z"
     },
     {
      "title": "Moscow rules out permanent ceasefire 'regardless of the talks,' Lavrov says",
@@ -624,20 +645,6 @@
      "sum": "",
      "via": "Головне в Україні",
      "date": "2026-12-28T05:55:00Z"
-    },
-    {
-     "title": "“Solid peace would be fatal” for Zelenskyy, Lavrov says as Moscow rejects permanent ceasefire",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPN2FxbUlEblY2Q1JpeTg5THFvdk9LVTFZM0pmaUJZY2E3S1MyVG9qS0p5SW8ydC1INEx4MGd5clJ2eC1JZHZjX1FYcFB3Z3FQbEdZVnlEaG1xcEJJUmpXb1gxd0FiVXgxYko1U2dfc1BkR0dra1R2YWhQV190eENEUVo0bTJ3SktLN29zMnVoZ3hEdnl4STMyemhyYkFSdzFhYnh1cDBHdjYzWU9wTURPX3JCb0tzenVtMWpSX0dVb1hTT1NnVEM4QWtxWDlwT3A0UmlxN1ZNcUJyZmFMUTY4VG9KaHBTZ0tDVVE?oc=5",
-     "sum": "",
-     "via": "ANI News",
-     "date": "2026-12-28T05:55:00Z"
-    },
-    {
-     "title": "Lavrov Rejects Lasting Ukraine Ceasefire as Russian Drones Reportedly Kill 7",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTE1YVFtejYyRDRCMmd4M01NUzE5NHNUdHRtRXFWSlZubUpiQm14THhLT3JlaV90LUZ0REVXdjQzTUEyd2ZRMlRvY2p2WnV4Ymx0Y1Z5anBDRVZkRFVYNmF2T2U5V2tjeF9GSmlIcUR3RkVNYnNJNkZ6azFnc0M4Q2FTNGkyVUxHTC1sbGs3NmxIek1aNl9EdVhxR1VDUkpfOGRTMVhXS25wdzJna0hjdTltbU1fYzJvVHdFeE1udGdzWVB4VFE?oc=5",
-     "sum": "",
-     "via": "ClashReport",
-     "date": "2026-12-28T05:33:00Z"
     }
    ]
   },
@@ -647,6 +654,34 @@
    "direct": false,
    "error": null,
    "items": [
+    {
+     "title": "행안부, 2027년 풍수해·지진보험 강화",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xc0d4bUd0NWlFbGY3SFJjUk1wWE12MXlHWC1WQlFwVXhMSU8yVnNTeGZpLUpwMjcxYjFFSWVWbWdvQVBZNjJXMFJuYVNmZDVINE5jVnJwZ1FnMTUyaXBvUnNMNzhEUTRobnZLOWtxWQ?oc=5",
+     "sum": "",
+     "via": "미디어생활",
+     "date": "2026-12-29T01:09:59Z"
+    },
+    {
+     "title": "HD건설기계, \"재난 현장 누빈 ‘착한 굴착기’ 발굴...인도네시아로 캠페인 확대\"",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43LWVLWWtLVjFMSmFJVWZIV180UVR6MVZVMXI3ODVOeFd3X1Mwb2V1aDRKSUZtRzRYR1dQc3BWSkdrYVFyR3hJX2J4aEJhX3RKWjJpb3B1dGo0RUVxSlZhZGk1U3pMdURyNEdr?oc=5",
+     "sum": "",
+     "via": "비즈월드",
+     "date": "2026-12-28T23:19:00Z"
+    },
+    {
+     "title": "행안부, 2027년 풍수해·지진재해보험 주택 보장한도 25% 확대",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE13Mk40RDNvOUdJNTVKZEpMZ214bERYZWJSZTBVYWdNVHMxTlZEWnpHN2lKTHcwVFlTd2V4RXFSamV4Yk1T?oc=5",
+     "sum": "",
+     "via": "오늘뉴스",
+     "date": "2026-12-28T23:19:00Z"
+    },
+    {
+     "title": "2027년부터 '풍수해·지진재해' 등 재난보험 사각지대 줄인다",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43RVhWM2dhNWNKZWVHUVlQWUx4ZnRBa1dxcUFwMU8tQ0FSRUYtM3AtS0ZrV3J6cGdzWlkzN1hwYlVtLVp6Mk14SGJQM2E3TGRES1lTdzZlV0s5ZzdsYmxxdHNXcVYtbGlr?oc=5",
+     "sum": "",
+     "via": "오늘의한국",
+     "date": "2026-12-28T23:13:17Z"
+    },
     {
      "title": "풍수해·지진재해보험, 80㎡ 단독주택 보장 한도 1억 원으로",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nbXFsdUxJeFhWejVvOGd1RXVseUF3SERzLU1xSHMyUElmNVpVd0JuTDBUbmNSYkFQa2FUSUpTVnI4OURIVkR0YUp6eUw0S2dEUzJtcUluRkZoZ3hjUEdxN0Q5N3czNzFoT2VNTFZFZzRQSGJEeEl5bFNEaV8ydw?oc=5",
@@ -676,13 +711,6 @@
      "date": "2026-12-28T08:04:00Z"
     },
     {
-     "title": "행정안전부, 2027년 달라지는 풍수해·지진재해보험, 보장은 더 강화하고 사각지대는 더 줄인다.",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OVEtTZjBqQ0NSNEt0V1VSZ09fbmdYYTlTbGxITkY3Rkx5RG9QOEZ3Vy1CNVExM0F4Wm80TzYtMzJxbTdROGYyN2tNYWY0QXZzM2hjNzAwbF9YUkw0UVVBWjQ3VQ?oc=5",
-     "sum": "",
-     "via": "리더스타임즈",
-     "date": "2026-12-28T07:56:00Z"
-    },
-    {
      "title": "풍수해·지진재해보험, 80㎡ 단독주택 보장 1억원으로…전통시장 가판대 재고도 보상",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEbHNkYWRWZXlyTFNlS2VjY0Q0ZVRzcW9nbEx1Yzk0eC1fOXhGWXJHZzdzS1JuMUZtalJIZkJZVWo1ZTBBS0VKZ0J6NHU1SlVDN3RENXAtaGNydzdJZWdCTEgxXzF0UktLWnZiT1N3?oc=5",
      "sum": "",
@@ -695,27 +723,6 @@
      "sum": "",
      "via": "파이낸셜뉴스",
      "date": "2026-12-28T05:28:08Z"
-    },
-    {
-     "title": "2027년 달라지는 풍수해·지진재해보험, 보장 범위 넓힌다",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yLW15aU9QaGRjNlliYnM4RzRYRzZ5SDR0NGZsek1FSi1KRUdRQ0U2QzlLVE9MejU2encteUhIZWdtOFROQlFhcXdnWUNQNVhmQnY0RmduekpXVjBpUUlEa200UGdGU281Z1ltZHdLZw?oc=5",
-     "sum": "",
-     "via": "이코리아",
-     "date": "2026-12-28T04:52:11Z"
-    },
-    {
-     "title": "풍수해·지진재해보험, 1월부터 주택 정액형 보장 25% 높인다",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpOGU5bU9BcWxnaHlxV3Q3ZDd5bHFoRGRyeXh3VWFGWXdHaFY2b1djQkk0QUFTekZ0eVQxMkx1SGoyYWRIcW51UVNZQUNHSi1aeUJ1TFBJN2dvTmh2eDFYdElMWF9ERlRsN1E?oc=5",
-     "sum": "",
-     "via": "이즈보험",
-     "date": "2026-12-28T04:48:09Z"
-    },
-    {
-     "title": "풍수해·지진재해보험 바뀐다… 주택 보장한도 25% 상향 등",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5ak45STFqT1RTLTg4dUswMkg4Qi1VeGQwWFlnVmlSS05DX1RlSkNOal83bm5jV0I0MElqNFNWeTlUWE5BcjBIMG51RGNBVXU0bzVWZVJMZDFHbnM3dE9DVjREQVpsTkI3ajE4Z09zd1A?oc=5",
-     "sum": "",
-     "via": "안전신문",
-     "date": "2026-12-28T04:23:42Z"
     }
    ]
   },
@@ -768,13 +775,6 @@
      "date": "2026-12-23T18:14:21Z"
     },
     {
-     "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581824",
-     "sum": "PAGER - GREEN ShakeMap - IV DYFI? - IV Time 2026-11-28 22:08:11 UTC 2026-11-28 22:08:11 UTC at epicenter Location 33.851°N 118.477°W Depth 11.89 km (7.39 mi)",
-     "via": "",
-     "date": "2026-12-23T16:03:04Z"
-    },
-    {
      "title": "M 3.7 - 9 km WSW of Hermosa Beach, CA",
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944",
      "sum": "ShakeMap - IV DYFI? - IV Time 2026-12-07 22:58:49 UTC 2026-12-07 22:58:49 UTC at epicenter Location 33.840°N 118.498°W Depth 11.16 km (6.93 mi)",
@@ -794,13 +794,6 @@
      "sum": "PAGER - GREEN ShakeMap - VI DYFI? - V Time 2026-11-30 18:01:30 UTC 2026-11-30 18:01:30 UTC at epicenter Location 39.296°N 119.070°W Depth 6.00 km (3.73 mi)",
      "via": "",
      "date": "2026-12-22T00:28:21Z"
-    },
-    {
-     "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
-     "sum": "PAGER - GREEN ShakeMap - V DYFI? - VI Time 2026-11-28 19:41:21 UTC 2026-11-28 19:41:21 UTC at epicenter Location 33.852°N 118.470°W Depth 12.75 km (7.92 mi)",
-     "via": "",
-     "date": "2026-12-21T23:22:44Z"
     },
     {
      "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",

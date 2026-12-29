@@ -1,32 +1,53 @@
 # 데일리 미 일본판 자료 (デイリー・ミー 朝刊)
-모은 때: 2026-12-29 04:28 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-29 11:37 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 面: 総合(政治・社会) → 経済 → 国際 → テクノロジー・AI → 科学・健康 → スポーツ → 文化・くらし
 
 ## NHK 主要
-- [12-29 04:26] アメリカ キューバの軍事施設など攻撃 米大統領「完全な成功」
-  アメリカのトランプ大統領は28日、SNSへの投稿で、カリブ海の社会主義国、キューバの軍事施設などに攻撃を行ったと明らかにしました。キューバ政府は「攻撃は国際法に違反している」と非難していて、事態が緊迫…
-  https://news.web.nhk/newsweb/na/nd-20261228de98953
-- [12-28 23:46] 外務省“渡航延期含め再検討を”米キューバ攻撃受け注意喚起
-  アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、外務省はキューバ情勢の急激な変化に注意を呼びかける「スポット情報」を発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261228de99130
-- [12-28 23:27] キューバ外相 アメリカとの外交関係の断絶を表明
-  アメリカ軍の攻撃を受けて、キューバのロドリゲス外相は28日、現地で記者会見を開き、アメリカとの外交関係を断絶すると表明しました。
-  https://news.web.nhk/newsweb/na/nd-20261228de99129
-- [12-28 20:32] キューバ攻撃でフェイク拡散 過去動画使った偽情報に注意を
-  アメリカのトランプ大統領がSNSでキューバへの軍事攻撃を行ったことを明らかにしたことに関連して、XなどのSNSでは攻撃や現地の様子だとして過去の映像を使った偽情報が複数投稿されています。安易に拡散しな…
-  https://news.web.nhk/newsweb/na/nd-20261228de99066
-- [12-28 20:10] 関文科相が辞任 改造内閣で2人目 後任は高階恵美子氏
-  関文部科学大臣は、自身の政治資金パーティーをめぐる指摘が相次ぐ中、高市総理大臣に辞表を提出しました。関氏は「通常国会が始まるのを考えると、私の政治資金パーティーのことで影響を与えるのは良くないと思い、…
-  https://news.web.nhk/newsweb/na/nd-20261228de98720
-- [12-28 20:07] 相模原殺傷事件の植松聖死刑囚ら2人 死刑執行 【詳しく】
-  2016年に相模原市の知的障害者施設で入所者19人を殺害した罪などで死刑が確定した植松聖死刑囚ら2人の死刑囚に、28日午前、刑が執行されました。死刑の執行は、2026年8月以来で、高市内閣では2回目で…
-  https://news.web.nhk/newsweb/na/nd-20261228de98730
-- [12-28 19:59] 米がキューバ攻撃 なぜ今？今後は？【専門家解説】
-  カリブ海の社会主義国、キューバをめぐる情勢で、アメリカのトランプ大統領は28日、SNSに投稿し、キューバの軍事施設などに攻撃を行ったと明らかにしました。「攻撃は完全に成功し、多数、存在した攻撃用兵器は…
-  https://news.web.nhk/newsweb/na/nd-20261228de98995
+- [12-29 11:33] 【速報中】JR予讃線 列車と車が衝突の事故 けが人の情報確認中
+  JR四国によりますと、29日午前9時40分ごろ、JR予讃線の踏切で列車と車が衝突する事故がありました。 けが人がいるかどうかについては情報が入っていないということで、JR四国が確認を進めています。 …
+  https://news.web.nhk/newsweb/na/nd-20261229de99179
+- [12-29 11:24] 来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか
+  来年1月から3月までに値上げが予定されている食品は4445品目と、ことしの同じ時期に比べておよそ3倍に上ることが民間の調査会社のまとめでわかりました。調査会社は、「消費税の減税を前に値上げを前倒しする…
+  https://news.web.nhk/newsweb/na/nd-20261229de99183
+- [12-29 10:29] ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領
+  フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によってフィンランドの領空に入った」と説明を受け…
+  https://news.web.nhk/newsweb/na/nd-20261229de99160
+- [12-29 09:59] キューバ滞在の日本人全員の安全を確認 茂木外相
+  茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。
+  https://news.web.nhk/newsweb/na/nd-20261229de99175
+- [12-29 08:27] 米がキューバ攻撃“直接の脅威”主張 キューバは国交断絶表明
+  アメリカのトランプ政権はカリブ海の社会主義国、キューバの軍事施設などを攻撃しました。キューバが攻撃用無人機などを保有していたとして「領土に対する直接的な脅威だった」と主張しています。キューバ側は明白な…
+  https://news.web.nhk/newsweb/na/nd-20261229de99152
+- [12-29 05:15] 佳子さま 32歳の誕生日
+  秋篠宮ご夫妻の次女の佳子さまは29日、32歳の誕生日を迎えられました。
+  https://news.web.nhk/newsweb/na/nd-20261229de99144
+- [12-28 17:28] 配達先を勝手に変更 ネット注文の高額商品盗まれる被害
+  インターネットで注文したiPadなどの高額な商品が自宅に届く前に、何者かに配達先を変更され、盗まれる被害が複数確認されていることが分かりました。日本郵便や宅配会社が注意を呼びかけています。
+  https://news.web.nhk/newsweb/na/nd-20261228de98879
 
 ## NHK 社会
+- [12-29 11:33] 【速報中】JR予讃線 列車と車が衝突の事故 けが人の情報確認中
+  JR四国によりますと、29日午前9時40分ごろ、JR予讃線の踏切で列車と車が衝突する事故がありました。 けが人がいるかどうかについては情報が入っていないということで、JR四国が確認を進めています。 …
+  https://news.web.nhk/newsweb/na/nd-20261229de99179
+- [12-29 06:56] 【動画】Pickup NEWS（12月29日）
+  これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）
+  https://news.web.nhk/newsweb/na/nd-20261228de99111
+- [12-29 05:41] 三重 熊野で住宅全焼 1人死亡 住人の90代姉妹2人と連絡とれず
+  28日夜、三重県熊野市で住宅1棟が全焼する火事があり、焼け跡から1人が遺体で見つかりました。火事のあと、この住宅に住む90代の姉妹2人と連絡が取れなくなっていて、警察が確認を進めています。
+  https://news.web.nhk/newsweb/na/nd-20261229de99145
+- [12-29 05:35] ニセ警察詐欺 被害が高額化 実在警察官かたる手口も
+  ビデオ通話に警察官姿で登場するなどして金をだまし取る「ニセ警察詐欺」は手口がさらに巧妙になっていてだましとられた金額が1億円以上だったケースがことしだけで130件にのぼるなど被害が高額化しています。実…
+  https://news.web.nhk/newsweb/na/nd-20261229de99133
+- [12-29 05:33] 航空機内持ち込みのモバイルバッテリー １月から容量引き下げ
+  全日空や日本航空などは、機内に持ち込めるモバイルバッテリーの容量を1月から引き下げます。ノートパソコンを充電できるものなどは上限を超える場合があるとして、事前に確認するよう呼びかけています。
+  https://news.web.nhk/newsweb/na/nd-20261229de99134
+- [12-29 05:29] 古いOSのスマホ狙う日本語の不正サイト確認“最新に更新を”
+  OS＝基本ソフトが古いバージョンのままのスマートフォンをねらって、閲覧するだけでパスワードなどの情報が盗み取られるおそれのある日本語のサイトが確認されたことが、セキュリティー会社の調査で分かりました。
+  https://news.web.nhk/newsweb/na/nd-20261228de99128
+- [12-29 05:15] 佳子さま 32歳の誕生日
+  秋篠宮ご夫妻の次女の佳子さまは29日、32歳の誕生日を迎えられました。
+  https://news.web.nhk/newsweb/na/nd-20261229de99144
 - [12-28 23:46] 外務省“渡航延期含め再検討を”米キューバ攻撃受け注意喚起
   アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、外務省はキューバ情勢の急激な変化に注意を呼びかける「スポット情報」を発表しました。
   https://news.web.nhk/newsweb/na/nd-20261228de99130
@@ -51,29 +72,17 @@
 - [12-28 17:56] 宮城山中女性2人遺体 会社員を高校生の遺体遺棄などの罪で起訴
   先月、宮城県の山中で女性2人が遺体で見つかった事件で、SNSで知り合った横浜市の女子高校生の遺体を遺棄した疑いで逮捕された34歳の会社員について、検察は28日、起訴しました。
   https://news.web.nhk/newsweb/na/nd-20261228de98999
-- [12-28 17:40] 麻生コンクリート工業を「排除措置」福岡市 不正生コン問題で
-  麻生コンクリート工業が、JIS＝日本産業規格に適合しない不正な生コンクリートを製造・出荷していた問題で、福岡市は、会社に対して1年間、市が発注する工事への資材の納入などを認めない「排除措置」をとりまし…
-  https://news.web.nhk/newsweb/na/nd-20261228de98967
-- [12-28 17:28] 配達先を勝手に変更 ネット注文の高額商品盗まれる被害
-  インターネットで注文したiPadなどの高額な商品が自宅に届く前に、何者かに配達先を変更され、盗まれる被害が複数確認されていることが分かりました。日本郵便や宅配会社が注意を呼びかけています。
-  https://news.web.nhk/newsweb/na/nd-20261228de98879
-- [12-28 15:42] 常陸宮さまが退院
-  脳梗塞のため、2週間前から東京都内の病院に入院していた常陸宮さまが、28日に退院されました。
-  https://news.web.nhk/newsweb/na/nd-20261228de98912
-- [12-28 14:55] イオンネットスーパー 不正アクセスで利用一時停止
-  「イオンリテール」はネットで注文を受けて食料品などを自宅に配送するネットスーパーのサイトが不正アクセスを受け、利用を一時停止していると発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261228de98850
-- [12-28 14:17] 熊本地震5か月 八代市の災害廃棄物受け入れ最終日 車が列
-  7月の熊本地震から5か月の28日、大きな被害が出た熊本県八代市で、被災した住宅から出た災害廃棄物の受け入れが最終日となり、仮置き場となっている場所には朝から多くの車が列をつくりました。
-  https://news.web.nhk/newsweb/na/nd-20261228de98884
-- [12-28 12:56] “数千年～数万年の地形変化が短期間で発生” 能登半島地震3年
-  2024年の能登半島地震で石川県輪島市では海岸が大きく隆起する現象が発生しましたが、専門家のグループが沿岸の川を継続調査した結果、地震の8か月後の豪雨で隆起した川底が削り取られるなど、地震のあとも地形…
-  https://news.web.nhk/newsweb/na/nd-20261227de98438
-- [12-28 06:53] 経済安全保障上 重要な技術の国外提供に事前届け出制を検討
-  経済安全保障上、重要な技術をめぐって、国際的な競争が激化する中、経済産業省は、民間企業などが、重要な技術を国外に提供する際には、国への事前の届け出を求める新たな制度の導入を検討していく方針です。 来年…
-  https://news.web.nhk/newsweb/na/nd-20261227de98664
 
 ## NHK 政治
+- [12-29 09:59] キューバ滞在の日本人全員の安全を確認 茂木外相
+  茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。
+  https://news.web.nhk/newsweb/na/nd-20261229de99175
+- [12-29 05:11] 【政府対応】米キューバ攻撃で現地の日本人保護に万全期す方針
+  アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、日本政府は、情報収集を進めるとともに、現地にいる日本人の安全確保に万全を期す方針です。
+  https://news.web.nhk/newsweb/na/nd-20261229de99142
+- [12-29 05:00] 関前文科相辞任 政府与党“態勢立て直す” 野党“一斉に批判”
+  関前文部科学大臣の辞任を受けて政府・与党は態勢を立て直し、来月召集される通常国会で来年度予算案の年度内成立を目指す方針です。これに対し、野党側は辞任は遅きに失したと一斉に批判を強めていて、高市総理大臣…
+  https://news.web.nhk/newsweb/na/nd-20261229de99143
 - [12-28 22:22] 高市首相 イスラエル首相と電話会談“早期沈静化へ議論を”
   中東情勢をめぐり、高市総理大臣はイスラエルのアイゼンコット首相と電話で会談し、地域の早期の沈静化などに向けて議論していきたいと伝えました。
   https://news.web.nhk/newsweb/na/nd-20261228de99118
@@ -98,14 +107,17 @@
 - [12-28 08:46] 高市首相動静 2026年12月25日～27日
   （高市首相動静2026年12月27日） 終日、公邸で過ごす （高市首相動静2026年12月26日） 終日、公邸で過ごす （高市首相動静2026年12月25日） 08：53 公邸発 08：54 官邸…
   https://news.web.nhk/newsweb/na/nd-20261228de98734
-- [12-28 05:02] 関文科相 政府与党内で辞任不可避の見方も 審議への影響懸念
-  政治資金パーティーをめぐる指摘が相次いでいる関文部科学大臣について、政府・与党内では、来年の通常国会でも、野党側から厳しい追及が続き、来年度予算案の審議への影響が懸念されるとして辞任は避けられないとい…
-  https://news.web.nhk/newsweb/na/nd-20261227de98681
-- [12-28 01:01] 宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ
-  27日に投票が行われた宮崎県知事選挙は、元知事の東国原英夫氏が、5期目を目指した現職らを抑え、2回目の当選を果たしました。東国原氏は、16年ぶりに知事に復帰することになります。
-  https://news.web.nhk/newsweb/na/nd-20261227de98479
 
 ## NHK 経済
+- [12-29 11:24] 来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか
+  来年1月から3月までに値上げが予定されている食品は4445品目と、ことしの同じ時期に比べておよそ3倍に上ることが民間の調査会社のまとめでわかりました。調査会社は、「消費税の減税を前に値上げを前倒しする…
+  https://news.web.nhk/newsweb/na/nd-20261229de99183
+- [12-29 10:03] 円相場 1ドル＝162円台半ばで推移 地政学リスクへの懸念も
+  東京外国為替市場では、アメリカがキューバの軍事施設などを攻撃したことを受けて、いわゆる有事のドル買いが進んでいて、29日も円相場は1ドル＝162円台半ばで推移しています。金融市場への影響は限定的ではな…
+  https://news.web.nhk/newsweb/na/nd-20261229de99174
+- [12-29 05:13] 米キューバ攻撃 経済への影響“限定的”見方も金融市場は注視
+  アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。 ただ、外国為替市場ではいわゆ…
+  https://news.web.nhk/newsweb/na/nd-20261228de99121
 - [12-28 21:42] 不正アクセス 情報漏えい 公表した企業や団体一覧
   企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。情報の漏えいを公表した企業や団体を一覧にまとめました。（2026年12月28日時点）
   https://news.web.nhk/newsweb/na/nd-20261203de85590
@@ -139,11 +151,26 @@
 - [12-28 06:53] 経済安全保障上 重要な技術の国外提供に事前届け出制を検討
   経済安全保障上、重要な技術をめぐって、国際的な競争が激化する中、経済産業省は、民間企業などが、重要な技術を国外に提供する際には、国への事前の届け出を求める新たな制度の導入を検討していく方針です。 来年…
   https://news.web.nhk/newsweb/na/nd-20261227de98664
-- [12-28 05:16] 再生プラスチック製造拠点の事業者に5年で1000億円支援 環境省
-  再生プラスチックをめぐって、国内の自動車メーカーなどからの需要が高まっていることを受けて、環境省は、再生プラスチックの大規模な製造拠点を設置する事業者に対し、来年度から5年間で1000億円余りの支援を…
-  https://news.web.nhk/newsweb/na/nd-20261227de98660
 
 ## NHK 国際
+- [12-29 10:29] ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領
+  フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によってフィンランドの領空に入った」と説明を受け…
+  https://news.web.nhk/newsweb/na/nd-20261229de99160
+- [12-29 09:59] キューバ滞在の日本人全員の安全を確認 茂木外相
+  茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。
+  https://news.web.nhk/newsweb/na/nd-20261229de99175
+- [12-29 08:27] 米がキューバ攻撃“直接の脅威”主張 キューバは国交断絶表明
+  アメリカのトランプ政権はカリブ海の社会主義国、キューバの軍事施設などを攻撃しました。キューバが攻撃用無人機などを保有していたとして「領土に対する直接的な脅威だった」と主張しています。キューバ側は明白な…
+  https://news.web.nhk/newsweb/na/nd-20261229de99152
+- [12-29 05:28] ロシア大統領がスロバキア首相と会談 欧州の結束にくさびか
+  EU＝ヨーロッパ連合が1月からロシア産の天然ガスの輸入を段階的に禁止するのを前に、ロシアのプーチン大統領は、輸入禁止に懸念を示すスロバキアのフィツォ首相と会談しました。 ウクライナ情勢をめぐるヨーロ…
+  https://news.web.nhk/newsweb/na/nd-20261229de99154
+- [12-29 05:13] 米キューバ攻撃 経済への影響“限定的”見方も金融市場は注視
+  アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。 ただ、外国為替市場ではいわゆ…
+  https://news.web.nhk/newsweb/na/nd-20261228de99121
+- [12-29 05:11] 【政府対応】米キューバ攻撃で現地の日本人保護に万全期す方針
+  アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、日本政府は、情報収集を進めるとともに、現地にいる日本人の安全確保に万全を期す方針です。
+  https://news.web.nhk/newsweb/na/nd-20261229de99142
 - [12-29 04:26] アメリカ キューバの軍事施設など攻撃 米大統領「完全な成功」
   アメリカのトランプ大統領は28日、SNSへの投稿で、カリブ海の社会主義国、キューバの軍事施設などに攻撃を行ったと明らかにしました。キューバ政府は「攻撃は国際法に違反している」と非難していて、事態が緊迫…
   https://news.web.nhk/newsweb/na/nd-20261228de98953
@@ -171,24 +198,6 @@
 - [12-28 19:47] 日韓首脳会談は来月8日に福井県あわら温泉で開催へ
   高市総理大臣と韓国のイ・ジェミョン（李在明）大統領との日韓首脳会談は、年明けの1月8日に福井県のあわら温泉で行われる見通しとなりました。
   https://news.web.nhk/newsweb/na/nd-20261228de99077
-- [12-28 19:45] メガスピードをサーバー違法移転関与で起訴 シンガポール当局
-  アメリカの半導体大手エヌビディアの先端半導体が中国にう回輸出されていた疑いが指摘されるなか、シンガポールの捜査当局は、関連が取り沙汰されている企業「メガスピード」を犯罪収益の移転に関与した罪などで28…
-  https://news.web.nhk/newsweb/na/nd-20261228de99082
-- [12-28 19:23] 中国「AI法」が審議入り 世界のルール作り主導もねらいか
-  AI＝人工知能の開発が急速に進むとともに安全性をめぐる議論も活発になる中で、中国では、AIの開発促進と安全管理を総合的に進めるための法案が立法機関に初めて提出され、審議入りしました。
-  https://news.web.nhk/newsweb/na/nd-20261228de99086
-- [12-28 18:25] “キューバに約50人の日本人 被害報告なし”外務省
-  外務省によりますと、キューバにはおよそ50人の日本人が滞在していますが、これまでのところ被害の報告などはないということです。 外務省は現地の大使館を通じて日本人の安否確認を進めています。
-  https://news.web.nhk/newsweb/na/nd-20261228de98992
-- [12-28 18:10] アメリカがキューバ攻撃“有事のドル買い”で円安ドル高進む
-  28日の東京外国為替市場、アメリカのトランプ大統領がキューバの軍事施設などに攻撃を行ったと明らかにしたことを受け、地政学リスクが高まるという見方からいわゆる“有事のドル買い”が強まりました。
-  https://news.web.nhk/newsweb/na/nd-20261228de98980
-- [12-28 15:50] 米半導体輸出規制強化法案 トランプ大統領の署名なしで成立へ
-  アメリカのトランプ大統領は、27日、中国などへの先端半導体の輸出規制を強化する法案について中国との関係に深刻な損害を与えるなどとして、署名しない考えを明らかにしました。 貿易摩擦をめぐる「休戦」の延…
-  https://news.web.nhk/newsweb/na/nd-20261228de98735
-- [12-28 15:33] 米 キューバへ軍事的圧力強める カリブ海諸国は懸念の声明発表
-  アメリカがカリブ海の社会主義国キューバに対する軍事的な圧力を強めるなか、カリブ海の周辺国の首脳は、アメリカ軍による軍事行動の可能性に懸念を表明するとともに仲介の用意があるとする声明を発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261228de98729
 
 ## NHK 科学・医療
 - [12-28 17:39] ミンカブに不正アクセス 法人向けサービスで個人情報が漏えい
@@ -208,17 +217,11 @@
 - [12-28 17:35] バスケ全国高校選手権女子決勝 激戦制し東海大福岡が初優勝
   バスケットボールの全国高校選手権は女子の決勝が行われ、東海大福岡高校が愛知県の桜花学園に52対51で競り勝って、初優勝を果たしました。
   https://news.web.nhk/newsweb/na/nd-20261228de98938
-- [12-28 01:15] タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導
-  フィギュアスケートで数々の実績を残した浅田真央さんや荒川静香さんを指導するなど名コーチとして知られるロシア人のタチアナ・タラソワさんが死去しました。79歳でした。
-  https://news.web.nhk/newsweb/na/nd-20261227de98696
-- [12-28 00:16] フィギュア 世界選手権代表に中井亜美 島田麻央 住吉りをん
-  来年3月にフィンランドで開かれるフィギュアスケートの世界選手権の日本代表に、全日本選手権を制した女子シングルの中井亜美選手や、グランプリファイナルで優勝した島田麻央選手などが選ばれました。
-  https://news.web.nhk/newsweb/na/nd-20261227de98701
-- [12-27 22:43] フィギュア全日本 男子シングルは21歳の三浦佳生が初優勝
-  フィギュアスケートの全日本選手権は大会最終日の27日、男子シングル後半のフリーが行われ、グランプリファイナルに出場した21歳の三浦佳生選手が完成度の高いジャンプを見せて初優勝を果たしました。
-  https://news.web.nhk/newsweb/na/nd-20261227de98671
 
 ## NHK 文化・エンタメ
+- [12-29 11:24] 来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか
+  来年1月から3月までに値上げが予定されている食品は4445品目と、ことしの同じ時期に比べておよそ3倍に上ることが民間の調査会社のまとめでわかりました。調査会社は、「消費税の減税を前に値上げを前倒しする…
+  https://news.web.nhk/newsweb/na/nd-20261229de99183
 - [12-28 21:42] 不正アクセス 情報漏えい 公表した企業や団体一覧
   企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。情報の漏えいを公表した企業や団体を一覧にまとめました。（2026年12月28日時点）
   https://news.web.nhk/newsweb/na/nd-20261203de85590
@@ -234,51 +237,48 @@
 - [12-27 18:26] 【各地の表情】2026年も残りわずか 新年の準備 年末恒例の催し
   2026年も残すところあと数日となりました。新しい年を迎える準備に、年末恒例のイベントに…。 年の瀬を迎えた各地の様子をまとめました。
   https://news.web.nhk/newsweb/na/nd-20261227de98537
-- [12-27 06:53] 来年 2027年のえと「ひつじ」の絵馬作り最盛期 長野 松本
-  長野県松本市では、来年、2027年のえとの「ひつじ」を絵筆で描く手作りの絵馬の制作が最盛期を迎えています。
-  https://news.web.nhk/newsweb/na/nd-20261227de98365
 
 ## 朝日新聞 ヘッドライン
-- [12-29 03:40] 米がキューバ攻撃 トランプ氏、国際法違反指摘に「聞いたことない」
-  http://www.asahi.com/articles/ASVDX62BZVDXUHBI02BM.html?ref=rss
-- [12-29 00:34] 米国、キューバを攻撃 体制の転換視野「軍事施設と造船所を破壊」
-  http://www.asahi.com/articles/ASVDX2FN6VDXUHBI00HM.html?ref=rss
-- [12-29 00:00] 佳子さま32歳に 災害の被災者らに心寄せ、支援する人たちへ敬意
-  http://www.asahi.com/articles/ASVDT1FRNVDTUTIL021M.html?ref=rss
-- [12-28 23:40] キューバは米国と外交断絶を宣言 大統領「革命軍は完全な戦闘態勢」
-  http://www.asahi.com/articles/ASVDX3K01VDXBQBQ1VBM.html?ref=rss
-- [12-28 23:30] 音楽雑誌「CDジャーナル」が休刊へ 来年3月発売の春号で
-  http://www.asahi.com/articles/ASVDX4PSRVDXUCVL02SM.html?ref=rss
-- [12-28 23:00] 松本・原口両県議の辞職勧告決議案提出 百条委証言めぐり吉松県議ら
-  http://www.asahi.com/articles/ASVDX3W3NVDXTIPE009M.html?ref=rss
-- [12-28 22:34] 「聞き慣れない鈍い音が5、6発」 現地の日本人が語るキューバ攻撃
-  http://www.asahi.com/articles/ASVDX3CMVVDXEHIT008M.html?ref=rss
-- [12-28 22:11] 吉田雪乃、全日本Vでも「まだまだ弱い」と言う理由 試行錯誤し成長
-  http://www.asahi.com/articles/ASVDX433HVDXUTQP00FM.html?ref=rss
-- [12-28 21:59] 「ボウリング球のように」車が歩行者次々はねる 中国杭州、多数負傷
-  http://www.asahi.com/articles/ASVDX3K02VDXUHBI010M.html?ref=rss
-- [12-28 21:54] 「美帆は戻ってこない」「遅かった」 植松聖死刑囚の死刑執行に遺族
-  http://www.asahi.com/articles/ASVDX0HRJVDXUTIL004M.html?ref=rss
-- [12-28 21:15] 再選挙となった福岡市長選、県選管に審査申し立て 日程は後ろ倒しに
-  http://www.asahi.com/articles/ASVDX3GD3VDXTIPE01FM.html?ref=rss
-- [12-28 21:10] 【写真まとめ】中井亜美、三浦佳生、りかしんらエキシビション競演
-  http://www.asahi.com/articles/ASVDX3R5SVDXPQIP01NM.html?ref=rss
-- [12-28 21:08] 【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧
-  http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss
-- [12-28 21:00] JAMSTECの研究船に不正アクセス 未公開含むデータ漏洩を確認
-  http://www.asahi.com/articles/ASVDX3ST7VDXUTFL016M.html?ref=rss
-- [12-28 20:55] 古い友が、そばにいた 「困った時は助け合い」温かな全日本の復活劇
-  http://www.asahi.com/articles/ASVDX3Q0ZVDXUTQP00NM.html?ref=rss
-- [12-28 20:55] 東国原氏に当選証書「身が引き締まる思い」 2度目の宮崎県政へ感慨
-  http://www.asahi.com/articles/ASVDX358QVDXTNAB00FM.html?ref=rss
-- [12-28 20:36] フィギュア、りかしんが驚く「チャンスと試練」 条件付きの世界切符
-  http://www.asahi.com/articles/ASVDX3HL8VDXPTQP00LM.html?ref=rss
-- [12-28 19:45] 秋田大病院で医療事故 心電図のアラームを確認せずに患者が死亡
-  http://www.asahi.com/articles/ASVDX310JVDXUNHB00BM.html?ref=rss
-- [12-28 19:40] 「遅きに失した」「粘らせて、ひどい」関氏の年の瀬更迭に指摘相次ぐ
-  http://www.asahi.com/articles/ASVDX3DZ4VDXUTFK00XM.html?ref=rss
-- [12-28 19:18] 高市首相、強気から辞任劇再び 簗氏に関氏に「政治とカネ」軽視の末
-  http://www.asahi.com/articles/ASVDX3C2JVDXUTFK00GM.html?ref=rss
+- [12-29 11:30] キューバ攻撃、今後のシナリオは トランプ氏の理想と避けたいケース
+  http://www.asahi.com/articles/ASVDY00K1VDYUHBI009M.html?ref=rss
+- [12-29 11:00] ジンギスカン、なぜ高くなった？ 世界で羊肉争奪戦…老舗が守る価値
+  http://www.asahi.com/articles/ASVDQ24DMVDQIIPE003M.html?ref=rss
+- [12-29 11:00] 兄を介護した妹と、危篤でも顔見せなかった弟 遺産の分け前は平等?
+  http://www.asahi.com/articles/ASVDR0SG6VDRULLI006M.html?ref=rss
+- [12-29 11:00] 北朝鮮核問題、日中が協力模索 村山訪中、中国は日朝正常化に期待
+  http://www.asahi.com/articles/ASVDP31SRVDPUTFK014M.html?ref=rss
+- [12-29 11:00] 中国軍が大規模海上演習 元豪少将「第1列島線への展開、流血伴う」
+  http://www.asahi.com/articles/ASVDS1JD3VDSUHBI00WM.html?ref=rss
+- [12-29 10:30] 新潟3歳児死亡、保育施設運営会社が検証委員会設置へ 保護者に通知
+  http://www.asahi.com/articles/ASVDY0CKKVDYUTIL001M.html?ref=rss
+- [12-29 10:15] 【まとめてわかる】アメリカはなぜキューバを攻撃した？ 真の狙いは
+  http://www.asahi.com/articles/ASVDY00KSVDYUHBI02GM.html?ref=rss
+- [12-29 10:00] 「私的訓練」企画か、元自衛官の人物像 階級社会とは異なる関係性
+  http://www.asahi.com/articles/ASVDX0G4WVDXUTIL00MM.html?ref=rss
+- [12-29 10:00] 食品の値上げ1～3月は前年の3倍 消費減税前の「駆け込み」強まる
+  http://www.asahi.com/articles/ASVDX3G3NVDXULFA003M.html?ref=rss
+- [12-29 10:00] 年明けに値上げの波「減税効果なくなる」消費者もスーパーも募る不安
+  http://www.asahi.com/articles/ASVDX3H7QVDXULFA003M.html?ref=rss
+- [12-29 08:20] 「希望の星」が性加害 治療始めた専門家、3500人と向き合い本に
+  http://www.asahi.com/articles/ASVDX349MVDXUTNB01RM.html?ref=rss
+- [12-29 08:00] 犬型ロボットは「ペット」じゃない 川崎重工がめざす意外な役割
+  http://www.asahi.com/articles/ASVDV4GNGVDVULFA02PM.html?ref=rss
+- [12-29 08:00] 北海道のごみ焼却施設の爆発火災 被害額100億円、過去最大規模か
+  http://www.asahi.com/articles/ASVDX25ZRVDXUTIL00HM.html?ref=rss
+- [12-29 07:45] プーチン氏、フィンランドへのミサイル侵入認める 技術的原因と釈明
+  http://www.asahi.com/articles/ASVDX7FTRVDXUHBI001M.html?ref=rss
+- [12-29 07:00] 「公契約条例」制定、100自治体超える 公共工事・委託報酬に下限
+  http://www.asahi.com/articles/ASVDQ0VCJVDQULFA029M.html?ref=rss
+- [12-29 07:00] 自治体リードで適正報酬 広がる公契約条例 金額はどう決まる？
+  http://www.asahi.com/articles/ASVDV2SLKVDVULFA005M.html?ref=rss
+- [12-29 07:00] 防水扉故障、国交省の複数部署が把握も3年半放置 三重の駐車場水没
+  http://www.asahi.com/articles/ASVDX2S6TVDXONFB001M.html?ref=rss
+- [12-29 07:00] 千葉市の民家に子ども含む4人の遺体、住人か 服着たまま浴室で発見
+  http://www.asahi.com/articles/ASVDX737BVDXUDCB001M.html?ref=rss
+- [12-29 07:00] 窓も屋根も吹き飛び… ロシア関与疑惑、セルビアの爆発現場を訪ねた
+  http://www.asahi.com/articles/ASVDV35NMVDVUHBI00LM.html?ref=rss
+- [12-29 07:00] コミックマーケット、支える印刷所の原動力 「すべて同人誌への愛」
+  http://www.asahi.com/articles/ASVDR2QFRVDROXIE021M.html?ref=rss
 
 ## ITmedia NEWS
 - [12-28 19:04] 「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く
@@ -322,97 +322,97 @@
   https://www.itmedia.co.jp/news/article/2612/28/2000004412/
 
 ## 東証・円相場 (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-29 02:40] [Yahoo!ファイナンス] クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）
-- [12-29 01:51] [Yahoo!ファイナンス] (株)山口フィナンシャルグループ【8418】：株価・株式情報（夜間PTS含む）
-- [12-29 01:33] [Yahoo!ファイナンス] (NEXT FUNDS)日経平均高配当株50指数連動型ETF【1489】：株価・株式情報（夜間PTS含む）
-- [12-29 01:31] [Yahoo!ファイナンス] (株)松屋フーズホールディングス【9887】：株価・株式情報（夜間PTS含む）
-- [12-29 01:09] [Yahoo!ファイナンス] (株)ユビキタスＡＩ【3858】：株価・株式情報（夜間PTS含む）
-- [12-29 00:52] [Yahoo!ファイナンス] iシェアーズ ゴールド ETF【314A】：株価・株式情報（夜間PTS含む）
-- [12-29 00:50] [Yahoo!ファイナンス] 純金上場信託(現物国内保管型)【1540】：株価・株式情報（夜間PTS含む）
-- [12-29 00:08] [Yahoo!ファイナンス] (NEXT FUNDS) 日経ダブルインバース上場投信【1357】：株価・株式情報（夜間PTS含む）
-- [12-28 23:56] [TradingView] 日経平均先物、持ち直し 大証終値比160円高
-- [12-28 23:19] [Yahoo!ファイナンス] (NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）
-- [12-28 21:42] [Yahoo!ファイナンス] 純プラチナ上場信託(現物国内保管型)【1541】：株価・株式情報（夜間PTS含む）
-- [12-28 20:53] [Yahoo!ファイナンス] 日経平均ブル2倍上場投信【1579】：株価・株式情報（夜間PTS含む）
+- [12-29 08:55] [Yahoo!ファイナンス] iシェアーズ・コア TOPIX ETF【1475】：株価・株式情報（夜間PTS含む）
+- [12-29 08:42] [Yahoo!ファイナンス] (NEXT FUNDS)日経225連動型上場投信【1321】：株価・株式情報（夜間PTS含む）
+- [12-29 08:32] [Yahoo!ファイナンス] クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）
+- [12-29 08:22] [Yahoo!ファイナンス] (NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）
+- [12-29 08:22] [Yahoo!ファイナンス] (株)電通グループ【4324】：株価・株式情報（夜間PTS含む）
+- [12-29 08:10] [ライブドアニュース] ２８日の米国主要株価指数終値
+- [12-29 07:56] [Yahoo!ファイナンス] NYダウの指数情報・推移
+- [12-29 07:54] [Yahoo!ファイナンス] スズキ(株)【7269】：株価・株式情報（夜間PTS含む）
+- [12-29 07:53] [山陽新聞] 東証反発、終値６万０６１５円 米中貿易摩擦緩和への期待で
+- [12-29 07:41] [Yahoo!ファイナンス] 純金上場信託(現物国内保管型)【1540】：株価・株式情報（夜間PTS含む）
+- [12-29 07:38] [Yahoo!ファイナンス] シカゴ日経平均先物 大取終値比 705円高 （12月28日）(株探ニュース)
+- [12-29 07:37] [株探] シカゴ日経平均先物 大取終値比 705円高 （12月28日）
 
 ## AI・テクノロジー (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-29 03:25] [BigGo ファイナンス] 米国で高まるデータセンター反発、AI投資計画を脅かすもハイパースケーラーが最大の恩恵を受ける見通し
-- [12-29 03:25] [BigGo ファイナンス] 研究で判明：AIチャットボットは患者の反論に屈し、安全な医療助言を撤回
-- [12-29 03:16] [BigGo ファイナンス] フィラデルフィア半導体指数、バリュエーション半減後に強気転換か？WTSが2027年のDRAM大幅不足を指摘、半導体株の再評価待つ
-- [12-29 03:05] [BigGo ファイナンス] グリーンランド・マインズ、中国以外のレアアース供給確保を半導体メーカーに要請―GRML株は下落
-- [12-29 03:05] [BigGo ファイナンス] AIサーバーが押し上げ、台湾の対米輸出2,933億ドルが中国を逆転 34年ぶり米国第3位の輸入元に返り咲き
-- [12-29 02:17] [Reuters] 米11月モノの貿易赤字、過去最高 ＡＩ関連輸入拡大
-- [12-29 02:16] [ニューズウィーク日本版] 米11月モノの貿易赤字、過去最高 ＡＩ関連輸入拡大
-- [12-29 02:00] [日本経済新聞] AIが壊す学歴社会 「スキルファースト」への脱皮、世界に続け
-- [12-29 01:25] [BigGo ファイナンス] 中国、AI包括法案を初審議 全6章81条、階層管理と安全リスク対策を柱に
-- [12-29 01:25] [BigGo ファイナンス] アマゾンのAI健康アシスタント、平易な英語のプロンプトでデータ処理の詳細が漏えい＝研究者
+- [12-29 11:29] [Bloomberg] 米国防総省、中国メモリー半導体大手CXMTをブラックリストから除外－米中対立のさなか
+- [12-29 11:22] [SmartNews] AI半導体の輸出規制強化で日本や台湾情勢に影響は?トランプ氏は署名拒否 | スマートニュース
+- [12-29 11:19] [産経ニュース] 東証、一時600円超高 米半導体株高を受け、東京市場でもAI半導体関連銘柄に買い戻し
+- [12-29 11:15] [合同会社ロケットボーイズ] Mistral AI「Vibe」のクラウド環境に不正アクセス ソースコードやセッション履歴が漏洩した恐れ｜情報漏洩ニュース
+- [12-29 11:00] [ほぼ日] ６ AIが得意なこと、そうでないこと。 | 清水の舞台で、AIの話を。 | 森清顕✕松原仁
+- [12-29 11:00] [Business Insider Japan] AIを使わずに作業すると人事評価でマイナス。日本企業の「作業禁止令」に海外も注目
+- [12-29 11:00] [Yahoo!ニュース] エヌビディア半導体迂回輸出疑惑、メガスピードを起訴 シンガポール（朝日新聞）
+- [12-29 10:55] [BigGo ファイナンス] 韓国のFinger、職位7段階を4段階に縮小…AI転換に合わせ報酬は職務・成果で
+- [12-29 10:52] [日本経済新聞] ローツェ株が続伸、半導体株高が追い風 インド子会社設立を発表
+- [12-29 10:45] [レスポンス（Response.jp）] ルネサスとアトム、ヒューマノイドロボット向け半導体の開発で基本合意…実機搭載や量産も視野に
 
 ## 大リーグ日本選手・大相撲・サッカー (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-29 03:57] [沖縄タイムス社] ［B．LEAGUE］ジョーンズが退団 キングス緊急補強のPF
-- [12-29 03:22] [日刊スポーツ] プロ野球
-- [12-29 02:00] [日本経済新聞] プロ野球:日米スポーツの差は「アイデンティティー消費」にあり（鈴木友也）
-- [12-28 23:35] [横浜市] 横浜ビー・コルセアーズ スペシャルトークライブ&「SPORTS DEPO B.LEAGUE ALL-STAR ASIA CROSS TOURNAMENT 2027」ライブビューイング
-- [12-28 23:03] [TVer] 元日本代表2人が子どもたちにエール！全日本U-12サッカー選手権大会
-- [12-28 22:45] [Yahoo!ニュース] サッカー日本代表・久保建英選手と電撃結婚した福原遥、最新ショットに夫が反応 (ABEMA TIMES)
-- [12-28 22:44] [サッカーダイジェストWeb] 「ベルギーにいた頃から気に入っていた」公式戦13試合で８ゴールの日本代表エースを、元リールFWがベタ褒め！「良い補強になると確信していた」
-- [12-28 22:00] [Yahoo!ニュース] サッカー日本代表・久保建英選手と電撃結婚した福原遥、最新ショットに夫が反応（ABEMA TIMES）
-- [12-28 22:00] [ABEMA TIMES] サッカー日本代表・久保建英選手と電撃結婚した福原遥、最新ショットに夫が反応
-- [12-28 21:24] [バドミントン スピリット] 【全日本総合2026】波乱続出！古賀穂、小川翔悟が日本代表を撃破！＜準々決勝ダイジェスト／男子シングルス＞
-- [12-28 21:20] [バドミントン スピリット] 【全日本総合2026】山下＆岡村、熊谷＆西ら日本代表がベスト4入り！相澤＆佐野は学生ペアを下して準決勝へ！＜準々決勝ダイジェスト／男子ダブルス＞
-- [12-28 21:00] [サンスポ] 安平光佑「結果出せるように」 男子日本代表が合宿公開／ハンドボール
+- [12-29 11:20] [Yahoo!ニュース] “ネクスト大谷”が2人…新庄ハムに眠る逸材トップ5 1年目で2軍本塁打王の大砲も（Full-Count）
+- [12-29 11:20] [日刊スポーツ] 大谷翔平は「ジョーダンとマイケル・ジャクソンを合わせて１人にしたような存在」とアトリー氏
+- [12-29 11:20] [スポーツブル] 大谷翔平は「ジョーダンとマイケル・ジャクソンを合わせて１人にしたような存在」とアトリー氏
+- [12-29 11:20] [ｄメニューニュース] 大谷翔平は「ジョーダンとマイケル・ジャクソンを合わせて１人にしたような存在」とアトリー氏
+- [12-29 11:17] [日刊スポーツ] ドジャースOBのアトリー氏が大谷翔平を語る「彼のような選手が再び出てくることは永久にない」
+- [12-29 11:15] [フットボールチャンネル] イングランドサッカー協会が過去12か月間のFIFAランキングを公表、日本代表はアジア唯一のTOP20入り ウルグアイやデンマークを上回る
+- [12-29 11:15] [TRILL] 菊池雄星がバラエティー初出演！大谷翔平との関係も明かす 『県民スター栄誉賞2026』47都道府県の地元スターNo.1を発表
+- [12-29 11:07] [Infoseek] 大谷翔平は投打と育児の“三刀流”…2児の父でますます心配される体への負担【2026年スポーツ界 書かなかった話】
+- [12-29 11:06] [B.LEAGUE（Bリーグ）] B.LEAGUE初！2027年1月10日（日）フィリピン/マニラにて本格フィットネスレース『B.LEAGUE FITNESS CHALLENGE』開催決定！ ～バスケットボール同様4クォーター制の新感覚タイムアタックイベント
+- [12-29 11:01] [日刊スポーツ] ドジャースOBのアトリー氏が大谷翔平を語る「彼のような選手が再び出てくることは永久にない」
+- [12-29 11:00] [Yahoo!ニュース] 陸自リンチ死事件〉「バチバチ殴り合うけど、大丈夫？」私的訓練に傾倒した大谷容疑者は自衛隊を辞める構想も…「公務員としての自衛官というより、軍人でした」（集英社オンライン
+- [12-29 11:00] [Yahoo!ニュース] 【大谷】医進・特進コースの参加も可能に 中3対象の「NZ短期留学」スタート…中学受験特集（読売新聞オンライン）
 
 ## 気象 (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-29 04:10] [Yahoo!ニュース] 『ゴジラ-0.0』の時代の予報業務（6）情報が住民に伝わらなかったことで大きな被害が発生した枕崎台風（饒村曜） - エキスパート
-- [12-29 01:46] [札幌市] 大雪に伴う情報
-- [12-29 01:46] [山陽新聞] 来年１～３月、気温高く 気象庁、地球温暖化影響
-- [12-29 01:42] [山陽新聞] 大雪で新千歳空港足止め 到着便４時間受け入れ停止
-- [12-29 01:33] [Yahoo!ニュース] 年明け1週間程度 日本海側を中心に大雪 帰省先からUターンに影響のおそれ（TBS NEWS DIG Powered by JNN）
-- [12-29 01:32] [TBS NEWS DIG] 年明け1週間程度 日本海側を中心に大雪 帰省先からUターンに影響のおそれ
-- [12-28 23:50] [Yahoo!ニュース] 【大雪情報】“新春・正月寒波”流入+強い冬型の気圧配置が三が日の日本を直撃か… 1月1日（金）〜少なくとも4日（月）頃にかけて北日本〜西日本で荒れた天気の見込み 「警報級の大雪」の恐れも 気象庁情報/雨・雪・風や寒気のシミュレーション（ＡＴＶ青森テレビ）
-- [12-28 23:50] [Yahoo!ニュース] 【大雪情報】“新春・正月寒波”流入+強い冬型の気圧配置が三が日の日本を直撃か… 1月1日（金）〜少なくとも4日（月）頃にかけて北日本〜西日本で荒れた天気の見込み 「警報級の大雪」の恐れも 気象庁情報/雨・雪・風や寒気のシミュレーション (ＡＴＶ青森テレビ)
+- [12-29 11:28] [ｄメニューニュース] 31日は広く雨 1月1日から日本海側を中心に大雪 Uターンに影響 2週間天気予報（tenki.jp）
+- [12-29 11:05] [岐阜新聞デジタル] 岐阜県、２９日夜遅くにかけて山地で大雪の恐れ
+- [12-29 11:05] [47NEWS] 岐阜県、２９日夜遅くにかけて山地で大雪の恐れ
+- [12-29 10:50] [Yahoo!ニュース] 【警報級大雪のおそれ】1月1日〜3日頃にかけて強い冬型…北〜西日本で大荒れの可能性 帰省・Uターンに影響か
+- [12-29 10:49] [TBS NEWS DIG] 【北〜西日本で警報級大雪のおそれ】1月1日〜3日頃にかけて強い冬型…帰省・Uターンに影響か
+- [12-29 10:00] [カナロコ] 交通死亡事故多発で警報 神奈川県
+- [12-29 09:54] [NHKニュース] 気象庁 予測向上へスーパーコンピューター更新 予算案過去最高
+- [12-29 09:00] [読売新聞] 岐阜県内の山地中心、１月２日頃に警報級大雪の恐れ ：地域ニュース
 
 ## AP World (English, via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-29 03:50] [AP News] US strikes Cuba in a major escalation leading to a diplomatic rupture
-- [12-29 03:31] [AP News] NFL Scores, News & Stats | Latest Super Bowl News
-- [12-29 03:28] [AP News] The moon and sun team up for another banner year of space spectaculars in 2027
-- [12-29 03:25] [AP News] Photos show Havana after US strikes on a naval shipyard and reactions in Miami and beyond
-- [12-29 03:23] [AP News] Shooting at northern California Sikh temple leaves 6 hospitalized
-- [12-29 03:22] [AP News] Flight disruptions ripple across the Americas after US attack on Cuba
-- [12-29 03:18] [AP News] Here’s your 2027 guide to the top celestial moments
-- [12-29 03:04] [AP News] US stocks fall following US strikes on Cuba, pullback in big tech stocks
-- [12-29 03:01] [AP News] Hundreds celebrate US strikes on Cuba in Miami’s Little Havana neighborhood
-- [12-29 02:57] [AP News] World News: Top & Breaking World News Today
-- [12-29 02:57] [AP News] Weather, Hurricanes and Storms | Latest News & Updates
-- [12-29 02:35] [AP News] A history of US-Cuba tensions from revolution to Trump’s energy blockade
+- [12-29 10:34] [AP News] Several dead as powerful storm hits East Coast with rain and snow
+- [12-29 10:28] [AP News] Latest news
+- [12-29 10:03] [AP News] Wolves return to the outskirts of Rome after decades of absence
+- [12-29 09:38] [AP News] Cullen's late power-play goal gives USA 4-3 win over Slovakia at world junior hockey championship
+- [12-29 09:35] [AP News] STEVE REED
+- [12-29 09:27] [AP News] College football | Latest News & Updates
+- [12-29 09:14] [AP News] Associated Press News: Breaking News | Latest News Today
+- [12-29 09:07] [AP News] Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident
+- [12-29 09:03] [AP News] An airstrike on a Yemeni market leaves 12 people dead, and other Mideast news
+- [12-29 08:52] [AP News] Flight disruptions ripple across the Americas after US attack on Cuba
+- [12-29 08:52] [AP News] Another upset rocks darts worlds as No. 2 seed Gian van Veen loses in third round
+- [12-29 08:32] [AP News] Trump signs a law upping compensation for medically retired veterans with combat-related injuries
 
 ## The Japan Times (English)
-- [12-28 18:16] Man indicted over kidnap of high schooler and abandonment of two bodies
-  Police continue to investigate the case, believing the suspect knows how the high school student and a 19-year-old university student each died.
-  https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/bodies-found-miyagi-man-indicted/
-- [12-28 17:57] Japan’s first sexual harassment lawsuit plaintiff hopes for more change in workplace
-  Mayumi Haruno says the underlying social structure "remains unchanged" 34 years after a verdict was handed down in her case.
-  https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/first-sexual-harassment-plaintiff-change/
-- [12-28 17:50] Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says
-  Ousted Bangladeshi Prime Minister Sheikh Hasina said she was turned back from a heavily fortified land border crossing by Bangladeshi authorities.
-  https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/
-- [12-28 17:47] Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
-  Japan's largest securities house halted much of Laser's trading after the unit lost millions of dollars on wrong-way bets last year.
-  https://www.japantimes.co.jp/business/2026/12/28/companies/nomura-agreement-cryptocurrency-unit/
-- [12-28 17:35] Will 2027 be the year of the global euro?
-  U.S. President Donald Trump has opened the door to a dollar alternative, but will Europe step through it?
-  https://www.japantimes.co.jp/commentary/2026/12/28/world/2027-global-euro-year/
-- [12-28 17:32] Trump will not sign China AI chip bill but will let it become law
-  The bill will require companies to track chips to prevent smuggling and tighten restrictions on chipmaking equipment ⁠exports to China by U.S. allies.
-  https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/
-- [12-28 17:15] Trump says U.S. launched airstrike on military sites in Cuba
-  The U.S. president has repeatedly suggested Cuba would be next in line for attack after Iran, which he bombed along with Israel in late February.
-  https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/
-- [12-28 17:08] The El Nino that shook the British Raj — vs. this one
-  The 1877-1878 increase in sea temperatures was among the worst in recorded history. This year's El Nino, which is yet to peak, could be even harsher.
-  https://www.japantimes.co.jp/commentary/2026/12/28/el-nino-british-raj/
-- [12-28 17:06] SoftBank, Huarong 2.0 and Asia’s junk bond revival: here’s to 2027
-  SoftBank is vulnerable due to its low cash flow to service debt and its highly concentrated portfolio.
-  https://www.japantimes.co.jp/commentary/2026/12/28/japan/softbank-huarong-asia-junk-bonds/
-- [12-28 16:54] Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
-  The ​case has drawn scrutiny in Washington, where Nvidia CEO Jensen Huang has faced questions over Megaspeed's links to ‌the chipmaker.
-  https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/
+- [12-29 11:29] What 2027 holds for the Middle East, as it faces the legacy of 2026
+  While the Middle East is likely to remain turbulent, it will be difficult for the coming year to produce as many surprises as the current one.
+  https://www.japantimes.co.jp/commentary/2026/12/29/world/middle-east-2027/
+- [12-29 11:27] Takagai takes up education minister mantel while vowing clean politics
+  Emiko Takagai previously served in posts such as state minister of education and chair of the ruling Liberal Democratic Party's education division.
+  https://www.japantimes.co.jp/news/2026/12/29/japan/politics/new-education-minister-clean-politics/
+- [12-29 11:19] Wages in Japan still low among G7 countries, Rengo head says
+  "Workers cannot have future visions, and companies cannot secure excellent domestic employees," Tomoko Yoshino says of low wages.
+  https://www.japantimes.co.jp/business/2026/12/29/economy/rengo-labor-union-chief-wage/
+- [12-29 11:16] Trump tensions, economy loom large as Brazil’s Lula begins fourth term
+  Lula has confirmed that this term will be his last, and insisted he does not see his time in office as "a burden" but as a "responsibility."
+  https://www.japantimes.co.jp/news/2026/12/29/world/politics/trump-economy-brazil-lula/
+- [12-29 11:12] Trump’s attack on Cuba widens rift among Latin American leaders
+  The growing ranks of U.S. President Donald Trump's allies in Latin America are testing the region's longstanding commitment to nonintervention.
+  https://www.japantimes.co.jp/news/2026/12/29/world/politics/trump-cuba-latin-america-leaders/
+- [12-29 10:54] Sony Life turns to $1.7 billion office sale to stem bond losses
+  The move underscores the challenge facing life insurers that bought Japanese government bonds when interest rates were low.
+  https://www.japantimes.co.jp/business/2026/12/29/companies/sony-life-office-sale/
+- [12-29 10:51] Yen falls as U.S. airstrikes against Cuba fuel dollar rally
+  Most currencies in the Group of 10 declined against the dollar on Monday after news of the strikes were announced.
+  https://www.japantimes.co.jp/business/2026/12/29/markets/yen-weakest-since-july/
+- [12-29 10:50] Princess Kako turns 32 with her thoughts on those facing hardships
+  When the princess learns about natural disasters and other tragic events across Japan, she mourns the victims, the Imperial Household Agency said.
+  https://www.japantimes.co.jp/news/2026/12/29/japan/princess-kako-32/
+- [12-29 10:45] Growing MLB exodus forces Japanese baseball to rethink its future
+  With players like Shotaro Morii and Rintaro Sasaki signing with MLB, what can Japanese baseball do to keep players in Japan?
+  https://www.japantimes.co.jp/sports/2026/12/29/baseball/japanese-baseball/npb-mlb-exodus/
+- [12-29 10:41] China tightens corporate payment controls following cyberattacks
+  Banks worldwide have faced a surge in cyberattacks in recent months as AI bolsters hackers' capabilities.
+  https://www.japantimes.co.jp/business/2026/12/29/tech/china-corporate-payment-cyberattacks/

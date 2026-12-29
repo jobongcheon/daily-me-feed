@@ -1,17 +1,11 @@
 {
- "generated_utc": "2026-12-28T19:28:32Z",
- "generated_kst": "2026-12-29 04:28",
+ "generated_utc": "2026-12-29T02:37:48Z",
+ "generated_kst": "2026-12-29 11:37",
  "groups": {
   "us": {
-   "items": 303,
-   "sources_ok": 32,
-   "sources_failed": [
-    "ESPN — Top",
-    "ESPN — NFL",
-    "ESPN — NBA",
-    "ESPN — NHL",
-    "ESPN — MLB"
-   ]
+   "items": 350,
+   "sources_ok": 37,
+   "sources_failed": []
   },
   "jp": {
    "items": 170,
@@ -19,12 +13,14 @@
    "sources_failed": []
   },
   "kr_market": {
-   "items": 140,
-   "sources_ok": 8,
-   "sources_failed": []
+   "items": 125,
+   "sources_ok": 7,
+   "sources_failed": [
+    "한국경제 — 증권"
+   ]
   },
   "disaster": {
-   "items": 107,
+   "items": 106,
    "sources_ok": 11,
    "sources_failed": []
   },
