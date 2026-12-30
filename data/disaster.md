@@ -1,9 +1,12 @@
 # 재난 시나리오 플레이북 자료 (최근 10일)
-모은 때: 2026-12-30 01:49 (한국 시간) · 최근 264시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-30 09:58 (한국 시간) · 최근 264시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 일본 기상청 지진 목록 요약은 numbers.json 의 jmaQuakes 에 있다.
 
 ## 南海トラフ (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-30 09:15] [mbp-japan.com] 【2025年新想定】南海トラフ地震の死者数ワースト県と早期避難で減らせる人数を元消防士が徹底解説！
+- [12-30 09:00] [朝日新聞] 巨大地震は明日かもしれない だからこそ、楽しみながら備えたい [南海トラフ地震]
+- [12-30 00:55] [au Webポータル] 熊本県で最大震度2の地震 熊本県・水俣市
 - [12-29 23:35] [北海道新聞デジタル] 巨大地震情報後も備えは進まず 南海トラフ、国の発信に課題
 - [12-29 17:46] [au Webポータル] 静岡県で最大震度1の地震 静岡県・富士宮市
 - [12-29 16:33] [au Webポータル] 熊本県で最大震度1の地震 熊本県・水俣市
@@ -16,26 +19,24 @@
 - [12-26 12:44] [Yahoo!ニュース] 南海トラフ地震、大分の最大死者1万4518人 有識者会議が推計 (朝日新聞)
 - [12-26 11:30] [Yahoo!ニュース] 南海トラフ地震、大分の最大死者1万4518人 有識者会議が推計（朝日新聞）
 - [12-26 11:30] [ｄメニューニュース] 南海トラフ地震、大分の最大死者1万4518人 有識者会議が推計
-- [12-26 09:34] [au Webポータル] 山口県で最大震度1の地震 山口県・山口市
-- [12-25 16:25] [Yahoo!ニュース] 対策本部の運営訓練 南海トラフ地震を想定、和歌山県田辺市 (紀伊民報)
-- [12-25 15:45] [Yahoo!ニュース] 大分県に関わる7つの地震 震度・津波・ライフライン被害想定一覧 最大被害は中央構造線断層帯で死者数約1万8000人、次いで南海トラフ（OBS大分放送）
 
 ## 地震調査委員会・気象庁 発表 (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-30 00:55] [東奥日報社] 震度＝気象庁発表（３０日０時５５分）震度順・市区町村別 ：地震｜全国のニュース｜Web東奥
+- [12-30 00:55] [沖縄タイムス社] 震度＝気象庁発表（３０日０時５５分）震度順・市区町村別 ：地震
 - [12-30 00:55] [京都新聞デジタル] 震度＝気象庁発表（３０日０時５５分）震度順・市区町村別 ：地震
-- [12-30 00:03] [信濃毎日新聞デジタル] 震度＝気象庁発表（30日0時3分）震度順・市区町村別 ：地震
+- [12-30 00:03] [沖縄タイムス社] 震度＝気象庁発表（３０日０時３分）震度順・市区町村別 ：地震
 - [12-30 00:03] [京都新聞デジタル] 震度＝気象庁発表（３０日０時３分）震度順・市区町村別 ：地震
-- [12-30 00:03] [山陰中央新報デジタル] 震度＝気象庁発表（３０日０時３分）震度順・市区町村別 ：地震
-- [12-29 17:46] [東奥日報社] 震度＝気象庁発表（２９日１７時４６分）震度順・市区町村別 ：地震｜全国のニュース｜Web東奥
+- [12-29 17:55] [福井新聞社] 北海道で震度５強、後発地震情報
+- [12-29 17:46] [沖縄タイムス社] 震度＝気象庁発表（２９日１７時４６分）震度順・市区町村別 ：地震
 - [12-29 17:46] [京都新聞デジタル] 震度＝気象庁発表（２９日１７時４６分）震度順・市区町村別 ：地震
 - [12-29 17:46] [信濃毎日新聞デジタル] 震度＝気象庁発表（29日17時46分）震度順・市区町村別 ：地震
+- [12-29 17:46] [山陰中央新報デジタル] 震度＝気象庁発表（２９日１７時４６分）震度順・市区町村別 ：地震
+- [12-29 16:49] [Yahoo!ニュース] 「後発地震注意情報」呼びかけ期間終了 18日別海町で最大震度5強を観測から1週間 気象庁「日ごろの備えは継続を」
+- [12-29 16:33] [沖縄タイムス社] 震度＝気象庁発表（２９日１６時３３分）震度順・市区町村別 ：地震
 - [12-29 16:33] [京都新聞デジタル] 震度＝気象庁発表（２９日１６時３３分）震度順・市区町村別 ：地震
-- [12-29 16:33] [佐賀新聞] 震度＝気象庁発表（２９日１６時３３分）震度順・市区町村別 ：地震
-- [12-29 15:49] [山陽新聞] 北海道で震度５強、後発地震情報 気象庁、１週間注意必要
-- [12-29 15:41] [山陽新聞] 後発地震、呼びかけが終了 引き続き「日頃の備えを」
 
 ## 首都直下・富士山・千島海溝 (Google ニュース) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-29 15:00] [InterFM] 特別番組『20XX年 富士山が噴火した日』
+- [12-29 14:59] [山陽新聞] 吉村知事、副首都の必要性訴え 「大阪独自の強み生かす」
 - [12-28 23:55] [アラブニュース] 富士山の「主治医」たち、火山のバイタルサインを監視
 - [12-28 18:53] [NHK ONE] 2027年01月05日午後06時10分
 - [12-28 16:01] [日刊建設工業新聞] 防災庁／２７年度予算案／２・２倍の総額４７９億円、復旧・復興利用の土地調査開始
@@ -44,17 +45,16 @@
 - [12-28 11:30] [ハフポスト] 【画像】冬晴れの「富士山×新幹線」を狙う“撮り鉄”たち、水面を埋め尽くす！⇨「年賀状にしたいくらい好き」「情熱がすごい」
 - [12-28 11:14] [Yahoo!ニュース] 富士山が眠りから覚める日 噴火したら暮らしや交通はどうなる、日本の備えを追う（ロイター）
 - [12-28 11:11] [Reuters] 富士山が眠りから覚める日 噴火したら暮らしや交通はどうなる、日本の備えを追う
-- [12-28 11:10] [Reuters] 富士山が眠りから覚める日 噴火したら暮らしや交通はどうなる、日本の備えを追う
 
 ## 백두산 화산 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-23 10:59] [시선뉴스] [카드뉴스] 유부남 대열 합류 하정우 주연의 영화, 다시보는 ‘백두산’
-- [12-23 08:53] [팸타임스 FAM Times] 백두산 천지 20억 톤 물과 마그마 충돌 시 폭발 위력은
-- [12-23 00:08] [뉴스1] [속보] 기상청 "충남 서천서 규모 3.6 지진"
+- [12-23 08:53] [famtimes.co.kr] 백두산 천지 20억 톤 물과 마그마 충돌 시 폭발 위력은
 
 ## 난카이·일본 대지진 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-30 01:01] [가톨릭뉴스 지금여기] 원전 사고 후 2년 반, 후쿠시마의 오늘
 - [12-29 17:51] [재팬코리아데일리] 日 구마모토 지진 피해 신사들, 지역 재건 기원하며 새해 참배 준비
 - [12-28 22:00] [데일리안] 319년간 잠든 日 후지산…위성·센서 총동원해 '마그마 움직임' 추적
-- [12-28 16:38] [가톨릭뉴스 지금여기] 원전 사고 후 2년 반, 후쿠시마의 오늘
+- [12-28 15:14] [경향신문] 일 최대 통신사 NTT 사장 “2030년쯤 기존 암호 기술 무력화 가능성”
 - [12-28 14:34] [아시아투데이] 日노토지진 관련사망40%, 석달 뒤 발생 직접사망 두배 넘어
 - [12-28 13:56] [뉴스케이] 아시아뉴스 319년째 침묵하는 후지산의 ‘주치의’들… 24시간 활력 징후 감시 체제
 - [12-28 11:38] [글로벌이코노믹] 319년 잠든 후지산, 24시간 감시…난카이 지진도 변수
@@ -63,43 +63,42 @@
 - [12-27 19:07] [Vietnam.vn] 일본 시장의 '샴 고양이 비서'
 - [12-27 15:58] [팸타임스 FAM Times] 일본 관광 예산 정부안 1,840.57억 엔…출국세 재원 1,760억
 - [12-26 16:00] [다나와 자동차] 현대차, 일본서 신형 수소전기차 디 올 뉴 넥쏘 출시… 주행거리 1,000km 돌파
-- [12-25 15:58] [NHKニュース] 홋카이도에서 주고쿠 걸친 일본해 측 눈발 강해져 교통 영향 경계
 
 ## 북한·한반도 안보 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-30 09:06] [한겨레] 김정은 “새 대륙간탄도미사일 부대 2곳, 내년 1월 전투태세 진입”
+- [12-30 08:56] [뉴스21 통신] 김정은 “트럼프와 좋은 관계”…대북 적대정책 철회 촉구
+- [12-30 07:01] [스페셜타임스] [속보] 김정은 "새 전략미사일 부대, 내년 1월 이동ICBM 전투태세 진입"
+- [12-29 17:43] [서울Pn] 한미 북핵차석대표 협의(5.23) 개최
 - [12-29 14:39] [문화일보] “북한, 내년 ‘국경선 요새화’ 도발 서해 NLL 확대 우려”
 - [12-29 08:51] [JTBC] 젤렌스키 "북한제 미사일이 키이우 발전소 공격"…휴전 끝난 우크라, 하루 새 12명 사망
 - [12-29 03:30] [시애틀코리안데일리] 성탄 휴전 끝나자마자 날아온 미사일…젤렌스키 "북한제였다"
 - [12-28 20:30] [나우뉴스] 北 미사일 잡을 韓 이지스함 또 떴다…1조 2800억 들여 사는 ‘이 무기’ [밀리터리+]
 - [12-28 16:16] [JTBC] 젤렌스키 "북한제 미사일이 키이우 발전소 공격"…휴전 끝난 우크라, 하루 새 12명 사망
 - [12-28 10:43] [뉴스1] 김정은 없이 쏘는 미사일 늘었다…개발 넘어 '실전 운용' 단계 고착
-- [12-28 10:14] [주간시사매거진] 젤렌스키 “러시아, 북한 탄도미사일로 키이우 발전소 타격”
-- [12-28 10:05] [뉴시스] 젤렌스키 "러, 키이우 발전소 공격에 北 미사일 사용"
-- [12-27 20:44] [더글로벌기빙뉴스] [채성준(서경대)의 한반도 리뷰] 북한의 핵·미사일 자금줄, 언제까지 방치할 건가
-- [12-27 17:30] [위키트리] 우크라 “러, 북한제 탄도미사일로 키이우 발전소 공습”…아파트 최소 3,000곳 난방 끊겨
 
 ## 미중 관세·디커플링·대만 (Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-30 07:31] [아시아경제] [Turning Point 2027] 2. U.S. Diplomatic Shift and China-Japan Tensions... Factors Surrounding the Taiwan Strait
+- [12-30 06:00] [Newsweek] Chinese State Media Hypes Taiwan Reunification After Trump Attacks Cuba
+- [12-30 05:48] [American Enterprise Institute - AEI] China & Taiwan Update, December 29, 2026
+- [12-30 03:55] [The Miami Times] Taiwan pushes back against Trump’s repeated suggestions the island is part of China
+- [12-30 03:22] [Ag Bull Trading] Trump’s Taiwan Remarks Signal Potential Shift in U.S. China Policy
+- [12-29 21:08] [VOCO News] Four Chinese Coast Guard Vessels Enter Restricted Waters Around Kinmen, Fourth Incursion This Month
 - [12-29 20:58] [ANI News] Taiwan rejects China’s sovereignty claims after Trump’s controversial remarks
 - [12-29 19:33] [The Taiwan Times] US strike on Cuba tests China's support, raises Taiwan questions
 - [12-29 17:48] [The Tribune-Democrat] Taiwan pushes back against Trump’s repeated suggestions the island is part of China
+- [12-29 17:39] [KELO-AM] China condemns US strike on Cuba but hails steady ties with Washington
 - [12-29 17:13] [파이낸셜뉴스] Taiwan Pushes Back Against Trump's 'Part of China' Remark... President Lai: 'Taiwan Is Taiwan'
 - [12-29 16:47] [联合早报] [Perspective] When Trump says ‘Taiwan is part of China’
-- [12-29 16:30] [VOCO News] China Ramps Up Testing of Military Robots, U.S. Experts Warn America Is Falling Behind
-- [12-29 16:06] [联合早报] ‘Taiwan is Taiwan’, Lai Ching-te says after Trump calls it part of China
-- [12-29 15:59] [联合早报] Taiwan People’s Party rejects Trump’s remarks on Taiwan, urges US to clarify its position
-- [12-29 15:11] [VOCO News] Broad Horizons with Zhang Xiujie: Is Taiwan Part of China? This Time I Have to Call Out Trump
-- [12-29 14:07] [Benzinga] Taiwan Fires Back at Trump Over ‘Erroneous’ China Remarks — Beijing Threatens Retaliation Over US Chip Bi
-- [12-29 13:00] [The Straits Times] China condemns US strike on Cuba but hails steady ties with Washington
-- [12-29 12:34] [The Straits Times] Trump’s Taiwan remarks raise concerns over US policy shift
 
 ## 우크라이나 전쟁·종전 협상 (Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
+- [12-30 06:05] [uatv.ua] US Operation in Cuba Diverts Attention From Ukraine and Peace Talks to End Russia’s War — Sybiha
+- [12-30 05:00] [UkrMedia News] Kyrylo Budanov explains why peace may arrive suddenly
+- [12-30 02:01] [Internazionale] Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31
 - [12-29 22:45] [The New Voice of Ukraine] Zelenskyy explains why Trump administration takes softer approach toward Russia
+- [12-29 22:40] [Awani International] Zelensky says Russia gearing up for new mass attacks on infrastructure
 - [12-29 21:14] [The New Voice of Ukraine] Sybiha challenges Russia to return to its 1997 borders in response to Lavrov’s NATO demands
 - [12-29 21:03] [UNITED24 Media] If Russia Wants NATO Back in 1997, Why Not Return to Its Own 1997 Borders? Ukraine Asks
-- [12-29 20:22] [News.com.au] Wild US plan to end Ukraine bloodbath
-- [12-29 18:35] [EU Today] Russia and Ukraine reportedly prepare 700-for-700 prisoner exchange before New Year ceasefire
-- [12-29 15:19] [Education Times] 2026 Geneva talks on Ukraine explained: US-Ukraine-Russia trilateral round, key issues, outcomes, India's stance and UPSC pointers
-- [12-29 12:06] [Modern Ghana] Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks
-- [12-29 09:50] [Tamil Guardian] Russia rules out permanent ceasefire in Ukraine
+- [12-29 19:14] [파이낸셜뉴스] [Reporter’s Notebook] Russia-Ukraine Ceasefires Give Peace a 48-Hour Shelf Life
 
 ## 재난 관련 산업·시장 (구글 뉴스) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-29 17:19] [한국보험신문] 풍수해·지진재해보험, 기상특보 없어도 ‘기상감정’으로 보상 가능
@@ -114,7 +113,7 @@
 - [12-29 08:19] [비즈월드] HD건설기계, "재난 현장 누빈 ‘착한 굴착기’ 발굴...인도네시아로 캠페인 확대"
 
 ## USGS — significant earthquakes (30 days)
-- [12-30 01:25] M 3.7 - 9 km WSW of Hermosa Beach, CA
+- [12-30 08:31] M 3.7 - 9 km WSW of Hermosa Beach, CA
   ShakeMap - IV DYFI? - IV Time 2026-12-07 22:58:49 UTC 2026-12-07 22:58:49 UTC at epicenter Location 33.840°N 118.498°W Depth 11.16 km (6.93 mi)
   https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944
 - [12-29 19:23] M 4.0 - 7 km WSW of Manhattan Beach, CA
