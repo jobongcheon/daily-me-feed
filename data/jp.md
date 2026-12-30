@@ -1,41 +1,59 @@
 # 데일리 미 일본판 자료 (デイリー・ミー 朝刊)
-모은 때: 2026-12-30 09:58 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-31 01:37 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 面: 総合(政治・社会) → 経済 → 国際 → テクノロジー・AI → 科学・健康 → スポーツ → 文化・くらし
 
 ## NHK 主要
-- [12-30 09:42] 「ロシアがNATOの結束を乱そうとしている」 ポーランド首相
-  NATO＝北大西洋条約機構の加盟国でロシアの無人機やミサイルの侵入が相次いでいる問題で、ポーランドの首相は、ロシアが相手国によって対応に差をつけることでNATOの結束を乱そうとしていると非難しました。
-  https://news.web.nhk/newsweb/na/nd-20261230de99386
-- [12-30 09:24] アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ
-  アメリカによるキューバへの軍事攻撃をめぐり、国連の安全保障理事会で緊急会合が開かれ、アメリカの代表が攻撃は正当だと主張した一方、各国からは国際法違反だとする非難や懸念の声が相次ぎました。
-  https://news.web.nhk/newsweb/na/nd-20261230de99350
-- [12-30 09:07] JR西日本 広島と山口の在来線運転見合わせ システムトラブルで
-  JR西日本によりますと、運行管理システムのトラブルが起こったため、広島県と山口県の在来線は、広い範囲で順次運転を見合わせます。 運転を見合わせるのは山陽線が広島県の糸崎駅と山口県の下関駅の間となって…
-  https://news.web.nhk/newsweb/na/nd-20261230de99379
-- [12-30 07:11] 大阪 生野区の住宅で火事 家族3人と連絡取れず
-  30日未明、大阪・生野区の住宅で火事があり、隣接する住宅にも延焼しました。 警察によりますと、火元の住宅に住む高齢の夫婦とその娘の3人と連絡が取れていないということで、警察と消防が確認を進めています…
-  https://news.web.nhk/newsweb/na/nd-20261230de99352
-- [12-30 05:36] ラウル・カストロ氏“米軍に生け捕りにされないよう指示”
-  イギリスの新聞テレグラフは29日、キューバ外務省に近い情報筋の話として兄のフィデル・カストロ氏とともにキューバ革命を主導したラウル・カストロ元国家評議会議長が、アメリカ軍がキューバに侵攻した場合、生け…
-  https://news.web.nhk/newsweb/na/nd-20261230de99339
-- [12-30 05:31] 兵庫 尼崎駅前で時計買い取りに用意した現金約4500万円盗難
-  29日午後、兵庫県尼崎市の駅前の路上で、腕時計の買い取りに訪れていた男性が車の中に置いていた、現金およそ4500万円の入った紙袋を2人の男に目の前で持ち去られ、警察は窃盗事件として捜査しています。
-  https://news.web.nhk/newsweb/na/nd-20261230de99337
-- [12-30 05:21] 陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」
-  陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、集まりを主催した元自衛隊員が「隊員を青森県に連れて帰るまでの間に知り合いの医師資格を持つ自衛隊関係者に電話で相談し、…
-  https://news.web.nhk/newsweb/na/nd-20261230de99338
+- [12-31 00:01] 【専門家QA】元日以降 寒波で大雪や猛吹雪のおそれ 警戒点は？
+  元日以降、日本付近は強い冬型の気圧配置となり、大雪や猛吹雪が予想されています。 今回の寒波の特徴と備えについて、雪による災害に詳しい防災科学技術研究所雪氷防災研究センターの中村一樹センター長に話を聞き…
+  https://news.web.nhk/newsweb/na/nd-20261230de99552
+- [12-30 21:07] 31日は西・東日本で雨 山沿いで雪 元日以降は大雪 猛吹雪も
+  強い冬型の気圧配置などの影響で1月1日の元日以降、北日本から西日本の広い範囲で大荒れの天気となり、日本海側を中心に大雪となる見込みです。北日本では猛吹雪となるおそれもあり、気象庁は帰省先などのUターン…
+  https://news.web.nhk/newsweb/na/nd-20261230de99514
+- [12-30 21:02] 米大統領 「キューバと日々協議」 詳細明らかにせず情勢不透明
+  アメリカによるキューバへの軍事攻撃をめぐり、トランプ大統領は29日「ルビオ国務長官がキューバ側と日々協議を続けている」と述べました。一方で、キューバ政府は圧力のもとでは対話には応じないとしていて、今後…
+  https://news.web.nhk/newsweb/na/nd-20261230de99423
+- [12-30 20:52] 男性殺害し車奪ったか 隣人を強盗殺人容疑で再逮捕 北海道
+  今月19日、北海道弟子屈町の共同住宅で男性が死亡しているのが見つかり、警察は、事件後、なたを所持していたとして逮捕していた隣の部屋に住む女の容疑者が、男性を殺害したなどとして、強盗殺人の疑いで再逮捕し…
+  https://news.web.nhk/newsweb/na/nd-20261230de99538
+- [12-30 20:24] 三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模
+  メガバンクの1つ、三井住友銀行は、1兆円規模の資金を投じてインドの大手銀行を買収することを正式に発表しました。成長が続くインドに本格進出し、現地企業の旺盛な資金需要を取り込むねらいがあります。
+  https://news.web.nhk/newsweb/na/nd-20261230de99549
+- [12-30 20:07] 「キューバ攻撃に法的根拠なし」 国際法専門家150人以上が声明
+  トランプ政権によるキューバへの攻撃を受け、アメリカの国際法の専門家150人以上が「キューバへの攻撃や脅しに法的根拠はない」とする声明を連名で公表しました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99543
+- [12-30 18:00] 江戸川乱歩の日記発見 創作の苦悩やトリックの構想つづられる
+  日本の探偵小説の父、江戸川乱歩が30年以上にわたって書き続けてきた日記が見つかりました。創作への苦悩やトリックの構想などがつづられていて、調査した専門家は「日本の探偵小説史にとって大変な発見だ」として…
+  https://news.web.nhk/newsweb/na/nd-20261230de99401
 
 ## NHK 社会
-- [12-30 09:07] JR西日本 広島と山口の在来線運転見合わせ システムトラブルで
-  JR西日本によりますと、運行管理システムのトラブルが起こったため、広島県と山口県の在来線は、広い範囲で順次運転を見合わせます。 運転を見合わせるのは山陽線が広島県の糸崎駅と山口県の下関駅の間となって…
-  https://news.web.nhk/newsweb/na/nd-20261230de99379
-- [12-30 07:11] 大阪 生野区の住宅で火事 家族3人と連絡取れず
-  30日未明、大阪・生野区の住宅で火事があり、隣接する住宅にも延焼しました。 警察によりますと、火元の住宅に住む高齢の夫婦とその娘の3人と連絡が取れていないということで、警察と消防が確認を進めています…
-  https://news.web.nhk/newsweb/na/nd-20261230de99352
-- [12-30 06:48] 【動画】Pickup NEWS（12月30日）
+- [12-30 20:52] 男性殺害し車奪ったか 隣人を強盗殺人容疑で再逮捕 北海道
+  今月19日、北海道弟子屈町の共同住宅で男性が死亡しているのが見つかり、警察は、事件後、なたを所持していたとして逮捕していた隣の部屋に住む女の容疑者が、男性を殺害したなどとして、強盗殺人の疑いで再逮捕し…
+  https://news.web.nhk/newsweb/na/nd-20261230de99538
+- [12-30 19:50] 【動画】Pickup NEWS（12月30日）
   これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）
   https://news.web.nhk/newsweb/na/nd-20261229de99298
+- [12-30 18:00] 江戸川乱歩の日記発見 創作の苦悩やトリックの構想つづられる
+  日本の探偵小説の父、江戸川乱歩が30年以上にわたって書き続けてきた日記が見つかりました。創作への苦悩やトリックの構想などがつづられていて、調査した専門家は「日本の探偵小説史にとって大変な発見だ」として…
+  https://news.web.nhk/newsweb/na/nd-20261230de99401
+- [12-30 17:13] 東北新幹線 全線で運転再開
+  JR東日本によりますと、東北新幹線は福島駅と宮城県の白石蔵王駅の間を走っていた上り列車で異音を確認したため、東京駅と盛岡駅の間の上下線で運転を見合わせていましたが、午後5時5分に全線で運転を再開しまし…
+  https://news.web.nhk/newsweb/na/nd-20261230de99495
+- [12-30 13:28] 兵庫 明石 大蔵海岸陥没事故から25年 市長らが再発防止誓う
+  兵庫県明石市で、当時4歳の女の子が陥没した砂浜に埋まって亡くなった事故から30日で25年となり、市長らが現場で花を手向けて再発防止を誓いました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99440
+- [12-30 12:56] 子どもの学習費 ほぼすべての学校段階で過去最高に 文科省調査
+  昨年度1年間に学校や塾などで保護者が子ども1人にかけた学習費は、公立、私立を問わず、ほぼすべての学校段階で過去最高となっていたことが文部科学省の調査で分かりました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99439
+- [12-30 12:53] 世田谷一家殺害事件 未解決のまま26年 遺族の会が早期解決訴え
+  東京 世田谷区の住宅で一家4人が殺害された事件から26年となるのに合わせ、遺族の会が30日、4人の墓を訪れて事件の早期解決を訴えました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99426
+- [12-30 12:09] 大阪 生野区の住宅火災 男女2人死亡 高齢夫婦と連絡取れず
+  30日未明、大阪 生野区で火事があり、焼け跡から男女2人が遺体で見つかりました。警察によりますと、火事のあと、この住宅に住んでいた高齢の夫婦と連絡が取れていないということで身元の確認を進めています。
+  https://news.web.nhk/newsweb/na/nd-20261230de99352
+- [12-30 10:04] JR西日本 広島と山口の在来線 運転再開 一部区間で大幅な遅れ
+  JR西日本によりますと、運行管理システムのトラブルが起こったため、広島県と山口県の在来線は、広い範囲で運転を見合わせていましたが、システムが復旧し、午前8時45分ごろから順次、運転を再開しています。 …
+  https://news.web.nhk/newsweb/na/nd-20261230de99379
 - [12-30 05:49] 東京 小笠原村 核のごみ文献調査の交付金 活用方針を明らかに
   高レベル放射性廃棄物、いわゆる「核のごみ」の文献調査の実施に伴う交付金について、東京・小笠原村は新たなごみ処理施設の整備などに活用する方針を明らかにしました。
   https://news.web.nhk/newsweb/na/nd-20261230de99351
@@ -54,49 +72,31 @@
 - [12-29 19:56] 【動画】Pickup NEWS（12月29日）
   これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）
   https://news.web.nhk/newsweb/na/nd-20261228de99111
-- [12-29 19:18] 仙台臨海鉄道 貨物専用路線で列車脱線 運輸安全委が調査へ
-  29日昼前、仙台市の貨物専用の路線で列車が脱線する事故がありました。けが人はなく、国の運輸安全委員会が事故の原因を調べることにしています。
-  https://news.web.nhk/newsweb/na/nd-20261229de99228
-- [12-29 18:25] JR予讃線 特急列車とトラックが衝突 帰省ラッシュに影響
-  年末年始の帰省ラッシュがはじまる中、29日午前、高松市のJR予讃線の踏切で、特急列車とトラックが衝突する事故がありました。この影響で、岡山と高松を結ぶ列車が運転を取りやめるなど、多くの帰省客に影響が出…
-  https://news.web.nhk/newsweb/na/nd-20261229de99179
-- [12-29 18:00] 年末年始 孤独や不安抱える人などの無料電話相談 内閣府が実施
-  年末年始にあわせて、内閣府は、孤独や不安を抱える人や長引く物価高で生活が苦しい人の相談に無料で応じる電話相談を行っています。
-  https://news.web.nhk/newsweb/na/nd-20261229de99277
-- [12-29 17:44] 愛知 小牧 強盗傷害事件 運転手役を勧誘か 20歳の知人起訴
-  先月、愛知県小牧市の住宅で80代の女性が殴られて財布が奪われ、仙台市の中高生らが逮捕された事件で、強盗傷害などの罪で起訴された車の運転手役を事件に勧誘したとして、20歳の男の被告が窃盗ほう助などの罪で…
-  https://news.web.nhk/newsweb/na/nd-20261229de99267
-- [12-29 17:14] 新幹線下りが混雑のピーク 東京駅では家族連れなどが列作る
-  年末年始をふるさとや行楽地で過ごす人たちで、JR東京駅の新幹線のホームは、29日も午前中から多くの人で混雑しています。
-  https://news.web.nhk/newsweb/na/nd-20261229de99202
-- [12-29 16:19] 選挙中のSNS偽情報対策 指針施行へ 専門家“実効性確保を”
-  来年春の統一地方選挙を前に、選挙期間中のSNSによる偽情報の拡散などへの対策の指針が施行されます。 専門家は、具体的な措置がSNSの運営事業者に委ねられていることから、取り組みに差が出かねず実効性を…
-  https://news.web.nhk/newsweb/na/nd-20261229de99248
 
 ## NHK 政治
+- [12-30 10:47] 野党勢力が分散化 政権との向き合い方問われる通常国会に
+  野党内で党の分裂や新党の結成が相次ぎ、勢力が分散する中、1月に召集される通常国会では、各党がどういった体制で政府・与党と向き合っていくのかも問われることになりそうです。
+  https://news.web.nhk/newsweb/na/nd-20261230de99378
+- [12-30 10:08] 外務省 海外邦人の安全確保へ全世界共通の電話窓口 来年度設置
+  海外における日本人の安全確保につなげようと、外務省は2027年度、事件や事故などの緊急時の相談を受け付ける全世界共通の電話窓口を設けることにしています。
+  https://news.web.nhk/newsweb/na/nd-20261230de99370
 - [12-30 06:18] 政府 外国で情報収集を行う組織創設の検討本格化へ
   政府は、インテリジェンス機能を強化するため、外国で情報収集活動を行う組織の創設に向けた検討を来年本格化させる方針です。テロに関する情報収集を行っている外務省の既存の部署の役割も踏まえ、具体的な体制や業…
   https://news.web.nhk/newsweb/na/nd-20261229de99323
-- [12-29 18:45] キューバ全土に渡航中止勧告 アメリカ攻撃受け 外務省
-  アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、外務省は12月29日、キューバ全土の「危険情報」をこれまでの渡航にあたって十分に注意するよう呼びかけるレベル1から、「渡航中止勧告」のレベル…
-  https://news.web.nhk/newsweb/na/nd-20261229de99290
-- [12-29 16:19] 選挙中のSNS偽情報対策 指針施行へ 専門家“実効性確保を”
-  来年春の統一地方選挙を前に、選挙期間中のSNSによる偽情報の拡散などへの対策の指針が施行されます。 専門家は、具体的な措置がSNSの運営事業者に委ねられていることから、取り組みに差が出かねず実効性を…
-  https://news.web.nhk/newsweb/na/nd-20261229de99248
-- [12-29 16:07] 1997年の大阪夫婦強盗殺人事件 84歳の死刑囚が死亡
-  1997年に大阪・堺市で知り合いの夫婦を殺害して現金を奪ったとして強盗殺人などの罪に問われ死刑が確定していた84歳の死刑囚が、29日朝、死亡しました。
-  https://news.web.nhk/newsweb/na/nd-20261229de99249
-- [12-29 09:59] キューバ滞在の日本人全員の安全を確認 茂木外相
-  茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。
-  https://news.web.nhk/newsweb/na/nd-20261229de99175
-- [12-29 05:11] 【政府対応】米キューバ攻撃で現地の日本人保護に万全期す方針
-  アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、日本政府は、情報収集を進めるとともに、現地にいる日本人の安全確保に万全を期す方針です。
-  https://news.web.nhk/newsweb/na/nd-20261229de99142
-- [12-29 05:00] 関前文科相辞任 政府与党“態勢立て直す” 野党“一斉に批判”
-  関前文部科学大臣の辞任を受けて政府・与党は態勢を立て直し、来月召集される通常国会で来年度予算案の年度内成立を目指す方針です。これに対し、野党側は辞任は遅きに失したと一斉に批判を強めていて、高市総理大臣…
-  https://news.web.nhk/newsweb/na/nd-20261229de99143
 
 ## NHK 経済
+- [12-30 20:24] 三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模
+  メガバンクの1つ、三井住友銀行は、1兆円規模の資金を投じてインドの大手銀行を買収することを正式に発表しました。成長が続くインドに本格進出し、現地企業の旺盛な資金需要を取り込むねらいがあります。
+  https://news.web.nhk/newsweb/na/nd-20261230de99549
+- [12-30 19:12] 東京証券取引所で1年締めくくる大納会 来年の株価上昇を祈念
+  東京証券取引所で1年の取引を締めくくる「大納会」が開かれ、出席した関係者らは来年の株価上昇を祈念しました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99487
+- [12-30 18:08] 円相場 162円台の水準 米のキューバ攻撃で“有事のドル買い”
+  30日の東京外国為替市場、円相場は1ドル=162円台の円安ドル高水準での取引となりました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99523
+- [12-30 16:22] 株価 6万1000円余でことしの取引終える 年末終値では過去最高
+  ことし最後の取引となった30日の東京株式市場、株価は小幅に値上がりし、日経平均株価の終値は6万1060円と、年末の終値としては去年を1万円余り上回って、これまでで最も高くなりました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99429
 - [12-29 21:15] 小学館 不正アクセスで約228万人分の個人情報漏えいか
   小学館は、自社で運営する「小学館ID」などのシステムが不正アクセスを受け、顧客のメールアドレスや氏名などおよそ228万人分の個人情報が漏えいした可能性があると発表しました。
   https://news.web.nhk/newsweb/na/nd-20261229de99318
@@ -106,29 +106,32 @@
 - [12-29 20:47] トレジャー・ファクトリー 不正アクセスで情報漏えいか
   リユース事業を手がけるトレジャー・ファクトリーは、不正アクセスによって自社の2つのECサイトの決済画面が一部改ざんされ、顧客のクレジットカード番号などを含むおよそ1900件の情報が漏えいしたおそれがあ…
   https://news.web.nhk/newsweb/na/nd-20261229de99311
-- [12-29 19:37] 来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか
-  来年1月から3月までに値上げが予定されている食品は4445品目と、ことしの同じ時期に比べておよそ3倍に上ることが民間の調査会社のまとめでわかりました。調査会社は、「消費税の減税を前に値上げを前倒しする…
-  https://news.web.nhk/newsweb/na/nd-20261229de99183
-- [12-29 19:27] 三井住友海上 あいおいニッセイ 採用候補者の情報漏えい
-  損害保険大手の三井住友海上火災保険とあいおいニッセイ同和損害保険は業務委託先のサービスが不正アクセスを受け、キャリア採用候補者の個人情報が漏えいしたと発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261229de99265
-- [12-29 18:23] ソフマップ 不正アクセスで顧客情報11万件余が漏えい
-  ソフマップは、顧客からの問い合わせに利用している外部のシステムが不正アクセスを受け、11万件あまりの個人情報が漏えいしたと発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261229de99282
-- [12-29 18:18] 情報漏えい 2026年は8億7000万件超 年末年始の企業の備えは
-  2026年1月から12月下旬までに不正アクセスにより国内の企業などから漏えい、または漏えいした可能性がある情報の件数は、2025年1年間のおよそ17倍にあたる、8億7000万件あまりとなったことが、民…
-  https://news.web.nhk/newsweb/na/nd-20261229de99254
-- [12-29 18:16] 円相場 小幅な値動き キューバ情勢の影響 限定的という見方
-  29日の東京外国為替市場、アメリカのキューバへの攻撃による国内企業への影響は限定的だという見方から、円相場は小幅な値動きとなりました。
-  https://news.web.nhk/newsweb/na/nd-20261229de99174
-- [12-29 16:15] 株価 値上がり キューバ情勢の影響は限定的との見方から
-  29日の東京株式市場、アメリカのトランプ政権によるキューバへの攻撃をめぐって、日本企業への影響は限定的だという見方から株価は値上がりしました。
-  https://news.web.nhk/newsweb/na/nd-20261229de99210
-- [12-29 05:13] 米キューバ攻撃 経済への影響“限定的”見方も金融市場は注視
-  アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。 ただ、外国為替市場ではいわゆ…
-  https://news.web.nhk/newsweb/na/nd-20261228de99121
 
 ## NHK 国際
+- [12-30 21:02] 米大統領 「キューバと日々協議」 詳細明らかにせず情勢不透明
+  アメリカによるキューバへの軍事攻撃をめぐり、トランプ大統領は29日「ルビオ国務長官がキューバ側と日々協議を続けている」と述べました。一方で、キューバ政府は圧力のもとでは対話には応じないとしていて、今後…
+  https://news.web.nhk/newsweb/na/nd-20261230de99423
+- [12-30 20:24] 三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模
+  メガバンクの1つ、三井住友銀行は、1兆円規模の資金を投じてインドの大手銀行を買収することを正式に発表しました。成長が続くインドに本格進出し、現地企業の旺盛な資金需要を取り込むねらいがあります。
+  https://news.web.nhk/newsweb/na/nd-20261230de99549
+- [12-30 20:19] 【詳細】ロシア ウクライナに軍事侵攻（12月30日の動き）
+  ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる30日（日本時間）の動きを…
+  https://news.web.nhk/newsweb/na/nd-20261111de74091
+- [12-30 20:07] 「キューバ攻撃に法的根拠なし」 国際法専門家150人以上が声明
+  トランプ政権によるキューバへの攻撃を受け、アメリカの国際法の専門家150人以上が「キューバへの攻撃や脅しに法的根拠はない」とする声明を連名で公表しました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99543
+- [12-30 14:07] 北朝鮮キム総書記「日本は地域の最も重大な安全保障上の脅威」
+  北朝鮮のキム・ジョンウン(金正恩)総書記は、最高人民会議での演説で、日本について「地域の最も重大な安全保障上の脅威だ」などと主張し、追加の対抗措置をとったと明らかにしました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99452
+- [12-30 14:02] “中国軍 台湾上陸作戦能力 大幅向上させる可能性”米国防総省
+  アメリカ国防総省は中国の軍事動向に関する報告書を公表し、中国軍が新たな船舶を導入して台湾への上陸作戦能力を大幅に向上させる可能性があると指摘しました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99451
+- [12-30 11:40] 北朝鮮キム総書記 キューバ攻撃非難も米大統領に「よい感情」
+  北朝鮮のキム・ジョンウン(金正恩)総書記が最高人民会議で演説し、アメリカによるキューバへの攻撃を非難した一方で、トランプ大統領との個人的な関係に言及し、対話の再開はアメリカ次第だと強調しました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99404
+- [12-30 10:13] ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」
+  ウクライナ軍の主力となっている無人機部隊の司令官が会見を開き、来年の主要な作戦目標として、ロシアが軍事拠点化を進めてきたウクライナ南部のクリミア半島をあげました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99398
 - [12-30 09:51] ガザ地区の死者 7万5000人超 冬の雨期で人道状況が悪化
   パレスチナのガザ地区では、停戦合意のあともイスラエル軍の攻撃で死者が増え続け、2023年の戦闘開始以降の死者が7万5000人を超えたと現地当局が発表しました。ガザ地区は冬の雨期に入り、幼い子どもが寒さ…
   https://news.web.nhk/newsweb/na/nd-20261230de99381
@@ -147,54 +150,36 @@
 - [12-29 20:40] 韓国 最高裁判所長官の弾劾裁判手続きが始まる
   韓国の最高裁判所長官の弾劾が妥当かどうかを判断する憲法裁判所の手続きが29日始まりました。これについて若い世代は司法の独立と三権分立を脅かすと反対の声をあげていて、審理の行方が注目されています。
   https://news.web.nhk/newsweb/na/nd-20261229de99304
-- [12-29 19:30] アメリカとキューバ 今後の対話は不透明な情勢に
-  アメリカのトランプ大統領は28日、カリブ海の社会主義国キューバを攻撃したあと、ルビオ国務長官とキューバ側の電話協議がこの日と翌日に予定されていると主張しました。一方、キューバ政府はアメリカとの外交関係…
-  https://news.web.nhk/newsweb/na/nd-20261229de99268
-- [12-29 18:45] キューバ全土に渡航中止勧告 アメリカ攻撃受け 外務省
-  アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、外務省は12月29日、キューバ全土の「危険情報」をこれまでの渡航にあたって十分に注意するよう呼びかけるレベル1から、「渡航中止勧告」のレベル…
-  https://news.web.nhk/newsweb/na/nd-20261229de99290
-- [12-29 14:39] 米がキューバ攻撃“脅威”主張 キューバは否定 攻撃正当性は？
-  キューバを攻撃したアメリカのトランプ政権は、攻撃の根拠を説明する資料を公表し、キューバの無人機がアメリカ本土への直接の軍事的脅威になると主張しました。これについてキューバ政府はトランプ政権の主張を否定…
-  https://news.web.nhk/newsweb/na/nd-20261229de99152
-- [12-29 10:29] ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領
-  フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によってフィンランドの領空に入った」と説明を受け…
-  https://news.web.nhk/newsweb/na/nd-20261229de99160
-- [12-29 09:59] キューバ滞在の日本人全員の安全を確認 茂木外相
-  茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。
-  https://news.web.nhk/newsweb/na/nd-20261229de99175
-- [12-29 05:28] ロシア大統領がスロバキア首相と会談 欧州の結束にくさびか
-  EU＝ヨーロッパ連合が1月からロシア産の天然ガスの輸入を段階的に禁止するのを前に、ロシアのプーチン大統領は、輸入禁止に懸念を示すスロバキアのフィツォ首相と会談しました。 ウクライナ情勢をめぐるヨーロ…
-  https://news.web.nhk/newsweb/na/nd-20261229de99154
-- [12-29 05:13] 米キューバ攻撃 経済への影響“限定的”見方も金融市場は注視
-  アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。 ただ、外国為替市場ではいわゆ…
-  https://news.web.nhk/newsweb/na/nd-20261228de99121
-- [12-29 05:11] 【政府対応】米キューバ攻撃で現地の日本人保護に万全期す方針
-  アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、日本政府は、情報収集を進めるとともに、現地にいる日本人の安全確保に万全を期す方針です。
-  https://news.web.nhk/newsweb/na/nd-20261229de99142
-- [12-29 04:26] アメリカ キューバの軍事施設など攻撃 米大統領「完全な成功」
-  アメリカのトランプ大統領は28日、SNSへの投稿で、カリブ海の社会主義国、キューバの軍事施設などに攻撃を行ったと明らかにしました。キューバ政府は「攻撃は国際法に違反している」と非難していて、事態が緊迫…
-  https://news.web.nhk/newsweb/na/nd-20261228de98953
+- [12-29 20:15] 【詳細】ロシア ウクライナに軍事侵攻（12月29日の動き）
+  ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる29日（日本時間）の動きを…
+  https://news.web.nhk/newsweb/na/nd-20261111de74090
 
 ## NHK 科学・医療
+- [12-30 18:00] 江戸川乱歩の日記発見 創作の苦悩やトリックの構想つづられる
+  日本の探偵小説の父、江戸川乱歩が30年以上にわたって書き続けてきた日記が見つかりました。創作への苦悩やトリックの構想などがつづられていて、調査した専門家は「日本の探偵小説史にとって大変な発見だ」として…
+  https://news.web.nhk/newsweb/na/nd-20261230de99401
 - [12-29 14:30] コミックマーケット「コミケ」に長蛇の列 3日間で45万人見込む
   漫画やアニメなどの愛好家たちが自ら制作した作品を出展する日本最大規模のイベント「コミックマーケット」が29日から東京・江東区で始まり、大勢の人でにぎわっています。
   https://news.web.nhk/newsweb/na/nd-20261229de99230
-- [12-28 17:39] ミンカブに不正アクセス 法人向けサービスで個人情報が漏えい
-  金融関連の情報サービスを展開する「ミンカブ・ジ・インフォノイド」は、法人向けにFX＝外国為替証拠金取引などの情報を提供するサービスのシステムが不正アクセスを受け、利用者のID、パスワード、氏名などが漏…
-  https://news.web.nhk/newsweb/na/nd-20261228de98990
-- [12-28 14:55] イオンネットスーパー 不正アクセスで利用一時停止
-  「イオンリテール」はネットで注文を受けて食料品などを自宅に配送するネットスーパーのサイトが不正アクセスを受け、利用を一時停止していると発表しました。
-  https://news.web.nhk/newsweb/na/nd-20261228de98850
 
 ## NHK スポーツ
-- [12-29 18:50] バスケットボール全国高校選手権 男子は開志国際が4年ぶり優勝
-  バスケットボールの全国高校選手権は男子決勝が行われ、新潟県の開志国際高校が愛知県の中部大第一高校に97対71で勝って4年ぶり2回目の優勝を果たしました。
-  https://news.web.nhk/newsweb/na/nd-20261229de99288
-- [12-29 16:45] バドミントン全日本総合選手権 山口茜が高校生に敗れる波乱
-  バドミントンの日本一を決める全日本総合選手権は29日、各種目の準決勝が行われ、ことしの世界選手権で準優勝した山口茜選手が高校生の選手に敗れる波乱がありました。
-  https://news.web.nhk/newsweb/na/nd-20261229de99256
+- [12-30 20:06] バドミントン全日本総合選手権 宮崎友花が2年ぶり2回目の優勝
+  バドミントンの日本一を決める全日本総合選手権は、30日、各種目の決勝が行われ、女子シングルスでは20歳の宮崎友花選手が、相手選手の試合中のけがによる棄権で、2年ぶり2回目の優勝を果たしました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99485
+- [12-30 19:21] KEIRINグランプリ 初出場の犬伏湧也が優勝 東北で初めて開催
+  競輪の年間チャンピオンを決める「KEIRINグランプリ」が行われ、初出場の31歳、犬伏湧也選手が優勝を果たしました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99530
 
 ## NHK 文化・エンタメ
+- [12-30 14:24] 年越しはお手製のそばで 大みそか前にそば打ち会 埼玉 行田
+  31日の大みそかに年越しそばとして自分で打ったそばを楽しんでもらおうと、埼玉県行田市でそば打ち会が開かれました。
+  https://news.web.nhk/newsweb/na/nd-20261230de99457
+- [12-30 13:54] 正月用の餅作りがピーク 中高生なども手伝い 前橋
+  ことしも残すところ2日となり、前橋市の餅店では正月用の餅作りがピークを迎えています。
+  https://news.web.nhk/newsweb/na/nd-20261230de99442
+- [12-30 12:13] 北海道 函館の市場にぎわう 正月用の海産物求め大勢の買い物客
+  年の瀬を迎え、北海道函館市の市場はカニやマグロといった正月用の海産物などを買い求める多くの客でにぎわっています。
+  https://news.web.nhk/newsweb/na/nd-20261230de99418
 - [12-29 19:37] 来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか
   来年1月から3月までに値上げが予定されている食品は4445品目と、ことしの同じ時期に比べておよそ3倍に上ることが民間の調査会社のまとめでわかりました。調査会社は、「消費税の減税を前に値上げを前倒しする…
   https://news.web.nhk/newsweb/na/nd-20261229de99183
@@ -213,164 +198,158 @@
 - [12-29 14:34] 鳥取 境漁港でことし最後のせり 正月用の魚が並ぶ
   西日本有数の水揚げ量を誇る鳥取県境港市の境漁港で、ことし最後のせりが行われ、正月用の魚などが競り落とされました。
   https://news.web.nhk/newsweb/na/nd-20261229de99231
-- [12-28 21:42] 不正アクセス 情報漏えい 公表した企業や団体一覧
-  企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。情報の漏えいを公表した企業や団体を一覧にまとめました。（2026年12月28日時点）
-  https://news.web.nhk/newsweb/na/nd-20261203de85590
-- [12-28 19:15] 子ザルのパンチ悼む声続く SNS上では園をひぼう中傷する投稿も
-  母親代わりにぬいぐるみを連れ歩く姿で人気を集めた、ニホンザルの「パンチ」が死んでから、2週間余りがたちました。飼育していた千葉県市川市の動植物園には、今も別れを惜しむ人たちが訪れています。一方、SNS…
-  https://news.web.nhk/newsweb/na/nd-20261228de98877
-- [12-28 18:46] 「うま」から「ひつじ」へ 牧場でえとの引き継ぎ 静岡 富士宮
-  新年を前に、2026年の干支の「うま」から2027年の「ひつじ」への引き継ぎ式が静岡県富士宮市の牧場で行われました。
-  https://news.web.nhk/newsweb/na/nd-20261228de99060
 
 ## 朝日新聞 ヘッドライン
-- [12-30 09:46] 北朝鮮の金総書記、キューバ攻撃を非難 トランプ氏には「良い感情」
-  http://www.asahi.com/articles/ASVDZ004ZVDZUHBI008M.html?ref=rss
-- [12-30 09:30] 380万円不記載、1カ月過ぎても報告書の訂正なし 前横須賀市長
-  http://www.asahi.com/articles/ASVDY3G6JVDYULOB00BM.html?ref=rss
-- [12-30 09:00] 高市政権の国会審議、なにが一番問題なのか 編集委員2人がみた1年
-  http://www.asahi.com/articles/ASVDV1FJPVDVUTFK01DM.html?ref=rss
-- [12-30 09:00] 米国で広がる食料無料配給への依存 物価高とトランプ政権の援助減
-  http://www.asahi.com/articles/ASVDX25WPVDXUHBI03RM.html?ref=rss
-- [12-30 09:00] キューバは「非対称の脅威」 米と再断交、専門家が語る現体制の行方
-  http://www.asahi.com/articles/ASVDY412GVDYBQBQ04CM.html?ref=rss
-- [12-30 09:00] キューバ作戦に慎重だったルビオ氏、沈黙のバンス氏 世論は反対多数
-  http://www.asahi.com/articles/ASVDY6KC9VDYUHBI01MM.html?ref=rss
-- [12-30 08:30] 物価高の冬、炊き出しに若者も 支援者「生活に困っていたら来て」
-  http://www.asahi.com/articles/ASVDY3DB1VDYPIHB00DM.html?ref=rss
-- [12-30 08:08] 大阪・生野区で住宅火災、家族3人と連絡取れず 近隣にも延焼
-  http://www.asahi.com/articles/ASVDY7KSYVDYPTIL001M.html?ref=rss
-- [12-30 08:00] 露店復活の浜松まつり、再び暴力団が不正出店 対策強化も排除に苦慮
-  http://www.asahi.com/articles/ASVDX04H4VDXUTPB012M.html?ref=rss
-- [12-30 07:03] キューバ攻撃に安保理で批判相次ぐ 米、原発などが「危険に」と主張
-  http://www.asahi.com/articles/ASVDY755MVDYUHBI002M.html?ref=rss
-- [12-30 07:00] 「大濠に勝つことがすべてだった」 中部大第一のラストミーティング
-  http://www.asahi.com/articles/ASVDY439MVDYUTQP01SM.html?ref=rss
-- [12-30 06:10] 【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧
-  http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss
-- [12-30 06:00] 被災地や海外訪問、式典などに出席 写真で振り返る2026年の皇室
-  http://www.asahi.com/articles/ASVDW21ZWVDWUQIP01YM.html?ref=rss
-- [12-30 06:00] 逆風の検察トップが打ち出した異例人事 「人心一新」に特捜検事は…
-  http://www.asahi.com/articles/ASVDX215SVDXUTIL01FM.html?ref=rss
-- [12-30 06:00] 検察に巣くう「全能感という病理」 失望抱く村木厚子氏、改革道半ば
-  http://www.asahi.com/articles/ASVDX2GLNVDXUTIL01HM.html?ref=rss
-- [12-30 06:00] 日本の首相初のガザ訪問 村山氏、アラファト・ラビン両氏と和平模索
-  http://www.asahi.com/articles/ASVDH15ZRVDHUTFK00RM.html?ref=rss
-- [12-30 06:00] サイバー攻撃に備えよ、狙われる年末年始 24時間眠らぬ監視の現場
-  http://www.asahi.com/articles/ASVDX1QY3VDXUTIL02GM.html?ref=rss
-- [12-30 05:00] 再審請求、証拠開示はどう進める？ 最高裁の研究会で裁判官が議論へ
-  http://www.asahi.com/articles/ASVDL0S4WVDLUTIL01PM.html?ref=rss
-- [12-30 01:50] 男女2人はねられ死亡 別の事故で路上にいたか 大分・宇佐市の国道
-  http://www.asahi.com/articles/ASVDY5GG8VDYTIPE00ZM.html?ref=rss
-- [12-30 00:22] 約1トンの資材に挟まれ、フォークリフト作業員の男性が死亡 大津市
-  http://www.asahi.com/articles/ASVDY2SJGVDYUCVL00HM.html?ref=rss
+- [12-30 22:30] レコード大賞、ミセスが史上初の4年連続受賞 最優秀新人賞はモナキ
+  http://www.asahi.com/articles/ASVDZ4CX5VDZUCVL02PM.html?ref=rss
+- [12-30 21:35] 渋谷駅近くの焼き肉店で火災「ダクト燃えている」 けが人の情報なし
+  http://www.asahi.com/articles/ASVDZ4351VDZOXIE011M.html?ref=rss
+- [12-30 21:08] 絶望→がむしゃらで連覇 山田和哉、世界トップとの約1秒縮めるには
+  http://www.asahi.com/articles/ASVDZ3QZDVDZUTQP006M.html?ref=rss
+- [12-30 20:30] 吉田拓郎さん紅白歌合戦出場へ 32年ぶり2回目 「人生を語らず」
+  http://www.asahi.com/articles/ASVDZ3Q3CVDZUCVL00FM.html?ref=rss
+- [12-30 20:01] 三井住友FG、インドのイエス銀買収を発表 総投資額は1兆3千億円
+  http://www.asahi.com/articles/ASVDZ3JGVVDZULFA00CM.html?ref=rss
+- [12-30 19:45] トランプ氏に「良い感情」、敵視政策撤回も要求 金正恩氏の戦術か
+  http://www.asahi.com/articles/ASVDZ36QLVDZUHBI00CM.html?ref=rss
+- [12-30 18:24] 「走れない上級生はダメだ」 名城大を今季2冠に導いた、主将の力走
+  http://www.asahi.com/articles/ASVDZ2Q9RVDZUTQP001M.html?ref=rss
+- [12-30 18:14] 大手5行、住宅ローン変動金利据え置き 一部は4月に大幅引き上げも
+  http://www.asahi.com/articles/ASVDZ2TC0VDZULFA007M.html?ref=rss
+- [12-30 18:00] 飲酒運転なぜする、どうなくす 元常習者「むしろ安全と思っていた」
+  http://www.asahi.com/articles/ASVDX2ST2VDXTIPE00SM.html?ref=rss
+- [12-30 18:00] 約4500万円入りの紙袋、腕時計商談中に窃盗か 男2人逃走 尼崎
+  http://www.asahi.com/articles/ASVDZ2SX7VDZPIHB00BM.html?ref=rss
+- [12-30 17:33] 米のキューバ攻撃に首相投稿 「国際法の原則」尊重も攻撃の評価せず
+  http://www.asahi.com/articles/ASVDZ2R4MVDZUTFK008M.html?ref=rss
+- [12-30 17:00] 二つの重要会議から読み解く、金正恩氏の苦境と米朝首脳会談への道
+  http://www.asahi.com/articles/ASVDZ1DXDVDZUHBI00CM.html?ref=rss
+- [12-30 16:00] 「地震前の風景、戻ってきた」 被災から立ち上がる能登の中小企業
+  http://www.asahi.com/articles/ASVDT33LNVDTPLFA00KM.html?ref=rss
+- [12-30 16:00] ルビオ米国務長官、カストロ氏の孫と電話 交渉進展なければ再攻撃も
+  http://www.asahi.com/articles/ASVDZ0RK6VDZUHBI00BM.html?ref=rss
+- [12-30 15:39] 来年の株式相場は? ひつじ年は「辛抱の年」AIブーム減速懸念も
+  http://www.asahi.com/articles/ASVDZ21MGVDZULFA01QM.html?ref=rss
+- [12-30 15:37] 日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大
+  http://www.asahi.com/articles/ASVDZ1PCRVDZULFA01LM.html?ref=rss
+- [12-30 15:30] 秋葉原駅の名物ミルクスタンド営業終了 社長が事前告知しなかった訳
+  http://www.asahi.com/articles/ASVDY245QVDYUTFL00CM.html?ref=rss
+- [12-30 15:30] 隣人を殺害して車を奪った容疑で40歳の女を逮捕 北海道弟子屈町
+  http://www.asahi.com/articles/ASVDZ21Q1VDZIIPE007M.html?ref=rss
+- [12-30 15:00] 世田谷殺害事件から26年、一家眠る墓で解決願う 遺族「真相を」
+  http://www.asahi.com/articles/ASVDZ1HRMVDZUTIL004M.html?ref=rss
+- [12-30 14:33] 「誰にも言ってはいけない」 70代男性が1億7千万円の詐欺被害に
+  http://www.asahi.com/articles/ASVDZ1Q3PVDZOXIE00DM.html?ref=rss
 
 ## ITmedia NEWS
+- [12-30 18:06] EVで長距離帰省、普段は意識しない「帰省先の充電」 横浜⇔岡山の往復で実感した自宅充電の価値
+  テスラ「Model 3」で横浜から岡山の実家まで往復約1300kmを走った筆者。道中や帰省先での充電、ハイブリッド車とのエネルギーコスト比較を通じて、EVで長距離移動する際の充電を考える。
+  https://www.itmedia.co.jp/news/article/2612/30/2000004476/
+- [12-30 14:12] 海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか
+  まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動きに、あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人としてと断ったうえで、涙が出てきたと明かした。取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」などを手掛かりに、ファンとつながり続ける方法を考える。
+  https://www.itmedia.co.jp/news/article/2612/30/2000004475/
+- [12-30 12:00] パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査
+  ドイツのルール大学ボーフムなどに所属する研究者らが発表した論文「The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web」は、公開されているサイトのパスキーの普及状況と安全性を調査した研究報告だ。
+  https://www.itmedia.co.jp/news/article/2612/30/2000004460/
+- [12-30 10:00] AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか
+  外国語の投稿もメールも、今や日本語で読める。だが目の前の人の言葉となると、AIはまだ手を焼いている。訳文を文字で見せるAIグラスと、音声で聞かせるAIグラス。両方を試してみると、速ければいい、正確ならいいという単純な話でもなさそうだ。「DeepL Voice」が音声から音声への翻訳に踏み出した今、リアルタイム翻訳はどうあるべきか。
+  https://www.itmedia.co.jp/news/article/2612/30/2000004456/
 - [12-30 07:29] Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出
   Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。
   https://www.itmedia.co.jp/news/article/2612/30/2000004477/
-- [12-29 17:12] 「マイナポータル」不正アクセス、死角はどこにあったのか
-  マイナポータルから利用する申請システムが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性がある。侵入経路や手法は明かされていないが、マイナンバー制度やマイナンバーカードの仕組みとは分けて考える必要がありそうだ。どこに死角があったのか。デジタル庁の公表内容を手掛かりに考える。
-  https://www.itmedia.co.jp/news/article/2612/29/2000004470/
-- [12-29 12:00] AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も
-  中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。
-  https://www.itmedia.co.jp/news/article/2612/29/2000004459/
-- [12-29 11:54] 「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明
-  Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。
-  https://www.itmedia.co.jp/news/article/2612/29/2000004472/
 
 ## 東証・円相場 (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-30 08:16] [Yahoo!ファイナンス] (NEXT FUNDS) 日経ダブルインバース上場投信【1357】：株価・株式情報（夜間PTS含む）
-- [12-30 08:10] [ライブドアニュース] ２９日の米国主要株価指数終値
-- [12-30 07:45] [Yahoo!ファイナンス] iシェアーズ ゴールド ETF【314A】：株価・株式情報（夜間PTS含む）
-- [12-30 07:42] [株探] シカゴ日経平均先物 大取終値比 220円安 （12月29日）
-- [12-30 07:41] [Yahoo!ファイナンス] (NEXT FUNDS)日経平均高配当株50指数連動型ETF【1489】：株価・株式情報（夜間PTS含む）
-- [12-30 07:29] [Yahoo!ファイナンス] MAXIS 読売333日本株【348A】：株価・株式情報（夜間PTS含む）
-- [12-30 07:21] [Yahoo!ファイナンス] クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）
-- [12-30 07:05] [Yahoo!ファイナンス] 純金上場信託(現物国内保管型)【1540】：株価・株式情報（夜間PTS含む）
-- [12-30 06:53] [Yahoo!ファイナンス] (株)ＴＢＳホールディングス【9401】：株価・株式情報（夜間PTS含む）
-- [12-30 06:47] [Yahoo!ファイナンス] (NEXT FUNDS)TOPIX連動型上場投信【1306】：株価・株式情報（夜間PTS含む）
-- [12-30 06:44] [山陽新聞] 東証、午前終値は５万９１４０円 半導体銘柄に売り買い交錯
-- [12-30 06:27] [Yahoo!ファイナンス] (NEXT FUNDS) 日経エンタメ・コンテンツ株指数【586A】：株価・株式情報（夜間PTS含む）
+- [12-31 01:12] [時事ドットコム] 画像・写真：日経平均株価の年末終値を示すモニター：時事ドットコム
+- [12-31 00:50] [Yahoo!ファイナンス] クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）
+- [12-30 23:38] [Yahoo!ファイナンス] (NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）
+- [12-30 23:24] [Yahoo!ファイナンス] TOPIXの指数情報・推移
+- [12-30 22:52] [Yahoo!ファイナンス] キューデンホールディングス(株)【642A】：株価・株式情報（夜間PTS含む）
+- [12-30 22:24] [Yahoo!ファイナンス] (株)ＴＯＫＩＵＭ【664A】：株価・株式情報（夜間PTS含む）
+- [12-30 20:33] [東京新聞] ホルムズ海峡、AI、利上げ…株式市場は乱高下の2026年 日経平均は3年連続で年末の最高値を更新
+- [12-30 19:55] [BigGo ファイナンス] 日経平均、年末終値初の6万円台 年間上げ幅1万720円と過去最大
+- [12-30 19:34] [テレ朝NEWS] 高市総理 大納会で「ロケットスタートで日本経済を引っ張る」 年末終値が初の6万円超
+- [12-30 18:59] [調布経済新聞] 日経平均株価の年末終値を示すモニター
+- [12-30 18:49] [SmartNews] 日経平均の年間上げ幅過去最大 終値6万1060円 | スマートニュース
+- [12-30 18:42] [Yahoo!ニュース] 名証で大納会 日経平均株価終値6万1060円で年末終値としては過去最高額を更新（テレビ愛知）
 
 ## AI・テクノロジー (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-30 09:35] [BigGo ファイナンス] 韓国株、半導体からロボット・バイオへ資金移動…年末相場で成長株が浮上
-- [12-30 09:32] [CNET Japan] AIが会社を経営し、自ら稼いだお金で動き続ける Microsoft AIのCEOが2027年の15の予測
-- [12-30 09:30] [Yahoo!ニュース] AI疲れ、メタクソ化、アナログ回帰……竹田ダニエルさんが選ぶ2027年以降の「カルチャー」を考えるために重要な10のキーワード
-- [12-30 09:30] [Impress Watch] AIが忙しい【私の2026】
-- [12-30 09:30] [Bloomberg] 【日本市況】日経平均が反落、AI・半導体株安いー円は162円台後半
-- [12-30 09:05] [日本経済新聞] 日経平均株価、反落で始まる 米半導体株安で売り先行
-- [12-30 09:05] [BigGo ファイナンス] ソフトバンクGの命運握るオープンAI上場、2027年2月が試金石に 収入目標に440億ドル缺口
-- [12-30 09:05] [BigGo ファイナンス] Meta首席AI責任者アレクサンダー・ワン氏の非公開録音が流出 「人間は愚かすぎる」発言で物議
-- [12-30 09:03] [株式会社エクサウィザーズ] コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場
-- [12-30 09:02] [Ledge.ai] SpaceXのAI部門、無料学習サイト「Grok University」を公開 AIエージェントに仕事を任せる方法を学ぶ、4講座に認定バッジ
+- [12-31 01:26] [ｄメニューニュース] 米オラクル、オープンＡＩの半導体購入へ ブロードコムから巨額融資＝報道
+- [12-31 01:17] [Reuters] 米オラクル、オープンＡＩの半導体購入へ ブロードコムから巨額融資＝報道
+- [12-31 01:01] [Bloomberg.com] メタのAI責任者が発言を謝罪、非公開の場で「人間はあまりにも愚か」
+- [12-31 00:55] [BigGo ファイナンス] AIが暗号の脆弱性を露呈、世界の銀行の暗号化アップグレードに250億ドル規模の費用も
+- [12-31 00:52] [Yahoo!ファイナンス] アンソロピック、スペースＸとテスラへのＡＩモデルの提供を停止＝米国株個別(株探ニュース)
+- [12-31 00:52] [株探] アンソロピック、スペースＸとテスラへのＡＩモデルの提供を停止＝米国株個別
+- [12-31 00:40] [OrcaRouter] Norce breach: AI agents blamed, no evidence published
+- [12-31 00:35] [BigGo ファイナンス] 日経平均、6万1000円台で取引終了…AIブームで年間21%急騰、売買代金は過去最高
+- [12-31 00:35] [BigGo ファイナンス] 米国株、寄り付きはAI関連株が一斉高 サイバーセキュリティー株が主導、CrowdStrikeは3.67%上昇
+- [12-31 00:35] [BigGo ファイナンス] 米NRGエナジー、AIデータセンター向けにテキサス州で15年電力供給契約 32億ドル発電所計画を後押し
 
 ## 大リーグ日本選手・大相撲・サッカー (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-30 09:26] [B.LEAGUE（Bリーグ）] 選手の声を手がかりにした宝探し「GOLDEN POSTER HUNT powered by SOUND SEEK」開催のお知らせ
-- [12-30 09:12] [Yahoo!ニュース] 「観客の方が目立ってる」「強そう」皇治の試合に元人気プロ野球選手が熱視線 リングサイドに鎮座する姿が話題
-- [12-30 09:09] [毎日新聞] ２０２６年・出来事：2月・衆院選／10月・プロ野球ドラフト／11月 佐賀関火災から1年 ／大分
-- [12-30 09:09] [ABEMA TIMES] 「観客の方が目立ってる」「強そう」皇治の試合に元人気プロ野球選手が熱視線 リングサイドに鎮座する姿が話題
-- [12-30 09:00] [徳島新聞デジタル] 元プロ野球選手を招いたチャリティーゴルフコンペが鳴門市内で始まる 里崎さんらが参加
-- [12-30 09:00] [日刊スポーツ] 【関取7人の本音】ファンサービスについての考え方、トラブルはなぜ発生するのか
-- [12-30 08:58] [Football Tribe] 浦和、FC東京、神戸が争奪戦！「高額移籍金払う」日本代表から同点弾の外国人FW「Jリーグでプレーしたい」
-- [12-30 08:47] [Yahoo!ニュース] 岡本和真の太ももエグっ！「平均体重１００キロ超え」中村剛也らがプロ野球選手５人が並んだ一枚が壮観 末包昇大が紹介→巨人の主将には「ガリガリ」（デイリースポーツ）
-- [12-30 08:26] [ｄメニューニュース] 【筑豊この1年2026・10-12月】13年ぶり大相撲「飯塚場所」 大任町IR県申請見送り（西日本新聞me）
-- [12-30 08:04] [ｄメニューニュース] 大谷翔平に立ちはだかった“松井秀喜の壁” 137発差も…メジャー10年目に迫るイチロー超え
-- [12-30 07:58] [北海道新聞デジタル] 元バスケットボール女子日本代表・馬瓜エブリン氏を起用！ 着るだけで疲労回復を促す「SUGOCAREワンマイルリカバリーウェア」登場
-- [12-30 07:54] [スポニチ Sponichi Annex] ベンチで資料を手に大谷と話すアイアトン氏
+- [12-31 00:00] [スポーツ報知] 【Ｈｏ！相撲】２０２６年大相撲１０大ニュース…大の里、涙の復活Ｖ ４２歳・玉鷲の奮闘など話題豊富な一年に
+- [12-30 23:21] [スポーツブル] 元日本代表の三浦淳寛氏「本日、無事に退院できました」と報告 心筋梗塞で２度目の手術 「ご心配いただいた皆様に、心より感謝」
+- [12-30 23:05] [Yahoo!ニュース] サッカー元日本代表・三浦淳寛氏が退院報告「胸の重苦しさや息切れも…」 心筋梗塞で救急搬送、2度手術（スポニチアネックス）
+- [12-30 23:00] [Yahoo!ニュース] 「32」から「14」。失点数が大幅減 日本代表MF田中碧所属リーズ。24年ぶり欧州カップ戦復帰が現実的に？
+- [12-30 22:52] [日刊スポーツ] ドラフト会議2026
+- [12-30 22:22] [Yahoo!ニュース] 元日本代表の三浦淳寛氏「本日、無事に退院できました」と報告 心筋梗塞で２度目の手術 「ご心配いただいた皆様に、心より感謝」（デイリースポーツ）
+- [12-30 22:19] [下野新聞社] フェスタin大谷
+- [12-30 21:20] [Yahoo!ニュース] 最も輝いたのは？日本代表、2026年活躍度ランキング1～5位（フットボールチャンネル）
+- [12-30 21:20] [Yahoo!ニュース] 最も輝いたのは？日本代表、2026年活躍度ランキング1～5位 (フットボールチャンネル)
+- [12-30 21:19] [DAZN] 【Bプレミア結果まとめ】富山が水戸健史のラストマッチを勝利で飾る…新戦力が躍動した琉球は延長で三河を撃破｜Bリーグ
+- [12-30 21:05] [にいがた経済新聞] 【プロ野球チームの支持条件とは？】オイシックス新潟が調査、チームの強さよりもクリーンなイメージ
+- [12-30 20:59] [京都新聞デジタル] 【Bリーグプレミア】京滋ダービーは京都が競り勝つ 京都は年内最終戦を勝利で飾る
 
 ## 気象 (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-30 08:37] [Yahoo!ニュース] 「暖冬どこへ?」大みそかは西から雨、元日以降は暴風・大雪に警戒を（tbc東北放送）
-- [12-30 08:34] [千葉テレビ放送株式会社] 元日から長い冬の嵐か 警報級の大雪や暴風となるおそれ Uターンは交通情報の確認を！
-- [12-30 08:25] [Yahoo!ニュース] 青森、黒石、十和田の大雪警報、注意報に（Web東奥）
-- [12-30 08:23] [ｄメニューニュース] 青森、黒石、十和田の大雪警報、注意報に
-- [12-30 08:15] [Yahoo!ニュース] 長野県内に出されていた大雪警報は注意報に切り替え（30日午前8時2分）（ＳＢＣ信越放送）
-- [12-30 08:03] [日本食糧新聞・電子版] 純米生酒 大雪乃蔵 ＜新米しぼりたて＞（合同酒精）2026年12月8日発売
-- [12-30 08:02] [au Webポータル] 「レベル4が出たら避難」 変わる雨・変わる防災、新設「危険警報」の現在地 あのニュースの今2026【山形発】
-- [12-30 08:01] [47NEWS] 青森、黒石、十和田の大雪警報、注意報に
+- [12-31 00:18] [FNNプライムオンライン] 新幹線で運休や遅延の恐れ 元日から大雪・強風予想で
+- [12-31 00:06] [TBS NEWS DIG] 【北陸 大雪情報】元日は冬の嵐か 1月1～4日頃「警報級の大雪」のおそれ 新潟・富山・石川・福井の雪は？ 全国の雪のシミュレーション（～1月4日）・全国各地の天気予報（～1月15日）も掲載【気象庁・気象解説情報】 | 山口のニュース・天気・防災｜tys NEWS｜ｔｙｓテレビ山口 (2
+- [12-31 00:01] [NHKニュース] 【専門家QA】元日以降 寒波で大雪や猛吹雪のおそれ 警戒点は？
+- [12-30 23:30] [TBS NEWS DIG] 【警報級大雪のおそれ】気象庁週間天気予報（31⽇から1⽉6⽇）強い冬型の気圧配置に…北⽇本と東⽇本では4⽇頃にかけては「警報級の⼤雪」の可能性...1月4日（月）にかけて雪と雨のシミュレーション | 岡山・香川のニュース | 天気 | RSK山陽放送
+- [12-30 23:30] [TBS NEWS DIG] 【警報級大雪のおそれ】気象庁週間天気予報（31⽇から1⽉6⽇）強い冬型の気圧配置に…北⽇本と東⽇本では4⽇頃にかけては「警報級の⼤雪」の可能性...1月4日（月）にかけて雪と雨のシミュレーション | 岡山・香川のニュース | 天気 | RSK山陽放送 (3ページ)
+- [12-30 23:05] [Yahoo!ニュース] 【近畿 大雪情報】元日は冬の嵐か 1月1日「北部・中部で警報級の大雪・暴風雪」のおそれ 大阪・京都・兵庫・奈良・和歌山・滋賀の雪や風は? 全国の雪のシミュレーション（〜1月4日）・全国各地の天気予報（〜1月15日）も掲載【気象庁・気象解説情報】（ｔｙｓテレビ山口）
+- [12-30 23:05] [TBS NEWS DIG] 【近畿 大雪情報】元日は冬の嵐か 1月1日「北部・中部で警報級の大雪・暴風雪」のおそれ 大阪・京都・兵庫・奈良・和歌山・滋賀の雪や風は？ 全国の雪のシミュレーション（～1月4日）・全国各地の天気予報（～1月15日）も掲載【気象庁・気象解説情報】 | TBS NEWS DIG
+- [12-30 23:00] [Yahoo!ニュース] 【関東甲信 大雪情報】1月1〜4日頃「関東北部・長野で大雪」のおそれ 東京・神奈川・千葉・埼玉・群馬・栃木・茨城・山梨・長野の雪や風は? 全国の雪のシミュレーション（〜1月4日）・全国各地の天気予報（〜1月15日）も掲載【気象庁・気象解説情報】（ｔｙｓテレビ山口）
 
 ## AP World (English, via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-30 09:48] [AP News] US and Cuban diplomats spar at United Nations over airstrikes
-- [12-30 09:31] [AP News] Minnesota’s Kvasnicka scores in OT to lift US past Finland 2-1 in world junior hockey
-- [12-30 09:24] [AP News] USC’s young stars in the spotlight ahead of the Las Vegas Bowl vs Ole Miss
-- [12-30 08:54] [AP News] Lions get ready for Bears on a short week and with even more injuries
-- [12-30 08:49] [AP News] See the world in vertical: Top photos by AP photojournalists
-- [12-30 08:37] [AP News] North Korean leader vows to expand nuclear arsenal and condemns US over Cuba strike
-- [12-30 08:35] [AP News] Monster storms take aim at California with huge amounts of rain and snow possible
-- [12-30 08:32] [AP News] Trump says he wants 'a free Cuba.' It's not clear if the country has a leader who agrees with him
-- [12-30 08:19] [AP News] Two military jets catch fire after colliding on the ground at Tucson International Airport
-- [12-30 08:12] [AP News] NFL Scores, News & Stats | Latest Super Bowl News
-- [12-30 08:11] [AP News] Brush fire threatens homes and forces evacuations on Hawaii’s Big Island
-- [12-30 08:08] [AP News] Beau Greaves' historic run at world darts championship ends when she loses to former champion
+- [12-31 01:28] [AP News] Catch up on the AP’s coverage of the US airstrikes on Cuba
+- [12-31 01:12] [AP News] Vessel ablaze after being struck off the United Arab Emirates’ coast, and other Mideast news
+- [12-31 00:46] [AP News] Trump signs a bill designating the 1921 Tulsa Race Massacre site in Oklahoma as a national monument
+- [12-31 00:23] [AP News] Fidel Castro’s daughter says Cuba’s leaders should ‘give up’
+- [12-31 00:22] [AP News] US stocks and Treasurys mixed ahead of the release of Fed minutes
+- [12-31 00:10] [AP News] Today in Sports - Buffalo Bills snap longest current non-playoff streak in North American pro sports
+- [12-31 00:06] [AP News] Meta AI chief apologizes for using a slur at a private event
+- [12-30 23:54] [AP News] Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins
+- [12-30 23:48] [AP News] The county courthouse, with ancient roots, has helped define and shape American democracy
+- [12-30 23:44] [AP News] At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba
+- [12-30 23:29] [AP News] A Rio de Janeiro school turns trauma into hope, winning a World’s Best School award
+- [12-30 22:22] [AP News] Building your own exercise playlist is sound advice, research shows
 
 ## The Japan Times (English)
-- [12-30 09:50] Poland warns of Russian attempts to divide NATO over airspace incursions
-  Russia expressed regret toward Finland over an airspace violation but denied a Russian drone had crashed in Poland, Warsaw highlighted.
-  https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/
-- [12-30 09:47] China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says
-  The annual U.S. Defense Department report hints at a slowing rate of the buildup, with the prior estimate of 1,000 warheads by 2030 now questionable.
-  https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/
-- [12-30 09:35] Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say
-  U.S. President Donald Trump has justified Monday's airstrikes by arguing that the country's drone program posed a danger to the United States.
-  https://www.japantimes.co.jp/news/2026/12/30/world/trump-israeli-intelligence-cuba-drone/
-- [12-30 09:31] Google says hacker stole code of two Gemini AI models in data breach
-  The rogue actor exploited a vulnerability "involving an employee credential" to break into a cloud testing environment hosting the models last week.
-  https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/
-- [12-29 20:26] Japan’s land-based salmon farming dream challenged by a cash crunch
-  Around the world, commercial-scale indoor salmon farming has yet to show it can generate sustained profits.
-  https://www.japantimes.co.jp/business/2026/12/29/japan-salmon-dream-cash-crunch/
-- [12-29 20:11] Experts warn against kids’ excessive smartphone use during winter break
-  "Prolonged use of smartphones and tablets hinders children's brain development," said Ryuta Kawashima, professor of brain science at Tohoku University.
-  https://www.japantimes.co.jp/news/2026/12/29/japan/society/children-winter-break-excessive-smartphone/
-- [12-29 20:08] Strategists downplay yen intervention risk despite weakness
-  The Japanese currency fell as much as 0.6% to ¥162.91 per dollar on Monday, its weakest since touching a year-to-date low of ¥163.99 in July.
-  https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/
-- [12-29 18:37] Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes
-  Tokyo has emphasized its respect for international law, but has not addressed the legality of the attack ordered by U.S. President Donald Trump.
-  https://www.japantimes.co.jp/news/2026/12/29/japan/politics/japan-us-cuba-trump-response/
-- [12-29 18:30] Box-office clout isn’t the only thing ‘Vivant’ and ‘Avengers’ have in common
-  One is essentially a feature-length TV special. The other reportedly cost $400 million. Both say something about where blockbuster cinema may be headed.
-  https://www.japantimes.co.jp/culture/2026/12/29/film/vivant-avengers-doomsday-blockbuster-cinema/
-- [12-29 17:33] Trump’s Cuba strikes test U.S. primacy and split the hemisphere
-  Defense experts questioned the U.S. leader's claim that Havana's fledgling drone program posed a serious danger to the United States.
-  https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/
+- [12-30 20:35] Manager leads recovery efforts in quake-hit Wakura Onsen
+  Facing Nanao Bay in the central part of the Noto Peninsula, the Wakura Onsen resort has a 1,200-year history.
+  https://www.japantimes.co.jp/news/2026/12/30/japan/ishikawa-quake-manager-recovery-efforts/
+- [12-30 20:20] Sumitomo Mitsui to take control of Yes Bank in $5.7 billion deal
+  As part of the deal, SMBC India's four onshore branches in India will be merged with Yes Bank.
+  https://www.japantimes.co.jp/business/2026/12/30/sumitomo-mitsui-yes-bank-deal/
+- [12-30 17:37] Japan’s new foreign worker program may face language training crunch
+  A recent government survey has found that Japanese-language training capacity for its new program may not be sufficient over the medium to long term.
+  https://www.japantimes.co.jp/news/2026/12/30/japan/japanese-language-training-capacity/
+- [12-30 17:06] Burglaries targeting vacant homes more than quadrupled between 2020 and 2025
+  Property owners are being urged to take measures to deter intruders, such as by removing expensive home appliances and trimming the garden.
+  https://www.japantimes.co.jp/news/2026/12/30/japan/crime-legal/vacant-homes-thefts/
+- [12-30 16:29] China making strides in options for invading Taiwan, Pentagon report says
+  The U.S. Defense Department also hinted that its earlier estimate of China possessing 1,000 nuclear warheads by 2030 was now in question.
+  https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/
+- [12-30 15:59] Yen’s sudden spike puts traders on alert for intervention
+  The Japanese currency jumped to ¥162.05 per dollar after touching a session low of ¥162.79, before paring some of its gains.
+  https://www.japantimes.co.jp/business/2026/12/30/markets/yen-sudden-spike/
+- [12-30 15:56] Land boundaries shift in quake-induced liquefaction in Ishikawa, delaying reconstruction
+  Soil liquefaction triggered by the Jan. 1, 2024, Noto Peninsula earthquake caused land to shift horizontally in the town by as much as 3 meters.
+  https://www.japantimes.co.jp/news/2026/12/30/japan/society/noto-quake-liquefaction-reconstruction/
+- [12-30 15:50] The climate news that made a bad year worse
+  Even with Middle Eastern conflict shutting down Gulf oil and gas fields, weak regulations in the U.S. and Europe allow wasteful gas flaring to thrive.
+  https://www.japantimes.co.jp/commentary/2026/12/30/world/bad-2026-climate-news/
+- [12-30 15:47] Can Onosato reach a number few rikishi ever have?
+  The yokuzuna has set himself a lofty target for 2027.
+  https://www.japantimes.co.jp/sports/2026/12/30/sumo/onosato-80-wins/
+- [12-30 15:37] Alcaraz and Rybakina eye more success as tennis season begins in Australia
+  The new tennis campaign gets underway on Friday with the mixed-team United Cup in Perth and Sydney.
+  https://www.japantimes.co.jp/sports/2026/12/30/tennis/australian-tennis-season/

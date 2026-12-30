@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-30T00:58:07Z",
- "generated_kst": "2026-12-30 09:58",
+ "generated_utc": "2026-12-30T16:37:54Z",
+ "generated_kst": "2026-12-31 01:37",
  "hyOas": {
-  "date": "2026-12-28",
-  "value": 3.52,
-  "prev": 3.53,
+  "date": "2026-12-29",
+  "value": 3.51,
+  "prev": 3.52,
   "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
  },
  "nfci": {
-  "date": "2026-12-18",
-  "value": -0.438,
-  "prev": -0.433,
+  "date": "2026-12-25",
+  "value": -0.458,
+  "prev": -0.445,
   "source": "https://fred.stlouisfed.org/series/NFCI"
  },
  "us10y_fred": {
@@ -23,8 +23,15 @@
  "jmaQuakes": {
   "days": 11,
   "rule": "규모 5.0 이상 또는 최대 진도 4 이상",
-  "count": 1,
+  "count": 2,
   "list": [
+   {
+    "at": "2026-12-30T11:14:00+09:00",
+    "place": "青森県津軽北部",
+    "mag": "4.9",
+    "maxShindo": "4",
+    "title": "震源・震度情報"
+   },
    {
     "at": "2026-12-22T03:56:00+09:00",
     "place": "鳥島近海",
