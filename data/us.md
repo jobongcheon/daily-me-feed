@@ -1,91 +1,94 @@
 # 데일리 미 미국판 자료 (The Daily Me, U.S.)
-모은 때: 2026-12-31 01:37 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2026-12-31 09:41 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 면: Top Stories(Nation·Politics) → Business & Money → World → Tech & AI → Science & Health → Sports → Arts & Entertainment
 
 ## AP (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-31 01:28] [AP News] Catch up on the AP’s coverage of the US airstrikes on Cuba
-- [12-31 01:12] [AP News] Vessel ablaze after being struck off the United Arab Emirates’ coast, and other Mideast news
-- [12-31 00:46] [AP News] Trump signs a bill designating the 1921 Tulsa Race Massacre site in Oklahoma as a national monument
-- [12-31 00:22] [AP News] US stocks and Treasurys mixed ahead of the release of Fed minutes
-- [12-31 00:08] [AP News] - AP News
+- [12-31 09:16] [AP News] Lightning suspend star Nikita Kucherov without pay, tell him to stay away until they can trade him
+- [12-31 09:06] [AP News] Nevada was running out of land while tracts of desert sat vacant in its own backyard
+- [12-31 09:01] [AP News] Blizzard conditions and flooding hit Northern California while rain moves into southern areas
+- [12-31 08:55] [AP News] Powerful storm forces unprecedented postponement of California’s Rose Parade
+- [12-31 08:21] [AP News] Judge allows planning commission meeting to move forward to approve Trump-supported projects
+- [12-31 07:52] [AP News] Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest
+- [12-31 07:43] [AP News] UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers
+- [12-31 07:41] [AP News] Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'
+- [12-31 07:37] [AP News] Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats
+- [12-31 07:32] [AP News] No new psychiatric exam for Lindsay Clancy before murder retrial, judge says
+- [12-31 07:28] [AP News] Rio de Janeiro residents face scorching heat and power cuts in lead up to New Year's Eve festivities
+- [12-31 07:26] [AP News] Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva
+- [12-31 07:22] [AP News] - AP News
   AP News
-- [12-31 00:06] [AP News] Meta AI chief apologizes for using a slur at a private event
-- [12-30 23:54] [AP News] Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins
-- [12-30 23:48] [AP News] The county courthouse, with ancient roots, has helped define and shape American democracy
-- [12-30 23:44] [AP News] At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba
-- [12-30 23:20] [AP News] Latest news
-- [12-30 23:13] [AP News] Iraqi government and powerful Iran-backed militia ease tensions over weapons control
-- [12-30 23:09] [AP News] - AP News
+- [12-31 07:09] [AP News] Jets’ Geno Smith says Patriots’ low hit that injured his knee ‘has no place in the game’
+- [12-31 07:08] [AP News] - AP News
   AP News
-- [12-30 23:09] [AP News] A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no
-- [12-30 23:08] [AP News] - AP News
+- [12-31 07:00] [AP News] Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news
+- [12-31 06:59] [AP News] Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says
+- [12-31 06:47] [AP News] - AP News
   AP News
-- [12-30 22:40] [AP News] - AP News
+- [12-31 06:31] [AP News] Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail
+- [12-31 06:27] [AP News] Powerful winter storm sweeps across California ahead of the new year, in photos
+- [12-31 06:19] [AP News] Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day
+- [12-31 06:17] [AP News] Anglo American establishes $100 million fund for those directly affected by toxic spills in Chile
+- [12-31 06:17] [AP News] Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’
+- [12-31 06:17] [AP News] Rams backup QB Stetson Bennett suspended 2 games for performance-enhancing substances violation
+- [12-31 06:14] [AP News] Packers’ Zaire Franklin fined $17,911 for tackle of Bears running back Kyle Monangai
+- [12-31 05:38] [AP News] Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers
+- [12-31 05:36] [AP News] The top photos of the day by AP’s photojournalists
+- [12-31 05:05] [AP News] Cuba detains and harasses dissenters after US strike, rights groups say, fueling fear of a crackdown
+- [12-31 04:23] [AP News] Massachusetts voters said they want more government transparency. Lawmakers say not for them.
+- [12-31 04:17] [AP News] Hacker stole Gemini 4 AI code in Christmas intrusion, Google says
+- [12-31 03:54] [AP News] Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins
+- [12-31 03:51] [AP News] Democrats’ promises to get tough on data centers face a big test in booming Texas
+- [12-31 03:38] [AP News] - AP News
   AP News
-- [12-30 22:22] [AP News] Building your own exercise playlist is sound advice, research shows
-- [12-30 22:12] [AP News] - AP News
-  AP News
-- [12-30 22:07] [AP News] Massive storm lands in California as state braces for flooding and blizzard conditions
-- [12-30 21:58] [AP News] Gucci faces backlash after executives say customers were ‘ripped off’ and milked ‘like cows’
-- [12-30 21:54] [AP News] Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty
-- [12-30 21:41] [AP News] - AP News
-  AP News
-- [12-30 21:20] [AP News] Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets
-- [12-30 21:14] [AP News] Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest
-- [12-30 21:07] [AP News] South Asians will take elected offices across the US in the new year, a first in some states
-- [12-30 20:43] [AP News] Honda CR-V vs Nissan Rogue, an Edmunds hybrid SUV comparison
-- [12-30 20:23] [AP News] 5 expert tips for making your financial New Year’s resolutions
-- [12-30 20:21] [AP News] College football | Latest News & Updates
-- [12-30 20:08] [AP News] - AP News
-  AP News
-- [12-30 20:00] [AP News] From ‘Narnia’ to ‘Spaceballs,’ here are 32 of the most anticipated movies of 2027
-- [12-30 19:43] [AP News] - AP News
-  AP News
-- [12-30 19:38] [AP News] - AP News
-  AP News
-- [12-30 19:35] [AP News] Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting
-- [12-30 19:16] [AP News] Pentagon says China has advanced its military capabilities as concerns grow over Taiwan
-- [12-30 18:53] [AP News] Artificial intelligence
-- [12-30 18:38] [AP News] - AP News
-  AP News
-- [12-30 17:11] [AP News] - AP News
-  AP News
-- [12-30 17:09] [AP News] - AP News
-  AP News
-- [12-30 17:08] [AP News] Hacker stole Gemini 4 AI code in Christmas intrusion, Google says
-- [12-30 16:45] [AP News] Social media ban for children under 15 goes into effect in Greece on New Year’s Day
-- [12-30 15:40] [AP News] - AP News
-  AP News
+- [12-31 03:18] [AP News] Artificial intelligence
+- [12-31 02:49] [AP News] Fears of a wider war grow as fighting escalates along the Sudan-Ethiopia border
+- [12-31 02:33] [AP News] Philomena Lee, Irish mother who inspired Oscar-nominated film about the search for her son, has died
+- [12-31 02:29] [AP News] Suspicious Polymarket bets hit big just before the US strike on Cuba
+- [12-31 02:18] [AP News] Trump found a leader in Venezuela he could control. In Cuba, that’s unlikely
+- [12-31 01:47] [AP News] Trump signs a bill designating the 1921 Tulsa Race Massacre site in Oklahoma as a national monument
+- [12-31 01:46] [AP News] From post roads to mail ballots: The Postal Service's quiet presence and power in American life
 
 ## Reuters (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-31 00:57] [Reuters] Russian drivers face the price of Ukraine drone strikes
-- [12-31 00:52] [Reuters] Judge says paid access to Trump's social media posts likely unconstitutional
-- [12-31 00:48] [Reuters] Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce
-- [12-31 00:35] [Reuters] Meta drops appeal against €25 million fine for Italy election data collection
-- [12-31 00:33] [Reuters] Lindsay Clancy returns to court as prosecutors seek to bar livestreaming March retrial
-- [12-31 00:28] [Reuters] Gold nears one-month low as dollar firms ahead of Fed minutes
-- [12-31 00:27] [Reuters] Pakistan central bank says financial firms may suspend online services due to cyber risks
-- [12-31 00:27] [Reuters] What we know about the hack that hit Google's AI models
-- [12-31 00:13] [Reuters] Spain arrests man suspected of AI-powered cyberattack on traffic authority
-- [12-31 00:04] [Reuters] Banks tighten cyber defences amid wave of year-end attacks
-- [12-31 00:02] [Reuters] Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes
-- [12-31 00:02] [Reuters] Kering shares hit after Gucci owner's CEO calls clients 'crazies' to 'milk like cows'
-- [12-30 23:56] [Reuters] Snap to pay up to $500 million, overhaul platform in US teen safety harm settlement
-- [12-30 23:38] [Reuters] Rescuers end search after suspected intentional blast kills 8 in German flats
-- [12-30 23:35] [Reuters] SNAPSHOT S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes
-- [12-30 23:31] [Reuters] Banksy, anonymous no more, carries on with his cheeky street art
-- [12-30 23:30] [Reuters] Trump vows 'free Cuba' as he defends attack at summit of Latin American allies
-- [12-30 23:13] [Reuters] Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine
-- [12-30 23:01] [Reuters] Santos goalkeeper Diogenes dies in boating accident aged 25
-- [12-30 22:57] [Reuters] Reckitt to pay up to $425 million to settle over 15,000 US baby formula claims
-- [12-30 22:33] [Reuters] Vietnam police find 13 caged tigers in wildlife raids
-- [12-30 22:33] [Reuters] Oil falls more than 2% on rising US inventories
-- [12-30 22:31] [Reuters] Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports
-- [12-30 22:07] [Reuters] World stocks, dollar steady ahead of Fed minutes
-- [12-30 22:04] [Reuters] Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms
+- [12-31 09:03] [Reuters] Stocks drop as AI uncertainty mounts
+- [12-31 07:59] [Reuters] Arsenal win to go six points clear, Man Utd on the rise after second festive win
+- [12-31 07:47] [Reuters] After weeks of speculation, NSA identifies vulnerable cryptographic algorithms
+- [12-31 07:37] [Reuters] New Mexico Epstein report exposes missed chances to investigate abuse
+- [12-31 07:33] [Reuters] China joins global condemnation of US attack as Trump vows a 'free Cuba'
+- [12-31 07:23] [Reuters] Trump aides meet on Iran next steps, possibly Cuba, sources say
+- [12-31 07:09] [Reuters] Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says
+- [12-31 07:08] [Reuters] EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say
+- [12-31 07:04] [Reuters] World shares stay down after hawkish Fed minutes, oil drops
+- [12-31 06:55] [Reuters] Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery
+- [12-31 06:36] [Reuters] Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims
+- [12-31 06:05] [Reuters] Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy's US murder retrial
+- [12-31 05:55] [Reuters] Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce
+- [12-31 05:53] [Reuters] Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027
+- [12-31 05:50] [Reuters] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern
+- [12-31 05:45] [Reuters] Stellantis to sell US battery JV stake to Samsung SDI for $812 million
+- [12-31 05:44] [Reuters] NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal
+- [12-31 05:03] [Reuters] Gold wallows at five-week low on Fed's hawkish tilt, dollar strength
+- [12-31 05:02] [Reuters] Dollar holds gains after Fed meeting minutes
+- [12-31 04:59] [Reuters] EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says
+- [12-31 04:49] [Reuters] Oil down 3% as US inventories rise, prices still up sharply for year
+- [12-31 04:48] [Reuters] Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute
+- [12-31 04:22] [Reuters] Kia to recall about 93,000 US vehicles over instrument panel display failure
+- [12-31 04:21] [Reuters] EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say
+- [12-31 03:58] [Reuters] Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah
 
 ## NPR — Top
+- [12-31 07:44] Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows
+  A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report work…
+  https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch
+- [12-31 04:57] California will ring in the New Year with heavy rain and snow
+  A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.
+  https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather
+- [12-31 02:31] Greetings from Iraq's central marshes, where water is returning after drought
+  After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.
+  https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought
+- [12-31 02:16] Hacker steals Google's powerful AI code, feds search for attacker
+  Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack
+  https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker
 - [12-31 00:18] 27 ways to change your life in 2027
   A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there.
   https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027
@@ -104,20 +107,11 @@
 - [12-30 19:00] How the social safety net has shrunk under Trump
   Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.
   https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net
-- [12-30 19:00] Smoke shops seem to be popping up everywhere, as cities try to fight back
-  Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.
-  https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore
-- [12-30 19:00] Fish, post offices and DIY fertilizer are part of the solution in 2026
-  Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.
-  https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses
-- [12-30 19:00] A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve
-  The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.
-  https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction
-- [12-30 19:00] 2026 was a roller-coaster year for fuel prices. What's next for 2027?
-  2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.
-  https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices
 
 ## NPR — Politics
+- [12-31 07:44] Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows
+  A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report work…
+  https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch
 - [12-30 21:19] Trump promises a 'free Cuba' at meeting of Latin American allies
   President Trump vowed to "drive Communism out of our hemisphere," at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.
   https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies
@@ -142,153 +136,147 @@
 - [12-30 07:10] Trump is unique in undermining the sources of the U.S.'s global strength, scholars say
   Scholars say President Trump is unique among leaders of superpowers in undermining the sources of his nation's global strength.
   https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say
-- [12-30 00:52] 'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race
-  Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.
-  https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race
-- [12-29 20:47] Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba
-  NPR's A Martinez talks to Republican Congresswoman Nicole Malliotakis of New York about her support for U.S. strikes on Cuba.
-  https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba
 
 ## PBS NewsHour
-- [12-31 01:22] Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument
-  The Republican president earlier this week signed into law the Historic Greenwood District-Black Wall Street National Monument Establishment Act, which authorizes the park service to preserve and pro…
-  https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument
-- [12-31 01:03] WATCH LIVE: Los Angeles officials give update on New Year's Eve weather as powerful storm rolls in
-  A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast, while…
-  https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in
-- [12-31 00:19] At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba
-  Worshippers gathered at the most revered sanctuary for Cuban Americans in Miami with mixed emotions, supporting U.S. airstrikes on a naval shipyard in Cuba's capital while bearing new worries for the…
-  https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba
-- [12-31 00:00] Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says
-  Federal prosecutors say Theranos founder Elizabeth Holmes' attempt to vacate her fraud conviction is untimely and should not move forward.
-  https://www.pbs.org/newshour/nation/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says
-- [12-30 23:47] WATCH LIVE: Lindsay Clancy returns to court as judge considers livestream ban for March retrial
-  Lindsay Clancy returned to court Wednesday in Massachusetts as a judge considers a number of requests from her lawyers and prosecutors ahead of a March retrial for the killing of her three children.
-  https://www.pbs.org/newshour/nation/watch-live-lindsay-clancy-returns-to-court-as-judge-considers-livestream-ban-for-march-retrial
-- [12-30 23:45] Pentagon says China has advanced its military capabilities as concerns grow over Taiwan
-  An annual Pentagon assessment says China's military increased its pace of operations around Taiwan and enhanced its combat ability in 2025.
-  https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan
-- [12-30 23:15] Russia and Ukraine swap more prisoners before brief holiday ceasefire begins
-  Russia and Ukraine exchanged 350 prisoners of war from each side Wednesday during an operation in Belarus, Russia's Defense Ministry said.
-  https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins
-- [12-30 23:00] Google says hacker stole Gemini 4 AI code in Christmas intrusion
-  In a blog post on Tuesday, the heads of Google's information security said an attacker used a vulnerability involving an employee credential to take copies of code from the AI models while they were…
-  https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion
-- [12-30 22:40] Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty
-  Pope Leo XIV demands that the good of the Cuban people be central to any negotiations and that the island's national sovereignty be respected.
-  https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty
-- [12-30 08:55] U.S. stands by Cuba strikes as world leaders voice criticism at United Nations
-  The U.S. found itself playing defense at the United Nations, facing withering criticism for its attack on military facilities in Havana. The Cubans led the denunciations, which also came from allies…
-  https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations
-- [12-30 08:50] Experts assess fallout and stakes of U.S. strikes on Cuba
-  For more perspective on the U.S. strikes in Cuba and the reaction at the United Nations, William Brangham spoke with Frank Mora and Michael Bustamante. Mora served as deputy assistant secretary of de…
-  https://www.pbs.org/newshour/show/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba
-- [12-30 08:50] North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal
-  North Korean leader Kim Jong Un vowed to further expand his nuclear forces and "permanently cement" the country as a nuclear weapons state.
-  https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal
-- [12-30 08:45] What the U.S. demanded from Cuba before launching military attack
-  Before Monday's strikes, the U.S. had been engaged in talks with Cuban officials about economic and political reforms. According to an investigation by USA TODAY, a key part was the U.S. pressuring C…
-  https://www.pbs.org/newshour/show/what-the-u-s-demanded-from-cuba-before-launching-military-attack
-- [12-30 08:40] News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire
-  In our news wrap Tuesday, Russia intensified attacks on Ukraine's Zaporizhzhia region ahead of a second holiday ceasefire, California is bracing for an onslaught of rain and snow that threatens to sw…
-  https://www.pbs.org/newshour/show/news-wrap-russia-intensifies-attacks-on-ukraine-ahead-of-2nd-holiday-ceasefire
-- [12-30 08:37] How to keep your New Year's resolution to get healthy without spending a ton of money
-  Gym memberships, a meal-kit subscription, a gadget to track your sleep cycles — trying to keep a New Year's resolution to get healthy can be expensive. But it doesn't have to be.
-  https://www.pbs.org/newshour/health/how-to-keep-your-new-years-resolution-to-get-healthy-without-spending-a-ton-of-money
+- [12-31 09:31] Powerful California storm forces unprecedented delay of New Year's Day Rose Parade
+  The Pasadena Tournament of Roses, the organizing body, said its goal is to have the parade Saturday, Jan. 2, but is not yet able to confirm the date.
+  https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade
+- [12-31 09:13] Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says
+  Interviews with workers at Jeffrey Epstein's sprawling ranch in New Mexico reveal they saw young women coming and going but didn't believe they were underage or in trouble, according to a nearly year…
+  https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says
+- [12-31 08:55] What makes this week's storms in California so powerful and dangerous
+  A massive series of storms is starting to pummel California, bringing heavy rain, snow and widespread flooding. The powerful atmospheric river snapped trees and swamped cities north of San Francisco.…
+  https://www.pbs.org/newshour/show/what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous
+- [12-31 08:50] Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision
+  A tense calm prevailed in Havana on Wednesday as Cubans prepared for the new year following the American airstrikes on Monday. Global criticism continued, most notably from Pope Leo, but President Tr…
+  https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision
+- [12-31 08:45] Inside Cuba, reporter describes reaction to U.S. strikes
+  For a closer look at what's happening in Cuba in the days after the American airstrikes, William Brangham spoke with Cristiana Mesquita in Havana. She's The Associated Press's regional editor for Cub…
+  https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes
+- [12-31 08:40] News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire
+  In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by s…
+  https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire
+- [12-31 08:35] António Guterres reflects on decade leading UN and global challenges that remain
+  United Nations Secretary-General António Guterres leaves office on Thursday. Over the decade, Guterres has often dealt with a world that seems on fire. For his last interview while in office, the Sec…
+  https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain
+- [12-31 08:30] Parents help create a new kind of home for adults with profound autism
+  About one-third of people with autism are considered profoundly autistic and require the highest levels of support. Parents of these adults are working to create real homes for when their families ar…
+  https://www.pbs.org/newshour/show/parents-help-create-a-new-kind-of-home-for-adults-with-profound-autism
+- [12-31 08:25] Why the Constitution is so difficult to amend and how that shapes America
+  This year, as the nation marked 250 years since the Declaration of Independence, Judy Woodruff explored the many ways our founding history continues to shape the country today. She turns now to anoth…
+  https://www.pbs.org/newshour/show/why-the-constitution-is-so-difficult-to-amend-and-how-that-shapes-america
+- [12-31 08:01] Squinting into 2027 through the frames of those New Year's Eve glasses
+  A little over 200 years after Benjamin Franklin invented bifocals, America leveled up its optical contributions to the world. In the hub of technological innovation that is Seattle, two friends dream…
+  https://www.pbs.org/newshour/nation/squinting-into-2027-through-the-frames-of-those-new-years-eve-glasses
+- [12-31 07:31] Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers
+  Snap has agreed to pay about $350 million to settle claims by dozens of states that it uses addictive features that can harm children, becoming the latest social media company this year to face finan…
+  https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers
+- [12-31 07:09] Blizzard conditions and flooding hit California while southern areas prepare for heavy rain
+  The massive winter storm slamming California brought flash flooding to the state's northern coast on Wednesday, while mountain areas were hit by blinding snow and the threat of avalanches.
+  https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain
+- [12-31 06:33] Democrats' promises to get tough on data centers face a big test in booming Texas
+  Texas, the hottest data center market in the United States, is about to test whether the construction boom will continue after voters around the U.S. elected governors promising tougher regulations a…
+  https://www.pbs.org/newshour/politics/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas
+- [12-31 05:48] Social media ban for children under 15 goes into effect in Greece on New Year's Day
+  Children under 15 in Greece will no longer be able to hold social media accounts as of Jan. 1, with the country set to become the European Union's first to implement a nationwide social media ban for…
+  https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day
+- [12-31 05:33] South Asians to take elected offices across the U.S. in the new year, a first in some states
+  After emerging victorious from a midterm reelection campaign, Michigan state Rep. Ranjeev Puri helped light two golden oil lamps to celebrate Diwali in the state's Capitol building. A crowd, largely…
+  https://www.pbs.org/newshour/politics/south-asians-to-take-elected-offices-across-the-u-s-in-the-new-year-a-first-in-some-states
 
 ## ABC News — Top
-- [12-31 00:05] Gucci faces backlash after execs say customers were 'ripped off,' milked 'like cows'
-  Gucci and its parent company Kering are facing backlash after leaked videos showed executives making contentious remarks about luxury customers
-  https://abcnews.com/Business/wireStory/gucci-faces-backlash-after-executives-customers-ripped-off-139256697
+- [12-31 09:22] Rose Parade postponed as California faces storms bringing life-threatening flooding
+  Yosemite park said it would close Wednesday morning and reopen on Friday.
+  https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888
+- [12-31 06:40] Trump says he has 'strong feeling' Putin wants peace as Russia and Ukraine swap POWs
+  Both sides exchanged strikes in the hours before a second holiday ceasefire.
+  https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391
+- [12-31 06:23] WATCH: Boy reunites with firefighters who saved him from Brooklyn building collapse
+  Pablo Alvarez, 9, reunited with FDNY firefighters who rescued him and his family from a Brooklyn building collapse on Nov. 11. Alvarez said he dreams of becoming a firefighter.
+  https://abcnews.com/video/139267646/
+- [12-31 05:47] WATCH: Jump start your 2027 fitness goals with this Pilates routine
+  Celebrity Pilates Instructor, Raven Ross, has tips on maintaining your fitness goals for the new year.
+  https://abcnews.com/video/139268164/
+- [12-31 05:46] Family reunites with heroes who pulled them from rubble of Brooklyn building collapse
+  First responders reunited with a Brooklyn family they rescued from the rubble of a deadly building collapse in November that killed eight people.
+  https://abcnews.com/US/brooklyn-building-collapse-alvarez-family-including-children-reunite/story?id=139260082
+- [12-31 04:18] White House sends war powers notification on Cuba to Congress
+  The White House sent formal written notification to congressional leaders about Monday's strikes in Cuba, sent in keeping with the War Powers Resolution of 1973.
+  https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663
+- [12-31 04:11] WATCH: Rob Gronkowski shares 'Dick Clark's New Year's Rockin' Eve' preview
+  The former NFL star, known as "Gronk," is co-hosting the New Year's show with dancer and singer Julianne Hough from Las Vegas.
+  https://abcnews.com/video/139258309/
+- [12-31 02:44] Trump’s Cuba strike threatens to stretch an already strained US military even thinner
+  Trump’s bombing of Cuba raised the prospect of another military campaign miles from Florida as the Pentagon struggles to keep pace with the demands of his second term.
+  https://abcnews.com/Politics/trumps-cuba-strike-threatens-stretch-strained-military-thinner/story?id=139239667
+- [12-31 01:56] WATCH: Baby hippo's special debut
+  Visitors to the Metro Richmond Zoo in Virginia got to experience the public debut of a rare, endangered baby pygmy hippopotamus.
+  https://abcnews.com/video/139257940/
 - [12-30 23:43] WATCH: Study documents all the bugs living in our homes
   A recent study has identified more than 2,000 uninvited species living indoors in the U.S. and Canada.
   https://abcnews.com/video/139256779/
-- [12-30 21:20] Storm expected to drench California; Yosemite to temporarily close
-  Yosemite park said it would close Wednesday morning and reopen on Friday.
-  https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888
+- [12-30 22:33] Ro Khanna to hold prayer breakfast in South Carolina as 2028 speculation grows
+  Rep. Ro Khanna’s upcoming visit to South Carolina signals his focus on the state in a likely presidential run and previews how he’ll work to win over Black voters there.
+  https://abcnews.com/Politics/rep-ro-khanna-court-black-voters-south-carolina/story?id=139245806
+- [12-30 22:30] Pentagon says China has advanced its military capabilities as Taiwan concerns grow
+  An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025
+  https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929
 - [12-30 20:14] South Asians to take elected offices across the US, a first in some states
   Of the many Democratic candidates around the country buoyed by the midterm election blue wave, several of them are South Asians who are now barrier-breakers
   https://abcnews.com/Politics/wireStory/south-asians-elected-offices-us-new-year-states-139255168
-- [12-30 15:20] WATCH: Baby's hippo's debut at Virginia zoo draws big crowds
-  A rare, endangered baby Pygmy hippopotamus made his debut at the Metro Richmond Zoo. Born just before Christmas, the zoo is now calling on the public to help name him.
-  https://abcnews.com/video/139246683/
 - [12-30 15:00] WATCH: AI hackers target governments in Maryland, Kansas
   ABC News’ Andrew Dymburt spoke with a cybersecurity reporter as a string of cyberattacks raises new questions about whether state governments are prepared for the growing threat of AI-powered hacking
   https://abcnews.com/video/139244605/
-- [12-30 14:43] Cuba live updates: Trump says Rubio has delivered the US 'terms' to Cuba
-  President Donald Trump said early Monday morning that the U.S. launched "a precision strike against Cuba to eliminate its offensive drone and missile program."
-  https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514
-- [12-30 12:51] WATCH: Congressman-elect Luke Bronin: ‘No evidence’ Cuba is imminent threat to US
-  ABC News’ Andrew Dymburt spoke with Rep.-elect Luke Bronin, D-Conn., about passing a war powers resolution when Congress reconvenes and the kind of message the Cuba strike sends to U.S. adversaries.
-  https://abcnews.com/video/139245259/
-- [12-30 12:17] WATCH: Was the US military strike on Cuba constitutional?
-  Legal contributor James Sample explains what constitutional standing the U.S. had in launching an airstrike on Cuba. He also breaks down how Congress may act going forward.
-  https://abcnews.com/video/139244454/
-- [12-30 11:25] Trump’s Cuba strike threatens to stretch an already strained US military even thinner
-  Trump’s bombing of Cuba raised the prospect of another military campaign miles from Florida as the Pentagon struggles to keep pace with the demands of his second term.
-  https://abcnews.com/Politics/trumps-cuba-strike-threatens-stretch-strained-military-thinner/story?id=139239667
-- [12-30 06:07] WATCH: Baby Fever: Animal Edition
-  Move over, celebrities! There's a new crew stealing the spotlight, and they're covered in fur, fluff and a little bit of blubber.
-  https://abcnews.com/video/139241143/
-- [12-30 05:42] Trump will sign the college sports bill into law at the White House on Monday
-  The White House says President Donald Trump will sign a bill overhauling the governance of college athletics into law after the new year
-  https://abcnews.com/US/wireStory/trump-sign-college-sports-bill-law-white-house-139243838
-- [12-30 05:04] WATCH: 'The Year' celebrates the heroes of 2026
-  "GMA" co-anchor Robin Roberts previews the annual primetime special, highlighting extraordinary acts of courage that captured the nation's attention.
-  https://abcnews.com/video/139232873/
-- [12-30 01:10] WATCH: How people are saying 'good riddance' to 2026
-  Days before New Year's Eve, crowds gathered in Times Square to write down their bad memories and make room for better luck in 2027.
-  https://abcnews.com/video/139230466/
-- [12-30 00:59] WATCH: Which stars will dominate the Grammys in 2027?
-  The countdown to music’s biggest night has officially begun, and Chris Connelly has everything you need to know ahead of the 2027 Grammy Awards.
-  https://abcnews.com/video/139230731/
+- [12-30 14:08] WATCH: Video shows terrifying close call between train and car in Rochester, New York
+  A driver made a wrong turn and became stuck on the railroad, police say, just as a train was barreling down the tracks. The driver and two passengers were able to escape seconds before the collision.
+  https://abcnews.com/video/139246684/
 
 ## CBS News — Latest
-- [12-31 01:36] Person missing in water off San Diego after boat tries to avoid Coast Guard
-  The Coast Guard said it has stopped searching for a person who went missing in waters off San Diego, after their boat tried to avoid law enforcement while crossing the maritime border.
-  https://www.cbsnews.com/news/person-missing-water-off-san-diego-near-border-boat-tries-avoid-coast-guard/
-- [12-31 01:34] Ukraine, Russia swap hundreds more prisoners after deadly strikes
-  Ukraine and Russia swap hundreds more prisoners ahead of a holiday truce after airstrikes knock out power and water supplies in Kyiv.
-  https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/
-- [12-31 01:32] Investors brace for Fed minutes that could give insight on inflation battle
-  The Federal Reserve on Wednesday is expected to release its minutes from its most recent policy meeting, which could give some insight on how it plans to tackle inflation in 2027. CBS News contributo…
-  https://www.cbsnews.com/video/investors-brace-for-fed-minutes-that-could-give-insight-on-inflation-battle/
-- [12-31 01:20] Snap to pay up to $500 million, revamp Snapchat in major settlement
-  Settlement with 38 states requires Snapchat's parent company to blur nudity for teen users, implement daily time limits and make other changes.
-  https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/
-- [12-31 01:19] Russia, Ukraine conduct massive prisoner swap ahead of New Year ceasefire
-  Russia and Ukraine conducted a major prisoner swap on Wednesday, hours after Moscow launched deadly airstrikes. CBS News' Leigh Kiniry has more.
-  https://www.cbsnews.com/video/russia-ukraine-conduct-massive-prisoner-swap-ahead-of-new-year-ceasefire/
-- [12-31 01:17] Lindsay Clancy jury will not be sequestered during retrial, judge rules
-  The jury will not be sequestered when Lindsay Clancy stands trial for a second time in Massachusetts, a judge ruled on Wednesday.
-  https://www.cbsnews.com/news/lindsay-clancy-trial-hearing-livestreaming/
-- [12-31 01:07] When does the 2027 Social Security COLA start? See the dates.
-  The 3.6% cost-of-living adjustment will reach some recipients on Dec. 31, but most Social Security beneficiaries will have to wait until 2027.
-  https://www.cbsnews.com/news/social-security-2027-cola-payment-dates/
-- [12-31 01:06] Soccer star killed in boating accident along with mother and infant son
-  Santos is captained by Brazilian star Neymar, who had earlier expressed his hope that his teammate would be found alive.
-  https://www.cbsnews.com/news/diogenes-vinicius-dies-brazil-goalkeeper-killed-boating-accident-baby-mom/
-- [12-31 01:06] Monster storm brings torrential rain, blizzard conditions to parts of West Coast
-  A monster storm slamming the West Coast brought torrential rain, high winds and blizzard conditions. CBS News' Carter Evans has the latest.
-  https://www.cbsnews.com/video/monster-storm-brings-torrential-rain-blizzard-conditions-to-parts-of-west-coast/
-- [12-31 00:50] Trump defends strikes on Cuba, says U.S. is "having good talks" with government
-  President Trump said Secretary of State Marco Rubio was having "extremely good talks" with Cuba more than 36 hours after the U.S. conducted strikes on the island. CBS News' Ed O'Keefe, Cristian Benav…
-  https://www.cbsnews.com/video/trump-defends-strikes-on-cuba-says-u-s-is-having-good-talks-with-government/
-- [12-31 00:21] "You milk them like cows," Gucci parent CEO says of big spenders
-  Shares of luxury-brand company Kering fell after a leaked video showed CEO Luca de Meo disparaging Gucci's top customers.
-  https://www.cbsnews.com/news/kering-ceo-gucci-customers-leaked-video-backlash/
-- [12-30 23:53] Exclusive discounts from CBS Mornings Deals
-  On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchase…
-  https://www.cbsnews.com/video/cbs-mornings-deals-123026/
-- [12-30 23:43] Trump says U.S. is having "extremely good talks" with Cuba
+- [12-31 09:33] Rose Parade postponed amid storm, new date to be confirmed
+  For the first time in its 138-year history, the Rose Parade in Pasadena will be postponed from its usual Jan. 1 date because of a powerful storm​ expected to impact most of Southern California.
+  https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/
+- [12-31 09:31] Lindsay Clancy lawyers score several key victories in court ahead of her retrial
+  Lindsay Clancy was back in court on Wednesday, ahead of her retrial over the killings of her three children. Her lawyers achieved several key victories at the hearing. Meg Oliver has more details.
+  https://www.cbsnews.com/video/lindsay-clancy-lawyers-score-several-key-victories-court-ahead-retrial/
+- [12-31 09:27] Trump says U.S. is having "extremely good talks" with Cuba
   President Trump said Cuban weapons presented a "new and deadly threat" to the U.S., although he later said intelligence did not indicate an imminent attack.
   https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/
-- [12-30 23:36] How to save on home renovations
-  Home improvement projects can be difficult and expensive before tacking on the cost of materials. Kelly O'Grady takes a look at how homeowners can employ creative solutions and get the best bang for…
-  https://www.cbsnews.com/video/how-to-save-on-home-renovations/
-- [12-30 23:31] Who could benefit from credit card debt forgiveness now?
-  Not sure if credit card debt forgiveness is smart now? Here are three types of borrowers who can benefit.
-  https://www.cbsnews.com/news/who-could-benefit-from-credit-card-debt-forgiveness-now/
+- [12-31 09:23] Trump meets with advisers on war with Iran's future, days after attacking Cuba
+  Just days after attacking Cuba, President Trump huddled with top advisers over the future of the conflict with Iran. Ed O'Keefe has more details on both situations.
+  https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/
+- [12-31 09:01] Pope calls for talks between Cuba and U.S.
+  "The welfare of the Cuban people must be at the center of all considerations and must guide every decision," Pope Leo XIV said.
+  https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/
+- [12-31 09:00] NSA urges some companies to upgrade encryption due to AI attacks
+  The federal government on Wednesday urged companies that oversee sensitive national security systems to switch to upgraded encryption methods "on an accelerated timeline."
+  https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/
+- [12-31 08:57] Trump says Cuba strikes hit main drone "development and storage"
+  President Trump told lawmakers U.S. airstrikes on Cuba targeted the country's "primary facility for the development and storage" of drones, in a letter obtained by CBS News.
+  https://www.cbsnews.com/news/trump-cuba-strikes-drone-development-and-storage-congress-notification/
+- [12-31 08:33] New details emerge after woman killed by Oregon police officer
+  Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.
+  https://www.cbsnews.com/news/katie-timmerman-shot-killed-oregon-police-officer-unarmed-investigators-say/
+- [12-31 08:26] Lindsay Clancy jury will not be sequestered during retrial, judge rules
+  The jury will not be sequestered when Lindsay Clancy stands trial for a second time in Massachusetts, a judge ruled on Wednesday.
+  https://www.cbsnews.com/news/lindsay-clancy-trial-hearing-livestreaming/
+- [12-31 08:25] Investors see opening in Cuba's cobalt, golf and hotel ventures
+  Firm looking to mine Cuba's rich supply of cobalt and nickel sees its stock price soar.
+  https://www.cbsnews.com/news/cuba-cobalt-golf-hotel-ventures/
+- [12-31 07:40] New York City tightens security in Times Square ahead of New Year's Eve celebrations
+  Roughly 1 million people are expected to gather in the Times Square area on Thursday for New Year's Eve. CBS News' Anna Schecter breaks down the security preparations that are underway.
+  https://www.cbsnews.com/video/nyc-tightens-security-in-times-square-ahead-of-new-years-eve-celebrations/
+- [12-31 07:38] Plane problems wreak havoc across country amid holiday travel rush
+  Multiple U.S. airports faced plane incidents amid the holiday travel rush. At New York's LaGuardia Airport, a Frontier flight was evacuated due to a bomb threat. And a plane at Chicago's O'Hare Airpo…
+  https://www.cbsnews.com/video/plane-problems-wreak-havoc-across-country-amid-holiday-travel-rush/
+- [12-31 07:38] Where the Russia-Ukraine war stands as Trump holds call with Putin amid prisoner exchange
+  President Trump spoke with Russian President Vladimir Putin Wednesday ahead of a planned prisoner exchange between Russia and Ukraine. CBS News' Chapman Bell reports and retired U.S. Navy Vice Admira…
+  https://www.cbsnews.com/video/where-the-russia-ukraine-war-stands-as-trump-holds-call-with-putin-amid-prisoner-exchange/
+- [12-31 07:31] Questions remain about Cuba's weapons capability
+  As the Trump administration continues to defend its strikes against Cuba, questions persist about whether Cuba's weapons actually posed an imminent threat to the U.S. Sarah Kreps, John L. Wetherill p…
+  https://www.cbsnews.com/video/questions-remain-about-cubas-weapons-capability/
+- [12-31 07:20] Judge lets Trump admin. move forward with vote on golf course
+  A judge on Wednesday denied a last-ditch request from D.C. officials to stop the government from holding a New Year's Eve vote to approve a slate of projects boosted by President Trump, including a p…
+  https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/
 
 ## NPR — Business
 - [12-30 19:00] 2026 was a roller-coaster year for fuel prices. What's next for 2027?
@@ -299,173 +287,173 @@
   https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up
 
 ## CNBC — Top
-- [12-31 01:36] Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes
-  "We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen," Trump said.
-  https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html
-- [12-31 01:26] Snap agrees to pay up to $500 million in settlement with state AGs over child social media use
+- [12-31 09:24] Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk
+  Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.
+  https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html
+- [12-31 08:13] This tiny Asian country is set to be the first to fly tourists in air taxis
+  Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.
+  https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html
+- [12-31 07:21] Snap agrees to pay up to $500 million in settlement with state AGs over child social media use
   Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.
   https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html
-- [12-31 01:05] Restaurant bankruptcies hit record high in 2026
+- [12-31 06:17] Short-term Treasury yields inch lower as investors assess Fed minutes
+  Investors weighed the minutes from the Federal Reserve's December meeting.
+  https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html
+- [12-31 04:47] Prediction market traders are split on rate outlook for 2027
+  Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.
+  https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html
+- [12-31 04:43] Elon Musk disputes a New York Times article that's pressuring SpaceX stock
+  Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
+  https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html
+- [12-31 03:24] Google says the Gemini hack was material. It hasn’t said why
+  In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.
+  https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html
+- [12-31 03:14] In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human
+  As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.
+  https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html
+- [12-31 02:39] Restaurant bankruptcies hit record high in 2026
   Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.
   https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html
-- [12-30 23:17] Our top 10 things to watch in the stock market Wednesday
-  Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.
-  https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html
+- [12-31 01:39] Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes
+  "We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen," Trump said.
+  https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html
+- [12-31 01:35] How Trump is wielding Venezuela's oil to push for regime change in Cuba
+  Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.
+  https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html
 - [12-30 23:07] After years of waiting, some rare disease patients got first treatments this year
   Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.
   https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html
 - [12-30 22:48] Trump's Cuba strikes raise stakes for Rubio in 2028
   JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.
   https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html
-- [12-30 22:48] Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike
-  Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.
-  https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html
 - [12-30 22:33] Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says
   Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.
   https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html
 - [12-30 22:25] Bombshell court ruling takes down one of crypto’s hottest trades
   A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.
   https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html
-- [12-30 19:31] Claude Desktop privacy backlash tests Anthropic’s safety pitch
-  Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.
-  https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html
-- [12-30 19:13] From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out
-  A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.
-  https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html
-- [12-30 16:50] Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits
-  Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.
-  https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html
-- [12-30 15:44] The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000
-  Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.
-  https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html
-- [12-30 13:51] China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
-  Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.
-  https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html
-- [12-30 07:24] Anthropic ends Claude data collection test from desktops after privacy backlash
-  Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.
-  https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html
 
 ## CNBC — Economy/Finance
-- [12-31 01:05] Restaurant bankruptcies hit record high in 2026
+- [12-31 02:39] Restaurant bankruptcies hit record high in 2026
   Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.
   https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html
-- [12-29 23:03] Starbucks to test new food items in 2027 as turnaround gains steam
-  Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.
-  https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html
-- [12-29 20:19] American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA
-  American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.
-  https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html
 
 ## Cost of living (mortgage rates, gas prices, inflation — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-31 01:28] [LehighValleyLive.com] Gas prices for 12/30/26: What are drivers paying as the end of 2026 gets closer?
-- [12-31 01:23] [Rasmussen Reports] Gas Prices Down Since Election, But Not Everyone Has Noticed
-- [12-31 01:09] [The Economic Times] Mortgage rates today, December 30, 2026: Key points to know for home buyers in New Year
-- [12-31 00:44] [Cincinnati Enquirer] Here's when Ohio gas tax holiday ends, and what will happen to prices
-- [12-31 00:04] [U.S. News - Money] Today's Mortgage Rates Hold Steady in Final Stretch of the Year: Dec. 29, 2026
-- [12-30 23:58] [HBS Dealer] Gas prices ease, stocks dip as well
-- [12-30 23:14] [WJCL] Georgia gas prices could rise again as New Year's travel surges, AAA says
-- [12-30 23:05] [DiscoverHumboldt] Gas prices continue to slide in Humboldt as Saskatchewan motorists see December relief
-- [12-30 23:01] [WSJ] Mortgage Rates Today, December 30, 2026: 30-Year Rates Drop to 7.32%
-- [12-30 22:37] [CBS News] Georgia gas prices could rise 40 cents as tax break ends
+- [12-31 09:01] [RealEstateNews.com] Demand for starter homes weakened as mortgage rates surged
+- [12-31 08:42] [Yonhap News Agency] (2nd LD) S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years
+- [12-31 08:37] [조선일보] South Korea's Consumer Prices Rise 2.7% Amid Middle East War
+- [12-31 08:28] [Denver7] Will the airstrike on Cuba impact gas prices?
+- [12-31 08:00] [Yonhap News Agency] S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years
+- [12-31 08:00] [Spectrum News 13] Florida buyers face mortgage rates near or above 7% in 2027
+- [12-31 07:15] [Yahoo] Mandan gas prices drop below $3
+- [12-31 07:00] [Jacksonville Daily Progress] Gas prices rise slightly in Texas
+- [12-31 06:48] [Nasdaq] Nat-Gas Prices Slide on Warm US Temps and Ample Storage
+- [12-31 05:50] [WRDW] Augusta drivers rush to fill up before gas prices rise
 
 ## BBC — World
+- [12-31 08:17] The 'quiet' Indian films that made a mark in 2026
+  Indian cinema saw many smaller films win over audiences in unexpected ways this year.
+  https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss
+- [12-31 06:03] Second 48-hour ceasefire between Ukraine and Russia takes effect
+  The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+  https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss
+- [12-31 04:59] Watch: On the ground in Cuba after US strikes
+  The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an "attack drone" facility.
+  https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss
+- [12-31 04:17] Bonding at Bite Club: The shark attack survivor group you hope to never join
+  Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
+  https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss
+- [12-31 03:49] Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
+  The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
+  https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss
+- [12-31 03:09] California reels from another winter storm as New Year's parade faces uncertainty
+  Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.
+  https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss
+- [12-31 03:02] Snapchat owner agrees to pay up to $500m in US child safety settlement
+  The firm said it would introduce features such as daily screen-time limits to teens in some US states.
+  https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss
+- [12-31 02:50] Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
+  Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
+  https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss
+- [12-31 02:22] Car leaves path of destruction in Colorado craft store crash
+  Local police released footage showing the vehicle inside the damaged store.
+  https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss
 - [12-31 01:27] Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
   Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
   https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss
-- [12-31 01:25] Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
-  The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
-  https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss
 - [12-31 01:12] Cuba 'will not kneel before the empire', President Díaz-Canel says
   The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
   https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss
 - [12-31 00:35] Bishop says more than 30 Christians beheaded in Mozambique
   The latest attacks have drawn condemnation from countries around the world.
   https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss
-- [12-31 00:35] Bishop says more than 30 Christians beheaded in Mozambique
-  The latest attacks have drawn condemnation from countries around the world.
-  https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss
 - [12-31 00:32] Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio
   Alexandr Wang apologised for his language and said his comments had been taken "out of context".
   https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss
-- [12-30 22:03] Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
-  Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
-  https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss
 - [12-30 22:02] Watch: Combining life on Kyiv's front line and backstage at the ballet
   Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.
   https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss
 - [12-30 21:51] New Dune film to be released in China despite cancellation of premiere
   The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.
   https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss
-- [12-30 21:01] Six dead during US East Coast storm as West Coast braces for own disruption
-  Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.
-  https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss
-- [12-30 20:56] Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage
-  There have been several deadly crowd-related incidents in Nigeria during the festive season.
-  https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss
-- [12-30 20:50] Corsican crime figure shot dead in French Riviera
-  Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.
-  https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss
-- [12-30 20:43] What reasons are US leaders giving for Cuba strikes?
-  Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
-  https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss
-- [12-30 20:30] Resident investigated after eight killed in German building collapse
-  A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.
-  https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss
-- [12-30 19:28] Co-pilot who survived Nigeria plane crash dies in hospital
-  All five crew members are now dead - investigators are trying to determine the cause of the crash.
-  https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss
 
 ## Al Jazeera
-- [12-31 01:23] South Korean regulator blocks Naver’s $11b purchase of crypto exchange
-  The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.
-  https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss
-- [12-31 00:56] How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?
-  Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.
-  https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss
-- [12-31 00:31] Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire
-  Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.
-  https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss
-- [12-31 00:25] Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups
-  Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia.
-  https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss
-- [12-31 00:08] Indian airline SpiceJet extends flight suspensions as financial woes deepen
-  SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.
-  https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss
-- [12-31 00:02] Germany questions legality of US strikes on Cuba
-  Germany has said the US strikes on Cuba have no basis in international law.
-  https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss
-- [12-31 00:00] Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone
-  Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.
-  https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss
-- [12-30 23:26] Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts
-  After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.
-  https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss
-- [12-30 23:05] Tourist bypasses security and parachutes from Tower of Pisa
-  A man used a standard admission ticket to enter the Leaning Tower of Pisa before
-  https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss
-- [12-30 23:02] Which countries support US aggression towards Cuba, and why?
-  Latin American support for Trump's strike on Cuba is down to transactional interests, observers say.
-  https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss
-- [12-30 22:59] Ben-Gvir’s appointment as head of Knesset child rights body draws criticism
-  Yair Fink, a Democrats party lawmaker, says appointment of 'convicted terrorist' as head of committee 'makes no sense'.
-  https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss
-- [12-30 22:56] Israel joining UNICEF board despite killing more than 20,000 children
-  Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.
-  https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss
+- [12-31 09:06] Why does Gadarif matter in Sudan’s war?
+  Its farms, grain reserves and border location give Gadarif major economic and military importance.
+  https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss
+- [12-31 09:00] Hong Kong lights up skies with its largest-ever drone show
+  Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.
+  https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss
+- [12-31 09:00] Iran war live: More tankers catch fire after hitting Strait of Hormuz mines
+  More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.
+  https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss
+- [12-31 08:29] Israeli president condemns racism after attacks on Palestinian citizens
+  Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.
+  https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss
+- [12-31 07:46] Liverpool come back to rout 10-man Aston Villa 5-2 in thriller
+  Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.
+  https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss
+- [12-31 07:42] How are Cubans reacting to the US attack on Havana?
+  Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.
+  https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss
+- [12-31 06:48] Sudan presents UN with evidence of drone attacks from Ethiopia
+  Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.
+  https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss
+- [12-31 06:02] ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel
+  The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.
+  https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss
+- [12-31 06:00] Will the US strike on Cuba bolster China’s claim on Taiwan?
+  Trump seems to have thrown his weight behind Beijing on the issue.
+  https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss
+- [12-31 05:55] Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb
+  Democratic representatives say that Israel must release US citizen detained without charge while visiting family.
+  https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss
+- [12-31 05:41] Three Colombian soldiers killed in drone attacks blamed on rebel group
+  President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.
+  https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss
+- [12-31 05:40] Israeli strike in Tripoli marks first attack in northern Lebanon since June
+  The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.
+  https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss
 
 ## Just Security
+- [12-30 08:59] The Irrelevant 1962 Cuba Resolution
+  The 1962 Cuba Resolution (Public Law 87-733) is no authorization for use of military force. The post The Irrelevant 1962 Cuba Resolution appeared first on Just Security .
+  https://www.justsecurity.org/180800/the-irrelevant-1962-cuba-resolution/?utm_source=rss&utm_medium=rss&utm_campaign=the-irrelevant-1962-cuba-resolution
 - [12-29 21:31] Más de 100 Expertos en Derecho Internacional: El Ataque Contra Cuba es Manifiestamente Ilícito
   Carta de más de 100 expertos en derecho internacional radicados en Estados Unidos sobre los ataques militares contra Cuba. The post Más de 100 Expertos en Derecho Internacional: El Ataque Contra Cuba…
   https://www.justsecurity.org/180716/expertos-ataque-cuba-manifiestamente-ilicito/?utm_source=rss&utm_medium=rss&utm_campaign=expertos-ataque-cuba-manifiestamente-ilicito
 - [12-29 21:21] Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful
   Over 100 US-based international law experts sign a letter calling U.S. attack on Cuba manifestly unlawful. The post Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unl…
   https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba
-- [12-29 03:38] Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law
-  Expert Q&A on why U.S. strikes against Cuba violate international law and the law governing what comes next. The post Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law appeared…
-  https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law
 
 ## The Verge
-- [12-31 00:27] Snapchat will add a 90-minute time limit for teens as part of child safety settlement
+- [12-31 07:59] The EPA won’t pull the plug on its online archive just yet
+  After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of h…
+  https://www.theverge.com/policy/1063798/epa-web-archive-delay
+- [12-31 03:25] Trump signs ban on prediction market gambling involving war and death
+  On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets…
+  https://www.theverge.com/news/1063637/death-bets-prediction-market-law
+- [12-31 02:04] Snapchat will add a 90-minute time limit for teens as part of child safety settlement
   Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with stat…
   https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
 - [12-30 23:28] Google’s Gemini AI code breach is being investigated by the FBI
@@ -480,14 +468,14 @@
 - [12-30 08:02] Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
   Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities…
   https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
-- [12-30 01:23] The Beats Powerbeats Pro 2 are $80 off, marking a new low price
-  If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you c…
-  https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale
-- [12-30 01:04] Wooting’s 100HE is its next full-size keyboard, coming in 2027
-  Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announce…
-  https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard
 
 ## Ars Technica
+- [12-31 06:07] Do drummers face higher death risk? An analysis of the Spinal Tap curse
+  "Dozens of people spontaneously combust each year; it's just not widely reported."
+  https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/
+- [12-31 05:12] The Trump Administration doesn't have a science policy; it has four
+  The administration's approach to science is even more confused than it needs to be.
+  https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/
 - [12-30 22:00] Customers paid the price for smart gadget companies’ growing pains in 2026
   Op-ed: A fridge should keep food cold, even without the latest software.
   https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/
@@ -497,17 +485,17 @@
 - [12-30 05:41] Politics overrules personal experience: partisanship and antidepressants
   Reading people info on RFK Jr.'s statements makes an existing polarization worse.
   https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/
-- [12-30 03:10] Eggs survive 13-meter drop thanks to sponge soaked in hydrogel
-  Five out of six times, the egg (including the yolk) was still intact after impact.
-  https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/
-- [12-29 22:00] A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.
-  There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.
-  https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/
-- [12-29 21:00] Film Technica: Our top picks for the best films of 2026
-  Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.
-  https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/
 
 ## TechCrunch
+- [12-31 03:49] Is Kalshi stacked against the little guy?
+  Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.
+  https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/
+- [12-31 02:05] The worst hacks, breaches, and cyberattacks of 2026
+  From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.
+  https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/
+- [12-31 01:45] Geothermal promises to start reshaping the grid in 2027
+  Geothermal power made big strides in the past year, setting it up for a big 2027.
+  https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/
 - [12-31 00:43] Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare
   While both have plenty to offer, there are differences that could make one a better fit than the other for you.
   https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/
@@ -529,21 +517,6 @@
 - [12-30 04:44] SpaceX made Future Ventures’ investors a lot of money. Now they want more.
   Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund…
   https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/
-- [12-30 01:17] Why nuclear startups are supersizing their small modular reactors
-  Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power pla…
-  https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/
-- [12-30 01:05] Nvidia’s biggest startup bets since 2023, from AI labs to robots
-  Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.
-  https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
-- [12-30 01:00] The 18 top logistics and industrial startups from Disrupt Startup Battlefield
-  Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note…
-  https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/
-- [12-30 00:45] AI will get cheaper to use, and pricier to build, in 2027
-  AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors plac…
-  https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
-- [12-30 00:00] The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield
-  While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees,…
-  https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/
 
 ## ScienceDaily — Science
 - [12-31 00:49] Life on Mars could be hiding just millimeters beneath the surface
@@ -572,9 +545,6 @@
 - [12-29 15:46] After decades of unity, the world’s largest chimpanzee community descends into violence
   The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new clues abou…
   https://www.sciencedaily.com/releases/2026/12/261219225159.htm
-- [12-29 01:53] Strange distortions in cosmic light could unmask dark matter
-  Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitati…
-  https://www.sciencedaily.com/releases/2026/12/261222065127.htm
 
 ## ScienceDaily — Health
 - [12-31 01:10] The secret to exercise’s brain-protecting power may be hiding in your blood
@@ -598,26 +568,23 @@
 - [12-29 18:46] Scientists discover a hidden weakness in drug-resistant breast cancer
   Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical mod…
   https://www.sciencedaily.com/releases/2026/12/261229020631.htm
-- [12-29 02:07] How just 20 minutes of meditation could help you make fewer mistakes
-  Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and redu…
-  https://www.sciencedaily.com/releases/2026/12/261221234333.htm
 
 ## NASA
+- [12-31 05:20] 2026 NASA Engineering & Safety Center Honor Awards
+  NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-ma…
+  https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/
+- [12-31 04:21] NASA’s Artemis III Short Stack Tanking Test Countdown Explained
+  Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking obje…
+  https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/
+- [12-31 04:07] TB 26-11: Woven Fabric for Use in a High Oxygen Environment
+  For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fab…
+  https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/
 - [12-31 01:33] Snowy Chicago
   A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles abov…
   https://www.nasa.gov/image-article/snowy-chicago/
 - [12-30 14:05] APOD: 2026 December 30 – Geminids Above the Road to a New Year
   APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a differe…
   https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/
-- [12-30 14:00] Counting Down to 2027: Two
-  A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.
-  https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/
-- [12-30 06:05] NASA Awards Program Analysis, Support Services Contract
-  NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fix…
-  https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/
-- [12-30 00:23] Dramatic, Colorful Scene in Orion A
-  Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observ…
-  https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/
 
 ## NPR — Science
 - [12-30 05:40] Spacewalk to replace faulty pump on ISS successful
@@ -639,96 +606,105 @@
   https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog
 
 ## CBS Sports — Top
-- [12-31 01:30] What's next for Warriors, Wizards after blockbuster Anthony Davis trade?
-  Thanks to an early execution, both teams now have more than a month to keep making moves before the trade deadline
-  https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/
-- [12-31 01:29] Use Caesars promo code CBSSPORTSBR250 to get $250 bonus bets on Wednesday NBA player props, picks, predictions
-  We go over the best player prop bets for Wednesday's NBA games using insights from the SportsLine model
-  https://www.cbssports.com/betting/news/use-caesars-promo-code-cbssportsbr250-to-get-250-bonus-bets-wednesday-nba-player-props-picks-predictions/
-- [12-31 01:22] Predicting full NFL playoff bracket heading into Week 17: Seahawks make improbable postseason run
-  With two weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI
-  https://www.cbssports.com/nfl/news/nfl-playoff-scenarios-predicting-full-playoff-bracket-week-17/
-- [12-31 01:19] Aaron the Giant? New York move would give Rodgers the victory lap -- and final spotlight -- he's craved
-  With an NFC East title within reach, stepping in for Big Blue offers the 43-year-old QB a dream playoff stage instead of fading out
-  https://www.cbssports.com/nfl/news/aaron-the-giant-new-york-move-would-give-rodgers-victory-lap-hes-craved/
-- [12-31 01:15] NHL Power Rankings: New Year's resolution for each team as Hurricanes roll into 2027 at No. 1
-  Everyone has room to grow... except maybe the Hurricanes
-  https://www.cbssports.com/nhl/news/nhl-power-rankings-new-years-resolution-2027-carolina-hurricanes/
-- [12-31 01:13] Fantasy Football Week 17 Start 'Em & Sit 'Em Running Backs: Justice Hill overtakes Derrick Henry
-  Zach Charbonnet and Emanuel Wilson offer championship upside, while Breece Hall and Omarion Hampton are flex options at best
-  https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-17-start-em-sit-em-running-backs/
-- [12-31 01:09] NFL facing possible nightmare scenario in Week 17 that could kill all playoff drama
-  The NFL definitely doesn't want this to happen entering the final week of the season
-  https://www.cbssports.com/nfl/news/nfl-facing-possible-nightmare-scenario-week-17-playoff-drama/
-- [12-31 01:01] NFL Week 17 picks, best bets: Bills cover monster spread en route to No. 1 seed, Bears edge Lions
-  Tyler Sullivan picks every game on the Week 17 schedule, including five locks against the spread
-  https://www.cbssports.com/nfl/news/nfl-week-17-picks-best-bets-bills-cover-monster-spread-bears-edge-lions/
-- [12-31 01:00] Dylan Raiola expected to enter transfer portal: Oregon QB to seek new home with Dante Moore returning
-  Raiola stepped in for an injured Dante Moore this season, but with Moore coming back he will look for a new starting opportunity
-  https://www.cbssports.com/college-football/news/dylan-raiola-transfer-portal-oregon-qb-with-dante/
-- [12-31 00:54] Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami vs. Utah, College Football Playoff
+- [12-31 08:52] 2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels
+  The full schedule for the 2026-27 college football bowl season
+  https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/
+- [12-31 08:32] Fantasy football Week 17 PPR Cheat Sheet: The best way to set your lineups for your Championship game
+  Dave Richard breaks down every viable starter with a 1-to-10 confidence scale to help you make crucial lineup decisions with a championship berth on the line
+  https://www.cbssports.com/fantasy/football/news/fantasy-football-week-17-ppr-cheat-sheet-the-best-way-to-set-your-lineups-for-your-championship-game/
+- [12-31 08:22] Fantasy Football Week 17 Start 'Em & Sit 'Em Wide Reciever: Rashee Rice remains a risky championship play
+  Pat Bryant and Khalil Shakir look to extend their hot streaks, while Ladd McConkey and Emeka Egbuka face daunting matchups
+  https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-17-start-em-sit-em-wide-reciever/
+- [12-31 08:18] Fantasy football rankings Week 17: Dave Richard's start/sit calls prepare you for your Championship game
+  Plus, shifting workloads create a tricky decision between Derrick Henry and Justice Hill, along with every crucial lineup call you need to win
+  https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-17-dave-richards-startsit-calls-prepare-you-for-your-championship-game/
+- [12-31 08:14] Miami vs. Utah odds, College Football Playoff picks, prediction, time: 2026 Fiesta Bowl preview, best bets
+  See the latest Miami vs. Utah odds, college football picks and SportsLine predictions for Wednesday's College Football Playoff matchup in the Fiesta Bowl
+  https://www.cbssports.com/betting/news/miami-vs-utah-odds-college-football-playoff-picks-prediction-time-2026-fiesta-bowl-preview-best-bets/
+- [12-31 08:00] Miami vs. Utah odds, spread: 2026 CFP Quarterfinal prediction, Fiesta Bowl picks by expert on 8-2 roll
+  Tom Fornelli is on an 8-2 run on Miami picks and has locked in his 2026 Fiesta Bowl prediction for Miami (Fla.) vs. Utah in the CFP Quarterfinals on Wednesday night
+  https://www.cbssports.com/betting/news/miami-utah-odds-spread-betting-line-2026-cfp-quarterfinal-prediction-fiesta-bowl-expert-picks/
+- [12-31 08:00] 2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals
+  How the 11 games of the 12-team College Football Playoff are set up as the postseason begins
+  https://www.cbssports.com/college-football/news/college-football-playoff-bracket-quarterfinal-scores-2026-27/
+- [12-31 08:00] Fiesta Bowl preview: Heisman finalists Darian Mensah of Miami, Utah's Devon Dampier meet in CFP quarterfinal
+  No. 7 Miami and unbeaten No. 2 Utah meet in a primetime Fiesta Bowl shootout with zero opt-outs and everything on the line
+  https://www.cbssports.com/betting/news/fiesta-bowl-preview-heisman-finalists-darian-mensah-of-miami-utahs-devon-dampier-meet-in-cfp-quarterfinal/
+- [12-31 08:00] Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Utah vs. Miami, College Football Playoff
   New Kalshi users can get a $55 bonus after making $25+ in trades on Wednesday's games
-  https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-miami-vs-utah-college-football-playoff/
-- [12-31 00:53] Fantasy football rankings, projections, lineup advice, sleeper picks for Week 17 from proven model
-  SportsLine's model reveals its Week 17 Fantasy football projections, PPR rankings, start-sit advice for sites like CBS Sports, ESPN and Yahoo
-  https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-lineup-picks-advice-week-17-2026/
-- [12-31 00:50] Is Polymarket Legal in California? December 2026 Status
-  Find out if Polymarket is legal in California, how it's regulated, and what you can trade there in 2026.
-  https://www.cbssports.com/prediction/news/polymarket-california/
+  https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-utah-vs-miami-college-football-playoff/
+- [12-31 07:58] Use FanDuel promo code to get $150 bonus bets for Miami vs. Utah in College Football Playoff
+  Sign up to wager on the College Football Playoff and more with the latest FanDuel promo code to get your bonus bets
+  https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-miami-utah-college-football-playoff/
+- [12-31 07:55] College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals
+  Breaking down the schedule for the 12-team College Football Playoff bracket
+  https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/
+- [12-31 07:50] Use BetMGM bonus code CBSSPORTS to get $1,500 in bonus bets for Utah vs. Miami, College Football Playoff
+  Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for Utah vs. Miami College Football Playoff quarterfinal betting in the Fiesta Bowl on Wednesday
+  https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-utah-vs-miami-college-football-playoff/
 
 ## CBS Sports — NFL
-- [12-31 01:09] NFL facing possible nightmare scenario in Week 17 that could kill all playoff drama
+- [12-31 09:21] NFL faces first-of-its-kind scheduling conundrum if these Week 17 scenarios play out
   The NFL definitely doesn't want this to happen entering the final week of the season
-  https://www.cbssports.com/nfl/news/nfl-facing-possible-nightmare-scenario-week-17-playoff-drama/
-- [12-31 01:01] NFL Week 17 picks, best bets: Bills cover monster spread en route to No. 1 seed, Bears edge Lions
-  Tyler Sullivan picks every game on the Week 17 schedule, including five locks against the spread
-  https://www.cbssports.com/nfl/news/nfl-week-17-picks-best-bets-bills-cover-monster-spread-bears-edge-lions/
-- [12-31 00:44] Micah Parsons on Aaron Rodgers-Steelers drama: 'If Aaron did it the right way, people would apologize more'
-  McCarthy's former player gives his opinion on the Rodgers-McCarthy breakup
-  https://www.cbssports.com/nfl/news/micah-parsons-discusses-aaron-rodgers-steelers-drama-mike-mccarthy/
-- [12-31 00:06] Use BetMGM bonus code CBSSPORTS to get $1,500 in bonus bets for Miami vs. Utah, College Football Playoff
-  Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for Utah vs. Miami College Football Playoff quarterfinal betting in the Fiesta Bowl on Wednesday
-  https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-miami-vs-utah-college-football-playoff/
-- [12-31 00:04] Use DraftKings promo code to get $150 in bonus bets for Miami vs. Utah, College Football Playoff on Wednesday
+  https://www.cbssports.com/nfl/news/nfl-could-settle-entire-playoff-field-before-week-18-for-first-time-ever/
+- [12-31 09:20] NFL Week 17 injuries: Ravens to be short-handed in secondary vs. Bengals, CeeDee Lamb misses practice
+  A rundown of every team's mid-week injury report, and the final injury report for Ravens at Bengals on Thursday night
+  https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/
+- [12-31 08:58] Use DraftKings promo code to get $150 in bonus bets for Miami vs. Utah, College Football Playoff
   DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for Utah vs. Miami College Football Playoff quarterfinal betting in the Fiesta Bowl on Wednesday
-  https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-miami-vs-utah-college-football-playoff-wednesday/
-- [12-31 00:02] Week 17 QB Power Rankings: Patrick Mahomes, Sam Darnold climb upwards as playoffs near
-  Plus, where does Cade Klubnik enter the rankings ahead of what will likely be his first start for the Jets?
-  https://www.cbssports.com/nfl/news/nfl-week-17-qb-power-rankings-patrick-mahomes-sam-darnold/
-- [12-31 00:01] Ben Johnson 'not happy' with Zaire Franklin's actions that led to Kyle Monangai's injury
-  Monangai suffered a sprained MCL and will miss 2-4 weeks, while the Packers linebacker faces a likely fine rather than a suspension for holding on after the whistle
-  https://www.cbssports.com/nfl/news/bears-ben-johnson-not-happy-packers-zaire-franklin-kyle-monangai-injury/
-- [12-31 00:01] Upset alert for NFL Week 17: Can Jameis Winston propel Giants over Cowboys? Vikings vulnerable
-  Plus, more misery for the Mike McCarthy-led Steelers in Nashville
-  https://www.cbssports.com/nfl/news/upset-alert-nfl-week-17-can-jameis-winston-propel-giants-vikings-vulnerable/
+  https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-miami-vs-utah-college-football-playoff/
+- [12-31 07:50] Use BetMGM bonus code CBSSPORTS to get $1,500 in bonus bets for Utah vs. Miami, College Football Playoff
+  Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for Utah vs. Miami College Football Playoff quarterfinal betting in the Fiesta Bowl on Wednesday
+  https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-utah-vs-miami-college-football-playoff/
+- [12-31 07:17] Cowboys' George Pickens fined $100,000 for violating NFL's media policy, per report
+  The wideout reportedly hasn't spoken to reporters in over a month
+  https://www.cbssports.com/nfl/news/cowboys-george-pickens-fined-violating-media-policy-report/
+- [12-31 06:27] Rams QB Stetson Bennett suspended for remainder of regular season, Ty Simpson to become backup
+  With the former Georgia star sidelined for the final two weeks of the regular season, rookie Ty Simpson steps in as Matthew Stafford's primary backup
+  https://www.cbssports.com/nfl/news/rams-qb-stetson-bennett-suspended-two-games-performance-enhacing-substance/
+- [12-31 05:46] Should Jets keep Aaron Glenn in 2027? Pros, cons of sticking with second-year coach
+  New York has won four of five, but is that enough to give Glenn a third year?
+  https://www.cbssports.com/nfl/news/should-jets-keep-aaron-glenn-coach-2027-nfl-coaching-carousel/
+- [12-31 05:33] Packers' Zaire Franklin issued fine for tackle that hurt Bears' Kyle Monangai
+  Monangai suffered a sprained MCL on the play some are calling 'dirty'
+  https://www.cbssports.com/nfl/news/packers-zaire-franklin-issued-fine-tackle-bears-kyle-monangai/
 
 ## CBS Sports — NBA
+- [12-31 08:00] Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Utah vs. Miami, College Football Playoff
+  New Kalshi users can get a $55 bonus after making $25+ in trades on Wednesday's games
+  https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-utah-vs-miami-college-football-playoff/
+- [12-31 06:31] Draymond Green rumors: Why a trade or a buyout may not be the only options after Wizards blockbuster deal
+  If the Wizards can't find a team to take Green as a third team, they will reportedly try to convince him to play the year out in Washington
+  https://www.cbssports.com/nba/news/draymond-green-rumors-wizards-trade-buyout/
+- [12-31 05:19] Today's top games to watch, best bets, odds: Miami vs. Utah CFP Quarterfinal, Knicks vs. Jazz and more
+  Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts
+  https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-miami-vs-utah-cfp-quarterfinal-knicks-vs-jazz-and-more/
+- [12-31 03:15] NBA Rookie Rankings: Darius Acuff Jr. remains No. 1, Mikel Brown Jr. enters list for the first time
+  Brown Jr. entered Brooklyn's starting lineup five weeks ago and has used the promotion to crack our list
+  https://www.cbssports.com/nba/news/nba-rookie-rankings-darius-acuff-jr-mikel-brown-jr/
+- [12-31 02:03] 2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 30
+  Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet
+  https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-on-december-30/
 - [12-31 01:30] What's next for Warriors, Wizards after blockbuster Anthony Davis trade?
   Thanks to an early execution, both teams now have more than a month to keep making moves before the trade deadline
   https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/
 - [12-31 01:29] Use Caesars promo code CBSSPORTSBR250 to get $250 bonus bets on Wednesday NBA player props, picks, predictions
   We go over the best player prop bets for Wednesday's NBA games using insights from the SportsLine model
   https://www.cbssports.com/betting/news/use-caesars-promo-code-cbssportsbr250-to-get-250-bonus-bets-wednesday-nba-player-props-picks-predictions/
-- [12-31 00:54] Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami vs. Utah, College Football Playoff
-  New Kalshi users can get a $55 bonus after making $25+ in trades on Wednesday's games
-  https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-miami-vs-utah-college-football-playoff/
 - [12-31 00:34] LeBron James vouches for Draymond Green after blockbuster trade, but will leave it up to 76ers' front office
   Green appears unlikely to stick with the Wizards, which meant Sixers rumors surfaced immediately
   https://www.cbssports.com/nba/news/lebron-james-draymond-green-76ers/
-- [12-30 23:30] Did the Warriors owe Stephen Curry the Anthony Davis trade? Golden State finally makes its big move
-  In the aftermath of the blockbuster Warriors-Wizards trade, here are four big questions for Golden State
-  https://www.cbssports.com/nba/news/anthony-davis-trade-warriors-stephen-curry/
-- [12-30 22:47] Anthony Davis trade winners and losers; ranking top 10 NFL moments of 2026; CFP quarterfinal picks
-  Plus, looking back on the biggest QB matchups in CFP history ahead of Mensah vs. Dampier
-  https://www.cbssports.com/nfl/news/anthony-davis-trade-winners-losers-ranking-nfl-moments-2026-cfp-quarterfinal-picks/
-- [12-30 10:33] NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown
-  Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off
-  https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/
-- [12-30 08:43] Heat vs. Mavericks odds, picks, NBA predictions, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus
-  Here's how users can make NBA predictions for Mavericks vs. Heat on Tuesday
-  https://www.cbssports.com/prediction/news/heat-vs-mavericks-odds-picks-nba-predictions-start-time-use-kalshi-promo-code-cbssports55-for-55-bonus/
 
 ## CBS Sports — NHL
+- [12-31 06:57] Nikita Kucherov, reigning NHL MVP, suspended without pay by Lightning as team looks for 'suitable trade'
+  Kucherov requested a trade earlier in the season, and things came to a head on Tuesday night
+  https://www.cbssports.com/nhl/news/nikita-kucherov-suspension-trade-lightning-landing-spots/
+- [12-31 06:05] Where to watch NHL Winter Classic -- Avalanche vs. Mammoth: TV channel, start time, odds and prediction
+  The Avs and Mammoth will do battle it out from Rice-Eccles Stadium in Salt Lake City
+  https://www.cbssports.com/nhl/news/where-to-watch-nhl-winter-classic-2027-avalanche-vs-mammoth-tv-channel-start-time/
+- [12-31 05:19] Today's top games to watch, best bets, odds: Miami vs. Utah CFP Quarterfinal, Knicks vs. Jazz and more
+  Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts
+  https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-miami-vs-utah-cfp-quarterfinal-knicks-vs-jazz-and-more/
 - [12-31 01:15] NHL Power Rankings: New Year's resolution for each team as Hurricanes roll into 2027 at No. 1
   Everyone has room to grow... except maybe the Hurricanes
   https://www.cbssports.com/nhl/news/nhl-power-rankings-new-years-resolution-2027-carolina-hurricanes/
@@ -740,47 +716,44 @@
 - [12-30 23:00] Ranking nine players who would have been free agents this offseason: Jesús Luzardo, Garrett Crochet and more
   Plus, let's predict which players would have made more on the market now than when they signed their extensions
   https://www.cbssports.com/mlb/news/mlb-free-agency-extensions-luzardo-crochet-kirk/
-- [12-29 23:30] Three MLB relievers expected to convert to starters in 2027, plus one wild card: Inside the experiments
-  The lockout and subsequent communication freeze between teams and players will make these conversions even trickier
-  https://www.cbssports.com/mlb/news/mlb-relievers-to-starters-conversion-2027-didier-fuentes-luis-medina-grant-taylor-mason-miller/
 
 ## Yahoo Sports
-- [12-31 01:30] [Yahoo Sports] Ravens at Bengals 'Thursday Night Football' betting odds, picks and predictions: Best bets, player props
-  Our NFL handicapper breaks down his favorite bets in the Ravens-Bengals matchup on "Thursday Night Football."
-  https://sports.yahoo.com/nfl/betting/article/ravens-at-bengals-thursday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-163017904.html
-- [12-31 01:30] [Sportswire Miami] Flagg’s Triple-Double vs Heat Ends With Arm Injury Concern
-  Cooper Flagg posted 39 points and a triple-double but left with a painful arm injury. Get the latest stats and recovery outlook for the Mavericks star.
-  https://sports.yahoo.com/nba/articles/flagg-triple-double-vs-heat-163000647.html
-- [12-31 01:29] [Willow Sports] Watch: Tanveer Sangha pulls off freakish reflex catch to dismiss Cooper Connolly in BBL
-  Sydney Thunder set Perth Scorchers 196 to win after choosing to bat. Aneurin Donald fell early, while Cooper Connolly’s dismissal became the key fielding moment. Connolly attacked a short, wide deliv…
-  https://sports.yahoo.com/general/articles/watch-tanveer-sangha-pulls-off-162900647.html
-- [12-31 01:25] [Detroit Sports Nation] PFF Just Destroyed One of the Biggest Myths About Jared Goff
-  Pro Football Focus released seven incredible statistics that show just how dominant Jared Goff has been when throwing the football downfield this season.
-  https://sports.yahoo.com/nfl/articles/pff-just-destroyed-one-biggest-162500045.html
-- [12-31 01:23] [Yahoo Sports] The Rose Bowl was once college football's crown jewel. Now it's the last kid picked on the playground
-  For far too many years, college football’s leadership kowtowed to the mystique of the Rose Bowl. The 12-team College Football Playoff has made it an afterthought.
-  https://sports.yahoo.com/college-football/article/the-rose-bowl-was-once-college-footballs-crown-jewel-now-its-the-last-kid-picked-on-the-playground-162339049.html
-- [12-31 01:23] [The Lead] The Giants Have A Serious Kicker Problem
-  The New York Giants are coming off a 17-10 loss to the Detroit Lions, dropping their record to 8-6-1. New York remains atop the NFC East, but their lead is down to just one game. One of the biggest i…
-  https://sports.yahoo.com/nfl/articles/giants-serious-kicker-problem-162336371.html
-- [12-31 01:23] [BBC] Eastleigh extend Akinyemi loan until end of season
-  National league side Eastleigh extend Dipo Akinyemi's stay at club following eight goals in nine appearances.
-  https://sports.yahoo.com/general/articles/eastleigh-extend-akinyemi-loan-until-162303344.html
-- [12-31 01:22] [SB Nation] How Texas coaches past and present have influenced Rob Ezell’s Wake Forest offense
-  Ezell’s roots are heavily influenced by two Longhorns.
-  https://sports.yahoo.com/college-football/articles/texas-coaches-past-present-influenced-162218003.html
-- [12-31 01:22] [Associated Press] Notre Dame backup WR available for Cotton Bowl while facing misdemeanor charges from traffic stop
-  (AP) — Notre Dame backup receiver Logan Saldate will be available to play in the College Football Playoff quarterfinal at the Cotton Bowl while facing several charges related to a traffic stop earlie…
-  https://sports.yahoo.com/college-football/articles/notre-dame-backup-wr-available-162205352.html
-- [12-31 01:21] [United Press International] Purdy, Williams top Week 17 fantasy football quarterback rankings
-  Brock Purdy, Caleb Williams and Joe Burrow lead UPI senior sports writer Alex Butler's Top-20 fantasy football quarterback rankings for Week 17.
-  https://sports.yahoo.com/fantasy/articles/purdy-williams-top-week-17-162144273.html
-- [12-31 01:21] [WI Sports Heroics] Bucks’ Jaime Jaquez Jr. opens up about painful ankle injury and recovery
-  Milwaukee Bucks forward Jaime Jaquez Jr. addressed his ankle injury during the team’s Tuesday morning shootaround on Dec. 29, offering an update on his recovery. The fourth-year player has been out w…
-  https://sports.yahoo.com/nba/articles/bucks-jaime-jaquez-jr-opens-162105008.html
-- [12-31 01:20] [The Sporting News] PWHL power rankings: Torrent's Hannah Murphy setting the goaltending standard
-  PWHL teams have played anywhere between five and seven games this season, but we are already beginning to see which goaltenders are at the top of their games. Today, we look at the top five PWHL goal…
-  https://sports.yahoo.com/womens-college-basketball/articles/pwhl-power-rankings-torrents-hannah-162052599.html
+- [12-31 09:34] [Seahawks Wire] Seahawks release first injury report for Week 17 vs. Panthers
+  George Holani, Julian Neal and Chris Stoll all practiced in full as they look to return from IR.
+  https://sports.yahoo.com/nfl/articles/seahawks-release-first-injury-report-003408261.html
+- [12-31 09:32] [SB Nation] DJ Miller to enter transfer portal after sitting out Music City Bowl
+  Another key player to the portal.
+  https://sports.yahoo.com/college-football/articles/dj-miller-enter-transfer-portal-003236062.html
+- [12-31 09:31] [Esteemed Kompany] A different element is needed to add teeth to the Manchester City attack
+  If there is one major criticism of Enzo Maresca’s Manchester City side, it is that they are far too predictable in the final third. That is putting individual defensive errors in attack to one side;.…
+  https://sports.yahoo.com/soccer/articles/different-element-needed-add-teeth-003100488.html
+- [12-31 09:30] [Steelers Wire] 7 Steelers miss Wednesday's practice ahead of Week 17 vs. Titans
+  Seven Pittsburgh Steelers missed Wednesday's practice with their respective injury and rest designations ahead of Week 17.
+  https://sports.yahoo.com/nfl/articles/7-steelers-miss-wednesdays-practice-003057407.html
+- [12-31 09:30] [Cleveland.com] Todd Monken explains why he’s not switching from Shedeur Sanders to Dillon Gabriel to spark the offense
+  Sanders is coming off back-to-back poor outings against the Giants and Ravens.
+  https://sports.yahoo.com/nfl/articles/todd-monken-explains-why-not-204524368.html
+- [12-31 09:30] [Cleveland.com] 49ers-Eagles loses Sunday night spotlight. Here’s why the NFL changed the game
+  The NFL moved 49ers-Eagles out of Sunday Night Football and replaced it with Broncos-Patriots. Here’s why Week 17’s TV schedule changed for fans.
+  https://sports.yahoo.com/nfl/articles/49ers-eagles-loses-sunday-night-120124837.html
+- [12-31 09:30] [BBC] Humphries powers into last eight, Joyce wins thriller
+  Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.
+  https://sports.yahoo.com/general/articles/ruthless-anderson-books-spot-11th-171600980.html
+- [12-31 09:30] [Uncrowned Yahoo articles] MMA's biggest surprises of 2026: 4 ways the sport still kept us guessing
+  From Sean Strickland's stunner to the potential emergence of a UFC rival, 2026 challenged some long-held truths about MMA.
+  https://sports.yahoo.com/mma/article/mmas-biggest-surprises-of-2026-4-ways-donald-trump-jake-paul-sean-strickland-justin-gaethje-003006475.html
+- [12-31 09:30] [SB Nation] Bayern Munich enters partnership with some of the best academies in Europe
+  Another interesting initiative…
+  https://sports.yahoo.com/college-sports/articles/bayern-munich-enters-partnership-best-003000108.html
+- [12-31 09:29] [BBC] Why Man Utd's January agenda hangs on Rashford's future
+  Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.
+  https://sports.yahoo.com/nfl/articles/why-man-utds-january-agenda-001048598.html
+- [12-31 09:28] [FSU Wire articles] Florida State DL to enter the transfer portal
+  Florida State is losing their fourth defensive lineman as freshman Judah Daniels is entering the transfer portal.
+  https://sports.yahoo.com/college-football/articles/florida-state-dl-enter-transfer-002832790.html
+- [12-31 09:27] [SB Nation] Box score, MVP, and Twitter reactions to Kentucky’s season-ending loss to Penn State
+  Tough way to end a fun season.
+  https://sports.yahoo.com/college-football/articles/box-score-mvp-twitter-reactions-002758803.html
 
 ## ESPN — Top
 (못 읽음: ParseError: no element found: line 1, column 0)
@@ -798,70 +771,73 @@
 (못 읽음: ParseError: no element found: line 1, column 0)
 
 ## Variety
-- [12-31 01:11] ‘La Bola Negra’ Becomes the Second Highest-Grossing Spanish Movie of All Time in Spain
-  Sustained by momentum at the Oscars, Golden Globes and Spain’s Goyas, Javier Calvo and Javier Ambrossi’s queer epic “La Bola Negra” has edged past J.A. Bayona’s “The Impossible” to become the second…
-  https://variety.com/2026/film/global/la-bola-negra-second-biggest-spanish-hit-ever-in-spain-1236986018/
-- [12-31 00:41] ‘Harry Potter’ Series Is Prioritizing ‘Kindness and Anti-Bullying’ Messages for ‘Obvious Reasons,’ Producer Says Amid J.K. Rowling Controversy
-  In a telling new discussion, a producer of the new “Harry Potter” series said the creative team hoped to bring two key values back to the franchise. Andy Greenwald, who is a consulting producer on th…
-  https://variety.com/2026/tv/news/harry-potter-anti-bullying-j-k-rowling-series-1236986002/
-- [12-31 00:33] ‘Bloodhounds’ Star Rain Under Pressure to Scrap Myanmar New Year’s Eve Concert Over Organizer’s Alleged Military Ties
-  K-pop star Rain is facing pressure from a United Nations human rights expert and Myanmar pro-democracy campaigners to pull out of a New Year’s Eve concert in Yangon, the largest city in a country whe…
-  https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016/
-- [12-31 00:00] Clint Eastwood’s Oldest Daughter, Who Was Adopted at Birth, Shares Photos After His Death: ‘Lucky to Be Loved by a Wonderful Father’
-  Clint Eastwood’s oldest child Laurie Murray, who was adopted at birth and later reconnected with her movie star father, has shared photos of the two of them a week after his death at age 96. Murray w…
-  https://variety.com/2026/film/news/clint-eastwood-daughter-adopted-photos-death-1236986007/
-- [12-30 23:46] Snap to Pay up to $500 Million to Settle States’ Claims Regarding Children’s Use of Snapchat, Will Update App to Automatically Blur Out Nude Photos for Teen Users
-  Snap, parent company of Snapchat, will pay up to $500 million under an agreement with more than three dozen state attorneys general to settle claims relating to U.S. child and teen use of the social…
-  https://variety.com/2026/digital/news/snapchat-settlement-500-million-states-claims-child-safety-1236986003/
-- [12-30 22:00] Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022
-  Women accounted for just 12% of directors working on the 250 top-grossing domestic films of 2026, according to a report from the Center for the Study of Women in Television and Film at San Diego Stat…
-  https://variety.com/2026/film/news/women-directors-2026-study-celluloid-ceiling-1236985855/
-- [12-30 21:46] Janet McTeer, Who Plays Professor McGonagall in ‘Harry Potter’ Series, Says She ‘Can’t Out-Maggie’ Maggie Smith, Who Played Her in Films
-  Janet McTeer, who plays Professor Minerva McGonagall in HBO’s new “Harry Potter” TV series, is being candid about the challenge of stepping into the shoes of the late great Maggie Smith, who played t…
-  https://variety.com/2026/film/global/janet-mcteer-mcgonagall-hbo-harry-potter-maggie-smith-1236985970/
-- [12-30 21:19] ‘Jumanji: Open World’ Tops U.K., Ireland Holiday Box Office
-  Sony’s action-adventure sequel “Jumanji: Open World” debuted at No. 1 at the U.K. and Ireland box office over the Christmas holiday frame with £5.8 million ($7.3 million). Disney’s superhero tentpole…
-  https://variety.com/2026/film/box-office/jumanji-open-world-uk-ireland-holiday-box-office-1236985976/
-- [12-30 19:16] Timothée Chalamet Says ‘People Are Yearning for Great Movies Made Real,’ in Promotional Behind-the-Scenes Video for ‘Dune: Part Three’ (EXCLUSIVE)
-  “People are yearning for great movies made real,” says Timothée Chalamet in a promotional behind-the-scenes video for “Dune: Part Three,” a comment reminiscent of the actor’s recent rant against arti…
-  https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448/
-- [12-30 17:32] ‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row
-  “Dune: Part Three” will open in mainland China on Dec. 31 as planned, an official notice has confirmed, ending nearly two weeks of uncertainty after advance screenings and the film’s Beijing premiere…
-  https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/
+- [12-31 08:54] Rose Parade Postponed Due to Severe Incoming Storms
+  There’s always room for an exception in a “rain or shine” policy, and that exception has come up with the annual Rose Parade, which is expected to be postponed to Jan. 2 due to the unusual severity o…
+  https://variety.com/2026/tv/news/rose-parade-game-postponed-rain-pasadena-1236986155/
+- [12-31 08:42] ‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List
+  Oscar-winning animator Nick Park — best known as the creator of beloved stop-motion duo Wallace & Gromit — has been knighted in King Charles’ 2027 New Year Honors list. Park, who was awarded a CBE in…
+  https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/
+- [12-31 08:37] Variety’s 10 Directors to Watch for 2027: Curry Barker, Stephanie Ahn, Sophy Romvari, Kane Parsons Among Honorees
+  Hollywood is a cyclical town. Genres, formats and distribution engines rage into fashion and disappear just as quickly. But, in 2026, the pendulum swung fiercely in favor of directors. Thanks to a tr…
+  https://variety.com/2026/film/news/variety-10-directors-to-watch-curry-barker-sophy-romvari-27-1236986550/
+- [12-31 08:35] Law Roach Hasn’t Charged Zendaya in 10 Years, Thinks Studios Should Pay Him Because He Can ‘Convert Red Carpet Dress Into Ticket Sales’
+  Celebrity stylist Law Roach is opening up about his long-running relationship with Zendaya. During an interview on Complex’s “360 With Jillian,” Roach said that he gets paid $350 for each of her look…
+  https://variety.com/2026/film/fashion/law-roach-zendaya-studios-should-pay-red-carpet-ticket-sales-1236986559/
+- [12-31 07:40] Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers
+  The Netflix broadcast of the Buffalo Bills’ victory over the Denver Broncos on Christmas Day is officially the most-watched NFL game ever on streaming. According to Netflix, the Bills’ 24-20 comeback…
+  https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544/
+- [12-31 07:25] Variety’s 121 Most Powerful Executives in Entertainment
+  What a difference 12 months makes. Here, as 2026 draws to a close, we present our best case for the 121 most powerful executives in the business of entertainment. We launched this ranked roster last…
+  https://variety.com/lists/most-powerful-executives-entertainment-variety-121/
+- [12-31 07:10] Best Movies of 2026 Now Streaming: ‘Spider-Man: Brand New Day,’ ‘The Drama,’ ‘Obsession,’ ‘Project Hail Mary’ and More
+  With only a few days left before the start of a new year, now is the perfect time to catch up on the best, biggest and buzziest movies of 2026. Fortunately for movie fans, dozens of films that fit in…
+  https://variety.com/lists/best-movies-of-2026-streaming/
+- [12-31 07:05] James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri
+  James Cameron prevailed over a federal claim from Indigenous actress Q’orianka Kilcher, who alleged last summer that the three-time Oscar winner illegally used her likeness for the character of Neyti…
+  https://variety.com/2026/film/news/james-cameron-beats-lawsuit-avatar-likeness-neytiri-1236986527/
+- [12-31 06:33] Magnolia Pictures Acquires U.S. Rights to ‘Patti Smith: Year Of Horses’ Concert Documentary — Film News in Brief
+  Magnolia Pictures has acquired the rights to “Patti Smith: Year Of Horses,” the concert documentary chronicling the live tour and performance of Patti Smith’s seminal 1975 album “Horses.” The film hi…
+  https://variety.com/2026/film/news/film-news-in-brief-dec-31-2026-1236986329/
+- [12-31 06:01] Woody Allen Rejects Idea He Married His Daughter, Explains His ‘Nastiness’ in Wild Interview: ‘I Have No Excuse Except That I’m a Rotten Human Being’
+  Woody Allen, during a rare, hour-long interview with “The Moynihan Report,” rejected the sentiment that he “married his daughter” and mused about his behavioral “nastiness.” Allen said it is “foolish…
+  https://variety.com/2026/film/news/woody-allen-rejects-married-his-daughter-soon-yi-previn-1236986476/
 
 ## Deadline
-- [12-31 01:33] Comedian Chris Spencer Signs With SMAC Entertainment
-  EXCLUSIVE: SMAC Entertainment, the management and production company co-founded by Constance Schwartz-Morini and Michael Strahan, has signed comedian, actor, writer, director, producer and host, Chri…
-  https://deadline.com/2026/12/chris-spencer-comedian-signs-smac-entertainment-1237260134/
-- [12-31 00:33] ‘Insecure’ Alum Jean Elie Sets Vertical Mockumentary Series ‘Living Practical’
-  EXCLUSIVE: Jean Elie (Insecure) has created a vertical mockumentary series titled Living Practical. Elie produced the series through his Bassett House Pictures production outfit. He also leads the pr…
-  https://deadline.com/2026/12/jean-elie-living-practical-mockumentary-1237260103/
-- [12-30 23:45] 10 International TV Reboots & Remakes To Look Out For In 2027
-  What’s old is about to be new again. As Harry Potter and the Philosopher’s Stone hits TV screens, the likes of Wallander and All Creatures Great and Small have also set the tone for redos and reboots…
-  https://deadline.com/2026/12/international-tv-reboots-remakes-2027-1237255716/
-- [12-30 23:00] Paul Mescal, John Malkovich, Lesley Manville, Rosalind Eleazar, Hannah Waddingham & Lashana Lynch Among Stars Set To Hit The West End In 2027
-  Paul Mescal, John Malkovich, Rosalind Eleazar, Lesley Manville, Emilia Clarke, Lashana Lynch, Uzo Aduba and Nicole Scherzinger — reprising her Tony- and Olivier-winning role in the musical Sunset Bou…
-  https://deadline.com/2026/12/west-end-theater-2027-preview-1237259866/
-- [12-30 22:57] ‘Dune: Part Three’ Set For China Cinema Release After Dalai Lama Controversy
-  Dune: Part Three will screen in China. Agence France-Presse (AFP) and other outlets are reporting that the state-run China Movie Data Information Network has listed Denis Villeneuve’s movie for gener…
-  https://deadline.com/2026/12/dune-part-three-china-release-dalai-lama-controversy-1237260084/
-- [12-30 19:42] French Box Office Rebounds In 2026 As Admissions Hit 190M; ‘Spider-Man: Brand New Day’ & ‘The ‘Odyssey’ Top Chart
-  French cinema admissions rose 18.9% in 2026 to hit 189.8M, against 159.7M in 2025, for a rough gross of €1.4B ($1.49B). France’s National Cinema Centre (CNC), which announced the figures up to Decemb…
-  https://deadline.com/2026/12/french-box-office-rebounds-2026-admissions-190m-1237260065/
-- [12-30 12:04] Bomb Cyclone Forecast To Dump More Than Half A Year’s Worth Of Rain On L.A. In Just A Few Days
-  El Niño may have finally arrived. ABC7 Chief Meteorologist Dallas Raines warned this evening of an impending “bomb cyclone” set to hit Los Angeles in the next few days. A bomb cyclone would generate…
-  https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/
-- [12-30 09:15] With NFL Playoff Field Nearly Set, Final Weekend Of Regular Season May Not Be Must-See TV
-  It may be a champagne problem, but a problem nonetheless for the NFL and its media partners. The league, for all its dominance in the ratings and popular culture, is heading toward a final regular-se…
-  https://deadline.com/2026/12/nfl-week-18-tv-schedule-playoffs-1237259822/
-- [12-30 09:01] Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains
-  The ratings snapshot for 2026 looks much the way it did in 2025: Fox News will top the cable news numbers, and ABC News will come out ahead in total viewers, each by wide margins. But beneath the fig…
-  https://deadline.com/2026/12/news-ratings-2026-broadcast-cable-1237256587/
-- [12-30 08:45] The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond
-  After Mario, Luigi and Sonic became movie stars – and Street Fighter and Mortal Kombat and Resident Evil brought their video game worlds to the big screen – studios, producers and writers are advanci…
-  https://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/
+- [12-31 09:30] Streaming Report Cards 2026: As Industry Hits The Black, Some Red Lights Could Soon Flash
+  All of the top players in streaming are now profitable, with NBCUniversal’s Peacock finally hitting that milestone. But entering the black has hardly bred contentment. Upheaval is a pretty apt one-wo…
+  https://deadline.com/2026/12/streaming-service-report-cards-2026-1237259185/
+- [12-31 08:49] Rose Parade Postponed For First Time Due To Torrential Rain Pounding L.A.
+  (Update with Tournament of Roses statement) The Rose Parade has been rained out. With a mega-storm hitting L.A. County in the final days of 2026 and the first day of 2027, the 138th procession is bei…
+  https://deadline.com/2026/12/rose-parade-postponed-rain-los-angeles-1237260415/
+- [12-31 08:30] Indie Releases Ride Year-End Buzz Into 2027 – Specialty Box Office Preview
+  Standouts Werwulf, The Debut and Artificial are holding into the year-end holiday frame along with new January 1 releases in GKids’ Look Back and Vertical’s Pendulum. Robert Eggers’ Werwulf from Focu…
+  https://deadline.com/2026/12/indie-film-preview-werwulf-the-debut-artifiical-pendulum-look-back-1237259980/
+- [12-31 07:40] Record-Breaking NFL Christmas Day Game Caps Off Big Month For Netflix
+  On Christmas Day, Josh Allen, quarterback of the Buffalo Bills, threw a 46-yard “bomb touchdown” to DJ Moore with just over a minute to go as the AFC East leaders got revenge on the Denver Broncos, w…
+  https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298/
+- [12-31 07:37] ‘The Wire’ Photo Shoot Marking Anniversary Goes Viral; Woman Involved In Incident Prompts Alleged Employer To Release Statement
+  The alleged employer of a woman who has been accused of racial profiling a group of actors shooting an anniversary photo for The Wire issued a statement Wednesday, saying the incident “has caused dis…
+  https://deadline.com/2026/12/the-wire-karen-alleged-employer-weill-cornell-statement-1237260348/
+- [12-31 07:30] King’s New Year Honors List: Netflix UK Chief Anne Mensah And ‘Wallace & Gromit’ Creator Nick Park Feted
+  After helping usher seasons of The Crown to the screen, Anne Mensah has a personal date at the palace. Netflix’s vice president of UK content has been awarded a CBE in King Charles III’s New Year hon…
+  https://deadline.com/2026/12/king-new-year-honors-netflix-anne-mensah-nick-park-1237260071/
+- [12-31 07:08] Donald Trump Takes One Last Swipe At Soon-To-Be Ex-Governor Gavin Newsom With ICE Suit
+  Parting can be such sweet sorrow, or, if you are Donald Trump trying to stick it to Gavin Newsom one more time before the California governor leaves office in a few days, parting can be another rangy…
+  https://deadline.com/2026/12/trump-newsom-ice-lawsuit-1237260340/
+- [12-31 06:30] ‘Hoppers’: Read The Screenplay Behind Pixar’s Box Office Hit That Finds Humor And Heart In Environmental Activism
+  Deadline’s Read the Screenplay series continues with Disney/Pixar’s Hoppers, the animated sci-fi adventure comedy in which a young environmental activist gets a crash course in the politics of the na…
+  https://deadline.com/2026/12/hoppers-script-read-the-screenplay-pixar-movie-1237259594/
+- [12-31 05:15] Box Office In 2027 Will Ease From This Year’s Post-Covid High, But Don’t Blame It All On The Paramount-WB Merger
+  Take a breath and just brace for it. Yes, brace for it. Seriously, there’s a good chance that the 2027 domestic box office won’t be as big as this year’s post-Covid high of $10.5 billion. It doesn’t…
+  https://deadline.com/2026/12/box-office-2027-preview-1237259239/
+- [12-31 04:55] Italian Box Office Jumps 32% In 2026 As ‘The Odyssey’ Tops Chart
+  The Italian box office rose 32% in 2026 to $697M (€658M) with Christopher Nolan’s The Odyssey, Italian comedy breakout Buen Camino and Spider-Man: Brand New Day topping the charts. Italian box office…
+  https://deadline.com/2026/12/italy-2026-box-office-odyssey-1237260261/
 
 ## NPR — Arts
+- [12-31 02:10] In the battle for top library checkouts, it's 'The Correspondent' vs. everyone else
+  NPR asked a handful of the largest library systems across the country to share their most checked-out books. While last year's word-of-mouth hit, The Correspondent , took the top spot in many library…
+  https://www.npr.org/2026/12/30/nx-s1-6073206/in-the-battle-for-top-library-checkouts-its-the-correspondent-vs-everyone-else
 - [12-31 00:18] 27 ways to change your life in 2027
   A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there.
   https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027
@@ -874,25 +850,22 @@
 - [12-30 19:00] A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve
   The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.
   https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction
-- [12-30 19:00] Remembering screen legend Clint Eastwood
-  The Oscar-winning filmmaker and actor, who died Dec. 22, revitalized cop movies with his Dirty Harry series and reworked the Western with films like Unforgiven . Originally broadcast in 1996 and 2009.
-  https://www.npr.org/2026/12/30/nx-s1-6094025/remembering-screen-legend-clint-eastwood
 - [12-30 19:00] 8 things that inspire optimism as we head into 2027
   Every December, I make a list of things I'd been wanting to talk about but somehow never did. Here are eight movies, books, TV shows and trends that got me excited in 2026.
   https://www.npr.org/2026/12/30/nx-s1-6087867/john-powers-year-end-list
+- [12-30 19:00] Remembering screen legend Clint Eastwood
+  The Oscar-winning filmmaker and actor, who died Dec. 22, revitalized cop movies with his Dirty Harry series and reworked the Western with films like Unforgiven . Originally broadcast in 1996 and 2009.
+  https://www.npr.org/2026/12/30/nx-s1-6094025/remembering-screen-legend-clint-eastwood
 - [12-30 06:44] Listen up: Here are the audiobooks that people spent the most hours with in 2026
   We take a look at the books that dominated readers' listening this year — with the top slots driven by continued demand for romance, fantasy and science fiction stories.
   https://www.npr.org/2026/12/22/nx-s1-6062425/audiobooks-2026
-- [12-30 06:43] A Nigerian content creator is turning Africa's stereotypes on their head
-  A Nigerian content creator is turning ignorant questions about Africa into viral comedy, using sharp wit and sarcasm to expose the continent's most persistent misconceptions.
-  https://www.npr.org/2026/12/29/nx-s1-6088119/a-nigerian-content-creator-is-turning-africas-stereotypes-on-their-head
 
 ## Weather (major storms, cold, heat — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [12-31 01:29] [FOX Weather] From historic storms to record extremes, 10 weather events that defined 2026
-- [12-31 01:25] [Around Prague] Winter Storm Watch: Up to 24 Inches of Snow Possible in Idaho, Watches Also in California, Nevada, Arizona
-- [12-31 01:23] [Sports Illustrated] Morgantown vs Hurricane Boys Basketball - Dec 30, 2026
-- [12-31 01:23] [upi] Brazil investigates deaths as extreme heat wave intensifies
-- [12-31 01:12] [KSBW] December 30 Winter Storm: Evacuation orders in Carmel Valley
-- [12-31 01:11] [Victorville Daily Press] 'Once in a decade' winter storm slams Southern California
-- [12-31 01:04] [Kansas City Star] Temperatures to reach 60 degrees this weekend as warm weather replaces fog in KC area
-- [12-31 01:00] [https://latination.com/] California’s New Year’s plans are unraveling as a massive winter storm sweeps across the state
+- [12-31 09:27] [Sacramento Bee] Winter storm, inauguration moved, who Sacramento lost in 2026. What to know
+- [12-31 09:27] [Men's Journal] New Winter Storm Watches Issued as 6 Feet of Snow, 70 mph Winds Loom
+- [12-31 09:24] [WSLS] A clear, but windy and chilly day, for Southwest, Central Virginia | 7 p.m. - Dec. 30, 2026
+- [12-31 09:24] [Yahoo Autos] 2026 Ram 1500: Hemi vs. Hurricane
+- [12-31 09:19] [Channel 3000] Holiday lights at Rockmont Circle start to come down before the winter storm
+- [12-31 09:18] [The Daily Chronicle] Historic Claquato Cemetery remains closed after being battered by winter storm
+- [12-31 09:17] [Peninsula Daily News] AREA SPORTS BRIEFS: Hurricane Ridge open with plenty of snow
+- [12-31 09:09] [Sacramento Bee] Winter storm warning issued by the NWS until early Saturday morning
