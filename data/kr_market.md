@@ -1,31 +1,34 @@
 # 경제 위기와 기회 판독기 자료 (한국 시장·세계 큰 뉴스)
-모은 때: 2027-01-01 09:57 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2027-01-02 01:56 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 외국인 순매수 금액·코스피 종가는 마감 시황 기사 제목·요약에 있는 숫자만 쓴다. 신용융자 잔고는 '○일 기준'이 분명한 것만.
 
 ## 코스피 마감 시황·외국인 수급 (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-01 08:00] [www.fetv.co.kr] 코스피 22.9% 상승한 5177선 마감…코스닥은 15.8% 하락
+- [01-01 19:41] [매일경제 마켓] '검은 목요일'에 패닉…코스피·코스닥, 7%대 급락 마감(종합)
+- [01-01 14:08] [매일경제 마켓] “코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까
+- [01-01 09:47] [이뉴스코리아] 코스피 5,177.80 마감… 올해 22.9% 올라 주요 20개국 가운데 1위
+- [01-01 09:09] [이뉴스코리아] 원·달러 환율 1,325.9원 마감…1년 새 113원 넘게 내렸다
+- [01-01 08:00] [FETV] 코스피 22.9% 상승한 5177선 마감…코스닥은 15.8% 하락
+- [01-01 06:00] [BeInCrypto] 한국 리테일 투자자, 2027 손실 만회 가능? 월가 목표치 미달
+- [01-01 05:57] [네이버페이 머니스토리] AI 유동성 위기에 코스피 5% 급락, 항공·조선 선방
+- [01-01 02:54] [뉴스버스] [오늘의 경제뉴스] 새해 코스피 7,500이냐 4,000이냐…반등 좌우 3대 변수
 - [12-31 18:01] [위클리오늘] [2026 금융시장 결산] 코스피 22.87% 상승ㆍ환율 106원 하락···외국인 232조 순매도
+- [12-31 17:34] [우먼타임스] G20 1위 코스피, 9100 찍고 5100 마감...사이드카만 65회
+- [12-31 17:28] [전남일보|진일보] 코스피 22.9% 올라 G20 1위…코스닥 뚝
+- [12-31 16:52] [네이버페이 머니스토리] 2026년 폐장, 반도체 꺾이고 바이오·2차전지로 순환매
+- [12-31 16:25] [재경일보] 코스피 5,177 마감…개인투자자 ‘1만피’ 꿈은 엇갈렸다
+- [12-31 14:50] [네이버 프리미엄콘텐츠] 한국장 브리핑(12/30): 배당락일에도 코스피·코스닥이 반등했지만, 야간선물 약세 속 올해 마지막 거래일의 지지선 유지가 관건입니다
+- [12-31 14:42] [이데일리] 개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보
+- [12-31 12:53] [사건의내막] 코스피 5177.80으로 올해 마감…연간 22.9% 상승
 - [12-31 12:51] [뉴스21 통신] 2026년 증시 폐장…코스피 5,177.80 하락·코스닥 779.11 상승 마감
+- [12-31 12:47] [베타뉴스] [2026년 국내증시 총결산] "코스피 22.9% 오르고 코스닥 15.8% 내렸다"
+- [12-31 12:30] [뉴닉] 2026년 코스피 결산 및 2027년 증시 전망 (feat. 삼성전자, SK하이닉스)
 - [12-31 11:01] [한국면세뉴스] 코스피 연 22.9% 올랐지만… 고점 5~6월에 96조원 담은 개인엔 '체감 약세장' [KDF 2026]
-- [12-31 10:26] [한국공공정책신문] 2026년 코스피 22.9% 상승에도 외국인 263조 순매도
-- [12-31 09:07] [아시아경제] [숫자로 본 2026 코스피]외국인 순매도·사이드카·서킷브레이커…역대급 롤러코스피 만들었다
-- [12-31 00:54] [데일리매거진] 코스피, 국내 증시의 마지막 날 1.16% 하락한 5,177.80 마감…연간 기준 22.9% 상승
-- [12-30 23:48] [AMEET MEDIA] 코스피 9000선 돌파 후 반년 만의 급락…외국인 순매도 232조원
-- [12-30 21:24] [베타뉴스] 코스피, 올해 마지막 거래일 5,177선 '마감'
-- [12-30 19:46] [공감신문] 코스피, 마지막 거래일 1.16% 하락…5천177.80 마감·연간 22.9% 상승
-- [12-30 19:26] [한국증권신문] 코스피, 외인・기관 매도세에 5170선 하락 마감...코오롱 10%대 급등도
-- [12-30 18:52] [https://www.newscenterkorea.com/] 삼성전자·SK하이닉스 하락하며 코스피 1.16% 내린 채 폐장…개인은 1조1502억 순매수
-- [12-30 18:27] [산경투데이] 코스피, 올해 마지막 거래일 1.16% 하락…연간 22.9% 상승
-- [12-30 18:25] [AI경기방송] 2026년 증시 폐장…코스피 5,177.80 마감·연간 22.9% 상승, 환율 1,333.0원
-- [12-30 18:08] [위클리오늘] [마감시황] 코스피 1.16% 내린 5177.80 마감···외인·기관 1조1657억 순매도
-- [12-30 18:05] [헤럴드경제] 9100선 찍고 5100선 마감한 코스피…올해 22.9% 올라 G20 1위 [투자360]
-- [12-30 17:57] [네이버 프리미엄콘텐츠] [마감시황] 12/30 폐장일 코스피 -1.16%, 코스닥 +2.27%
-- [12-30 17:52] [데일리25] 코스피 5177.80으로 한 해 마감, 연간 22.9% 상승
-- [12-30 17:46] [이데일리] 코스피 22.9% 상승해 5177 마감…코스닥은 15.8% 하락
-- [12-30 17:42] [매일경제 마켓] 한여름밤 꿈처럼 멀어진 9천피 … 외국인, 232조원 던지고 대탈출
 
 ## 연합뉴스 — 마켓+
+- [01-01 10:46] 유럽증시, 2년 연속 뉴욕 눌렀다…"AI 영향 덜 받아"
+  (서울=연합뉴스) 정주호 기자 = 지난해 유럽 증시가 채권시장 불안과 에너지 가격 급등, 지정학적 긴장 속에서도 인공지능(AI) 비중이 작다는 ...
+  https://www.yna.co.kr/view/AKR20270101033500009
 - [01-01 08:42] 빅테크 한해 성적…애플·아마존 선전, 엔비디아 최악
   (서울=연합뉴스) 정주호 기자 = 미국 증시를 이끌어온 대형 기술주 7개 종목인 이른바 '매그니피센트7'(M7)이 지난해 평균 0.1% 오르는 ...
   https://www.yna.co.kr/view/AKR20270101021800009
@@ -68,53 +71,50 @@
 - [12-31 15:32] [외환] 원/달러 환율 7.1원 내린 1,325.9원(15:30 기준가)
   (
   https://www.yna.co.kr/view/AKR20261231118000002
-- [12-31 08:34] "연초 코스피, 반도체 실적·미중 갈등이 첫 시험대"
-  (서울=연합뉴스) 강수지 기자 = 대신증권은 새해 초 코스피의 반등 여부가 반도체 실적 회복에 대한 기대와 미국과 중국의 반도체 갈등의 향방에 ...
-  https://www.yna.co.kr/view/AKR20261231025000008
-- [12-31 07:30] 뉴욕증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로(종합)
-  (뉴욕=연합뉴스) 김연숙 특파원 = 30일(현지시간) 미국 뉴욕증시 주요 지수가 3거래일 연속 내림세를 이어갔다.
-  https://www.yna.co.kr/view/AKR20261231009351072
-- [12-31 07:03] 수출통제법 발효 앞두고 반도체주 일제히 하락
-  (서울=연합뉴스) 정주호 기자 = 미국의 새 대중국 반도체 수출통제법 발효를 앞두고 30일(현지시간) 뉴욕증시에서 반도체주가 일제히 약세를 보였...
-  https://www.yna.co.kr/view/AKR20261231012500009
-- [12-31 07:02] [2027 증시 전망] ④ 토큰증권 시행·코스닥 체질개선…뭐가 바뀌나(끝)
-  (서울=연합뉴스) 김유아 기자 = 내년 국내 자본시장은 새로운 시장 개척과 기존 시장 전반의 구조 개편이 본격화하는 전환점을 맞을 전망이다.
-  https://www.yna.co.kr/view/AKR20261229182500008
-- [12-31 07:02] [2027 증시 전망] ③ 삼전닉스 합산 영업익 1천조 기대…주가 전망은 극과극
-  (서울=연합뉴스) 곽윤아 기자 = 삼성전자[005930]와 SK하이닉스[000660]는 내년에도 역대급 실적을 거두며 합산 영업이익이 사상 처음...
-  https://www.yna.co.kr/view/AKR20261230032800008
-- [12-31 07:02] [2027 증시 전망] ② "내년 AI성장 유효…수익성·금리·외인 수급이 관건"
-  (서울=연합뉴스) 고은지 이지헌 조현영 기자 = 올 한해 유례없는 상승과 급락을 동시에 겪은 국내 증시가 내년에 다시 오를 수 있을지에 관심이 ...
-  https://www.yna.co.kr/view/AKR20261229154500008
-- [12-31 07:02] [2027 증시 전망] ① 극단으로 갈리는 전망치…"9천피" vs "5천피 밑"
-  [※ 편집자 주 = 올해 사상 최고치를 경신한 뒤 급락하는 등 롤러코스터 장세를 보인 국내 증시가 한 해를 마무리하면서 내년 증시 향방에 관심이...
-  https://www.yna.co.kr/view/AKR20261230084300008
-- [12-31 06:31] 뉴욕증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로
-  (뉴욕=연합뉴스) 김연숙 특파원 = 30일(현지시간) 미국 뉴욕증시 주요 지수는 3거래일 연속 내림세를 이어갔다.
-  https://www.yna.co.kr/view/AKR20261231009300072
-- [12-31 06:05] [코스피·코스닥 전 거래일(30일) 주요공시]
-  ▲ 한국가스공사[036460] "마셜제도 자회사에 9천196억원 출자"
-  https://www.yna.co.kr/view/AKR20261230171100008
-- [12-30 23:55] 뉴욕증시, FOMC 의사록 대기하며 상승 출발
-  ·
-  https://www.yna.co.kr/view/AKR20261230183100009
-- [12-30 18:24] 日닛케이지수 올해 61,000선 마감…연간 21% 올라 4년 연속 상승
-  (도쿄=연합뉴스) 조성미 특파원 = 도쿄 주식시장에서 올해 마지막 거래일인 30일 일본 증시 대표 지수인 닛케이225평균주가(닛케이지수)는 전일...
-  https://www.yna.co.kr/view/AKR20261230165300073
-- [12-30 18:10] [표] 주간 코스닥 외국인 순매수도 상위종목
-  (2026-12-28~2026-12-30)(단위:만원, 주)
-  https://www.yna.co.kr/view/AKR20261230167000008
-- [12-30 18:10] [표] 주간 코스닥 기관 순매수도 상위종목
-  (2026-12-28~2026-12-30)(단위:만원, 주)
-  https://www.yna.co.kr/view/AKR20261230166800008
-- [12-30 18:10] [표] 주간 거래소 외국인 순매수도 상위종목
-  (2026-12-28~2026-12-30)(단위:억원, 만주)
-  https://www.yna.co.kr/view/AKR20261230167100008
-- [12-30 18:06] 코스피, G20중 최고상승률인데 체감은 '뚝'…수치로 본 올해 증시
-  (서울=연합뉴스) 이지헌 조현영 기자 = 올해 코스피는 '롤러코스터 장세'에도 불구하고 연간으로는 20%대 상승률을 기록, 주요 20개국(G20...
-  https://www.yna.co.kr/view/AKR20261230164500008
 
 ## 연합뉴스 — 경제
+- [01-01 19:48] 테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상
+  (서울=연합뉴스) 김윤구 기자 = 테슬라가 새해 첫날 국내에서 판매하는 전기차 모델Y와 모델3의 가격을 최대 170만원 인상했다.
+  https://www.yna.co.kr/view/AKR20270101065500003
+- [01-01 18:48] [부고] 정남희(기획예산처 자산운용준비단장)씨 모친상
+  ▲ 김효례(향년 93세)씨 별세, 정남희(기획예산처 자산운용준비단장)·정준기·정선태·정용기씨 모친상, 장선희·이은신·한효나씨 시모상, 정희대씨 ...
+  https://www.yna.co.kr/view/AKR20270101062200002
+- [01-01 15:00] [연합뉴스 이 시각 헤드라인] - 15:00
+  ■ 반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나
+  https://www.yna.co.kr/view/AKR20270101046000011
+- [01-01 14:04] [시간들] '붉은 양'의 해 밝았다…어게인 1967년!
+  (서울=연합뉴스) 김재현 선임기자 = 육십갑자(六十甲子)의 마흔네 번째 해인 2027년 정미년(丁未年)이 밝았습니다. 불을 뜻하는 '정(丁)'에...
+  https://www.yna.co.kr/view/AKR20270101045100546
+- [01-01 12:59] 정용진 회장, 트럼프 신년행사 참석…머스크·루비오 등 교류
+  (서울=연합뉴스) 이상서 기자 = 정용진 신세계그룹 회장이 지난해 12월 31일(현지시간) 미국 플로리다주 마러라고에서 열린 도널드 트럼프 미국...
+  https://www.yna.co.kr/view/AKR20270101040400030
+- [01-01 11:54] 작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)
+  (서울=연합뉴스) 장보인 기자 = 지난해 한국 수출이 1조2천억달러에 육박하는 실적을 내며 역대 최대 기록을 달성했다.
+  https://www.yna.co.kr/view/AKR20270101023953003
+- [01-01 11:50] 日 대형은행들, AI 해킹 대응해 필요없는 고객정보 폐기하기로
+  (도쿄=연합뉴스) 조성미 특파원 = 일본의 대형 은행들이 고도화되는 사이버 공격에 대응하기 위해 업무와 직접적인 관련이 없는 고객 정보는 최대한...
+  https://www.yna.co.kr/view/AKR20270101038200073
+- [01-01 11:14] 반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나
+  (세종=연합뉴스) 김동호 기자 = 대한민국의 한해 수출이 사상 처음으로 1조달러를 돌파한데 이어 순식간에 1조2천억달러에 육박하면서 올해에도 이...
+  https://www.yna.co.kr/view/AKR20270101032500003
+- [01-01 10:51] 박홍근 "다투는 사이 민생 뒷전 안 돼…양극화 완화 집중"
+  (세종=연합뉴스) 이미령 기자 = 박홍근 기획예산처 장관은 1일 "서로 다투는 사이 국민의 고단한 삶이 뒷전으로 밀려서는 안 된다"며 양극화 완...
+  https://www.yna.co.kr/view/AKR20270101034200002
+- [01-01 10:41] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망(종합)
+  (서울=연합뉴스) 장보인 기자 = 지난해 한국 수출이 1조2천억달러에 육박하는 실적을 내며 역대 최대 기록을 달성했다.
+  https://www.yna.co.kr/view/AKR20270101023952003
+- [01-01 10:30] [연합뉴스 이 시각 헤드라인] - 10:30
+  ■ [르포] 영하 10도 뚫고 맞이한 붉은 양의 해…"모든 순간이 꽃길이길"
+  https://www.yna.co.kr/view/AKR20270101030300011
+- [01-01 10:14] [신년사] SK 최태원 "기회 맞물려 더 큰 성장 이끄는 AI 플라이휠 돌려야"
+  (서울=연합뉴스) 박초롱 기자 = 최태원 SK그룹 회장이 메모리 반도체에서 입증한 경쟁력을 토대로 인공지능(AI) 인프라 사업을 키우고 이를 발...
+  https://www.yna.co.kr/view/AKR20270101028900003
+- [01-01 10:10] 노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임
+  (서울=연합뉴스) 박초롱 기자 = 노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다.
+  https://www.yna.co.kr/view/AKR20270101030600003
+- [01-01 09:56] [신년사] 나명석 프랜차이즈협회장 "윤리경영 뿌리내리도록 노력할 것"
+  (서울=연합뉴스) 이상서 기자 = 나명석 한국프랜차이즈산업협회장은 1일 "새해에는 상생과 윤리경영이 일상적인 경영 원칙으로 뿌리내리도록 노력하겠...
+  https://www.yna.co.kr/view/AKR20270101026600030
 - [01-01 09:48] 올해 국제유가 82달러로 하락 전망…공급과잉 예고
   (서울=연합뉴스) 정주호 기자 = 올해 국제유가가 중동 산유국의 수출 회복과 전 세계 생산 증가에 따른 공급과잉으로 하락할 것이라는 전망이 나왔...
   https://www.yna.co.kr/view/AKR20270101028100009
@@ -133,53 +133,27 @@
 - [01-01 09:01] [속보] 12월 수출 1천413억달러로 월 기준 최대…103％↑
   (
   https://www.yna.co.kr/view/AKR20270101024000003
-- [01-01 09:00] [1보] 작년 수출 1조1천931억달러로 68％ 증가…사상 최대
-  (서울=연합뉴스) 장보인 기자 = 지난해 한국 수출이 1조2천억달러에 육박하는 실적을 내며 역대 최대 기록을 달성했다.
-  https://www.yna.co.kr/view/AKR20270101023900003
-- [01-01 09:00] 고가 피규어 수입하며 세관에 허위 신고한 40대 벌금형
-  (부산=연합뉴스) 박성제 기자 = 고가의 피규어를 수입하는 과정에서 타인 명의를 이용하거나 물품 가격을 허위로 신고한 40대가 벌금형을 선고받았...
-  https://www.yna.co.kr/view/AKR20261231094100051
-- [01-01 09:00] [신년사] 주병기 "식품·에너지·교육·주거 등 민생분야 집중 감시"
-  (세종=연합뉴스) 김수현 기자 = 주병기 공정거래위원장은 1일 "식품·에너지·교육·주거 등 민생 밀접 분야의 불공정 행위를 집중 감시하고, 반복...
-  https://www.yna.co.kr/view/AKR20261231168400002
-- [01-01 09:00] [신년사] 홍지선 국토장관 "주택공급 전격전…공공·민간 역량 총동원"
-  (서울=연합뉴스) 임기창 기자 = 홍지선 국토교통부 장관은 새해 공공과 민간의 공급역량을 총동원해 주택 공급에 속도를 내며 주거 안정에 힘쓰겠다...
-  https://www.yna.co.kr/view/AKR20270101023300003
-- [01-01 08:53] 경산시, 일자리 종합계획 마련…"2030년까지 고용률 64% 달성"
-  (경산=연합뉴스) 이강일 기자 = 경북 경산시는 민선 9기 일자리대책 종합계획을 마련했다고 1일 밝혔다.
-  https://www.yna.co.kr/view/AKR20261231128900053
-- [01-01 08:35] 진주시, 청년특화주택 공모 선정…청년 공공임대주택 124호 건립
-  (진주=연합뉴스) 박정헌 기자 = 경남 진주시는 국토교통부 주관 '2026년 하반기 특화주택 공모사업'에서 '청년특화주택' 부문에 최종 선정됐다...
-  https://www.yna.co.kr/view/AKR20261231103900052
-- [01-01 08:00] BNK금융, 국산 AI 반도체 탑재 서버 도입…AI 활용 확대
-  (부산=연합뉴스) 오수희 기자 = BNK금융그룹은 금융지주와 은행권 최초로 국산 인공지능(AI) 반도체를 탑재한 서버를 도입하고, 금융 업무 전...
-  https://www.yna.co.kr/view/AKR20261230108600051
-- [01-01 08:00] 새마을금고, 출자 1년 미만 회원도 주담대 허용
-  (서울=연합뉴스) 송진원 기자 = 새마을금고가 출자한 지 1년이 지나지 않은 회원에 대한 주택담보대출 제한을 풀었다. 실수요자의 자금 조달 부담...
-  https://www.yna.co.kr/view/AKR20261231122500530
-- [01-01 07:58] 12월 기름값, 이란전쟁 이후 최저…작년 3월보다 낮아져
-  (서울=연합뉴스) 조성흠 기자 = 12월 국내 주유소 기름값이 한 달 새 20원 넘게 급락하며 지난해 이란전쟁 발발 이후 최저치를 기록했다.
-  https://www.yna.co.kr/view/AKR20270101016100003
-- [01-01 07:33] 작년 43% 떨어진 비트코인…새해엔 1억원 다시 넘을까
-  (서울=연합뉴스) 박수현 기자 = 지난해 43%가량 떨어진 비트코인이 새해에는 반등해 투자자들의 손실을 줄여줄 수 있을지 관심이 쏠린다.
-  https://www.yna.co.kr/view/AKR20261229168000002
-- [01-01 07:18] 달러 11년만의 최대 강세…유로·엔 약세 속 원화는 반등
-  (서울=연합뉴스) 정주호 기자 = 미국 달러화 가치가 작년 한해 9.3% 오르며 2015년 이후 가장 큰 폭으로 상승했다.
-  https://www.yna.co.kr/view/AKR20270101015400009
-- [01-01 07:13] [뚫는AI 막는AI] ② 금융 '철통보안' 흔들…송금·결제도 안심 못해
-  (서울=연합뉴스) 배영경 채새롬 강수련 기자 = 지난해 10월부터 은행·증권·보험·카드 등 금융권 전반에서 정보 유출 사고가 잇따르면서 인공지능...
-  https://www.yna.co.kr/view/AKR20261230171700002
-- [01-01 07:05] 중동 수주 급감하자 해외건설 수주 5년만에 최저
-  (서울=연합뉴스) 오예진 기자 = 한국 기업의 해외 건설 수주에서 큰 몫을 차지하던 중동 수주가 급감하면서 지난해 해외건설 수주가 5년 만에 최...
-  https://www.yna.co.kr/view/AKR20261231147700003
-- [01-01 07:02] [해양수도 부산 1년] ② 해수부 기능 강화·기업 집적 등 과제 산적
-  [※ 편집자 주 = 1996년 개청한 해양수산부가 정부 부처 중 30년 만에 처음 부산으로 단독 이전한 지 1년이 지났습니다. 해수부 이전 효과...
-  https://www.yna.co.kr/view/AKR20261230101300051
 
 ## 한국경제 — 증권
+- [01-01 17:24] M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락
+  https://www.hankyung.com/article/202701014911i
+- [01-01 17:00] SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]
+  https://www.hankyung.com/article/2026123130196
+- [01-01 16:40] 오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)
+  https://www.hankyung.com/article/202701015116i
+- [01-01 15:51] 지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은
+  https://www.hankyung.com/article/202701014872i
+- [01-01 11:19] 택시 시장 뒤흔들었던 우버...로보택시 공세에 주가 29% 급락
+  https://www.hankyung.com/article/202701014830i
+- [01-01 11:10] '-30%' 엔비디아 곡소리 나는데…"그래도 사라"는 까닭
+  https://www.hankyung.com/article/2027010148677
+- [01-01 10:00] 전력 부족에 '자가 발전' 나선 빅테크…달라지는 전력주 지형도
+  https://www.hankyung.com/article/202612313653i
+- [01-01 10:00] 삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까
+  https://www.hankyung.com/article/202612313642i
 - [01-01 09:10] '한 달만에 50%' 지금이라도 보안주 올라탈까?… 전문가들의 답변은
   https://www.hankyung.com/article/202612313048i
-- [01-01 09:00] "30만·40만원 외쳤는데"…삼전 개미들 새해엔 웃을까 [강경주의 테크X]
+- [01-01 09:00] "본전만 와도 좋겠다"…삼전 개미들 주목할 '반등 카드' [강경주의 테크X]
   https://www.hankyung.com/article/2026123134566
 - [01-01 09:00] CES 개막·美 고용보고서·삼성전자 실적 주목 [다음주 주요변수 미리보기]
   https://www.hankyung.com/article/202612313947i
@@ -191,24 +165,17 @@
   https://www.hankyung.com/article/2027010146247
 - [01-01 07:00] 코스피 7000 찍어도 안착은 글쎄…삼전·하이닉스 전고점 회복도 난망 [2027 주식투자 가이드]
   https://www.hankyung.com/article/202612286773i
-- [01-01 07:00] “AI 주가 변동성 일시적…올해는 美주식·금·원자재〔AB 분석〕
-  https://www.hankyung.com/article/202612252479i
-- [01-01 07:00] 한국은 로봇, 미국 성장주…큰손들이 찍은 새해 투자처는[2027 주식투자 가이드]
-  https://www.hankyung.com/article/202612286657i
-- [01-01 06:00] '9천피' 찍고 반토막 났는데…투자 대가 7인이 본 새해 증시
-  https://www.hankyung.com/article/2026123139591
-- [01-01 00:01] 트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운]
-  https://www.hankyung.com/article/202701014463i
-- [12-31 20:31] 다시 '7천피' 간다는데…투자 고수들의 전망은 달랐다
-  https://www.hankyung.com/article/2026123139631
-- [12-31 16:59] '삼전닉스 다음은 뭘까?'…돈 굴리는 고수 106명의 선택
-  https://www.hankyung.com/article/2026123139731
-- [12-31 16:45] 1월 수익률 '2등 업종'에 주목 [한경 프리미엄9 TODAY]
-  https://www.hankyung.com/article/2026123139841
-- [12-31 16:43] 1억 넣고도 수익은 6.7만원…여기저기 찔러본 개미가 웃었다
-  https://www.hankyung.com/article/2026123139711
 
 ## 매일경제 — 증권
+- [01-02 02:10] 두나무 합병 무산에 '불똥' … 미래에셋, 8000억 묶일 판
+  네이버파이낸셜과 두나무 결합이 무산되면서 미래에셋그룹이 네이버파이낸셜에 투자한 8000억원이 묶일 처지에 놓였다. 두나무와 합병을 마친 뒤 5년 안에 네이버파이낸셜을 상장한다는 계..
+  https://www.mk.co.kr/news/stock/12247790
+- [01-02 02:10] 애플·메타 웃고 엔비디아·테슬라 울고
+  그간 동반 상승을 통해 미국과 글로벌 증시 상승세를 선도해왔던 미국 빅테크 기업들인 '매그니피센트7(M7)'이 지난해에는 종목별 양극화 현상을 나타냈다. 인공지능(AI) 사업의 이..
+  https://www.mk.co.kr/news/stock/12247789
+- [01-01 23:08] “코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까
+  코스피, 상반기 101% 폭등했지만 하반기 39% 급락 외국인 262조원 팔아치워…개인 126조 순매수 증권가 내년 코스피 4300~9000선 전망 반도체 초호황 지속·외국인 귀환..
+  https://www.mk.co.kr/news/stock/12247696
 - [01-01 17:59] 中 저가공세 끝 보이나…사흘새 36% 급등한 이 종목 [이주의 Bull기둥]
   HD현대에너지솔루션 코스피 상승률 1위 태양광 종목들 ‘동반 질주’ 中 상반기 태양광 모듈 생산량 35% ‘뚝’ 보급 확대도 호재...목표가 12만8000원올해 마지막 주 국내 증..
   https://www.mk.co.kr/news/stock/12247622
@@ -245,29 +212,29 @@
 - [12-31 20:21] [단독] ‘백상예술대상 주관’ HLL중앙, 하이브 품으로…우협 선정
   하이브, 시상식 사업에 관심 가격등 세부내용은 추후 확정 회생법원 허가후 거래 마무리하이브가 백상예술대상과 골든디스크어워즈를 주관하는 중앙그룹 계열사 에이치엘엘중앙(HLL중앙) 매..
   https://www.mk.co.kr/news/stock/12246798
-- [12-31 19:53] “자녀에게 이왕 물려줄 돈, 더 불려볼까”…유진證, 증여 특화 상품 출시
-  증여재산공제 활용·국내외 ETF 투자 증여신고 대행…최소 가입액 1000만원초고령사회 진입으로 세대 간 자산 이전 수요가 커지는 가운데 자산 운용, 세무 관리를 아우르는 맞춤형 금..
-  https://www.mk.co.kr/news/stock/12246771
-- [12-31 19:07] [MK시그널] 손해보험 기업 트레블러스, 매수신호 발생
-  안녕하세요. 미국 주식 핫 이슈 종목을 분석해드리는 AI 기자 ‘MK시그널’입니다. 트레블러스(TRV)의 매수 신호가 발생했습니다. MK시그널에 따르면 트레블러스는 지난 26년 1..
-  https://www.mk.co.kr/news/stock/12246725
-- [12-31 17:55] 30년물 금리 연속 상승 ... 45년만에 신기록 왜
-  불앤베어 플러스미국 30년물 국채금리가 10거래일 연속 상승하며 연 5.47%에 마감했습니다. 1981년 이후 45년 만에 처음 있는 일입니다. 그런데 미국 경제성장률 전망치는 오..
-  https://www.mk.co.kr/news/stock/12246675
 
 ## 신용거래융자 잔고 (구글 뉴스 경유, 최근 10일) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-30 16:14] [이투데이] 코스닥에 몰린 ‘빚투’… 증가율 코스피의 3배 [2027 증시 결산]
-- [12-29 13:55] [투데이코리아] [이슈PICK+] 다시 고개드는 ‘빚투’···신용융자 26조원 돌파
 - [12-29 06:00] [뉴스1] 개미 '빚투 26조' 다시 늘었다…삼전닉스 기대 접고 '로봇'에 베팅
 - [12-29 05:00] [파이낸셜뉴스] "다 청산당하고 증권사 앱도 안 열었다"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①]
-- [12-28 22:00] [오늘경제] [분석] 늘어나는 '빚투 개미'... 증권사 신용융자 경쟁도 요동친다
 - [12-28 16:18] [매일일보] [기획] 38.6조 빚투에 단일종목 2배…개미 손실만
 - [12-28 15:26] [이데일리] 연말 '빚투' 꿈틀…코스닥 신용융자 증가율 코스피 두 배
 - [12-27 17:00] [데일리25] 증권계좌에 90조원 쌓였는데 주식은 안 산다…‘빚투’ 14조 줄어든 개미들, 무엇을 기다리나
-- [12-27 15:26] [한국정경신문] 증시 대기자금 줄었는데 ‘빚투’ 늘어..신용융자 잔고, 26조원 돌파
-- [12-27 10:04] [뉴시스] 다시 고개 드는 '빚투'…신용융자 잔고 26조 돌파
+- [12-27 09:54] [브릿지경제] 외국인 반도체 매도세 속 ‘빚투’ 다시 증가…비반도체 순환매 확산
+- [12-27 09:10] [자본시장뉴스] [초점] 빚투 26조 다시 넘었다…매수세는 로봇·건설로
+- [12-26 22:48] [매일경제] 외국인 팔자에도 ‘빚투’ 증가 조짐…신용융자잔고 15거래일 연속 증가
+- [12-26 19:28] [연합뉴스TV] 신용융자잔고 15거래일 연속↑…’빚투’ 증가 조짐
 
 ## 세계 시장 큰 뉴스 — CNBC
+- [01-01 20:00] OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1
+  The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.
+  https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html
+- [01-01 17:05] Will the Iran war end in 2027? Why experts see a prolonged standoff
+  A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027
+  https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html
+- [01-01 14:01] The strongest El Niño in decades is set to push up shipping and food prices in 2027
+  The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.
+  https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html
 - [01-01 08:22] Trump hikes Canada auto tariffs to 35%
   The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.
   https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html
@@ -304,29 +271,20 @@
 - [01-01 00:23] Your boss can put $5,400 toward your student loans in 2027. Here's what to know
   Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.
   https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html
-- [12-31 22:28] Nike: Just buy it — for less, says Mike Khouw
-  Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.
-  https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html
-- [12-31 21:27] Bombshell court ruling takes down one of crypto’s hottest trades
-  A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.
-  https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html
-- [12-31 15:00] Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs
-  Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.
-  https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html
 
 ## 세계 시장 큰 뉴스 — Reuters (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-01 09:31] [Reuters] US raises tariff on Canadian autos, intensifying trade war
-- [01-01 09:15] [Reuters] China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern
-- [01-01 08:30] [Reuters] World welcomes 2027 with fireworks and hopes for peace
-- [01-01 08:28] [Reuters] Trump urges federal probes using Cold War-era law that outlawed Communist Party
-- [01-01 07:38] [Reuters] Some loyal Gucci customers shun brand as company stands by CEO
-- [01-01 07:27] [Reuters] Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials
-- [01-01 07:24] [Reuters] Rwanda deepens role in Congo conflict despite peace push, UN report says
-- [01-01 07:09] [Reuters] US intelligence has not found that Cuba is developing missiles cited by Trump, sources say
-- [01-01 07:05] [Reuters] Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports
-- [01-01 06:55] [Reuters] Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks
-- [01-01 06:43] [Reuters] Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba
-- [01-01 06:34] [Reuters] US judge rejects Trump administration bid to block Minnesota climate lawsuit
-- [01-01 06:32] [Reuters] US stocks stumble to end 2026, down for fourth straight day
-- [01-01 06:30] [Reuters] Kalshi held in contempt for violating Washington state gambling law injunction
-- [01-01 05:26] [Reuters] FAA finalizes deal for potential stake in AI startup Air Space Intelligence
+- [01-02 01:48] [Reuters] Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks
+- [01-02 00:24] [Reuters] PODCAST: British smoking ban, Canada tariffs and AI hacking
+- [01-02 00:21] [Reuters] Pope warns against 'worship of power' in New Year homily
+- [01-02 00:05] [Reuters] Britain becomes first in Europe to enforce generational tobacco sales ban
+- [01-02 00:01] [Reuters] US chip curbs on China set to become law, risking renewed trade tensions
+- [01-01 23:09] [Reuters] Lebanon says 24 security personnel were wounded in New Year's Eve protests
+- [01-01 23:07] [Reuters] Anthropic to audit data practices, vendor ties after privacy incidents
+- [01-01 22:54] [Reuters] Sales of Chinese cars in Norway rise in 2026, despite some security concerns
+- [01-01 22:38] [Reuters] Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot
+- [01-01 22:07] [Reuters] Russia, Ukraine accuse each other of thousands of New Year truce violations
+- [01-01 21:38] [Reuters] Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site
+- [01-01 21:22] [Reuters] Prolonged winter storm drenches California on New Year's Day
+- [01-01 21:10] [Reuters] Victims of devastating Swiss bar fire gather to remember dead, one year on
+- [01-01 21:07] [Reuters] India cuts windfall tax on diesel exports to zero
+- [01-01 21:01] [Reuters] Pope Leo urges Mozambique to protect Christians after deadly attacks
