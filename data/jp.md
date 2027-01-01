@@ -1,32 +1,47 @@
 # 데일리 미 일본판 자료 (デイリー・ミー 朝刊)
-모은 때: 2027-01-01 01:49 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2027-01-01 09:57 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 面: 総合(政治・社会) → 経済 → 国際 → テクノロジー・AI → 科学・健康 → スポーツ → 文化・くらし
 
 ## NHK 主要
-- [01-01 00:45] NHK紅白歌合戦 ステージ写真とプレイリストで熱演を振り返る
-  大みそか恒例のNHK紅白歌合戦が東京 渋谷のNHKホールで行われました。 77回目となる2026年のNHK紅白歌合戦は、「こえていこう、歌とともに。」がテーマで、司会は芦田愛菜さんと堺雅人さん、二宮和…
-  https://news.web.nhk/newsweb/na/nd-20261231de99618
+- [01-01 09:15] 福島 泉崎村の住宅で火災 2人の遺体が見つかる
+  1日朝、福島県泉崎村の住宅で火事があり、焼け跡から2人の遺体が見つかりました。この住宅に住む2人と連絡が取れなくなっていて、警察が身元の確認を進めています。
+  https://news.web.nhk/newsweb/na/nd-20270101de99884
+- [01-01 07:52] 【気象予報士解説】日本海側を中心に大雪 猛吹雪に警戒を
+  強い冬型の気圧配置などの影響でこれから北日本から西日本の日本海側を中心に大雪となり、積雪が急増するおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。 気象予報士の南利幸さんの…
+  https://news.web.nhk/newsweb/na/nd-20270101de99852
+- [01-01 07:24] ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯
+  ニューヨーク株式市場は31日、2026年の取り引きを終え、ダウ平均株価の年間の上昇率はおよそ3％となりました。 当初はアメリカの景気やAIに対する期待感などを背景に株価は上昇基調にありましたが、リス…
+  https://news.web.nhk/newsweb/na/nd-20270101de99850
+- [01-01 06:15] 北日本～西日本の日本海側中心に大雪 猛吹雪も 交通影響は
+  強い冬型の気圧配置などの影響でこれから北日本から西日本の日本海側を中心に大雪となり、積雪が急増するおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。大雪や猛吹雪による車の立往生…
+  https://news.web.nhk/newsweb/na/nd-20261231de99806
+- [01-01 05:25] 能登半島地震3年 死者770人に 人口減少で生活再建課題
+  能登半島地震の発生から1日で3年です。地震のあとに体調が悪化するなどして亡くなる「災害関連死」と認定された人は今も増え、地震による死者は770人にのぼっています。被災した地域では人口減少が加速し人手不…
+  https://news.web.nhk/newsweb/na/nd-20261231de99720
 - [01-01 00:03] 高市首相 年頭所感“責任ある積極財政元年”
   高市総理大臣は令和9年の年頭にあたり、所感を発表しました。「責任ある積極財政元年」のことし、GDP拡大のもとでの好循環の実現や4月からの食料品の消費税減税の実施など、経済最優先で政権運営にあたる姿勢を…
   https://news.web.nhk/newsweb/na/nd-20261231de99731
 - [01-01 00:02] 天皇皇后両陛下 ことしも被災地を訪問へ
   天皇皇后両陛下はことしも地震で大きな被害を受けた地域を巡り、復興状況を視察するとともに、被災した人たちと交流される見通しです。
   https://news.web.nhk/newsweb/na/nd-20261231de99736
-- [12-31 22:54] カシミール地方のインド直轄地で雪崩 28人死亡60人不明
-  インド政府が直轄地とするジャム・カシミールで雪崩が発生し、これまでに28人が死亡したほか、60人の行方が分からなくなっていて、軍や警察が救助活動にあたっています。
-  https://news.web.nhk/newsweb/na/nd-20261231de99786
-- [12-31 20:11] 元日から大雪や猛吹雪 交通影響に警戒を 強い冬型の気圧配置
-  強い冬型の気圧配置などの影響で元日から、北日本から西日本の日本海側を中心に大雪となり、非常に強い風も吹いて猛吹雪となるところもある見込みです。気象庁と国土交通省は、交通機関に大きな影響が出る可能性があ…
-  https://news.web.nhk/newsweb/na/nd-20261231de99563
-- [12-31 19:01] “トランプ大統領がイランへの大規模攻撃再開検討”米メディア
-  アメリカの複数のメディアは、トランプ大統領が、イランに対する大規模な軍事攻撃の再開を本格的に検討していると報じました。一方で、攻撃の規模などをめぐって意見が分かれ、トランプ大統領は最終的な決定を行って…
-  https://news.web.nhk/newsweb/na/nd-20261231de99756
-- [12-31 16:28] 【緊急発表 詳しく】大雪や猛吹雪 交通に大きな影響のおそれ
-  元日以降、日本海側を中心に大雪や猛吹雪が予想されることについて、国土交通省と気象庁は31日に会見を開き「緊急発表」を行いました。交通機関に大きな影響が出る可能性があるとして、国土交通省の担当者は「帰省…
-  https://news.web.nhk/newsweb/na/nd-20261231de99699
 
 ## NHK 社会
+- [01-01 09:15] 福島 泉崎村の住宅で火災 2人の遺体が見つかる
+  1日朝、福島県泉崎村の住宅で火事があり、焼け跡から2人の遺体が見つかりました。この住宅に住む2人と連絡が取れなくなっていて、警察が身元の確認を進めています。
+  https://news.web.nhk/newsweb/na/nd-20270101de99884
+- [01-01 07:52] 【気象予報士解説】日本海側を中心に大雪 猛吹雪に警戒を
+  強い冬型の気圧配置などの影響でこれから北日本から西日本の日本海側を中心に大雪となり、積雪が急増するおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。 気象予報士の南利幸さんの…
+  https://news.web.nhk/newsweb/na/nd-20270101de99852
+- [01-01 06:55] 【動画】Pickup NEWS（1月1日）
+  これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）
+  https://news.web.nhk/newsweb/na/nd-20261231de99778
+- [01-01 06:26] 能登半島地震から3年 地震活動は低下も引き続き注意を
+  能登半島地震の発生から1日で3年です。石川県能登地方とその周辺では地震活動はしだいに低下しているものの、気象庁は、地震活動が活発化した2020年12月より前の状況には戻っていないとして引き続き地震活動…
+  https://news.web.nhk/newsweb/na/nd-20270101de99827
+- [01-01 05:57] 長野市 3人が暮らす住宅で火災 2人が遺体で見つかる
+  1日未明、長野市の住宅から火が出て、焼け跡から2人が遺体で見つかりました。警察によりますと、住宅には家族が3人で暮らしていて、このうち2人と連絡が取れなくなっているということで、警察が身元の確認を進め…
+  https://news.web.nhk/newsweb/na/nd-20270101de99825
 - [01-01 00:02] 天皇皇后両陛下 ことしも被災地を訪問へ
   天皇皇后両陛下はことしも地震で大きな被害を受けた地域を巡り、復興状況を視察するとともに、被災した人たちと交流される見通しです。
   https://news.web.nhk/newsweb/na/nd-20261231de99736
@@ -57,18 +72,6 @@
 - [12-31 08:07] 障害者への虐待 昨年度4088件 統計開始以降最多 厚労省
   障害がある人への虐待が確認された件数は、昨年度、全国で4088件で、統計を取り始めてから最も多くなりました。
   https://news.web.nhk/newsweb/na/nd-20261230de99548
-- [12-31 06:27] 新潟市 車3台関係する事故で4歳女児含む3人死亡
-  30日夜、新潟市秋葉区で車3台が関係する事故があり、このうち1台の軽乗用車に乗っていた4歳の女の子など3人が死亡しました。当時、現場周辺の道路は凍結していたということで、警察が詳しい状況を調べています…
-  https://news.web.nhk/newsweb/na/nd-20261231de99569
-- [12-31 06:24] 東北・上越新幹線など 元日～2日 強風で遅れや運休の可能性
-  強風の影響で、東北・上越・北陸・山形・秋田の各新幹線は、元日から2日にかけて運転の遅れや取りやめが発生する可能性があるということです。 JR東日本などは最新の情報を確認するよう呼びかけています。
-  https://news.web.nhk/newsweb/na/nd-20261231de99578
-- [12-30 20:52] 男性殺害し車奪ったか 隣人を強盗殺人容疑で再逮捕 北海道
-  今月19日、北海道弟子屈町の共同住宅で男性が死亡しているのが見つかり、警察は、事件後、なたを所持していたとして逮捕していた隣の部屋に住む女の容疑者が、男性を殺害したなどとして、強盗殺人の疑いで再逮捕し…
-  https://news.web.nhk/newsweb/na/nd-20261230de99538
-- [12-30 19:50] 【動画】Pickup NEWS（12月30日）
-  これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）
-  https://news.web.nhk/newsweb/na/nd-20261229de99298
 
 ## NHK 政治
 - [01-01 00:04] 衆参両院議長 年頭にあたって所感を発表
@@ -82,6 +85,9 @@
   https://news.web.nhk/newsweb/na/nd-20261231de99619
 
 ## NHK 経済
+- [01-01 07:24] ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯
+  ニューヨーク株式市場は31日、2026年の取り引きを終え、ダウ平均株価の年間の上昇率はおよそ3％となりました。 当初はアメリカの景気やAIに対する期待感などを背景に株価は上昇基調にありましたが、リス…
+  https://news.web.nhk/newsweb/na/nd-20270101de99850
 - [01-01 00:05] 経団連会長“中小賃上げへ 大企業から価格転嫁働きかけを”
   2027年の春闘について、経団連の筒井会長は報道各社のインタビューで、大企業の側から取引先の中小企業に対してコスト上昇分の価格転嫁に向けて積極的に働きかけることで、中小企業の高い水準の賃上げにつなげて…
   https://news.web.nhk/newsweb/na/nd-20261231de99798
@@ -97,11 +103,29 @@
 - [12-31 08:06] FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”
   アメリカのFRB＝連邦準備制度理事会は12月上旬に開いた会合の議事録を公表し、ほぼすべての参加者が、経済が基本的な見通しに沿って推移した場合はさらなる利上げが適切になるという認識を示していたことが分か…
   https://news.web.nhk/newsweb/na/nd-20261231de99594
-- [12-30 20:24] 三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模
-  メガバンクの1つ、三井住友銀行は、1兆円規模の資金を投じてインドの大手銀行を買収することを正式に発表しました。成長が続くインドに本格進出し、現地企業の旺盛な資金需要を取り込むねらいがあります。
-  https://news.web.nhk/newsweb/na/nd-20261230de99549
 
 ## NHK 国際
+- [01-01 09:10] EU ロシア産LNGの輸入を1月1日から全面的に禁止
+  EU＝ヨーロッパ連合は、ウクライナへの軍事侵攻を続けるロシアに圧力を強めようと、1日からロシア産のLNG＝液化天然ガスの輸入を全面的に禁止しました。
+  https://news.web.nhk/newsweb/na/nd-20270101de99853
+- [01-01 08:59] 仏マクロン大統領「ウクライナ支援の継続を」後任選挙控え
+  フランスのマクロン大統領は、大統領として最後となる新年のテレビ演説を行い、ウクライナでの平和の実現に向け、ロシアに抵抗するために必要な軍事面や財政面での支援を続けるべきだと強調しました。
+  https://news.web.nhk/newsweb/na/nd-20270101de99872
+- [01-01 07:24] ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯
+  ニューヨーク株式市場は31日、2026年の取り引きを終え、ダウ平均株価の年間の上昇率はおよそ3％となりました。 当初はアメリカの景気やAIに対する期待感などを背景に株価は上昇基調にありましたが、リス…
+  https://news.web.nhk/newsweb/na/nd-20270101de99850
+- [01-01 06:57] プーチン大統領 新年演説で侵攻継続の姿勢 一時停戦言及せず
+  ロシアのプーチン大統領は、新年に向けた演説で、まもなく5年を迎えるウクライナへの軍事侵攻を継続する姿勢を示す一方、現在行われている一時的な停戦や今後の和平協議については言及しませんでした。
+  https://news.web.nhk/newsweb/na/nd-20270101de99823
+- [01-01 05:34] ロシア・ウクライナ 年末年始の停戦続く 双方が違反行為を主張
+  ロシアとウクライナは年末年始にあわせた48時間の停戦期間に入り、これまでにミサイルなどを使った大規模な攻撃は伝えられていません。ただ、双方が相手の違反行為を主張していて、停戦が維持されるかが焦点です。
+  https://news.web.nhk/newsweb/na/nd-20270101de99829
+- [01-01 05:17] 韓国ソウルで年越しイベント 寒波で冷え込むも大勢が新年祝う
+  韓国の首都ソウルでも年越しのカウントダウンのイベントが開かれ、氷点下の気温の中、多くの人たちが夜空を彩る花火を見守りながら新しい年を迎えました。
+  https://news.web.nhk/newsweb/na/nd-20270101de99828
+- [01-01 04:38] 中国 習近平国家主席が新年祝辞 党大会に向けて団結呼びかけ
+  中国の習近平国家主席は新年のメッセージで、2027年後半に開かれる5年に1度の共産党大会について「中国式現代化の壮大な青写真を描く」と述べ、団結を呼びかけました。
+  https://news.web.nhk/newsweb/na/nd-20261231de99815
 - [01-01 00:09] トルコ ロシア製の地対空ミサイルを国外へ移送
   アメリカから最新鋭のステルス戦闘機の調達を目指すトルコは、アメリカとの関係が悪化する原因となったロシア製の地対空ミサイルシステムを国外へ移送したと発表しました。トルコとしてはアメリカとの長年の外交課題…
   https://news.web.nhk/newsweb/na/nd-20261231de99805
@@ -126,29 +150,11 @@
 - [12-31 13:03] ロシア ウクライナ 年末年始停戦合意発効も予断許さず
   年末年始にあわせたロシアとウクライナによる一時的な停戦の合意が、日本時間の12月31日午前6時すぎに発効しました。停戦合意の発効を前にウクライナにはロシアによる大規模な攻撃があり、合意が守られるかどう…
   https://news.web.nhk/newsweb/na/nd-20261231de99566
-- [12-31 12:05] 尖閣諸島周辺の接続水域 中国海警局の年間航行日数が過去最多
-  沖縄県の尖閣諸島周辺の「接続水域」を中国海警局の船が31日も航行し、ことし1年間に中国当局の船が接続水域を航行した日数は358日となって、これまでで最も多くなりました。 第11管区海上保安本部によりま…
-  https://news.web.nhk/newsweb/na/nd-20261231de99646
-- [12-31 11:22] グテーレス事務総長が国連をあとに 正式な後任決まらぬまま
-  年末で任期を終える国連のグテーレス事務総長は、正式な後任がいまだ決まらない異例の事態のなか、多くの職員や外交官に見送られながら国連本部をあとにしました。
-  https://news.web.nhk/newsweb/na/nd-20261231de99638
-- [12-31 08:51] グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出
-  アメリカのIT大手「グーグル」の生成AI「Gemini」のプログラムのコードがサイバー攻撃で外部に流出し、グーグルはAIを守るには幅広い連携が必要だと訴えています。
-  https://news.web.nhk/newsweb/na/nd-20261231de99599
-- [12-31 08:06] FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”
-  アメリカのFRB＝連邦準備制度理事会は12月上旬に開いた会合の議事録を公表し、ほぼすべての参加者が、経済が基本的な見通しに沿って推移した場合はさらなる利上げが適切になるという認識を示していたことが分か…
-  https://news.web.nhk/newsweb/na/nd-20261231de99594
-- [12-31 06:53] キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備
-  アメリカによるキューバへの軍事攻撃をめぐり、キューバのディアスカネル大統領は「降伏はありえない」として圧力には屈しないという姿勢を強調しました。一方、アメリカでは1月から議会の主導権を握る野党 民主党…
-  https://news.web.nhk/newsweb/na/nd-20261231de99567
-- [12-31 05:41] ロシア フィギュアスケート指導者タラソワさんのお別れ会
-  フィギュアスケートの荒川静香さんや浅田真央さんを指導したことでも知られ、今月亡くなった、ロシア フィギュアスケート界の重鎮、タチアナ・タラソワさんのお別れ会がモスクワで開かれ、教え子たちが功績をたたえ…
-  https://news.web.nhk/newsweb/na/nd-20261231de99564
-- [12-30 21:02] 米大統領 「キューバと日々協議」 詳細明らかにせず情勢不透明
-  アメリカによるキューバへの軍事攻撃をめぐり、トランプ大統領は29日「ルビオ国務長官がキューバ側と日々協議を続けている」と述べました。一方で、キューバ政府は圧力のもとでは対話には応じないとしていて、今後…
-  https://news.web.nhk/newsweb/na/nd-20261230de99423
 
 ## NHK 科学・医療
+- [01-01 05:07] 藤井六冠 2027年の抱負「難しさ 奥深さ引き出せる将棋目指す」
+  将棋の八大タイトルのうち、6つを保持する藤井聡太六冠（24）が新年に合わせて報道各社の取材に応じ、「将棋の持つ難しさや奥深さを引き出せるような将棋を目指していきたい」とことしの抱負を語りました。
+  https://news.web.nhk/newsweb/na/nd-20261231de99739
 - [01-01 00:45] NHK紅白歌合戦 ステージ写真とプレイリストで熱演を振り返る
   大みそか恒例のNHK紅白歌合戦が東京 渋谷のNHKホールで行われました。 77回目となる2026年のNHK紅白歌合戦は、「こえていこう、歌とともに。」がテーマで、司会は芦田愛菜さんと堺雅人さん、二宮和…
   https://news.web.nhk/newsweb/na/nd-20261231de99618
@@ -169,9 +175,6 @@
 - [12-31 05:41] ロシア フィギュアスケート指導者タラソワさんのお別れ会
   フィギュアスケートの荒川静香さんや浅田真央さんを指導したことでも知られ、今月亡くなった、ロシア フィギュアスケート界の重鎮、タチアナ・タラソワさんのお別れ会がモスクワで開かれ、教え子たちが功績をたたえ…
   https://news.web.nhk/newsweb/na/nd-20261231de99564
-- [12-30 20:06] バドミントン全日本総合選手権 宮崎友花が2年ぶり2回目の優勝
-  バドミントンの日本一を決める全日本総合選手権は、30日、各種目の決勝が行われ、女子シングルスでは20歳の宮崎友花選手が、相手選手の試合中のけがによる棄権で、2年ぶり2回目の優勝を果たしました。
-  https://news.web.nhk/newsweb/na/nd-20261230de99485
 
 ## NHK 文化・エンタメ
 - [12-31 19:55] 秋田 大みそかに無病息災願う「男鹿のナマハゲ」
@@ -206,7 +209,29 @@
   https://news.web.nhk/newsweb/na/nd-20261230de99418
 
 ## 朝日新聞 ヘッドライン
-- [01-01 01:09] 祈りの日、迎えた被災地 変わる姿と変わらぬ思い 能登半島地震3年
+- [01-01 09:30] 財界3団体トップ、いずれも「変革」意識 投資と賃上げも 年頭所感
+  http://www.asahi.com/articles/ASVDX215RVDXULFA002M.html?ref=rss
+- [01-01 09:20] 朱色の鳥居の間から初日の出 静岡・磐田の福田海岸に地元住民が設置
+  http://www.asahi.com/articles/ASW11001KW11UTPB00RM.html?ref=rss
+- [01-01 09:00] 年賀状離れでも「12年、ようやりました」 つないだ活版のぬくもり
+  http://www.asahi.com/articles/ASVDZ0H4FVDZUTIL02TM.html?ref=rss
+- [01-01 09:00] お年玉もキャッシュレスで送金？デジタル時代でも手渡しにこだわる訳
+  http://www.asahi.com/articles/ASVDS2W44VDSULFA00NM.html?ref=rss
+- [01-01 09:00] AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本
+  http://www.asahi.com/articles/ASVDX2JDTVDXULZU00CM.html?ref=rss
+- [01-01 07:00] カジノ含むIR「初期投資額、もう膨らまない」運営会社トップが説明
+  http://www.asahi.com/articles/ASVDT21Y6VDTPLFA007M.html?ref=rss
+- [01-01 07:00] 「XG」メンバー７人が語った夢の原点 下積み5年から世界を席巻
+  http://www.asahi.com/articles/ASVDH1FKDVDHUCVL03VM.html?ref=rss
+- [01-01 06:00] 元日の能登半島地震から3年 上空写真で比較する輪島と珠洲の変化
+  http://www.asahi.com/articles/ASVDS0JG7VDSUQIP02WM.html?ref=rss
+- [01-01 06:00] マスク姿にティアラなし 写真で振り返る令和の「新年祝賀の儀」は
+  http://www.asahi.com/articles/ASVDW2RR6VDWUQIP00MM.html?ref=rss
+- [01-01 06:00] 「国民の不安を未来への希望に変えていく」 高市首相が年頭所感
+  http://www.asahi.com/articles/ASVD03415VD0UTFK001M.html?ref=rss
+- [01-01 05:00] 藤井聡太名人、先手有利の現状に私論「将来的には持ち時間を調整」
+  http://www.asahi.com/articles/ASVDY5H4KVDYUCVL00PM.html?ref=rss
+- [01-01 02:55] 祈りの日、迎えた被災地 変わる姿と変わらぬ思い 能登半島地震3年
   http://www.asahi.com/articles/ASVD01S36VD0PJLB00CM.html?ref=rss
 - [01-01 01:00] ガソリンスタンド待ちの車列に軽ワゴン追突、2人死傷 東京・足立区
   http://www.asahi.com/articles/ASVD0532FVD0UEFT00LM.html?ref=rss
@@ -224,28 +249,6 @@
   http://www.asahi.com/articles/ASVD04F32VD0UHBI00VM.html?ref=rss
 - [12-31 20:18] 高市首相の名をかたる偽メッセージが外国首脳に 首相が注意呼びかけ
   http://www.asahi.com/articles/ASVD03JQNVD0ULFA00GM.html?ref=rss
-- [12-31 19:00] 帰郷できない無念さ思い除夜の鐘つく ハンセン病療養所星塚敬愛園
-  http://www.asahi.com/articles/ASVD031XDVD0TLTB00JM.html?ref=rss
-- [12-31 18:56] 2歳の娘を自宅で殺害した疑い フィリピン国籍の40代母親を逮捕
-  http://www.asahi.com/articles/ASVD033WHVD0UTPB003M.html?ref=rss
-- [12-31 18:00] 帝京は好機生かせず2回戦で敗退 米子北に0―2 全国高校サッカー
-  http://www.asahi.com/articles/ASVD02F84VD0OXIE00XM.html?ref=rss
-- [12-31 17:22] 「外出控えて」 北海道で元日から暴風雪の恐れ、気象台が注意喚起
-  http://www.asahi.com/articles/ASVD02Q6RVD0IIPE005M.html?ref=rss
-- [12-31 17:01] 未年生まれは987万人、干支別で9番目の多さ 新成人は110万人
-  http://www.asahi.com/articles/ASVDT2RYRVDTULFA02KM.html?ref=rss
-- [12-31 16:16] 治安重視の若者は高市内閣の支持率高い傾向 「不安」の最多は物価高
-  http://www.asahi.com/articles/ASVDS32F7VDSUTFK003M.html?ref=rss
-- [12-31 16:11] 若者の高市首相支持の理由 政策よりも「人柄」関連の要素が上位に
-  http://www.asahi.com/articles/ASVDS1SQ6VDSUTFK00ZM.html?ref=rss
-- [12-31 15:00] 「VIVANT」演出に含み、新星モナキも注目 紅白鑑賞ポイントは
-  http://www.asahi.com/articles/ASVDZ44BXVDZUCVL003M.html?ref=rss
-- [12-31 13:45] イランへの攻撃再開をトランプ政権が検討か、米報道 私邸で協議
-  http://www.asahi.com/articles/ASVD01GHNVD0UHBI008M.html?ref=rss
-- [12-31 13:00] 「佳子さまロード」と親しまれる裏道 中学時代を思い出した街並みも
-  http://www.asahi.com/articles/ASVDG162KVDGUTIL020M.html?ref=rss
-- [12-31 12:43] 北海道岩内町の5人死亡の火災 3人の死因は一酸化炭素中毒
-  http://www.asahi.com/articles/ASVD013N6VD0IIPE004M.html?ref=rss
 
 ## ITmedia NEWS
 - [12-31 12:00] ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究
@@ -256,97 +259,97 @@
   https://www.itmedia.co.jp/news/article/2612/31/2000004474/
 
 ## 東証・円相場 (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-01 01:11] [山陽新聞] 東証年末株価、３年連続最高値 終値６万１０６０円、後半失速
-- [01-01 00:04] [Yahoo!ファイナンス] (株)ＴＯＫＩＵＭ【664A】：株価・株式情報（夜間PTS含む）
-- [01-01 00:01] [Yahoo!ファイナンス] TOPIXの指数情報・推移
-- [12-31 23:57] [Yahoo!ファイナンス] (NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）
-- [12-31 23:09] [Yahoo!ファイナンス] (NEXT FUNDS)日経平均高配当株50指数連動型ETF【1489】：株価・株式情報（夜間PTS含む）
-- [12-31 23:02] [Yahoo!ファイナンス] iシェアーズ ゴールド ETF【314A】：株価・株式情報（夜間PTS含む）
-- [12-31 22:47] [Yahoo!ファイナンス] クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）
-- [12-31 22:26] [Yahoo!ファイナンス] 純金上場信託(現物国内保管型)【1540】：株価・株式情報（夜間PTS含む）
-- [12-31 22:20] [Yahoo!ファイナンス] (株)電通グループ【4324】：株価・株式情報（夜間PTS含む）
-- [12-31 20:51] [Yahoo!ファイナンス] (NEXT FUNDS)TOPIX連動型上場投信【1306】：株価・株式情報（夜間PTS含む）
-- [12-31 20:50] [Yahoo!ファイナンス] 日経平均ブル2倍上場投信【1579】：株価・株式情報（夜間PTS含む）
-- [12-31 19:54] [Yahoo!ファイナンス] (NEXT FUNDS) 日経ダブルインバース上場投信【1357】：株価・株式情報（夜間PTS含む）
+- [01-01 07:51] [Yahoo!ファイナンス] TOPIXの指数情報・推移
+- [01-01 07:44] [Yahoo!ファイナンス] シカゴ日経平均先物 大取終値比 1030円安 （12月31日）(株探ニュース)
+- [01-01 07:43] [みんかぶ] シカゴ日経平均先物 大取終値比 1030円安 （12月31日） 投稿日時： 2027/01/01 07:43[株探]
+- [01-01 07:43] [株探] シカゴ日経平均先物 大取終値比 1030円安 （12月31日）
+- [01-01 06:57] [Yahoo!ファイナンス] クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）
+- [01-01 06:56] [Yahoo!ファイナンス] (NEXT FUNDS)日経平均高配当株50指数連動型ETF【1489】：株価・株式情報（夜間PTS含む）
+- [01-01 06:54] [Yahoo!ファイナンス] MIRARTH不動産投資法人【3492】：株価・株式情報（夜間PTS含む）
+- [01-01 06:32] [Yahoo!ファイナンス] iシェアーズ ゴールド ETF【314A】：株価・株式情報（夜間PTS含む）
+- [01-01 06:19] [LIMO | くらしとお金の経済メディア] 【伊藤忠商事の株価】大納会の終値は「2393円」年間の配当予想は1株44円、7年前は17円だった「1年間の株価の値動き」も一覧で見る
+- [01-01 05:37] [山陽新聞] 東証反発、終値１３４０円高 ６営業日ぶり、割安感で
+- [01-01 05:28] [山陽新聞] 東証、午前終値は５万７４８４円 米株安下押し
+- [01-01 05:17] [Yahoo!ファイナンス] 産業ファンド投資法人【3249】：株価・株式情報（夜間PTS含む）
 
 ## AI・テクノロジー (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-01 01:15] [Pasquale Pillitteri] AI不安でAdobeの時価総額が780億ドル減少、売上高は過去最高
-- [01-01 00:59] [北海道新聞デジタル] 高齢者6500人の安否、AI介し4人で確認 韓国発のシステム、日本でも
-- [01-01 00:52] [조선일보] 人間を超えたAI、人類は準備できているのか
-- [01-01 00:48] [47NEWS] 【速報】中国、AIの発展とリスク管理で法案公表
-- [01-01 00:48] [京都新聞デジタル] 中国、ＡＩの発展とリスク管理で法案公表
-- [01-01 00:48] [沖縄タイムス社] 中国、ＡＩの発展とリスク管理で法案公表
-- [01-01 00:35] [時事通信ニュース] ＡＩリスク、積極発信＝生産性「飛躍的に向上」―山口同友会代表幹事
-- [01-01 00:34] [조선일보] 超知能AI、「工場の働き手」ヒューマノイド…新年AIは世界をどう変えるか
-- [01-01 00:33] [조선일보] AIが崩す「はしご」…専門職資格を取っても経験積む場なし
-- [01-01 00:28] [Amazon Web Services] 研究者でもない私が、AI エージェントを使って論文を書いた理由と方法
+- [01-01 09:27] [NEWS SALT] AI関連投資の拡大で変わる米国経済と、急増する世界の電力需要
+- [01-01 09:01] [ai.freelance-job.com] 単語1つで「100%AI」→「100%人間」に反転——AI検出ツールPangramの判定ロジックに根本的な欠陥か
+- [01-01 09:00] [Yahoo!ニュース] なぜAIが書く小説は面白くないのか？ 直木賞作家・小川哲と起業家・加藤直人が語る、AI時代の「人間の価値」
+- [01-01 09:00] [CoinPost] a16zが展望する2027年、AIエージェント経済と暗号技術の進化
+- [01-01 09:00] [PR TIMES] AI不動産投資のRENOSY、江口洋介さん・池田エライザさん出演の新CMを含む計3篇を公開
+- [01-01 09:00] [朝日新聞] AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本 [AIの時代]
+- [01-01 08:57] [Ledge.ai] 「絶滅」か「社会善」か――2026年、AIの進化が突きつけた“使い手”の二極化とリスクの現実【Ledge.ai EDITOR'S NOTE 2026】
+- [01-01 08:55] [동아일보] 「ＡＩチェルノブイリ」の不穏な兆候 政府と企業は備えているか
+- [01-01 08:55] [BigGo ファイナンス] AIで業務スピードだけ上がり実力は「横ばい」…Anthropic調査で明らかになった「学習格差」
+- [01-01 08:48] [電波新聞デジタル] 【電子材料・半導体材料総合特集】積水化成品工業 生成AI・DC向けに低誘電微粒子の採用拡大 テクポリマー生産体制を強化
 
 ## 大リーグ日本選手・大相撲・サッカー (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-01 01:31] [ライブドアニュース] 大谷翔平に対抗心「ゴミ拾いは僕が先輩」 (2026年12月31日掲載)
-- [01-01 01:20] [ウォーカープラス] 大谷鍋まつり(栃木県)の情報
-- [01-01 00:52] [高知新聞] 高知のスラッガー、県外で鍛えプロ野球へ 巨人育成１位・谷渕瑛仁（四万十町出身）ソフトボール、愛媛の硬式経て大阪桐蔭の４番に
-- [01-01 00:40] [西スポWEB OTTO!] 惜しげもなくビキニ姿を公開するプロ野球選手の妻・森咲智美に「こんな奥さんもらえて羨ましいです」「ワシも息子になりたい」
-- [01-01 00:34] [道新スポーツ] 日本ハムの栗山英樹ＣＢＯ 狙うはもちろんＶ奪還 伊藤大海や大谷翔平にもエール
-- [01-01 00:23] [マグミクス] 大谷翔平（144票）が圧倒的1位！ 2位堺雅人と3位松井秀喜は1票差 「今年の顔」TOP10発表
-- [01-01 00:00] [タウンニュース] 2026年プロ野球ドラフト会議で東京ヤクルトスワローズから１位指名を受けた 藤澤 涼介さん 横浜国立大学出身 24歳
-- [01-01 00:00] [タウンニュース] フェンシングベテラン（40歳以上）日本代表として世界選手権への出場を続ける 芳賀 正輝さん 戸塚区在住 44歳
-- [12-31 23:58] [サッカーダイジェストWeb] 【厳選ショット】連覇に向けて好発進！神村学園が札幌大谷に2-0で勝利し３回戦に進出
-- [12-31 23:24] [ライブタイムズ] LOVE・大谷映美里、「夢みたいな新衣装」で立ったレコ大のステージ。ファンも「感動過ぎて泣いてた」「最高の年末」
-- [12-31 23:03] [Yahoo!ニュース] 12月31日に「結婚してる!!!」 サッカー日本代表の夫婦2ショットが大反響「プロポーズ体張ったんだ」（THE ANSWER）
-- [12-31 22:38] [サッカーマガジンWEB] 札幌大谷・選手リスト
+- [01-01 09:41] [www.bleague.jp] 【年男】未年生まれのB.LEAGUE選手まとめ【全83名】
+- [01-01 09:36] [サンスポ] コベントリーの日本代表MF坂元達裕が契約延長「このクラブは私にとって全てと言えるほど大切な存在」
+- [01-01 09:10] [サッカーキング] 日本代表MF坂元達裕、コヴェントリーとの新契約締結が発表「僕にとってすべてと言えるほど大切な存在」
+- [01-01 09:00] [PR TIMES] 2027年新年のご挨拶
+- [01-01 09:00] [サンスポ] 【新春特別インタビュー】日本の若き司令塔・SO伊藤龍之介、W杯イヤーに誓う「日本代表の10番として恥じないプレーをしたい」
+- [01-01 08:59] [Yahoo!ニュース] 【バレー】U18日本代表 竹内裕幸監督らが語る“モンジェネ”たちの未来 「この世代でもう一回山場がくる」 【春高直前プレーバック】
+- [01-01 08:58] [Yahoo!ニュース] 元日に舞い込んだ「嬉しいニュース」 クラブが公式発表…30歳日本代表が「勝ち取った」（FOOTBALL ZONE）
+- [01-01 08:53] [동아일보] 韓国プロ野球、ＦＡ契約総額が初の１０００億ウォン超え
+- [01-01 08:46] [静岡新聞DIGITAL] サッカー日本代表「大岩ジャパン」始動 初の静岡県出身Ａ代表監督
+- [01-01 08:41] [時事通信ニュース] 「ＢＲＥＡＫ ＴＨＥ ＷＡＬＬ」＝巨人がスローガン発表―プロ野球
+- [01-01 08:35] [Goal.com] 日本代表MF坂元達裕、コヴェントリーと契約延長！今季プレミア初挑戦で好調維持「僕にとってすべてと言えるほど大切な存在」
+- [01-01 08:33] [Yahoo!ニュース] コべントリーが日本代表・坂元達裕との契約更新を発表 今季プレミア14試合3得点「このクラブは私にとってすべて」
 
 ## 気象 (Google ニュース経由) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-01 01:13] [テレ朝NEWS] 雨の年越し 年始寒波で荒天へ 大雪や猛吹雪の恐れ
-- [12-31 23:45] [Yahoo!ニュース] 空襲警報と同じ「スイープ音」を採用「寝ている人でもパッと目が覚める」全社共通のスマホ"緊急地震速報音"の制作にかけた願い【能登半島地震から3年】（静岡放送（SBS））
-- [12-31 23:16] [Yahoo!ニュース] 元日大雪予報 鉄道フライト情報
-- [12-31 23:00] [TBS NEWS DIG] 【警報級大雪のおそれ】気象庁週間天気予報（1⽇～7⽇）寒気の程度では5日ごろ北日本と東日本で「警報級の⼤雪」の可能性...1月5日（火）にかけて3時間ごとの雪と雨のシミュレーション【31日発表】 | 岡山・香川のニュース | 天気 | RSK山陽放送
-- [12-31 22:55] [Yahoo!ニュース] 【近畿 大雪情報】元日は大荒れに…1月1日「暴風雪や警報級の大雪のおそれ」大阪・京都・兵庫・奈良・和歌山・滋賀の雪や風は?雪・風のシミュレーション（〜1月5日）・全国各地の天気予報（〜1月16日）も掲載【気象庁・気象解説情報】（ｔｙｓテレビ山口）
-- [12-31 22:55] [TBS NEWS DIG] 【近畿 大雪情報】元日は大荒れに…1月1日「暴風雪や警報級の大雪のおそれ」大阪・京都・兵庫・奈良・和歌山・滋賀の雪や風は？雪・風のシミュレーション（～1月5日）・全国各地の天気予報（～1月16日）も掲載【気象庁・気象解説情報】 | TBS NEWS DIG (3ページ)
-- [12-31 22:48] [au Webポータル] 【関東甲信 大雪情報】1月1～3日頃「関東北部・長野で警報級のおそれ」雪・風のシミュレーション（～1月5日）・全国各地の天気予報（～1月16日）も掲載【気象庁・気象解説情報】
-- [12-31 22:38] [au Webポータル] 【北海道 大雪情報】1月2日「猛ふぶきや車両が埋まるほどの大きな吹きだまりによる立ち往生に厳重警戒」雪・風のシミュレーション（～1月5日）・全国各地の天気予報（～1月16日）も掲載【気象庁・気象解説情報】
+- [01-01 09:52] [Yahoo!ニュース] 【暴風雪警報】北海道・浦河町、様似町、えりも町に発表 09:51時点（TBS NEWS DIG Powered by JNN）
+- [01-01 09:49] [Yahoo!ニュース] 【大雪情報】富山・石川・福井・新潟で暴風雪や6m高波に警戒…24時間で最大100cm予想、1月5日頃まで警報級の大雪のおそれ（チューリップテレビ）
+- [01-01 09:48] [TBS NEWS DIG] 【大雪情報】北陸地方 5日ごろにかけ”警報級”の可能性 新潟山間部80cm、富山山間部70cm予想 交通障害に注意・警戒【大雪、雨風、寒気のシミュレーション】
+- [01-01 09:48] [TBS NEWS DIG] 【波浪警報】鳥取県・鳥取市北部、米子市、境港市などに発表 09:48時点
+- [01-01 09:48] [TBS NEWS DIG] 【大雪情報】北陸地方 5日ごろにかけ”警報級”の可能性 新潟山間部80cm、富山山間部70cm予想 交通障害に注意・警戒【大雪、雨風、寒気のシミュレーション】
+- [01-01 09:42] [Yahoo!ニュース] 【大雪情報】富山・石川・福井・新潟で暴風雪や6m高波に警戒…24時間で最大100cm予想、1月5日頃まで警報級の大雪のおそれ（チューリップテレビ）
+- [01-01 09:41] [長崎新聞ホームページ] 北、東日本で警報級大雪の恐れ 気象庁、交通障害に注意を
+- [01-01 09:41] [山陰中央新報デジタル] 北、東日本で警報級大雪の恐れ
 
 ## AP World (English, via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-01 01:39] [AP News] Pressure on the Chargers as winless home season looms vs the playoff-seeking Chiefs
-- [01-01 01:11] [AP News] UN peacekeeping mandate in Lebanon ends, and other Mideast news
-- [01-01 00:55] [AP News] Massive winter storm drenches Southern California and blizzard conditions hit the mountains
-- [01-01 00:50] [AP News] We got a copy of a scammer’s computer drive. This is what it revealed
-- [01-01 00:49] [AP News] A scam center was about to sell him for $15,000. He asked ChatGPT for help
-- [01-01 00:36] [AP News] Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers
-- [01-01 00:35] [AP News] At least 65 people killed by avalanche in Himalayan village in Kashmir
-- [01-01 00:21] [AP News] The world rings in 2027, in photos
-- [12-31 23:40] [AP News] Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026
-- [12-31 23:36] [AP News] Protesters in Dhaka march against what they describe as Delhi’s conspiracies against Bangladesh
-- [12-31 23:25] [AP News] Trump signs aviation safety bill based on lessons from 2025 midair collision over the Potomac River
-- [12-31 23:20] [AP News] Unemployment benefit applications rise slightly, yet remain near historic lows
+- [01-01 09:18] [AP News] Massive winter storm drenches Southern California, and blizzard conditions hit the mountains
+- [01-01 08:58] [AP News] SnoCountry Mountain Reports
+- [01-01 08:57] [AP News] Lightning left searching for a boost on offense after moving on without Nikita Kucherov
+- [01-01 08:43] [AP News] Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz
+- [01-01 08:37] [AP News] Planning commission approves Trump's DC golf course project despite overwhelming public opposition
+- [01-01 08:37] [AP News] Rose Parade will go ahead Saturday after historic delay, officials say
+- [01-01 08:34] [AP News] College sports
+- [01-01 08:29] [AP News] College football | Latest News & Updates
+- [01-01 08:15] [AP News] NFL Scores, News & Stats | Latest Super Bowl News
+- [01-01 08:14] [AP News] No. 15 UCLA rolls to 30-0 Sun Bowl victory over SMU to set school record with 11 wins
+- [01-01 08:07] [AP News] Chief Justice Roberts says risks for judges have spiked but security needs have been met
+- [01-01 08:02] [AP News] Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move
 
 ## The Japan Times (English)
+- [01-01 09:00] China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern
+  Xi's emphasis on peaceful engagement was a shift from recent speeches in which he said that China's "reunification" with Taiwan could not be stopped.
+  https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/
+- [01-01 08:43] U.S. raises tariff on Canadian autos, intensifying trade war
+  U.S. leader Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, reigniting a trade war with Ottawa.
+  https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/
+- [01-01 08:41] Over 12,000 still in temporary housing three years after Noto quake
+  A total of about 3,200 disaster public housing units are planned. But construction began for only about 800 of the total as of the end of November.
+  https://www.japantimes.co.jp/news/2027/01/01/japan/temporary-housing-noto-quake/
+- [01-01 08:32] In New Year’s message, Takaichi vows to tangible economic results in 2027
+  The prime minister said her administration took a "powerful step forward in 2026," and that the Japanese economy is "now starting to roar ahead."
+  https://www.japantimes.co.jp/business/2027/01/01/economy/takaichi-2027-japan-new-year/
+- [01-01 08:29] With Cuba strikes, Trump shows he wants return to spheres of influence
+  The Trump administration has asserted its desire for dominance in the Western Hemisphere, referencing what it calls the "Donroe Doctrine."
+  https://www.japantimes.co.jp/news/2027/01/01/world/politics/cuba-trump-spheres-of-influence/
+- [01-01 08:00] Japan Times 1952: Japan ready to enter treaty with Taipei, Yoshida letter says
+  Also in the archives, Japan receives 'blue-eyed' friendship dolls from the U.S. and pledges top $4.5 billion at Afghan aid conference in Tokyo.
+  https://www.japantimes.co.jp/news/2027/01/01/japan/history/japan-times-gone-by-january-2027/
+- [01-01 04:40] Forget the hustle, 2027 is for the sheep
+  As the Year of the Sheep arrives, astrologers predict a gentler 2027 focused on harmony, creativity, collaboration and slowing down.
+  https://www.japantimes.co.jp/life/2027/01/01/lifestyle/sheep-2027-astrology-zodiac/
+- [01-01 03:45] Cinema’s arrival in Japan 130 years ago
+  Japan's cinematic story began with a Lumiere brothers screening in Osaka and grew into a rich cultural tradition.
+  https://www.japantimes.co.jp/culture/2027/01/01/film/japanese-cinema-130th-anniversary/
 - [01-01 01:00] When are Japan’s public holidays, long weekends and festivals in 2027?
   From Golden Week getaways to iconic festivals, here's what to look forward to across the country in the coming year.
   https://www.japantimes.co.jp/life/2027/01/01/lifestyle/japan-public-holidays-2027/
 - [12-31 19:13] Trump hits refined copper imports with 15% import tariff
   Trump has used tariffs as a pillar of his foreign and trade policies despite judicial setbacks and concerns over their inflationary impact.
   https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/
-- [12-31 18:32] Toho tops tech stocks with a little help from anime hits and Godzilla
-  An appreciation for the monster-movie maker grows as investors become increasingly skeptical about artificial intelligence.
-  https://www.japantimes.co.jp/business/2026/12/31/companies/yearender-toho-stock/
-- [12-31 18:18] Municipalities prepare ahead of system to draw external participants to local events
-  From March 2027, the central government will begin registering people hoping to stay involved in communities outside their places of residence.
-  https://www.japantimes.co.jp/news/2026/12/31/japan/society/japan-local-govts-outsider-registration/
-- [12-31 18:03] Major winter storm to hit parts of Japan over New Year holidays
-  A low-pressure system mainly affecting parts of the country along the Sea of Japan is expected to disrupt travel amid holiday season.
-  https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/
-- [12-31 17:38] Asian financial firms sacrifice speed and efficiency as cyber threats mount
-  Asia is particularly exposed due to its rapid adoption of instant payments and growing dependence on shared cloud, payment and market data systems.
-  https://www.japantimes.co.jp/business/2026/12/31/markets/asia-financial-firms-cyber-threats/
-- [12-31 17:36] Around 60 feared killed in avalanche in Indian Kashmir, official says
-  Heavy snowfall has led to multiple avalanches in the Himalayan region, cutting off crucial access routes and leaving thousands stranded.
-  https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/
-- [12-31 17:10] U.S. intelligence has not found Cuba is developing missiles cited by Trump, sources say
-  Trump said he ordered the operation to destroy a covert program that was building, developing and testing missiles and drones that threatened the U.S.
-  https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/
-- [12-31 15:37] Trump signs legislation to ban Chinese cars through at least 2042
-  The measure comes after U.S. lawmakers sounded the alarm on national security and job concerns.
-  https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/
-- [12-31 15:32] Farage’s billions and Burnham’s ascent: The U.K. year in numbers
-  Some key numbers that helped define the U.K. over the past year as Andy Burnham brandishes a shopping list of plans to transform the country in 2027.
-  https://www.japantimes.co.jp/news/2026/12/31/world/farage-burnham-year-uk/
