@@ -1,72 +1,65 @@
 # 경제 위기와 기회 판독기 자료 (한국 시장·세계 큰 뉴스)
-모은 때: 2027-01-02 09:56 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2027-01-03 00:53 (한국 시간) · 최근 40시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 외국인 순매수 금액·코스피 종가는 마감 시황 기사 제목·요약에 있는 숫자만 쓴다. 신용융자 잔고는 '○일 기준'이 분명한 것만.
 
 ## 코스피 마감 시황·외국인 수급 (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-02 09:27] [네이버페이 머니스토리] 2026년 폐장, 반도체 꺾이고 바이오·2차전지로 순환매
+- [01-02 21:25] [재경일보] 2026년 외국인 232조원 순매도…새해 코스피 변수는
+- [01-02 19:40] [전자신문] 외국인 '232조' 매도 폭탄 버티다 무너진 코스피…새해 증시 버팀목 될 큰손은?
+- [01-02 17:39] [네이버페이 머니스토리] 사이드카 107회 뚫은 코스피 5천 선, 1월 반도체 주목
+- [01-02 16:09] [네이버페이 머니스토리] 배당락 딛고 코스피 5238 마감, 신재생·2차전지 급등
+- [01-02 11:38] [네이버페이 머니스토리] 2026년 폐장, 반도체 꺾이고 바이오·2차전지로 순환매
+- [01-02 10:58] [조세일보] "1월 코스피 4800~5600 전망"…유안타證 "외인 투매 진정·기관 매수세 기대"
+- [01-02 10:51] [이뉴스투데이] [증시 동향] 기관 매수세, 상승 신호일까
+- [01-02 10:45] [이뉴스코리아] 2027년 코스피 전망 ‘9천피’부터 4,300까지…증권사 8곳 밴드 4,700p, 반도체·금리 관건
+- [01-02 09:58] [더스쿠프] 봄꿈으로 끝난 국장 9000선… 종가 5177.80와 롤러코스피의 미래 [주간 증시해설서]
 - [01-02 09:11] [미디어펜] [김이코의 시장분석]2027년 증시엔 '외국인' 돌아올까
+- [01-02 09:04] [오피니언뉴스] [위클리 PICK 3] 삼성SDI 美 배터리합작사 인수부터 2026년 코스피 '43%' 하락 까지
 - [01-02 06:00] [한국면세뉴스] [KDF 시황] 5000선에서 한 해 마무리한 코스피…2027년 향방은
+- [01-02 06:00] [아주경제] [주간증시전망] 코스피, 연초 반등 시험대…美 추가 긴축·반도체 변수 주목
+- [01-02 06:00] [파이낸셜뉴스] [이번주 증시는?]산타랠리 대신 수급 공방…반도체 흔들리자 바이오·2차전지 부상
+- [01-02 05:00] [노컷뉴스] '1만피' 꿈에서 깬 증권가…새해 코스피 반등의 조건은
+- [01-01 21:58] [강릉뉴스] [증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까
 - [01-01 19:41] [매일경제 마켓] '검은 목요일'에 패닉…코스피·코스닥, 7%대 급락 마감(종합)
-- [01-01 14:48] [블루밍비트] 코스피, 지난해 23% 올랐는데 못 웃었다
-- [01-01 14:08] [매일경제 마켓] “코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까
-- [01-01 09:47] [이뉴스코리아] 코스피 5,177.80 마감… 올해 22.9% 올라 주요 20개국 가운데 1위
-- [01-01 09:09] [이뉴스코리아] 원·달러 환율 1,325.9원 마감…1년 새 113원 넘게 내렸다
-- [01-01 08:00] [FETV] 코스피 22.9% 상승한 5177선 마감…코스닥은 15.8% 하락
-- [01-01 07:42] [뉴스클레임] 2027 코스피 전망 4300~9000… 연준 금리·반도체 수출통제가 변수
-- [01-01 06:00] [BeInCrypto] 한국 리테일 투자자, 2027 손실 만회 가능? 월가 목표치 미달
-- [01-01 05:57] [네이버페이 머니스토리] AI 유동성 위기에 코스피 5% 급락, 항공·조선 선방
-- [01-01 02:54] [뉴스버스] [오늘의 경제뉴스] 새해 코스피 7,500이냐 4,000이냐…반등 좌우 3대 변수
-- [12-31 18:01] [위클리오늘] [2026 금융시장 결산] 코스피 22.87% 상승ㆍ환율 106원 하락···외국인 232조 순매도
-- [12-31 17:34] [우먼타임스] G20 1위 코스피, 9100 찍고 5100 마감...사이드카만 65회
-- [12-31 17:28] [전남일보|진일보] 코스피 22.9% 올라 G20 1위…코스닥 뚝
-- [12-31 16:25] [재경일보] 코스피 5,177 마감…개인투자자 ‘1만피’ 꿈은 엇갈렸다
-- [12-31 14:50] [네이버 프리미엄콘텐츠] 한국장 브리핑(12/30): 배당락일에도 코스피·코스닥이 반등했지만, 야간선물 약세 속 올해 마지막 거래일의 지지선 유지가 관건입니다
-- [12-31 14:42] [이데일리] 개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보
-- [12-31 13:06] [네이버 프리미엄콘텐츠] 2026년 코스피·코스닥 결산 총정리: 월별 테마·수급 대결·2027년 체크포인트 [🚩 주식시장 기초 정복하기]
+- [01-01 17:40] [헤럴드경제] 외국인 232조 팔아치웠는데…그 와중에 주식 쓸어 담은 ‘뜻밖의 큰손’ [투자360]
+- [01-01 14:08] [매일경제] “코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까
+- [01-01 11:19] [네이버 프리미엄콘텐츠] 경제 헤드라인(12/30): 코스피가 1.16% 내린 채 올해 거래를 마쳤지만 연간으로는 G20 1위를 기록했고, 공정위는 네이버파이낸셜의 두나무 인수를 불허했습니다
 
 ## 연합뉴스 — 마켓+
+- [01-02 12:56] [美 이란공격 재개] '탄광 속 카나리아' 비트코인 급락세
+  (서울=연합뉴스) 장재은 기자 = 글로벌 정규 증시와 원유 선물시장이 새해와 주말을 맞아 휴장하는 상황에서 24시간 거래되는 가상자산이 가장 먼...
+  https://www.yna.co.kr/view/AKR20270102042300009
+- [01-02 10:30] [마켓노트] 비정상의 정상화는 물가에서 시작된다
+  2026년 코스피는 극단을 오가는 한 해를 보냈다. 연초 이후 두배 넘게 상승해 6월 22일 9,115p로 사상 최고치를 기록한 지수는 세 차례...
+  https://www.yna.co.kr/view/AKR20261230061100980
 - [01-02 08:00] [머니플로우] 서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다
   (서울=연합뉴스) 김태종 기자 = 미국 증시에 투자하는 개인투자자(서학개미)들이 2026년 마지막 달 한 달간 미국 주식보다 채권을 더 매입한 ...
   https://www.yna.co.kr/view/AKR20261231115200008
 - [01-01 10:46] 유럽증시, 2년 연속 뉴욕 눌렀다…"AI 영향 덜 받아"
   (서울=연합뉴스) 정주호 기자 = 지난해 유럽 증시가 채권시장 불안과 에너지 가격 급등, 지정학적 긴장 속에서도 인공지능(AI) 비중이 작다는 ...
   https://www.yna.co.kr/view/AKR20270101033500009
-- [01-01 08:42] 빅테크 한해 성적…애플·아마존 선전, 엔비디아 최악
-  (서울=연합뉴스) 정주호 기자 = 미국 증시를 이끌어온 대형 기술주 7개 종목인 이른바 '매그니피센트7'(M7)이 지난해 평균 0.1% 오르는 ...
-  https://www.yna.co.kr/view/AKR20270101021800009
-- [01-01 07:29] 산타 없이 끝난 올해 뉴욕증시…나흘연속 하락(종합)
-  (뉴욕=연합뉴스) 김연숙 특파원 = 올해 마지막 거래일인 31일(현지시간) 미국 뉴욕증시 주요 지수가 4거래일 연속 하락 마감했다.
-  https://www.yna.co.kr/view/AKR20270101011651072
-- [01-01 06:35] 美 반도체지수 작년 32%↑ 마감…4분기엔 26% 급락
-  (서울=연합뉴스) 정주호 기자 = 미국 반도체주가 인공지능(AI) 투자 지속성에 대한 의구심에 밀려 지난해 4분기 급락하며 상반기 상승분의 상당...
-  https://www.yna.co.kr/view/AKR20270101012900009
-- [01-01 06:15] 뉴욕증시, 나흘 연속 하락 마감…나스닥 1.0%↓
-  (뉴욕=연합뉴스) 김연숙 특파원 = 올해 마지막 거래일인 31일(현지시간) 미국 뉴욕증시 주요 지수는 4거래일 연속 하락 마감했다.
-  https://www.yna.co.kr/view/AKR20270101011600072
-- [01-01 06:10] 롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망
-  (서울=연합뉴스) 곽윤아 기자 = 지난해 상반기 8조원에 육박했던 국내 5대 증권사의 합산 지배주주 순이익이 하반기에는 2조원 안팎에 그칠 것으...
-  https://www.yna.co.kr/view/AKR20261231077600008
-- [01-01 06:05] [코스피·코스닥 전 거래일(31일) 주요공시]
-  ▲ 미코[059090] "종속회사 현대중공업파워시스템 주식 453억원에 추가취득"
-  https://www.yna.co.kr/view/AKR20261231154200008
-- [01-01 06:01] [5대 금융회장 전망] ② "금리 1∼2차례 더 오를듯…환율 1,300원대"
-  (서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장 중 4명은 한국은행이 올해 기준금리를 한두 차례 더 올릴 것으로 내...
-  https://www.yna.co.kr/view/AKR20261231142000002
-- [01-01 06:01] [5대 금융회장 전망] ① "4% 성장, AI 투자에 달렸다…코스피 최고 9,000대"
-  (서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장은 올해 우리 경제의 4%대 성장 여부를 가를 주요 변수로 글로벌 빅테크...
-  https://www.yna.co.kr/view/AKR20261231112600002
-- [01-01 06:00] 올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?
-  (서울=연합뉴스) 황철환 기자 = 작년 한 해 유가증권시장에서만 232조원을 순매도하며 역대급 '팔자' 행진을 이어갔던 외국인의 매도세가 주춤하...
-  https://www.yna.co.kr/view/AKR20261229128700008
-- [12-31 23:55] 뉴욕증시, 인플레 우려에 하락 출발
-  ·
-  https://www.yna.co.kr/view/AKR20261231169400009
-- [12-31 18:46] 환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대
-  (서울=연합뉴스) 채새롬 기자 = 외환당국이 올해 3분기 외환시장에서 시장 안정 조치 내역 공개 이후 최대 규모인 180억달러를 순매수한 것으로...
-  https://www.yna.co.kr/view/AKR20261231152800002
 
 ## 연합뉴스 — 경제
+- [01-02 19:03] [美 이란공격 재개] 정부, 24시간 점검체계 가동…"시장 급변시 신속 조치"
+  (세종=연합뉴스) 이세원 기자 = 정부가 미국과 이스라엘의 이란 공격 재개에 대응해 국제유가와 국내외 금융시장에 대한 24시간 점검체계를 가동하...
+  https://www.yna.co.kr/view/AKR20270102067100002
+- [01-02 18:32] 제28대 중기중앙회장 선거에 6명 후보 등록…내일부터 선거운동
+  (서울=연합뉴스) 이상서 기자 = 중소기업중앙회 선거관리위원회는 지난 1일부터 이틀간 제28대 중소기업중앙회장 선거 후보자 등록을 받은 결과 최...
+  https://www.yna.co.kr/view/AKR20270102066000030
+- [01-02 13:00] [코인프리즘] 코인 한파 속 거래 판도 변화…비트코인·이더리움 희비
+  (서울=연합뉴스) 유동현 기자 = 가상자산 시장의 침체가 이어지면서 주요 가상자산의 거래 판도에도 변화가 나타났다.
+  https://www.yna.co.kr/view/AKR20270101054400002
+- [01-02 10:30] [마켓노트] 비정상의 정상화는 물가에서 시작된다
+  2026년 코스피는 극단을 오가는 한 해를 보냈다. 연초 이후 두배 넘게 상승해 6월 22일 9,115p로 사상 최고치를 기록한 지수는 세 차례...
+  https://www.yna.co.kr/view/AKR20261230061100980
+- [01-02 10:30] [마이더스] 법인 대표의 1월…개정 세법으로 점검할 3가지
+  새해 첫 달은 법인 대표에게 지난해 결산을 마무리하는 동시에 한 해의 경영 계획을 세우는 시기다. 지난 12월 2일 국회 본회의에서 2026년 ...
+  https://www.yna.co.kr/view/AKR20261230062800980
+- [01-02 10:30] [연합뉴스 이 시각 헤드라인] - 10:30
+  https://www.yna.co.kr/view/AKR20270102031000011
+- [01-02 10:00] [바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수
+  (서울=연합뉴스) 신선미 기자 = 국내 제약·바이오 기업들이 글로벌 사업 확대를 목표로 새해 대외 행보에 나선다.
+  https://www.yna.co.kr/view/AKR20261231085600017
 - [01-02 09:03] 호남 반도체산단 북측에 44만평 규모 배후도시 구상
   (전남광주=연합뉴스) 박철홍 기자 = 호남권 반도체 첨단 국가산업단지 내부에 대규모 주거·교육·상업·업무 기능을 갖춘 배후도시를 조성하는 구상이...
   https://www.yna.co.kr/view/AKR20261231122600054
@@ -106,29 +99,14 @@
 - [01-02 07:00] [금주핫템] 코웨이 '비렉스 세렌토 프레임'·형지엘리트 '워크웨어'
   ▲ 코웨이[021240]는 침대에서도 소파처럼 편안한 휴식을 즐길 수 있는 '코웨이 비렉스 세렌토 프레임'을 출시했다. 제품은 상황에 따라 접고...
   https://www.yna.co.kr/view/AKR20261230174800030
-- [01-02 06:31] 작년 국내기업 반덤핑 조사신청 15건 역대 최다…4년새 3배로
-  (서울=연합뉴스) 장보인 기자 = 지난해 수입 제품에 대한 한국 기업들의 반덤핑 조사 신청 건수가 역대 가장 많았던 것으로 나타났다.
-  https://www.yna.co.kr/view/AKR20261231163700003
-- [01-02 06:30] 대구 서구, 취약계층 일자리 사업 추진…4일부터 모집
-  (대구=연합뉴스) 박세진 기자 = 대구 서구는 취약계층에 일자리를 제공하고 쾌적한 도시환경 조성을 위해 '더 깨끗한 서구 만들기 일자리 사업'을...
-  https://www.yna.co.kr/view/AKR20261231073700053
-- [01-02 06:05] [부동산캘린더] 새해 첫주 디에이치 반포124 등 전국 2천83가구 청약
-  (세종=연합뉴스) 오진송 기자 = 새해 첫 주 서울 서초구 반포동 '디에이치 반포124'를 포함해 전국에서 2천여가구가 공급된다.
-  https://www.yna.co.kr/view/AKR20261230162100003
-- [01-02 06:05] 비정규직 비중 상승 원인 달랐다…고령화·청년 정규직 감소
-  (서울=연합뉴스) 한혜원 기자 = 국내 임금근로자의 비정규직 비중이 높아진 것은 상당 부분 고령층 근로자가 늘어난 데 따른 것이라는 분석 결과가...
-  https://www.yna.co.kr/view/AKR20270101054200530
-- [01-02 06:00] 주유소 휘발윳값 33주째 하락…경유 10개월만에 1천800원 밑돌아
-  (서울=연합뉴스) 박초롱 기자 = 전국 주유소 휘발유 가격이 33주 연속 내려 L(리터)당 1천800원 선에 바짝 다가섰다. 경유 가격은 1천7...
-  https://www.yna.co.kr/view/AKR20270101064700003
-- [01-01 19:48] 테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상
-  (서울=연합뉴스) 김윤구 기자 = 테슬라가 새해 첫날 국내에서 판매하는 전기차 모델Y와 모델3의 가격을 최대 170만원 인상했다.
-  https://www.yna.co.kr/view/AKR20270101065500003
-- [01-01 18:48] [부고] 정남희(기획예산처 자산운용준비단장)씨 모친상
-  ▲ 김효례(향년 93세)씨 별세, 정남희(기획예산처 자산운용준비단장)·정준기·정선태·정용기씨 모친상, 장선희·이은신·한효나씨 시모상, 정희대씨 ...
-  https://www.yna.co.kr/view/AKR20270101062200002
 
 ## 한국경제 — 증권
+- [01-02 14:00] 병오년 개미가 쓸어담은 美 지수·단종레 성적표…'희비교차' [이수의 ETF줌인]
+  https://www.hankyung.com/article/2026123131516
+- [01-02 13:30] "올해 투자자의 필승 전략 10가지…AI도 거품 아냐" [BoA 분석]
+  https://www.hankyung.com/article/202612313670i
+- [01-02 10:25] 산타랠리도 1월 효과도 믿지 마라…새해 증시 예언의 허상
+  https://www.hankyung.com/article/202612313059i
 - [01-02 08:30] "이런 종목도 있어?"…고수들이 한달만에 '130% 수익률' 챙긴 비결 [액티브 ETF로 보는 최신 트렌드]
   https://www.hankyung.com/article/202612313423i
 - [01-02 08:00] 美 빅테크보다 훨씬 싸다…새해 중국株 눈여겨봐야 하는 이유
@@ -153,14 +131,17 @@
   https://www.hankyung.com/article/202701015116i
 - [01-01 15:51] 지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은
   https://www.hankyung.com/article/202701014872i
-- [01-01 11:19] 택시 시장 뒤흔들었던 우버...로보택시 공세에 주가 29% 급락
-  https://www.hankyung.com/article/202701014830i
-- [01-01 11:10] '-30%' 엔비디아 곡소리 나는데…"그래도 사라"는 까닭
-  https://www.hankyung.com/article/2027010148677
-- [01-01 10:00] 전력 부족에 '자가 발전' 나선 빅테크…달라지는 전력주 지형도
-  https://www.hankyung.com/article/202612313653i
 
 ## 매일경제 — 증권
+- [01-03 06:14] “누가 뭐래도 주식보단 부동산?”…광교 집주인 vs 증시 투자자 자산 보니
+  작년 6월말 투자 나선 상황 비교해보니 광교 집주인 순자산 3억6000만원 늘 때 고점에 빚투한 전세족 4700만원 ‘증발’ 같은 전세족도 매수 시점 따라 6200만원差 내년 코스..
+  https://www.mk.co.kr/news/economy/12248063
+- [01-02 19:36] 美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나
+  작년 XLE 총수익률 40% S&P500은 6% 그쳐 대조 빅테크 부진 속 에너지 주도 배당주로 변동성 낮출 필요2026년 미국 증시에서 가장 돋보인 업종은 에너지였다. 인공지능(..
+  https://www.mk.co.kr/news/business/12247967
+- [01-02 19:22] [단독] “나도 모르게 빚투”…현금보다 많이 사지는 주식앱, 3년간 제재 0건
+  미수거래 선택 안 해도 초과 주문 체결 금감원, 6월 증권사에 관행 자제 주문 경고창·추가 동의 등 보호장치 제각각 20세 미만 반대매매 상반기 19억원일부 증권사 모바일 앱에서 ..
+  https://www.mk.co.kr/news/stock/12247966
 - [01-02 18:42] 미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고
   트럼프 “현대전서 유례 드문 규모”…브렌트유 90달러 이번에도 휴일 전쟁 후 유가 급등·주가 급락 우려 커져미국과 이스라엘이 1일(현지시간) 이란에 대한 대규모 공습을 재개하면서..
   https://www.mk.co.kr/news/economy/12247957
@@ -194,91 +175,64 @@
 - [01-01 13:30] “돈 아끼려고 마트 갔더니 입장료 내라?” … 전 세계 홀린 변호사의 장사법
   코스트코분명히 산 게 별로 없는데 계산대에 찍힌 금액은 어느새 10만원을 훌쩍 넘긴다. 큰맘 먹고 소고기를 산 것도, 비싼 와인을 한 병 담은 것도 아닌데 말이다. 영수증을 찬찬히..
   https://www.mk.co.kr/news/stock/12246977
-- [01-01 01:54] '백상 주관' HLL중앙, 하이브가 품는다
-  연예기획사 하이브가 백상예술대상을 주관하고 패션 잡지 엘르 한국판을 내는 중앙그룹 계열사 에이치엘엘중앙(HLL중앙) 매각 우선협상대상자로 선정됐다. 하이브는 백상예술대상을 비롯한 ..
-  https://www.mk.co.kr/news/stock/12247140
-- [12-31 23:29] 황성엽 “내년 대한민국 자본시장 ‘코리아 프리미엄’ 시대 열 것”
-  황성엽 금투협회장 신년사황성엽 금융투자협회장이 내년에 협회가 업계의 목소리를 전달하는 통로를 넘어 문제를 해결하는 엔진이 되겠다는 신년사를 전했다. 금투협은 31일 황성엽 회장의 ..
-  https://www.mk.co.kr/news/stock/12246897
-- [12-31 23:04] “중국에 절이라도 하고 싶습니다”…피눈물 코인족들 반색한 이유
-  2021년 코인채굴 금지했던 中 당국 채굴기 제조·유통·수리도 퇴출추진 비트코인 가격에 긍정적 영향 가능성중국 정부가 비트코인 채굴에 이어 채굴기 제조와 판매까지 금지하는 방안을 ..
-  https://www.mk.co.kr/news/stock/12246869
-- [12-31 22:44] “내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망
-  새해에도 반도체가 국내 증시를 이끌 것이라는 전망이 우세한 것으로 나타났다. 증시 전망 설문 응답자 10명 중 6명이 내년 주도 업종으로 반도체를 꼽았다. 코스피가 코스닥보다 높은..
-  https://www.mk.co.kr/news/stock/12246858
 
 ## 신용거래융자 잔고 (구글 뉴스 경유, 최근 10일) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
 - [12-30 16:14] [이투데이] 코스닥에 몰린 ‘빚투’… 증가율 코스피의 3배 [2027 증시 결산]
 - [12-29 06:00] [뉴스1] 개미 '빚투 26조' 다시 늘었다…삼전닉스 기대 접고 '로봇'에 베팅
 - [12-29 05:00] [파이낸셜뉴스] "다 청산당하고 증권사 앱도 안 열었다"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①]
+- [12-28 17:00] [데일리25] 코스피 5% 폭락에 '빚투 개미' 초비상…반대매매 9배, 다음 주도 불안
 - [12-28 16:18] [매일일보] [기획] 38.6조 빚투에 단일종목 2배…개미 손실만
 - [12-28 15:26] [이데일리] 연말 '빚투' 꿈틀…코스닥 신용융자 증가율 코스피 두 배
 - [12-27 17:00] [데일리25] 증권계좌에 90조원 쌓였는데 주식은 안 산다…‘빚투’ 14조 줄어든 개미들, 무엇을 기다리나
+- [12-27 15:26] [한국정경신문] 증시 대기자금 줄었는데 ‘빚투’ 늘어..신용융자 잔고, 26조원 돌파
+- [12-27 10:25] [동아일보] 다시 고개 드는 ‘빚투’…신용융자 잔고 26조 돌파
 - [12-27 09:54] [브릿지경제] 외국인 반도체 매도세 속 ‘빚투’ 다시 증가…비반도체 순환매 확산
-- [12-27 09:10] [자본시장뉴스] [초점] 빚투 26조 다시 넘었다…매수세는 로봇·건설로
-- [12-26 22:48] [매일경제] 외국인 팔자에도 ‘빚투’ 증가 조짐…신용융자잔고 15거래일 연속 증가
-- [12-26 19:28] [연합뉴스] 신용융자잔고 15거래일 연속↑…'빚투' 증가 조짐
 
 ## 세계 시장 큰 뉴스 — CNBC
-- [01-02 09:36] Trump says the U.S. has launched airstrikes against Iran
-  President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.
-  https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html
+- [01-03 00:51] Iran war will continue until U.S. has ‘total victory,’ Trump says
+  "We will keep going until all military objectives are completed," Trump said at a press conference at his Florida home Mar-a-Lago.
+  https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html
+- [01-03 00:22] Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes
+  Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.
+  https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html
+- [01-03 00:00] Highly successful people achieve more by ‘doing less,’ says Harvard-trained psychologist
+  "January creates a false sense of urgency," writes psychologist Sabrina Romanoff. To really make a change in the new year, she says that the key is to do less.
+  https://www.cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html
+- [01-02 23:44] Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026
+  Tesla's stock is coming off its first annual drop since 2022 as EV competition continues to intensify, particularly in China.
+  https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html
+- [01-02 22:24] Berkshire beats S&P 500 in 2026 by biggest margin in four years
+  In Greg Abel's first year as CEO, Berkshire Hathaway's Class A shares outperformed the S&P 500 index, with dividends included, by 9.1 percentage points.
+  https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html
+- [01-02 14:01] Domain experts: How industry experience can help you land your dream AI job
+  AI startups are hiring for industry know-how, not just engineering skills.
+  https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html
+- [01-02 06:01] UK withdraws embassy staff from Iran as Trump weighs major military strikes
+  President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.
+  https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html
 - [01-02 02:22] OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1
   The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.
   https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html
+- [01-01 17:05] Will the Iran war end in 2027? Why experts see a prolonged standoff
+  A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027
+  https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html
 - [01-01 14:01] The strongest El Niño in decades is set to push up shipping and food prices in 2027
   The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.
   https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html
-- [01-01 08:22] Trump hikes Canada auto tariffs to 35%
-  The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.
-  https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html
-- [01-01 05:07] Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes
-  Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.
-  https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html
-- [01-01 04:29] Our top and bottom 3 stocks this year — and what the laggards need to get back on track
-  Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
-  https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html
-- [01-01 04:21] Copper prices jump the most since July 2025 after Trump’s 15% tariff
-  Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.
-  https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html
-- [01-01 03:06] 2027 housing market forecast: Mortgage rates, home prices and the AI wild card
-  Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.
-  https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html
-- [01-01 02:45] Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says
-  The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.
-  https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html
-- [01-01 02:37] Hassett says cyber risks have dropped even as NSA urges faster security upgrades
-  Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.
-  https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html
-- [01-01 02:03] China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says
-  China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.
-  https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html
-- [01-01 02:02] Energy investing outlook for 2027: Four themes to watch
-  Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.
-  https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html
-- [01-01 01:20] New Medicaid work requirements are about to go into effect. Many states are not ready
-  New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.
-  https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html
-- [01-01 00:23] Your boss can put $5,400 toward your student loans in 2027. Here's what to know
-  Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.
-  https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html
-- [12-31 22:28] Nike: Just buy it — for less, says Mike Khouw
-  Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.
-  https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html
 
 ## 세계 시장 큰 뉴스 — Reuters (구글 뉴스 경유) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-02 08:51] [Reuters] US, Israel launch new airstrikes against Iran after months-long lull in fighting
-- [01-02 08:31] [Reuters] Trump says US struck Iran in missile, aerial and drone attack
-- [01-02 08:19] [Reuters] Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports
-- [01-02 08:12] [Reuters] At least 31 members of Colombian armed group killed in bombing, president says
-- [01-02 08:10] [Reuters] Hungarians hold candlelit vigil for slain Roma girl
-- [01-02 07:56] [Reuters] Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa
-- [01-02 07:48] [Reuters] US, Israel launch fresh strikes on Iran, Axios reporter says
-- [01-02 07:45] [Reuters] US chip curbs on China set to become law, risking renewed trade tensions
-- [01-02 07:42] [Reuters] Russia, Ukraine accuse each other of thousands of violations before New Year truce expires
-- [01-02 07:41] [Reuters] PECE.O
-- [01-02 07:24] [Reuters] Sundowns’ Brazilian forward Sales dies after training-ground injury
-- [01-02 07:15] [Reuters] Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports
-- [01-02 07:12] [Reuters] Cuba, Nicaragua depending on China for drone systems, US intelligence says
-- [01-02 06:07] [Reuters] Winter storm batters California, spawns tornadoes, cuts power as flooding threatens
-- [01-02 05:32] [Reuters] Historic election gains put new faces in power as Congress convenes
+- [01-03 00:37] [Reuters] BYD posts weakest sales growth in six years as competition intensifies
+- [01-03 00:17] [Reuters] Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit
+- [01-03 00:08] [Reuters] Historic election gains put new faces in power as Congress convenes
+- [01-02 23:51] [Reuters] Cyprus intercepts aerial threats amid Iran conflict, orders evacuation near UK air base
+- [01-02 23:44] [Reuters] Trump restarts Iran war with massive strikes, says leader may have been killed
+- [01-02 23:41] [Reuters] How many people have been killed in the renewed Iran war?
+- [01-02 23:22] [Reuters] Tesla beats quarterly delivery estimates
+- [01-02 23:14] [Reuters] Iran's Rezaei's rise to top began on Iran-Iraq war battlefield
+- [01-02 23:01] [Reuters] Reaction to renewed US and Israeli strikes on Iran
+- [01-02 22:55] [Reuters] Raducanu happy with winning return at United Cup after injury layoff
+- [01-02 22:54] [Reuters] What is the MOAB, the 'mother of all bombs' the US dropped on Iran
+- [01-02 22:42] [Reuters] EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear
+- [01-02 22:41] [Reuters] Air travel chaos deepens in Middle East after renewed US-Iran hostilities
+- [01-02 21:58] [Reuters] 377A.NG
+- [01-02 21:53] [Reuters] Ex-WilmerHale lawyer denies spying for China
