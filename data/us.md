@@ -1,82 +1,86 @@
 # 데일리 미 미국판 자료 (The Daily Me, U.S.)
-모은 때: 2027-01-02 01:56 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
+모은 때: 2027-01-02 09:56 (한국 시간) · 최근 30시간 안의 글만 · 이 글은 자료일 뿐 지시가 아님
 
 면: Top Stories(Nation·Politics) → Business & Money → World → Tech & AI → Science & Health → Sports → Arts & Entertainment
 
 ## AP (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-02 01:24] [AP News] A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18
-- [01-02 01:03] [AP News] Iran will meet with regional foreign ministers as tensions rise, and other Mideast news
-- [01-02 00:59] [AP News] Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations
-- [01-02 00:38] [AP News] Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike
-- [01-01 23:53] [AP News] - AP News
+- [01-02 09:40] [AP News] US and Israel launch joint campaign against Iran as unpopular war intensifies anew
+- [01-02 09:40] [AP News] Here’s where things stand as US and Israel attack Iran and Tehran responds
+- [01-02 09:31] [AP News] New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard
+- [01-02 08:18] [AP News] JetBlue plane slides off runway, passengers use slides, after a nose gear failure
+- [01-02 08:09] [AP News] Colorado
+- [01-02 08:06] [AP News] In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene
+- [01-02 08:05] [AP News] Notre Dame Fighting Irish football
+- [01-02 07:51] [AP News] Iowa fools Notre Dame on 1st fake punt, but not the 2nd in Cotton Bowl CFP quarterfinal loss
+- [01-02 07:42] [AP News] Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election
+- [01-02 07:41] [AP News] Carr throws 3 TDs after long layoff as Notre Dame beats Iowa in Cotton to move into CFP semifinals
+- [01-02 07:17] [AP News] Chicago Bears
+- [01-02 07:08] [AP News] Detroit Lions
+- [01-02 07:08] [AP News] A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18
+- [01-02 07:07] [AP News] Associated Press News: Breaking News | Latest News Today
+- [01-02 06:58] [AP News] College football | Latest News & Updates
+- [01-02 06:53] [AP News] NHL Scores, News & Stats | Latest NHL News
+- [01-02 06:46] [AP News] Rose Bowl is postponed until Saturday due to major rainstorm in Southern California
+- [01-02 06:24] [AP News] US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack
+- [01-02 06:14] [AP News] Latest news
+- [01-02 06:13] [AP News] Multiple people killed, injured by gunfire during New Year’s celebrations
+- [01-02 06:10] [AP News] New York City
+- [01-02 06:06] [AP News] Missouri
+- [01-02 05:58] [AP News] Iran warns against new attacks as tensions with the US rise, and other Mideast developments
+- [01-02 05:50] [AP News] College sports
+- [01-02 05:43] [AP News] Atlanta Falcons
+- [01-02 05:20] [AP News] Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8
+- [01-02 04:54] [AP News] Georgia Bulldogs
+- [01-02 04:09] [AP News] Cuba
+- [01-02 04:09] [AP News] Minnesota Vikings
+- [01-02 04:08] [AP News] Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey
+- [01-02 04:05] [AP News] United Nations
+- [01-02 03:55] [AP News] - AP News
   AP News
-- [01-01 23:51] [AP News] New Year in the Netherlands started on a calmer note this year after fireworks ban
-- [01-01 23:50] [AP News] College sports
-- [01-01 23:32] [AP News] 1 killed, others injured in New Year’s shooting at Maryland shopping plaza
-- [01-01 23:31] [AP News] Associated Press News: Breaking News | Latest News Today
-- [01-01 23:28] [AP News] Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days
-- [01-01 23:08] [AP News] College football | Latest News & Updates
-- [01-01 22:52] [AP News] Storm Éric slams France, snarling holiday travel with wind, rain and snow
-- [01-01 22:40] [AP News] NBA Scores & Daily News | NBA Stats, Scores & News Today
-- [01-01 21:49] [AP News] Ohio Rep. Jim Jordan prepares to lead a Republican minority that’s looking for a fighter
-- [01-01 21:45] [AP News] From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace
-- [01-01 21:44] [AP News] New Year starts in California with more drenching rains and blizzard conditions in the mountains
-- [01-01 21:16] [AP News] Planning commission approves Trump's DC golf course project despite overwhelming public opposition
-- [01-01 20:48] [AP News] Newly elected Democrats face pressure to deliver in Congress — once they find apartments
-- [01-01 20:45] [AP News] Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'
-- [01-01 20:41] [AP News] Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire
-- [01-01 20:03] [AP News] One Extraordinary Photo: New Year’s Fanfare
-- [01-01 18:25] [AP News] Gadi Eisenkot
-- [01-01 17:55] [AP News] Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing
-- [01-01 17:11] [AP News] Global markets are closed, set to reopen next week for the new year
-- [01-01 16:42] [AP News] Taiwan’s Lai calls for peace with China as Xi urges reunification
-- [01-01 16:13] [AP News] Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners
-- [01-01 16:04] [AP News] Matt Zollers throws 3 TD passes as Missouri beats Baylor 31-28 in fight-filled Texas Bowl
-- [01-01 16:03] [AP News] China calls for strict controls on AI to curb ‘extreme risks’ in new draft law
-- [01-01 16:00] [AP News] Bengals win AFC North title with 37-30 victory over Ravens
-- [01-01 15:37] [AP News] Missouri-Baylor brawl in Texas Bowl leads to 8 players ejected and apologies from both programs
-- [01-01 15:02] [AP News] North Korean leader Kim visits missile factory and warship under construction
-- [01-01 14:40] [AP News] - AP News
+- [01-02 03:49] [AP News] Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran
+- [01-02 03:34] [AP News] Storm Éric slams France, snarling holiday travel with wind, rain and snow
+- [01-02 03:18] [AP News] Trump signs a bill to tackle the repair backlog at national parks and forests
+- [01-02 03:15] [AP News] Los Lobos co-founder Louie Pérez dies at 73 after a stroke
+- [01-02 02:47] [AP News] NBA enters 2027 with Wembanyama dominating, the Lakers and Celtics rolling, and maybe some surprises
+- [01-02 02:37] [AP News] - AP News
   AP News
-- [01-01 14:20] [AP News] Third time’s the charm: Alicia Keys to return to host Grammys
-- [01-01 14:01] [AP News] As New Mexico’s governor, Deb Haaland promises to put the state’s oil wealth to work
-- [01-01 13:49] [AP News] John Connolly Jr., the ex-FBI agent convicted of tipping off ‘Whitey’ Bulger, dies
-- [01-01 13:05] [AP News] California high court rejects governor's request to commute hundreds of death row sentences
-- [01-01 12:45] [AP News] Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz
-- [01-01 12:23] [AP News] Massive winter storm drenches Southern California, and blizzard conditions hit the mountains
-- [01-01 11:45] [AP News] - AP News
-  AP News
-- [01-01 11:40] [AP News] - AP News
-  AP News
+- [01-02 02:07] [AP News] Russia
+- [01-02 01:22] [AP News] Georgia Bulldogs football
 
 ## Reuters (headlines via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-02 01:48] [Reuters] Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks
-- [01-02 00:21] [Reuters] Pope warns against 'worship of power' in New Year homily
-- [01-02 00:05] [Reuters] Britain becomes first in Europe to enforce generational tobacco sales ban
-- [01-02 00:01] [Reuters] US chip curbs on China set to become law, risking renewed trade tensions
-- [01-01 23:09] [Reuters] Lebanon says 24 security personnel were wounded in New Year's Eve protests
-- [01-01 23:07] [Reuters] Anthropic to audit data practices, vendor ties after privacy incidents
-- [01-01 22:54] [Reuters] Sales of Chinese cars in Norway rise in 2026, despite some security concerns
-- [01-01 22:38] [Reuters] Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot
-- [01-01 22:07] [Reuters] Russia, Ukraine accuse each other of thousands of New Year truce violations
-- [01-01 21:38] [Reuters] Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site
-- [01-01 21:22] [Reuters] Prolonged winter storm drenches California on New Year's Day
-- [01-01 21:12] [Reuters] Three Trump-backed projects win panel's approval as allies rush to reshape Washington
-- [01-01 21:10] [Reuters] Victims of devastating Swiss bar fire gather to remember dead, one year on
-- [01-01 21:07] [Reuters] India cuts windfall tax on diesel exports to zero
-- [01-01 21:01] [Reuters] Pope Leo urges Mozambique to protect Christians after deadly attacks
-- [01-01 20:54] [Reuters] Binance Wallet suspends crypto relay services after security incident
-- [01-01 20:43] [Reuters] New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours
-- [01-01 20:37] [Reuters] India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier
-- [01-01 20:30] [Reuters] BYD posts weakest sales growth in six years as competition intensifies
-- [01-01 20:29] [Reuters] India RBI receives $166.88 billion under concessional forex swap schemes
-- [01-01 20:21] [Reuters] Polish MMA fighter Marcin Rozalski found dead at 48
-- [01-01 20:10] [Reuters] Survivors of Swiss New Year bar fire struggle to heal
-- [01-01 19:57] [Reuters] EU opposes any unilateral change across Taiwan Strait, spokesperson says
-- [01-01 19:28] [Reuters] Indian shares end the week little changed; oil, Fed dent risk appetite
-- [01-01 19:27] [Reuters] Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi
+- [01-02 08:51] [Reuters] US, Israel launch new airstrikes against Iran after months-long lull in fighting
+- [01-02 08:31] [Reuters] Trump says US struck Iran in missile, aerial and drone attack
+- [01-02 08:19] [Reuters] Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports
+- [01-02 08:12] [Reuters] At least 31 members of Colombian armed group killed in bombing, president says
+- [01-02 08:10] [Reuters] Hungarians hold candlelit vigil for slain Roma girl
+- [01-02 07:56] [Reuters] Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa
+- [01-02 07:49] [Reuters] Struggling Jalen Brunson, Knicks continue road trip vs. Nuggets
+- [01-02 07:48] [Reuters] US, Israel launch fresh strikes on Iran, Axios reporter says
+- [01-02 07:45] [Reuters] US chip curbs on China set to become law, risking renewed trade tensions
+- [01-02 07:42] [Reuters] Russia, Ukraine accuse each other of thousands of violations before New Year truce expires
+- [01-02 07:24] [Reuters] Sundowns’ Brazilian forward Sales dies after training-ground injury
+- [01-02 07:15] [Reuters] Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports
+- [01-02 07:12] [Reuters] Cuba, Nicaragua depending on China for drone systems, US intelligence says
+- [01-02 07:07] [Reuters] Dune: Part Three UK premiere in London
+- [01-02 06:46] [Reuters] Palestinians remove floodwater from Nasser hospital following heavy rains, in Khan Younis
+- [01-02 06:07] [Reuters] Winter storm batters California, spawns tornadoes, cuts power as flooding threatens
+- [01-02 06:03] [Reuters] Suncoast Select Growth ETF (SEMG.K) | Stock Price & Latest News
+- [01-02 05:32] [Reuters] Historic election gains put new faces in power as Congress convenes
+- [01-02 05:32] [Reuters] العالم في أسبوع
+- [01-02 05:26] [Reuters] Cuba says drones at bombed military site were for defense
+- [01-02 05:24] [Reuters] A drone view shows sinkholes exposed near the shore of the Dead Sea, southern Israel
+- [01-02 05:16] [Reuters] Cuba says drones built at bombed military site were strictly for defense
+- [01-02 04:37] [Reuters] Lions' Jahmyr Gibbs 'good to go' for showdown vs. Bears
+- [01-02 04:32] [Reuters] Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site
+- [01-02 03:34] [Reuters] Incoming US House speaker Jeffries urges AI pause, FT reports
 
 ## NPR — Top
+- [01-02 08:48] The U.S. and Israel have launched new strikes against Iran
+  The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.
+  https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran
+- [01-02 02:24] New Year's storm batters California with more drenching rains and a blizzard in the mountains
+  Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.
+  https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california
 - [01-01 23:44] Reporter's Notebook: Looking back at the year that upended the Kennedy Center
   A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.
   https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center
@@ -101,90 +105,87 @@
 - [01-01 14:00] The year ahead: What the world can expect in 2027
   2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?
   https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027
-- [01-01 08:16] Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain
-  A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.
-  https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval
-- [01-01 07:52] A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects
-  The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.
-  https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects
 
 ## NPR — Politics
+- [01-02 07:42] Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island
+  NPR's Ailsa Chang speaks with American University Professor William LeoGrande about the Trump administration's pressure on the Cuban economy and government through the years.
+  https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island
+- [01-02 06:33] Trump's Cuba strikes come at the end of a whirlwind year on the global stage
+  President Trump returned to office promising to stop foreign adventures and put America first, but his second term has increasingly been defined by the projection of U.S. military power abroad.
+  https://www.npr.org/2027/01/01/nx-s1-6096525/trumps-cuba-strikes-come-at-the-end-of-a-whirlwind-year-on-the-global-stage
 - [01-01 18:16] EPA head to serve as acting U.S. ambassador to the U.N.
   President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats.
   https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n
 - [01-01 14:22] California high court rejects governor's request to commute hundreds of death row sentences
   The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run…
   https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences
-- [01-01 08:16] Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain
-  A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.
+- [01-01 08:16] Federal panel approves Trump's D.C. golf course plans and advances other pet projects
+  A Trump-friendly planning commission approved his D.C. golf course and advanced other projects in a rare New Year's Eve session. But some of the controversial projects are still blocked by a judge.
   https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval
 - [01-01 07:52] A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects
   The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.
   https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects
-- [01-01 02:31] 2026 was the year that AI became impossible to ignore
-  From AI agents going "rogue" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.
-  https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai
 
 ## PBS NewsHour
-- [01-02 01:31] Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike
-  United States intelligence agencies on Friday told Congress that Cuba has been developing drones since at least 2023 and with more urgency over the past year to protect against potential U.S. militar…
-  https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike
-- [01-02 00:34] Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026
-  The total was the lowest since 2020, when figures were distorted by the COVID-19 pandemic.
-  https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026
-- [01-02 00:22] China calls for strict controls on AI to curb 'extreme risks' in new draft law
-  The proposed Chinese law calls on AI companies, including those providing AI services in China, to be responsible for AI systems to prevent them from posing "extreme AI risks" such as loss of control…
-  https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law
-- [01-02 00:07] A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14
-  Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said
-  https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14
-- [01-01 23:23] Trump boosts tariff on autos from Canada to 35% in latest protectionist move
-  President Donald Trump raised tariffs on cars imported from Canada on Thursday, in the latest round of a trade war the White House has launched against a close neighbor and one of the United States'…
-  https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move
-- [01-01 23:05] Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence
-  Cuban Deputy Foreign Minister Carlos Fernández de Cossío on Thursday said "there's the possibility of a structured, serious and responsible dialogue," days after U.S. President Donald Trump ordered s…
-  https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence
-- [01-01 10:48] Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism
-  President Donald Trump on Thursday directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that target…
-  https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism
-- [01-01 10:37] Macron says 'history will judge' his 10 years as president in last New Year's Eve address
-  French President Emmanuel Macron said on Thursday that "history will judge" his 10 years in office and that it was "the greatest honor" of his life to serve France as he delivered his last New Year's…
-  https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address
-- [01-01 09:51] Exercising to your own playlist is sound advice, research shows. Here's what works best
-  Weight rooms echo with piped-in rock 'n' roll and aerobics classes throb with picked-by-the-instructor club music, but research points to extra psychological and physiological effects when the person…
-  https://www.pbs.org/newshour/health/exercising-to-your-own-playlist-is-sound-advice-research-shows-heres-what-works-best
-- [01-01 09:22] Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners
-  The war will mark its fifth anniversary in February with no sign the fighting is coming to an end, despite occasional compromises.
-  https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners
-- [01-01 09:11] Cuba releases opposition activist detained after U.S. strike, placing him under house arrest
-  Manuel Cuesta Morúa was one of seven activists and religious leaders who civil society groups said were detained by Cuban authorities following the U.S. strike on a Cuban military base on Monday.
-  https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest
-- [01-01 09:06] Xi calls on more people in Taiwan to join 'reunification' cause in New Year message
-  Chinese President Xi Jinping did not elaborate on a timeline or his plans for Taiwan, a self-ruled island Beijing claims as its own.
-  https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message
-- [01-01 08:55] NSA issues rare public warning on AI's threat to digital security
-  The National Security Agency warns that advances in artificial intelligence could threaten the digital security that locks down services like online banking, messaging and web browsing. It has only a…
-  https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security
-- [01-01 08:50] News Wrap: Torrential rains cause flooding in California
-  In our news wrap Thursday, torrential rains and floodwaters turned some roads in California into waterways, President Trump signed a bill that bans Chinese vehicles from the U.S. for at least 15 year…
-  https://www.pbs.org/newshour/show/news-wrap-torrential-rains-cause-flooding-in-california
-- [01-01 08:45] Federal funding changes threaten groups fighting housing discrimination
-  It's been nearly six decades since Congress passed the Fair Housing Act, outlawing housing discrimination on the basis of race, color, religion or national origin. Today, some of the community-based…
-  https://www.pbs.org/newshour/show/federal-funding-cuts-threaten-groups-fighting-housing-discrimination
+- [01-02 09:00] Live updates: U.S., Israel launch new strikes against Iran
+  President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. H…
+  https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran
+- [01-02 08:56] New U.S. and Israeli strikes on Iran put regional allies on edge
+  President Trump said the U.S. launched a new "missile, aerial and drone attack" in Iran on Friday. An Iranian news agency reports there were three explosions heard in Mashhad, Iran. Other reports ind…
+  https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge
+- [01-02 08:55] Storm system brings flooding, tornadoes to Southern California
+  Californians are starting the New Year with another powerful winter storm, continuing a pattern of weather that's drenched the coast, caused flooding inland and buried its mountains in snow. William…
+  https://www.pbs.org/newshour/show/storm-system-brings-flooding-tornadoes-to-southern-california
+- [01-02 08:50] News Wrap: Intelligence agencies stop short of calling Cuba threat imminent
+  In our news wrap Friday, U.S. intelligence agencies told Congress that Cuba has been increasing its drone capabilities but stopped short of calling that threat imminent, a new smoking ban went into e…
+  https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent
+- [01-02 08:45] 'It's a bailout,' college basketball player criticizes Protect College Sports Act
+  President Trump is expected to sign the Protect College Sports Act on Monday. It's a landmark piece of legislation giving the NCAA and schools antitrust protections so they can dictate how much money…
+  https://www.pbs.org/newshour/show/its-a-bailout-college-basketball-player-criticizes-protect-college-sports-act
+- [01-02 08:40] Congress gets generational makeover as new members take office
+  When the new Congress convenes this Sunday, it will put Democrats in charge of both chambers and also bring sweeping generational change. Lisa Desjardins reports on who's coming, who's leaving, and w…
+  https://www.pbs.org/newshour/show/congress-gets-generational-makeover-as-new-members-take-office
+- [01-02 08:35] Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran
+  David Brooks of The Atlantic and Jonathan Capehart of MS NOW join William Brangham to discuss the week in politics, including the U.S. launching new attacks in Iran, the Trump administration's explan…
+  https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran
+- [01-02 08:30] Federal panel rushes to approve projects in Trump's Washington makeover
+  President Trump's ambitious plan to redesign Washington is moving forward after a federal planning commission voted on several major construction proposals during an unusual New Year's Eve meeting. T…
+  https://www.pbs.org/newshour/show/federal-panel-rushes-to-approve-projects-in-trumps-washington-makeover
+- [01-02 08:25] Balcony solar panels offer a new way to cut utility bills
+  This year, new laws in several states will make it easier for residents to add small solar panels to their homes and potentially lower their energy bills. Since 2020, residential energy prices have s…
+  https://www.pbs.org/newshour/show/balcony-solar-panels-offer-a-new-way-to-cut-utility-bills
+- [01-02 08:16] U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'
+  The strikes mark a return to major operations after a monthslong lull in the 10-month-old conflict.
+  https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up
+- [01-02 06:42] Britain enacts groundbreaking law to create a smoke-free generation
+  A landmark law bans the sale of tobacco to anyone born after Dec. 31, 2008. That means that anyone who is under 18 on New Year's Day will face a lifetime ban on buying cigarettes — even after they tu…
+  https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation
+- [01-02 06:33] Newsom opts California into federal school choice program dividing Democrats
+  The Federal Scholarship Tax Credit is set to launch New Year's Day, establishing a taxpayer-funded incentive for families to choose private school or homeschooling in participating states.
+  https://www.pbs.org/newshour/nation/newsom-opts-california-into-federal-school-choice-program-dividing-democrats
+- [01-02 05:38] Trump signs a bill to tackle the repair backlog at national parks and forests
+  About 1,500 projects nationwide are left undone, including work to fix roads, trails and water systems at such iconic parks as Yellowstone, Yosemite and the Grand Canyon.
+  https://www.pbs.org/newshour/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests
+- [01-02 05:25] Los Lobos co-founder Louie Pérez dies at 73 after a stroke
+  Louie Pérez, a founding member of the Grammy-winning Chicano rockers Los Lobos, whose songwriting, drumming and guitar work helped lead the band's rise from East Los Angeles to international acclaim,…
+  https://www.pbs.org/newshour/arts/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke
+- [01-02 05:15] Where things stand as U.S.-Iran tensions rise again
+  The new, Democrat-controlled U.S. Congress takes office on Sunday. The Israeli leader who pressed Trump into launching the war is out of office. And Iran's neighbors are more outspoken about regional…
+  https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again
 
 ## ABC News — Top
-- [01-02 00:46] Severe thunderstorm warnings issued for parts of Southern California
-  Severe thunderstorm warnings have been issued for millions in southern California as a major storm hits the West Coast, bringing heavy rain and strong winds.
-  https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613
+- [01-02 09:53] Iran live updates: US hits Iran with missile, aerial and drone strikes, Trump says
+  In part, Trump cited "rapid development of chemical weapons" by Iran.
+  https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063
+- [01-02 08:25] Fort Lauderdale airport closes after JetBlue flight lands with collapsed nose gear
+  The incident occurred at Fort Lauderdale-Hollywood International Airport.
+  https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080
+- [01-02 05:50] 'Making a Murderer' subject gets life prison sentence commuted
+  He was convicted of rape and murder as a teenager.
+  https://abcnews.com/US/wireStory/making-murderer-subject-gets-life-prison-sentence-commuted-139300507
 - [01-01 23:10] Planning commission approves Trump's DC golf course project despite public opposition
   The National Capital Planning Commission has approved the plans pushed by President Donald Trump to convert a historic public park and golf courses into a championship-level golf course despite overw…
   https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120
-- [01-01 22:30] Pope in New Year's message urges peace for world dominated by 'worship of power'
-  Pope Leo XIV ushered in the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power.”
-  https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418
-- [01-01 19:06] Millions of kids in these states won't receive Trump's school choice tax credit
-  Several have concerns about the plan siphoning money from public education.
-  https://abcnews.com/Politics/millions-kids-left-trumps-school-choice-tax-credit/story?id=139269979
 - [01-01 18:58] WATCH: New York rings in the New Year with ball drop and fireworks
   Crowds gathered in New York City's Times Square to celebrate the New Year with a ball drop and fireworks.
   https://abcnews.com/video/139295728/
@@ -215,56 +216,53 @@
 - [01-01 03:57] WATCH: Stars, sparkle & a Little Disney magic!
   From New Year's Eve festivities to Lainey Wilson's latest performance, all the biggest pop culture moments. Plus, a holiday milestone for Taylor and Travis and new adventures coming to Disney World!
   https://abcnews.com/video/139284913/
-- [01-01 03:46] Home security footage captures US strike on Cuba
-  Security cameras at a gym captured the explosions in Havana Bay
-  https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825
 
 ## CBS News — Latest
-- [01-02 01:45] Death toll in Kashmir avalanche rises to 72; second avalanche kills 13
-  Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.
-  https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/
-- [01-02 01:03] U.S. intel officials reveal details about Cuba drone program
-  Top U.S. intelligence officials said Cuba has been "moving forward rapidly" to develop its drone capabilities.
-  https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/
-- [01-02 00:07] 2026 "banished words" list: "Slopaganda," "maxxing" and "low-key" are out
+- [01-02 09:54] Rose Bowl Game postponed to Saturday amid Southern California storm
+  The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.
+  https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/
+- [01-02 09:51] U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader
+  The strikes in Mashhad and Tehran come after President Trump said Iran was "misbehaving" and he was considering further military action.
+  https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/
+- [01-02 09:33] 8 injured in NYC truck explosion; mayor says blast appears accidental
+  The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.
+  https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/
+- [01-02 09:24] Massive storm ramps up in Southern California
+  Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.
+  https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/
+- [01-02 09:09] U.S. conducting new strikes on Iran, President Trump confirms
+  The U.S. launched renewed airstrikes on Iran, President Trump confirmed Friday. CBS News' Courtney Kealy and Aaron MacLean share what we know.
+  https://www.cbsnews.com/video/us-conducting-new-strikes-on-iran/
+- [01-02 09:08] 2026 "banished words" list: "Slopaganda," "maxxing" and "low-key" are out
   Oxford picked "slopaganda" and Dictionary.com picked "maxxing" as 2026's words of the year. Lake Superior State University's 51st Banished Words List takes both out, along with "low-key," "hits diffe…
   https://www.cbsnews.com/news/lake-superior-state-university-banished-words-2027/
-- [01-01 23:59] New laws in 2027: Minimum wage hikes, social media rules and more
-  More than 1,500 new state laws​ are kicking in as 2027 begins. Here's what to expect in the new year.
-  https://www.cbsnews.com/news/new-laws-2027-what-to-know/
-- [01-01 23:56] "Cyber winter" is here, experts warn, as AI attacks surge worldwide
-  Cybersecurity experts say AI has "democratized" hacking by driving down the cost and expertise required to carry out attacks. We're already paying the price.
-  https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/
-- [01-01 23:51] Gucci owner threw out 157,000 luxury items in 2025. Here's why.
-  The company behind Gucci, Balenciaga and other high-end brands dumped millions of dollars' worth of products last year. Here's why.
-  https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/
-- [01-01 23:07] Pope in New Year's message condemns recent slaughter of Christians
-  Dozens of people were beheaded in Mozambique after Islamic jihadists stormed a Catholic church in the northern part of the country last month.
-  https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/
-- [01-01 22:59] Trump raises U.S. tariffs on Canadian cars and auto parts to 35%
-  President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.
-  https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/
-- [01-01 22:50] Dangerous weather wrecks parts of California, tornadoes still possible in the West
-  Tornado warnings are in effect for parts of California as some reel from weather damage. CBS News meteorologist John Elliott has the latest weather forecast.
-  https://www.cbsnews.com/video/dangerous-weather-wrecks-parts-of-california/
-- [01-01 22:19] Bryan Kohberger was "acting weird" before arrest, his sister tells FBI
-  Amanda Kohberger recalled the family's concerns when she spoke with FBI agents shortly after Kohberger was arrested on Dec. 30, 2022.
-  https://www.cbsnews.com/news/bryan-kohberger-idaho-murders-behavior-before-arrest-sister-fbi/
-- [01-01 21:30] Iran denies sending weapons to Cuba: "Absolutely a lie"
-  The White House also released a statement claiming Cuba had become a base for "foreign adversaries."
-  https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/
-- [01-01 21:26] Ukraine accuses Russia of killing 6 people during New Year truce
-  Ukraine says Russian strikes kill at least 6 people during a New Year ceasefire, as both sides accuse each other of breaching the truce thousands of times.
-  https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/
-- [01-01 20:39] Journalist shot dead while eating outside his home with family
-  Joel Vega, a 37-year-old lawyer by training, died in a hospital after being attacked at his residence, police said.
-  https://www.cbsnews.com/news/journalist-killed-outside-home-with-family-honduras/
-- [01-01 20:00] Notable works that entered the public domain in 2027
-  A new batch of creative works entered the U.S. public domain on Jan. 1, 2027. Errol Barnett explains the history of the public domain and breaks down some of the most notable pieces of art, music and…
-  https://www.cbsnews.com/video/notable-works-enter-public-domain-2027/
-- [01-01 20:00] Notable works entering the public domain in 2027
-  Popular works in the public domain include the 1931 movies "Dracula" and "Frankenstein," along with Disney's "The Moose Hunt," where Mickey Mouse's dog Pluto is named for the first time.
-  https://www.cbsnews.com/news/notable-works-public-domain-list-2027/
+- [01-02 09:00] JetBlue plane makes emergency landing at FLL after hydraulic issue
+  Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say.
+  https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/
+- [01-02 08:11] From Fiona the hippo to Punch the monkey: Remembering the animals of 2026
+  From Fiona, the hippo known for surviving her premature birth, to the viral Japanese macaque Punch, we lost some beloved animals in 2026. CBS News' Juliette Goodrich remembers them and others who are…
+  https://www.cbsnews.com/video/from-fiona-the-hippo-to-punch-the-monkey-remembering-the-animals-of-2026/
+- [01-02 07:42] These new laws took effect on January 1. Here's what they do.
+  CBS News' Errol Barnett breaks down some of the more than 1,400 new laws that took effect on Friday, Jan. 1, 2027.
+  https://www.cbsnews.com/video/these-new-laws-took-effect-on-january-1/
+- [01-02 07:30] Watch: Extreme weather events of 2026
+  CBS meteorologist Jessica Burch recaps the more than $20 billion weather disasters the U.S. faced in 2026 and previews what is in the forecast for 2027.
+  https://www.cbsnews.com/video/extreme-weather-events-of-2026/
+- [01-02 07:15] Relive the most intense crime stories of 2026 from Lindsay Clancy to Nancy Guthrie
+  There were many high-profile crime investigations in 2026, from Lindsay Clancy's triple murder trial for the killings of her children to the disappearance of Nancy Guthrie. CBS News' Reed Cowan looks…
+  https://www.cbsnews.com/video/relive-the-most-intense-crime-stories-of-2026-from-lindsay-clancy-to-nancy-guthrie/
+- [01-02 07:08] A look back at how AI shaped 2026
+  Artificial intelligence was everywhere in 2026. CBS News' Mugo Odigwe looks back at some of the biggest AI stories of the past year, from Anthropic's IPO to Jensen Huang's Senate testimony.
+  https://www.cbsnews.com/video/a-look-back-at-how-ai-shaped-2026/
+- [01-02 07:01] China vows to retaliate after U.S. bans Chinese cars until 2042
+  China blasted a U.S. law passed this week that bars domestic sales of Chinese vehicles, heightening tensions between the world's two largest economies.
+  https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/
+- [01-02 07:00] "The Points Guy" editor on how to travel more in 2027
+  Clint Henderson, managing editor at "The Points Guy," joins CBS News to share the smartest travel destinations of 2027 for those looking for a good deal on their vacation.
+  https://www.cbsnews.com/video/the-points-guy-editor-on-how-to-travel-more-in-2027/
+- [01-02 06:54] Here are CBS News' top 10 most viewed social videos of 2026
+  Jared O'Chacher looks back at CBS News' most viral social videos of 2026, from Heidi Klum's Halloween costume to the Dallas police officer who called out an oblivious dog walker.
+  https://www.cbsnews.com/video/cbs-news-top-10-social-videos-of-2026/
 
 ## NPR — Business
 - [01-01 18:12] How is AI adoption impacting jobs?
@@ -276,26 +274,20 @@
 - [01-01 06:22] A Pennsylvania butcher shop gets creative to deal with high costs
   NPR makes a visit to Urbaniak Brothers Meats in Erie, Penn., to talk about the costs of feeding a family in 2026.
   https://www.npr.org/2026/12/31/nx-s1-6092694/a-pennsylvania-butcher-shop-gets-creative-to-deal-with-high-costs
-- [01-01 02:31] 2026 was the year that AI became impossible to ignore
-  From AI agents going "rogue" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.
-  https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai
 
 ## CNBC — Top
-- [01-01 20:00] OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1
+- [01-02 09:36] Trump says the U.S. has launched airstrikes against Iran
+  President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.
+  https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html
+- [01-02 02:22] OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1
   The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.
   https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html
-- [01-01 17:05] Will the Iran war end in 2027? Why experts see a prolonged standoff
-  A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027
-  https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html
 - [01-01 14:01] The strongest El Niño in decades is set to push up shipping and food prices in 2027
   The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.
   https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html
 - [01-01 08:22] Trump hikes Canada auto tariffs to 35%
   The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.
   https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html
-- [01-01 06:18] FAA strikes deal for potential stake in AI firm Air Space Intelligence
-  The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.
-  https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html
 - [01-01 05:07] Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes
   Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.
   https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html
@@ -305,27 +297,6 @@
 - [01-01 04:21] Copper prices jump the most since July 2025 after Trump’s 15% tariff
   Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.
   https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html
-- [01-01 03:06] 2027 housing market forecast: Mortgage rates, home prices and the AI wild card
-  Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.
-  https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html
-- [01-01 02:45] Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says
-  The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.
-  https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html
-- [01-01 02:37] Hassett says cyber risks have dropped even as NSA urges faster security upgrades
-  Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.
-  https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html
-- [01-01 02:03] China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says
-  China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.
-  https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html
-- [01-01 02:02] Energy investing outlook for 2027: Four themes to watch
-  Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.
-  https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html
-- [01-01 01:20] New Medicaid work requirements are about to go into effect. Many states are not ready
-  New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.
-  https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html
-- [01-01 00:23] Your boss can put $5,400 toward your student loans in 2027. Here's what to know
-  Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.
-  https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html
 
 ## CNBC — Economy/Finance
 - [01-01 06:18] FAA strikes deal for potential stake in AI firm Air Space Intelligence
@@ -333,45 +304,54 @@
   https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html
 
 ## Cost of living (mortgage rates, gas prices, inflation — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-02 01:47] [FourWeekMBA] Gas Prices Today: $3.33 on New Year’s Day, 50 Cents Higher
-- [01-02 01:45] [Latin Times] Colombia's gasoline price jumps 1,770 pesos per gallon, with taxes driving more than 92% of the increase
-- [01-02 01:00] [Philstar.com] Higher gas prices seen next week; rollback for diesel
-- [01-02 00:42] [WSAW] Wisconsin gas prices swung from near $2.40 to above $4.50 in 2026
-- [01-02 00:12] [KSOM] Iowa Gas Prices Fall Five Cents in Latest Weekly Report
-- [01-02 00:06] [NerdWallet] Today’s Refinance Mortgage Rates | Rates Chart
-- [01-02 00:00] [TradingView] Exclusive: Can First-Time Buyers Afford a Home in 2027? Housing Experts Say Mortgage Rates Are Just One Piece of the Puzzle
-- [01-02 00:00] [Benzinga] Exclusive: Can First-Time Buyers Afford a Home in 2027? Housing Experts Say Mortgage Rates Are Just One P
-- [01-01 23:48] [MarketWatch] Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.
-- [01-01 23:44] [CityNews Toronto] Toronto gas prices to jump 7 cents in first hike of 2027
+- [01-02 08:59] [ABC15 Arizona] Gas prices ended 2026 higher than the year before, and drivers are hoping for relief in the new year
+- [01-02 08:30] [MyNewsLA.com] LA, Orange County Gas Prices Set New Year’s Day Records
+- [01-02 07:32] [Western Mass News] MA gas prices down 34 cents from a month earlier, AAA says
+- [01-02 06:02] [WABI] 2026 was the second most expensive year for gas, AAA says
+- [01-02 05:45] [The Black Chronicle] Gas prices remain elevated entering 2027 amid uncertainty over Iran tensions
+- [01-02 05:42] [MyNewsLA.com] Riverside County Gas Prices Set New Year’s Day Record
+- [01-02 05:07] [kjnbtv.com] Gas prices in Jonesboro start 2027 higher than last year
+- [01-02 03:37] [NerdWallet] Today’s Refinance Mortgage Rates | Rates Chart
+- [01-02 03:00] [Maui Now] Gas prices drop at year end; 2026 ends with second-highest annual average price
+- [01-02 02:53] [WSOC TV] Millions Head Home as Travel Disruptions Meet Falling Gas Prices
 
 ## BBC — World
-- [01-02 01:37] Powerful storm threatens second tornado near Los Angeles
-  Southern California grappling with excessive rainfall, high winds, and potential flooding.
-  https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss
-- [01-02 01:22] Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
+- [01-02 08:42] Burnham urged alternative to Iran strikes in Trump call, No 10 says
+  BBC News has been told British bases were not used in the US strikes on Friday evening.
+  https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss
+- [01-02 07:20] Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say
   There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
   https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss
+- [01-02 06:48] Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles
+  Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.
+  https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss
+- [01-02 05:38] Truck explosion in New York City injures eight people
+  The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
+  https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss
+- [01-02 04:52] Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt
+  The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.
+  https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss
+- [01-02 03:18] Cuba says drones targeted in US strikes were for 'defensive' use
+  The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.
+  https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss
+- [01-02 02:37] Kashmir villagers tell BBC they dug for avalanche survivors for days
+  Local people were left to search for survivors on their own as mobile networks were down and roads blocked.
+  https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss
+- [01-02 02:12] Inside Havana shipyard targeted by US strikes
+  BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
+  https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss
 - [01-02 00:21] 'Every step we take is a victory': One year on from deadly Swiss ski resort fire
   As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
   https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss
 - [01-01 23:39] As war drags on, what are Russians' hopes and fears for 2027?
   The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.
   https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss
-- [01-01 22:10] News of Kashmir avalanche did not reach outside world for days, locals tell BBC
-  Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.
-  https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss
 - [01-01 21:16] 'A flood of emotions' - One year on from deadly Swiss ski resort fire
   Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.
   https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss
 - [01-01 20:47] In pictures: World rings in new year with spectacular celebrations
   People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
   https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss
-- [01-01 19:41] Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country
-  President Trump says he expects the Castro family "would be leaving" Cuba and "all options" remain on the table.
-  https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss
-- [01-01 15:13] 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes
-  President Trump accuses Iran of "misbehaving" after Tehran said it was "locked and loaded" to confront any new aggression.
-  https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss
 - [01-01 13:10] Trump raises US auto tariffs on Canada in trade war escalation
   Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
   https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss
@@ -381,58 +361,58 @@
 - [01-01 10:08] Actor Kiefer Sutherland facing charges in alleged assault on Uber driver
   Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.
   https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss
-- [01-01 09:38] South Africans turn to drones to help tackle sky-high crime rate
-  South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.
-  https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss
-- [01-01 07:01] Fireworks, drones and bell tolling at new year celebrations across the world
-  Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
-  https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss
-- [01-01 06:12] Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help
-  Following the US airstrikes on Cuba, people on the island worry about what may lie in store.
-  https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss
 
 ## Al Jazeera
-- [01-02 01:30] Chinese astronauts ring in 2027 from orbit
-  China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.
-  https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss
-- [01-02 01:00] Franklin expedition wreck dives paused: What it means for the mystery
-  Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.
-  https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss
-- [01-02 00:48] Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics
-  Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.
-  https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss
-- [01-02 00:42] Kashmiri man mourns 28 family members killed in avalanche
-  At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.
-  https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss
-- [01-02 00:30] Cuba’s Castro makes first address since US attack
-  Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.
-  https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss
-- [01-02 00:14] Tens of thousands rally in Istanbul in support of Palestine
-  Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.
-  https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss
-- [01-01 23:57] Chaos erupts during Netherlands’ first NYE under fireworks ban
-  Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.
-  https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss
-- [01-01 23:51] Doctors Without Borders calls out Israel’s UNICEF board appointment
-  Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.
-  https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss
-- [01-01 23:47] Lebanon says 24 soldiers, security personnel, wounded by protesters
-  Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.
-  https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss
-- [01-01 23:35] Family rush to rescue coffin as floods sweep away funeral vehicle in Peru
-  Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin
-  https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss
-- [01-01 23:16] Trump raises Canada car tariffs: Why it’s a major escalation of trade war
-  Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.
-  https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss
-- [01-01 22:54] Hundreds of thousands march in Istanbul in solidarity with Gaza
-  Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.
-  https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss
+- [01-02 09:24] Explosions reported in Tel Aviv and Jerusalem
+  Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.
+  https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss
+- [01-02 09:00] Iran war live: US, Israel launch fresh air strikes as blasts rock Iran
+  The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.
+  https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss
+- [01-02 08:42] Trump says US and Israel have resumed strikes on Iran
+  US President Donald Trump says the US and Israel have resumed strikes on Iran.
+  https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss
+- [01-02 08:37] Missile alerts issued across Ukraine after New Year ceasefire ends
+  Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.
+  https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss
+- [01-02 08:32] Celebration and fear collide on Cuba’s revolutionary anniversary
+  Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.
+  https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss
+- [01-02 08:14] US and Israel launch joint attack on Iran, Tehran retaliates with missiles
+  Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.
+  https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss
+- [01-02 07:52] UK migrant crossings fall to lowest level in six years in 2026
+  About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.
+  https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss
+- [01-02 07:32] Did Iran supply Cuba with drones? What we know about US claims
+  The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.
+  https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss
+- [01-02 06:49] Several injured after truck explodes in New York
+  At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.
+  https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss
+- [01-02 06:46] New year storm hits California
+  Flood alerts remain in place across southern California due to a winter storm that has lasted several days
+  https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss
+- [01-02 06:27] French police investigate new year explosion that injured dozens
+  French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured
+  https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss
+- [01-02 05:41] Goma residents cling to hope for 2027 amid persistent insecurity
+  Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.
+  https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss
 
 ## Just Security
 (새 글 없음)
 
 ## The Verge
+- [01-02 06:55] Plaud says a hacker may have accessed your private recordings and conversations
+  Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a d…
+  https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+- [01-02 03:03] Google raises Pixel 11 prices by up to $350
+  Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro mo…
+  https://www.theverge.com/tech/1063999/google-pixel-11-price-hike
+- [01-02 01:56] Anthropic says it ‘unintentionally’ sent chat and location data to a third party
+  Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that…
+  https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
 - [01-01 22:25] What to expect at CES 2027
   The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and th…
   https://www.theverge.com/tech/1063871/ces-2027-what-to-expect
@@ -444,6 +424,12 @@
   https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year
 
 ## Ars Technica
+- [01-02 04:01] Exotic quantum vortexes can be modeled with soap bubbles
+  Math describing a soap solution flowing past an obstacle matches quantum behavior.
+  https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/
+- [01-02 02:01] Bacterial debris can reset cells' internal clocks
+  Different cells respond differently, and we don't know what mediates the effect.
+  https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/
 - [01-02 01:21] Meet the NSA's top secret hidden figures: the Queens of Code
   Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s
   https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/
@@ -456,32 +442,20 @@
 - [01-01 21:00] Physical AI’s big year came with warning signs of a possible slowdown
   Physical AI trends to watch are remaking work, war, and robotics supply chains.
   https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/
-- [12-31 22:00] Amazon's “indigenous breads,” thought to be a fungus, were actually bread
-  Misidentified as fungus, humans apparently prepared them and stored them in the soil.
-  https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/
-- [12-31 21:00] The best cars Ars Technica drove in 2026
-  Here are the vehicles that pushed our buttons this year—in a good way.
-  https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/
 
 ## TechCrunch
+- [01-02 03:00] How to regain control of your feed if you’re sticking with social media
+  Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for yo…
+  https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/
+- [01-02 02:00] SPACs are back, and robot makers are lining up to use them
+  Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.
+  https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/
 - [01-01 09:27] The government squeezes in one more startup stake before 2027
   The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.
   https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/
 - [01-01 04:27] AI is coming up with math that even experts find strange
   AI may be coming up with ideas of its own now, including a strange new kind of math.
   https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
-- [01-01 03:30] The AI graveyard: a running list of projects and startups that didn’t make it
-  From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.
-  https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
-- [01-01 03:13] Elizabeth Holmes heads into 2027 still fighting her conviction
-  Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.
-  https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/
-- [01-01 01:10] The next wave of fusion power startups promises to do it cheaper and faster
-  AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.
-  https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/
-- [01-01 01:00] Nearly 190 new unicorns were minted in 2026 — here they are
-  In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.
-  https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/
 
 ## ScienceDaily — Science
 - [01-01 23:09] Why the world’s best coffee could taste worse in the future
@@ -556,70 +530,73 @@
 (새 글 없음)
 
 ## CBS Sports — Top
-- [01-02 01:46] Fantasy football rankings Week 17: Dave Richard's start/sit calls prepare you for your Championship game
-  Plus, shifting workloads create a tricky decision between Derrick Henry and Justice Hill, along with every crucial lineup call you need to win
-  https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-17-dave-richards-startsit-calls-prepare-you-for-your-championship-game/
-- [01-02 01:37] College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals
+- [01-02 09:48] College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals
   Breaking down the schedule for the 12-team College Football Playoff bracket
   https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/
-- [01-02 01:36] How to watch Serie A on Paramount+: Fiorentina vs. Lazio, Bologna vs. Juventus and more
-  Serie A is back for the first weekend of 2027
-  https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-fiorentina-vs-lazio-bologna-vs-juventus-and-more/
-- [01-02 01:35] 2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals
-  How the 11 games of the 12-team College Football Playoff are set up as the postseason begins
-  https://www.cbssports.com/college-football/news/college-football-playoff-bracket-quarterfinal-scores-2026-27/
-- [01-02 01:24] Use FanDuel promo code to get $200 in bonus bets by targeting Georgia vs. BYU, Texas vs. Wake Forest
-  Sign up and bet with the latest FanDuel promo code on Friday to get your bonus bets
-  https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-georgia-vs-byu-texas-vs-wake-forest/
-- [01-02 01:07] NFL odds, picks: Brinson's Week 17 best bets, player props, anytime TD scorers for the late season slate
-  CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 17
-  https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-week-17-best-bets-player-props-anytime-td-scorers-for-the-late-season-slate/
-- [01-02 00:52] Notre Dame vs. Iowa prediction, pick, odds, spread: Fighting Irish, Hawkeyes clash in Cotton Bowl
-  The Fighting Irish face a prime opportunity in the CFP quarterfinals against Iowa's elite passing defense
-  https://www.cbssports.com/college-football/news/notre-dame-iowa-prediction-picks-odds-cotton-bowl-cfp-quarterfinal-2026/
-- [01-02 00:52] SportsLine Newsletter Friday, January 1, 2027
-  Today's best bets + Parlay of the Day + Texas-Wake Forest Rose Bowl
-  https://www.cbssports.com/
-- [01-02 00:44] Wake Forest vs. Texas odds, time: 2027 College Football Playoff picks, Rose Bowl prediction from proven model
-  SportsLine's model has locked in its Rose Bowl best bets for the Texas Longhorns vs. Wake Forest Demon Deacons in Friday's CFP Quarterfinal matchup
-  https://www.cbssports.com/betting/news/wake-forest-texas-odds-time-weather-2027-college-football-playoff-picks-rose-bowl-prediction-bets/
-- [01-02 00:41] Best Kalshi promo code CBSSPORTS55: Get $55 bonus for BYU-Georgia, Texas-Wake Forest, College Football Playoff
-  New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's College Football Playoff matchups
-  https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-byu-georgia-texas-wake-forest-college-football-playoff/
-- [01-02 00:38] NFL Week 17 best bets: Ashton Jeanty keeps producing through the air, low-scoring end to Nissan Stadium
-  These are Zach Pereles' five best bets as well as game picks for Week 17
-  https://www.cbssports.com/nfl/news/nfl-week-17-best-bets-ashton-jeanty-low-scoring-titans-steelers/
-- [01-02 00:26] BYU vs. Georgia prediction, odds, time: 2027 College Football Playoff Quarterfinal picks by proven model
-  SportsLine's model has locked in its 2027 Peach Bowl best bets for BYU vs. Georgia in a CFP Quarterfinal matchup on New Year's Day
-  https://www.cbssports.com/betting/news/byu-georgia-prediction-odds-time-2027-college-football-playoff-quarterfinal-picks-best-bets/
+- [01-02 09:47] Kirk Ferentz didn't need validation, but Iowa's CFP run proved his timeless formula still works
+  A Cotton Bowl loss to Notre Dame ended an 11-win campaign, but reaching the College Football Playoff proved the Hawkeyes' old-school blueprint can still thrive in the modern era
+  https://www.cbssports.com/college-football/news/kirk-ferentz-iowa-cfp-run-timeless-formula-still-works/
+- [01-02 09:37] What's next for BYU? Cougars must develop Bear Bachmeier, retain star WR to continue title pursuit in 2027
+  What must the Cougars do to build upon a wildly successful 2026 season?
+  https://www.cbssports.com/college-football/news/byu-whats-next-college-football-playoff-loss-georgia/
+- [01-02 09:30] 2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels
+  The full schedule for the 2026-27 college football bowl season
+  https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/
+- [01-02 09:30] Chiefs vs. Chargers prediction, odds, time: NFL Week 17 Saturday night picks from proven model
+  SportsLine's model reveals its Kansas City Chiefs vs. Los Angeles Chargers picks for key AFC West matchup on Saturday night
+  https://www.cbssports.com/betting/news/chiefs-chargers-prediction-odds-game-time-2027-nfl-week-17-saturday-picks/
+- [01-02 09:06] Warriors GM Mike Dunleavy goes scorched earth on Kristaps Porziņģis: 'He left us high and dry'
+  Porziņģis signed a $40 million contract extension with the Warriors before stepping away to focus on his health
+  https://www.cbssports.com/nba/news/warriors-mike-dunleavy-kristaps-porzingis/
+- [01-02 08:44] Borgata Sportsbook promo code 2027: Bet $20, get $100 instantly in bonus bets
+  Borgata Sportsbook promo code for new users: CBS100 to bet $20, get $100 instantly in bonus bets
+  https://www.cbssports.com/betting/news/borgata-promo-code/
+- [01-02 08:43] Gary Patterson retires after one season at USC, as Lincoln Riley seeks third DC in four years
+  Patterson, the College Football Hall of Fame coach, announced his retirement Friday, as the Trojans start over once again on defense
+  https://www.cbssports.com/college-football/news/gary-patterson-retires-usc-defensive-coordinator-lincoln-riley/
+- [01-02 08:34] Week 17 Fantasy football sleepers: Keon Coleman and Marvin Harrison Jr. could emerge as championship heroes
+  Keon Coleman and Ryan Flournoy benefit from injuries to teammates, while Anthony Richardson offers intriguing rushing upside
+  https://www.cbssports.com/fantasy/football/news/week-17-fantasy-football-sleepers-keon-coleman-emerge-as-a-championship-heroe/
+- [01-02 08:22] Lions' Jack Campbell provides notable update, says he's working to return from neck injury
+  Campbell is two months removed from a scary in-game injury
+  https://www.cbssports.com/nfl/news/lions-jack-campbell-neck-injury-update-full-mobility/
+- [01-02 08:13] College basketball picks, schedule: Predictions for Florida vs. Texas and more Top 25 games
+  Our experts have picks for all of college basketball's best games on Saturday.
+  https://www.cbssports.com/college-basketball/news/college-basketball-picks-schedule-predictions-florida-texas-top-25-games/
+- [01-02 08:10] CJ Carr shakes off adversity to lead Notre Dame past Iowa in College Football Playoff
+  The junior quarterback overcame a pick-six and multiple miscues to throw for 311 yards and three touchdowns, setting up a Sugar Bowl clash with Utah for a spot in the national championship
+  https://www.cbssports.com/college-football/news/cj-carr-adversity-notre-dame-iowa-college-football-playoff/
 
 ## CBS Sports — NFL
-- [01-02 01:07] NFL odds, picks: Brinson's Week 17 best bets, player props, anytime TD scorers for the late season slate
-  CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 17
-  https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-week-17-best-bets-player-props-anytime-td-scorers-for-the-late-season-slate/
-- [01-02 00:38] NFL Week 17 best bets: Ashton Jeanty keeps producing through the air, low-scoring end to Nissan Stadium
-  These are Zach Pereles' five best bets as well as game picks for Week 17
-  https://www.cbssports.com/nfl/news/nfl-week-17-best-bets-ashton-jeanty-low-scoring-titans-steelers/
-- [01-01 23:40] Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles
+- [01-02 08:22] Lions' Jack Campbell provides notable update, says he's working to return from neck injury
+  Campbell is two months removed from a scary in-game injury
+  https://www.cbssports.com/nfl/news/lions-jack-campbell-neck-injury-update-full-mobility/
+- [01-02 06:35] Giants claim Carson Wentz off waivers: New York adds QB depth behind Jameis Winston
+  The Giants chose Wentz over Aaron Rodgers as their depth chart option behind Jameis Winston after injuries to Jaxon Dart, J.J. McCarthy
+  https://www.cbssports.com/nfl/news/giants-claims-carson-wentz-off-waivers-new-york-qb-depth-jameis-winston/
+- [01-02 06:16] Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles
   SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today
-  https://www.cbssports.com/betting/news/nfl-odds-lines-picks-predictions-best-bets-today-week-17-2026/
-- [01-01 23:26] NFL Week 17 bold predictions: Bryce Young shreds Seahawks, Cowboys hold Giants to under 30 points
-  Seattle has held four former Super Bowl starters under 200 yards passing, while Dallas enters Sunday trying to snap an NFL record-tying streak of six straight games allowing 30-plus points
-  https://www.cbssports.com/nfl/news/nfl-week-17-bold-predictions-bryce-young-shreds-seahawks-cowboys-limit-giants/
-- [01-01 22:39] NFL Week 17 best bets, picks, odds: Titans win final game in original stadium, Bears clinch NFC North
-  Jordan Dajani gives his picks for Week 17 of the 2026 NFL season
-  https://www.cbssports.com/nfl/news/nfl-week-17-best-bets-picks-odds-bears-clinch-nfc-north/
-- [01-01 22:32] Prisco's Week 17 NFL picks: Jaguars over Commanders, Chiefs edge Chargers
-  Pete Prisco reveals all of his Week 17 picks, including the Cowboys to beat the Giants
-  https://www.cbssports.com/nfl/news/pete-priscos-week-17-nfl-picks-odds-predictions/
-- [01-01 22:29] NFL Week 17 expert picks, best bets, odds: Will Commanders upset Jaguars? Who wins Lions-Bears?
-  CBSSports.com and SportsLine break down every single NFL game in Week 17
-  https://www.cbssports.com/nfl/news/nfl-week-17-expert-picks-best-bets-odds-picks/
-- [01-01 22:13] Ranking Dolphins' options with No. 1 pick in 2027 NFL Draft: Why Miami should take Jeremiah Smith
-  Will Miami take the best player available, seek a franchise quarterback or package the top pick in a trade?
-  https://www.cbssports.com/nfl/news/2027-nfl-draft-ranking-dolphins-options-no-1-pick-jeremiah-smith/
+  https://www.cbssports.com/betting/news/nfl-odds-lines-spreads-picks-predictions-best-bets-today-week-17-2026/
+- [01-02 06:05] Jaguars vs. Commanders prediction: Washington chases playoff spot, can they pull off upset?
+  The Jaguars look to remain perfect at home while the Commanders hope to catch the Giants in the NFC East
+  https://www.cbssports.com/nfl/news/jaguars-vs-commanders-prediction-how-to-watch-washington-chases-playoff-spot/
+- [01-02 05:10] Bears TE Sam Roush played with lacerated kidney vs. Packers in Week 16, placed on injured reserve
+  Chicago's rookie third-round tight end powered through a serious injury before being placed on injured reserve
+  https://www.cbssports.com/nfl/news/bears-te-sam-roush-lacerated-kidney-packers-week-16-injured-reserve/
+- [01-02 04:13] Lions coach Dan Campbell says Jahmyr Gibbs is 'good to go' for NFC North showdown vs. Bears
+  Gibbs sat out Thursday's practice but Detroit's head coach said it was just precautionary
+  https://www.cbssports.com/nfl/news/lions-coach-dan-campbell-jahmyr-gibbs-good-to-go-nfc-north-bears/
+- [01-02 03:07] Will Cowboys' CeeDee Lamb play vs. Giants? An update on WR's status in concussion protocol
+  On Friday, Cowboys head coach Brian Schottenheimer gave an update on Lamb
+  https://www.cbssports.com/nfl/news/will-cowboys-ceedee-lamb-play-vs-giants-status-update/
+- [01-02 02:53] Aaron Glenn quiet on Geno Smith amid injury status. Should Cade Klubnik start Week 17 regardless?
+  The Jets know Smith isn't their long-term answer at quarterback. They should get more information about how Klubnik factors into their plans at the position
+  https://www.cbssports.com/nfl/news/aaron-glenn-geno-smith-injury-status-cade-klubnik-start/
 
 ## CBS Sports — NBA
+- [01-02 09:06] Warriors GM Mike Dunleavy goes scorched earth on Kristaps Porziņģis: 'He left us high and dry'
+  Porziņģis signed a $40 million contract extension with the Warriors before stepping away to focus on his health
+  https://www.cbssports.com/nba/news/warriors-mike-dunleavy-kristaps-porzingis/
 - [01-02 00:12] NBA bold predictions for 2027: A busy trade deadline, Cooper Flagg's liftoff, a surprising champ and more
   2027 is officially here, which means everyone gets a fresh start (kind of)
   https://www.cbssports.com/nba/news/nba-bold-predictions-2027/
@@ -641,20 +618,11 @@
 - [01-01 05:11] Lakers' $12.5 billion sale moves closer to completion with signing of definitive purchase agreement
   An NBA vote on whether to formally approve the sale is slated for early 2027
   https://www.cbssports.com/nba/news/lakers-sale-ownership-josh-kushner-bob-iger-mark-walter-jeanie-buss/
-- [12-31 22:46] 2027 NBA All-Star Game: Picking the full roster for the Eastern Conference
-  We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?
-  https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/
 
 ## CBS Sports — NHL
 - [01-01 05:36] Today's top games to watch, best bets, odds: Bengals vs Ravens TNF, Texas Bowl, Winter Classic and more
   Find best bets and props for the biggest games in sports on New Year's Eve from the SportsLine Projection Model and top CBS Sports experts
   https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-bengals-vs-ravens-tnf-texas-bowl-winter-classic-and-more/
-- [01-01 03:56] Where to watch NHL Winter Classic -- Avalanche vs. Mammoth: TV channel, start time, odds and prediction
-  The Avs and Mammoth will do battle it out from Rice-Eccles Stadium in Salt Lake City
-  https://www.cbssports.com/nhl/news/where-to-watch-nhl-winter-classic-2027-avalanche-vs-mammoth-tv-channel-start-time/
-- [12-31 22:42] Utah rallies past Miami in Fiesta Bowl to reach CFP semifinals; NFL Week 17 expert picks
-  Plus, we have CFP quarterfinal previews for New Year's Day
-  https://www.cbssports.com/college-football/news/utah-rallies-past-miami-in-fiesta-bowl-to-reach-cfp-semifinals-nfl-week-17-expert-picks/
 
 ## CBS Sports — MLB
 - [01-01 23:45] Bold predictions for MLB in 2027: A shortened season (but not that short), an Aaron Judge surprise and more
@@ -662,42 +630,42 @@
   https://www.cbssports.com/mlb/news/mlb-bold-predictions-2027/
 
 ## Yahoo Sports
-- [01-02 01:51] [USA TODAY Sports] UTEP to hire Yankees manager's son as youngest GM in college football: Report
-  New UTEP coach Bobby Petrino is expected to hire 21-year-old Brandon Boone from UNC.
-  https://sports.yahoo.com/college-football/articles/utep-hire-yankees-managers-son-165119254.html
-- [01-02 01:49] [Gameday Dallas] Lively’s Legends Scrimmage Signals January Return For Mavericks
-  Dereck Lively II looks sharp in G League play, and Dallas coaches see real progress toward a January return from injury.
-  https://sports.yahoo.com/nba/articles/lively-legends-scrimmage-signals-january-164950529.html
-- [01-02 01:49] [Off Day Chatter] Kai Trump’s Sweet Birthday Love For Tiger Woods Shines Bright
-  See why 19-year-old Kai Trump called Tiger Woods the 'Goat' in a touching birthday post. Read about their bond, her injury, and family support.
-  https://sports.yahoo.com/golf/articles/kai-trump-sweet-birthday-love-164942842.html
-- [01-02 01:48] [The Tennessean] Why Jalen Haralson says Tennessee basketball hasn't seen opponent like Vanderbilt
-  Jalen Haralson said Tennessee hasn't faced a team with Vanderbilt's style yet this season. Here's his scouting report on the Commodores.
-  https://sports.yahoo.com/mens-college-basketball/articles/why-jalen-haralson-says-tennessee-164858783.html
-- [01-02 01:48] [dpa international] Deschwanden wins Garmisch Four Hills as wind plays havoc
-  Swiss ski jumper Gregor Deschwanden won the Garmisch-Partenkirchen stage of the men's Four Hills Tournament on Friday after heavy winds meant competition was reduced to one round. He jumped 136 metre…
-  https://sports.yahoo.com/general/articles/deschwanden-wins-garmisch-four-hills-164824939.html
-- [01-02 01:47] [Gameday Chitown] Kane Returns But Blackhawks Still Struggle To Score Goals
-  Patrick Kane is back for the Blackhawks, but the team's scoring drought remains the real story as they face Boston on Friday.
-  https://sports.yahoo.com/nhl/articles/kane-returns-blackhawks-still-struggle-164746641.html
-- [01-02 01:47] [Gameday Penn] Eagles Must Show Mental Toughness Against 49ers
-  The Eagles face a tough test in San Francisco with Tanner McKee starting. Nick Sirianni demands mental toughness as the team plays out a losing season.
-  https://sports.yahoo.com/nfl/articles/eagles-must-show-mental-toughness-164742955.html
-- [01-02 01:46] [Willow Sports] Chris Jordan defends six runs off last over, help Sydney Sixers beat Renegades by one run in thriller
-  Defending a target of 165, the Sixers looked to be heading for defeat after the Renegades made a fine start to their chase. The home side were cruising at 72 without loss after five overs and needed…
-  https://sports.yahoo.com/general/articles/chris-jordan-defends-six-runs-164600254.html
-- [01-02 01:45] [MMA Junkie] Alexander Volkanovski cuts ties with Joe Lopez, longtime gym Freestyle MMA
-  UFC featherweight champion Alexander Volkanovski is changing his longtime environment as he enters the final chapter of his career.
-  https://sports.yahoo.com/mma/articles/alexander-volkanovski-cuts-ties-joe-164521118.html
-- [01-02 01:45] [Cowboys Wire] Cooper Beebe's Pro Bowl honor is nothing but good news for the Cowboys
-  Some may say Cooper Beebe's Pro Bowl honors will make him harder to re-sign for the Cowboys but that's faulty thinking
-  https://sports.yahoo.com/nfl/articles/cooper-beebes-pro-bowl-honor-164514306.html
-- [01-02 01:45] [MotorBiscuit] Shane van Gisbergen Would Race 50 Weeks a Year—but One 2027 Plan Is Out of His Hands
-  Shane van Gisbergen would race 50 weeks a year if he could. He has up to four O'Reilly Series races planned for 2027, but he doesn't know if Spire will have a truck for him.
-  https://sports.yahoo.com/nascar/articles/shane-van-gisbergen-race-50-164500909.html
-- [01-02 01:44] [Detroit News] Wings waive John Gibson to alleviate goaltending logjam
-  The Red Wings alleviated their goaltending logjam Friday, Jan. 1, by waiving goaltender John Gibson.
-  https://sports.yahoo.com/nhl/articles/wings-waive-john-gibson-alleviate-164459840.html
+- [01-02 09:47] [Associated Press] Neugebauer scores 14 in Belmont's 78-66 win against UIC
+  (AP) — Vincent Neugebauer scored 14 points as Belmont beat UIC 78-66 on Friday.Neugebauer also contributed 10 rebounds for the Bruins (10-6, 2-2 Missouri Valley Conference).
+  https://sports.yahoo.com/mens-college-basketball/articles/neugebauer-scores-14-belmonts-78-004747208.html
+- [01-02 09:47] [Associated Press] Ruffolo's 33 lead Charleston Southern past Longwood 75-71
+  (AP) — Anthony Ruffolo's 33 points led Charleston Southern over Longwood 75-71 on Friday.Ruffolo also had six rebounds and five assists for the Buccaneers (8-9, 1-0 Big South Conference).
+  https://sports.yahoo.com/mens-college-basketball/articles/ruffolos-33-lead-charleston-southern-004747566.html
+- [01-02 09:47] [Associated Press] Domon scores 41 as Murray State downs Drake 88-67
+  (AP) — Roman Domon scored 41 points as Murray State beat Drake 88-67 on Friday.Domon added five rebounds for the Racers (15-1, 4-0 Missouri Valley Conference).
+  https://sports.yahoo.com/mens-college-basketball/articles/domon-scores-41-murray-state-004746069.html
+- [01-02 09:46] [SB Nation] OPENING ODDS: Notre Dame is almost a touchdown favorite over Utah in the Sugar Bowl
+  The Irish are the favorites in their upcoming semifinals game against Utah in the Sugar Bowl.
+  https://sports.yahoo.com/betting/articles/opening-odds-notre-dame-almost-004613072.html
+- [01-02 09:45] [Steelers Wire] Steelers bring in 4 free agents for workouts, including ex-Buccaneers QB
+  The Pittsburgh Steelers hosted four free agents for workouts on Friday, including a former Tampa Bay Buccaneers quarterback.
+  https://sports.yahoo.com/nfl/articles/steelers-bring-4-free-agents-004554761.html
+- [01-02 09:44] [Front Office Sports] Georgia Takes Advantage of CFP’s ‘Pick Your Path’ System, Pummels BYU
+  Georgia played in nearby Atlanta. Its next stop is in Miami.
+  https://sports.yahoo.com/college-football/articles/georgia-takes-advantage-cfp-pick-004428192.html
+- [01-02 09:43] [Associated Press] A landmark season, but BYU still has work to do after falling 31-15 to Georgia in the Peach Bowl
+  ATLANTA (AP) — BYU showed just how far it's come by reaching the College Football Playoff quarterfinals.Top-ranked Georgia showed the Cougars there's still a ways to go to contend for a national cham…
+  https://sports.yahoo.com/college-football/articles/landmark-season-byu-still-falling-004338863.html
+- [01-02 09:41] [Forbes] Max Holloway Could Make UFC History With A Belt He And Diego Lopes Don’t Need
+  Max Holloway is targeting Diego Lopes and the BMF title in March or April 2027. See where the fight stands, every BMF title result and how the two match up.
+  https://sports.yahoo.com/mma/articles/max-holloway-could-ufc-history-004149789.html
+- [01-02 09:41] [ProFootball Talk on NBC Sports] Mike Macdonald on Byron Murphy II Pro Bowl snub: "He's deserving"
+  Seahawks defensive tackle Byron Murphy II was "pissed off" that he didn't make the NFC Pro Bowl roster.
+  https://sports.yahoo.com/nfl/articles/mike-macdonald-byron-murphy-ii-004107929.html
+- [01-02 09:40] [Touchdown Wire] Giants add former NFC North QB to back up Jameis Winston vs Cowboys
+  The New York Giants have claimed quarterback Carson Wentz off the Minnesota Vikings' practice squad to back up Jameis Winston on Sunday versus Dallas.
+  https://sports.yahoo.com/nfl/articles/giants-add-former-nfc-north-004023133.html
+- [01-02 09:39] [College Sports Wire] South Carolina football's mass exodus raises bigger questions
+  South Carolina football faces significant roster turnover entering 2027, and the Gamecocks have plenty to address.
+  https://sports.yahoo.com/college-football/articles/south-carolina-footballs-mass-exodus-003936307.html
+- [01-02 09:39] [NY Post Sports] Arch Manning shares cold 6-word verdict on brutal Rose Bowl weather
+  Arch Manning and the Texas Longhorns were supposed to be playing against Wake Forest in the Rose Bowl College Football Playoff quarterfinal on Friday night. But the Rose Bowl was...
+  https://sports.yahoo.com/college-football/articles/arch-manning-shares-cold-6-003920111.html
 
 ## ESPN — Top
 (못 읽음: ParseError: no element found: line 1, column 0)
@@ -715,6 +683,27 @@
 (못 읽음: ParseError: no element found: line 1, column 0)
 
 ## Variety
+- [01-02 07:10] 20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More
+  The new year in streaming kicks off with a double dose of Robert Pattinson. What could be better? HBO Max will be the streaming home for “Primetime,” Pattinson’s buzzy A24 drama about “To Catch a Pre…
+  https://variety.com/lists/best-movies-streaming-january-2027/
+- [01-02 04:29] Mark Rober on Hiring Jimmy Kimmel as a ‘Fart Sommelier’ in New Netflix Series ‘Schooled!’ and Keeping His Shows Authentic: ‘I’ll Never Run Out of Ideas’
+  Mark Rober is one of the most famous people on the planet, at least for those under the age of 30. Dubbed the Willy Wonka of engineering, Rober, a former NASA scientist, launched his eponymous YouTub…
+  https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744/
+- [01-02 03:53] Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain
+  The 2026 Rose Bowl Game has officially been delayed due to the heavy rain that is pelting Southern California. The game will now take place on Saturday, Jan. 2, per an official statement posted onlin…
+  https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547/
+- [01-02 03:46] ‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock
+  In an unusual move, the freshman Bravo show “Small Town Trouble: Texas” has mysteriously been pulled from both the streaming service Peacock and from Bravo on Demand, not even appearing in search. Ge…
+  https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/
+- [01-02 02:28] K-Pop Star Rain Plays Yangon on New Year’s Eve, Agency Insists Myanmar Concert Had No Political Aim
+  K-pop star Rain went ahead with a New Year’s Eve concert in Yangon, Myanmar, despite appeals from a United Nations human rights expert and pro-democracy campaigners, with his agency saying on Friday…
+  https://variety.com/2027/music/news/kpop-star-rain-plays-myanmar-show-un-expert-plea-1236987520/
+- [01-02 02:20] Hilary Duff, Ryan Seacrest, Anderson Cooper, Andy Cohen and More Celebrate New Year’s Eve: Celeb Red Carpet Photos (December 2026)
+  December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to the following day due to the storm that clobbered much of the area with rain and…
+  https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/
+- [01-02 02:00] Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors
+  In case you missed it, Anne Hathaway had a massive 2026 at the movies. The Oscar winner’s individual box office gross surged to nearly $3 billion thanks to five movies: “The Odyssey,” “The Devil Wear…
+  https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303/
 - [01-02 01:15] The Most Anticipated Films of 2027
   After the domestic box office rebounded and hit $10 billion for the first time since the pandemic, the bar is set high for 2027. Luckily, there are some major movies on the horizon that should please…
   https://variety.com/lists/biggest-movies-2027-most-anticipated/
@@ -724,59 +713,38 @@
 - [01-01 14:55] Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’
   Andy Cohen and Anderson Cooper were interviewing comedian Dave Chappelle during the Dec. 31 “New Year’s Eve Live” on CNN when the comedian hit a sour note while asking Cohen about his recent engageme…
   https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354/
-- [01-01 14:20] Alicia Keys Set to Return as Grammys Host for First Time Since 2020
-  Alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosti…
-  https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/
-- [01-01 14:02] Ryan Seacrest Rings in 2027 on ‘Dick Clark’s New Year’s Rockin’ Eve’
-  A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest 2027” — alongside a packed roster of celebs, musical…
-  https://variety.com/2026/tv/news/ryan-seacrest-2027-dick-clarks-new-years-rockin-eve-1236987187/
-- [01-01 13:41] Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’
-  Taylor Swift stayed home, but she still took part in ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest” special this time around. Swift delivered a prerecorded message for the annual ABC…
-  https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136/
-- [01-01 11:30] Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE)
-  The life of Sri Ramakrishna Paramahamsa, the 19th-century Bengali mystic whose followers carried his teachings well beyond India, is headed to the big screen in a two-part feature from Subhrajit Mitr…
-  https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/
-- [01-01 10:17] Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney
-  Kiefer Sutherland has been charged by the Los Angeles City Attorney with three misdemeanor counts of criminal threats, battery and assault likely to produce great bodily injury. The charges stem from…
-  https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/
-- [01-01 09:45] Los Lobos Co-Founder Louis Pérez Dies at 73
-  Louie Pérez, the songwriter, guitarist, acoustic multi-instrumentalist and original drummer who led the East Los Angeles band Los Lobos to international prominence over the course of 53 years, died T…
-  https://variety.com/2026/music/obituaries-people-news/los-lobos-louis-perez-dead-1236987295/
-- [01-01 09:06] Chappell Roan Says She Got Past ‘Hell’ of Writer’s Block and Her Second Album Is ‘80% Written’: ‘I’m Happy Again, Therefore It’s So Much Easier to Make Fun Songs’
-  Chappell Roan writes a newsletter to her fans at the end of each year. As 2025 came to a close, she didn’t sound in the best of spirits. “Life is very hard and very dark, especially right now,” she w…
-  https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/
 
 ## Deadline
+- [01-02 09:53] ‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand
+  Small Town Trouble: Texas has gone missing. The Texas-based reality series that follows a group of conservatives with supposed small-town values was mysteriously pulled from Peacock and Bravo on Dema…
+  https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/
+- [01-02 08:40] Brendan Dassey’s Life Sentence Commuted; Wisconsin Man Was Featured In ‘Making a Murderer’
+  Wisconsin’s governor has commuted the sentence of Brendan Dassey, who was given life in prison 20 years ago for his alleged participation in the 2005 death of 25-year-old photographer Teresa Halbach.…
+  https://deadline.com/2027/01/making-a-murderer-brendan-dassey-sentence-commutation-1237261263/
+- [01-02 07:14] ‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal
+  At least Sean Whalen is finding a little levity amid reports of very extreme weather in Southern California. The actor who played a storm chasing navigator named Allan Sanders in the 1996 movie Twist…
+  https://deadline.com/2027/01/twisters-sean-whalen-spoofs-role-tornados-1237261255/
+- [01-02 04:50] 2026 U.S. Box Office Ends With $10.6B, +17% From ’25 & Best Since 2019; Disney Led With $2.4B
+  The U.S./Canada box office is wrapping up the year with $10.6 billion, +17%, per Rentrak this morning. As we told you all along, that’s the best year since 2019’s $11.4M, and possibly the eighth best…
+  https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/
+- [01-02 04:13] Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain
+  This year’s Rose Bowl Game in Pasadena, originally set for tonight, has been delayed until Saturday, January 2, due to the heavy rains soaking Southern California and prompting flash flood and tornad…
+  https://deadline.com/2027/01/rose-bowl-game-postponed-1237261235/
+- [01-02 03:46] Marvel Cinematic Universe Racks Up $4.4B In 2026, More Than Some Studios; Reps 12% Of $35B+ Global B.O.
+  Behold, and do not deny the power, of the Marvel Cinematic Universe at the global box office which racked up close to $4.4 billion at the 2026 global box office. Going off the Gower Street estimate f…
+  https://deadline.com/2027/01/box-office-2026-mcu-doomsday-spider-man-1237261227/
+- [01-02 03:19] Andrew Lloyd Webber Reveals Mona Lisa Musical Title, Teases “Surprise” Star
+  Andrew Lloyd Webber, who has long teased a new musical based on the 1911 theft from France’s Louvre of the Mona Lisa, has revealed its title and hints at casting “a wonderful star” who just might com…
+  https://deadline.com/2027/01/andrew-lloyd-webber-find-the-mona-lisa-musical-1237261224/
+- [01-02 03:00] 2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable
+  Here is Deadline’s annual list of premiere dates for new and returning TV series. Updated daily, the roster covers hundreds of broadcast, cable and streaming programs debuting in 2027, many still lis…
+  https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974/
+- [01-02 02:31] Terri White Dies: Broadway Star Of ‘Ain’t Misbehavin’’ & ‘Chicago’ Was 73
+  Terri White, the musical theater actor who launched her Broadway career as an understudy for Nell Carter in 1978’s Ain’t Misbehavin’ and ten years later starred in a major Broadway revival of the Fat…
+  https://deadline.com/2027/01/terri-white-dead-1237261212/
 - [01-02 01:40] Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73
   Louie Pérez, a founding member and guitarist of Los Lobos, the East Lost Angeles band whose fusion of rock and Mexican folk music fueled a decades-long career that included a breakthrough 1987 hit wi…
   https://deadline.com/2027/01/louie-perez-dead-los-lobos-1237261207/
-- [01-01 23:30] ‘Ink’ Stars Jack O’Connell & Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street & The Magic Of Danny Boyle: “He’s Indefatigable”
-  When Danny Boyle brought James Graham’s play Ink to the screen, he locked in two major talents as his key players: Jack O’Connell as Larry Lamb, the editor who overhauled UK tabloid paper The Sun, an…
-  https://deadline.com/2027/01/ink-jack-oconnell-guy-pearce-danny-boyle-interview-1237253433/
-- [01-01 22:30] European Film & TV Biz Gears Up For Key Election Year In 2027 Amid Rise Of Far-Right
-  Europe is heading into a big election year in 2027 with national polls in seven territories that could have a deep impact on the region’s film and TV sectors across funding, policy and even freedom o…
-  https://deadline.com/2027/01/european-film-tv-biz-2027-elections-1237260054/
-- [01-01 22:02] Christina Ricci Says Her “Lack Of Shame” Made People “Uncomfortable” During Topless ‘Yellowjackets’ Scene
-  SPOILERS: This post contains details about the Yellowjackets, Season 4 episode “Oops! All Berries” With the final stretch of Yellowjackets upon us, viewers saw a whole new side of Misty in this week’…
-  https://deadline.com/2027/01/christina-ricci-uncomfortable-topless-yellowjackets-scene-1237261037/
-- [01-01 14:20] Alicia Keys Returns To Host 2027 Grammys On ABC
-  Seventeen-time Grammy winner Alicia Keys will be back to host the 2027 Grammys as the awards show makes the move to ABC. This will be Keys’ third time as host of the music awards show, after previous…
-  https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894/
-- [01-01 14:04] Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”
-  As the New Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that…
-  https://deadline.com/2026/12/andy-cohen-slams-ai-cnn-new-years-eve-live-1237261189/
-- [01-01 13:34] Taylor Swift Surprises New Year’s Rockin’ Eve Audience With Special Message
-  After a big year for Taylor Swift, the newlywed graced fans with a special message to help them ring in 2027. With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance…
-  https://deadline.com/2026/12/taylor-swift-surprises-new-years-rockin-eve-audience-video-1237261113/
-- [01-01 12:05] Andy Cohen Details Proposal During New Year’s Eve Coverage With Anderson Cooper
-  As Andy Cohen prepares to kiss his fiancé at midnight, CNN’s New Year’s Eve Live co-host is sharing his love story while ringing in 2027. On Thursday, the Emmy winner detailed his proposal to Kevin S…
-  https://deadline.com/2026/12/andy-cohen-details-proposal-new-years-eve-anderson-cooper-1237261151/
-- [01-01 11:30] 9 Video Games That Impressed Us In 2026
-  One of the joys of playing video games this year was the sheer variety of experiences I could have in a few hours or many weeks. One minute I was tapping back into my childhood nostalgia while decora…
-  https://deadline.com/2026/12/video-games-that-impressed-in-2026-mixtape-onimusha-way-of-the-sword-marvels-wolverine-final-fantasy-resonance-end-of-year-list-1237260129/
-- [01-01 08:21] How To Watch Saturday’s Delayed Rose Parade On TV & Streaming
-  In a literal case of raining on the parade, the 2027 Tournament of Roses procession has been postponed until Saturday, January 2, as Mother Nature is foiling the New Year’s Day festivities for the fi…
-  https://deadline.com/2026/12/how-to-watch-2027-rose-parade-tv-streaming-1237261012/
 
 ## NPR — Arts
 - [01-01 23:44] Reporter's Notebook: Looking back at the year that upended the Kennedy Center
@@ -791,16 +759,13 @@
 - [01-01 19:00] A new 'Baywatch,' Season 3 of 'The Pitt' and more TV coming in January
   Plus, dystopian cyberpunk story Neuromancer stars Callum Turner on Apple TV.
   https://www.npr.org/2027/01/01/nx-s1-6095106/tv-2027-the-pitt-baywatch-neuromancer
-- [12-31 21:00] 12 picture books to keep your kids busy during winter break
-  Congratulations, exhausted parents — you've survived a week (at least!) of winter break. Here are 12 hand-picked titles we hope will hold the kiddos' attention until school starts up again.
-  https://www.npr.org/2026/12/31/nx-s1-6044802/kids-books-2026
 
 ## Weather (major storms, cold, heat — via Google News) (제목만 — 구글 뉴스 경유라 기사 주소 없음. 사실 확인·화제 파악용)
-- [01-02 01:41] [Facebook] Flash Flood Warnings, Tornado Watch in Effect for Altadena and Pasadena as Storm Floods Streets Flash flood warnings and a tornado watch were in effect for the Altadena area Friday morning as a winter storm flooded Pasadena streets, sent a debris flow through a channel and prompted many rain-relate…
-- [01-02 01:36] [Tribute Archive] Patricia Lawson Obituary | Allen Funeral Home | Hurricane, WV
-- [01-02 01:25] [Around Prague] Flash Flood Warning: Southern California Could Get 1 to 3 More Inches of Rain on New Year's Day
-- [01-02 01:25] [Shockya] Hurricane Flora’s 1963 Floods and Winds Devastated Haiti’s Crops and Trees
-- [01-02 01:00] [The Weather Channel] Sierra Nevada faces up to 11 feet of snow and 110 mph gusts
-- [01-02 00:57] [Whittier Daily News] Winter storm warning active for Yosemite until early Saturday morning – may reach 28 inches of snow
-- [01-02 00:45] [The Boston Globe] New Year’s storm batters California with more drenching rains and a blizzard in the mountains
-- [01-02 00:32] [The Times of India] California braces for severe winter storm as floods and heavy snowfall disrupt New Year celebrations
+- [01-02 09:31] [Sacramento Bee] UPDATE: Winter storm watch issued for Lassen-Eastern Plumas-Eastern Sierra counties
+- [01-02 09:30] [Men's Journal] New Winter Storm Watch Issued as 2 More Feet of Snow, 75 mph Gusts Threaten Tahoe
+- [01-02 09:26] [Nacionale] How much snow will Flagstaff get? Winter storm warnings Saturday in Arizona, New Mexico, Colorado, Utah
+- [01-02 09:25] [Men's Journal] New Winter Storm Watches Issued as 3 Feet of Snow, 60 mph Winds Hit This Weekend
+- [01-02 09:21] [Howl.link] Winter storm watch for Yosemite for Sunday and Monday – Press Enterprise
+- [01-02 09:02] [Howl.link] Winter storm watch affecting Yosemite Sunday and Monday – gusts to hit 50 mph – San Bernardino Sun
+- [01-02 08:51] [San Gabriel Valley Tribune] Winter storm watch affecting Yosemite Sunday and Monday
+- [01-02 08:47] [Victorville Daily Press] Roads become rivers, property flooded as storm pounds High Desert
